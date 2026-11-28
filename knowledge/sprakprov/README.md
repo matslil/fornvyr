@@ -35,6 +35,36 @@ Användaren bad därefter om mer naturliga röster och kortade målet till omkri
 
 Användarens uttryckliga lyssningsomdöme var att **Dovahzul passade bättre som drakspråk**. Detta är ett estetiskt val, inte en validering av grammatik eller uttal. Inget nytt High Valyrian-prov som jinn och inget Dothraki-prov som bergtroll har skapats.
 
+## Sparad drakröst: Fornvyr – drake
+
+Efter språkvalet beställde användaren en egen drakröst genom ElevenLabs Voice Design. Den första omgångens röst 1 låg närmast önskemålet, men användaren ville ha en mer guttural och monsterlik klang. En ny omgång skapades med den kompletterade beskrivningen; det var nya röster, inte en direkt bearbetning av den första. Användaren valde **ny röst 3**, som sparades i ElevenLabs-röstbiblioteket.
+
+| Uppgift | Sparat värde |
+| --- | --- |
+| Profilnamn | **Fornvyr – drake** |
+| Röst-ID (`voice_id`) | `6xDqi6MKfjiqqRXRu6Cg` |
+| Profil i ElevenLabs | [Öppna drakrösten](https://elevenlabs.io/app/voice-lab?voiceId=6xDqi6MKfjiqqRXRu6Cg) |
+| Skapad med | Voice Design via MCP, modell `eleven_ttv_v3` |
+| Valt prov | Tredje rösten i den andra genererade omgången |
+| Provspråk | Engelska (`en`), efter användarens uttryckliga val |
+| Provlängd | 11,9659 sekunder enligt tjänstens metadata; inte lokalt uppmätt |
+
+Den exakta röstbeskrivningen var:
+
+> En uråldrig, enorm drake. Mycket djup röst med kraftig bröstresonans, sträv klang och ett svagt mullrande undertonläge. Långsamt, tydligt och behärskat tal. Intelligens och auktoritet, med förmåga till både vänlighet och hot. Rösten ska vara mer guttural och mer monsterlik.
+
+Provet använde den engelska översättningen av den tidigare Dovahzul-repliken, med följande exakta inmatning:
+
+```text
+[deep voice] [raspy] [slowly] Greetings, mortal. I do not wish to kill. I wish to understand. Speak with me.
+```
+
+För kommande drakrepliker väljs den sparade profilen i ElevenLabs eller anges dess `voice_id` i talgenereringen. `eleven_ttv_v3` är modellen som **skapade rösten**, inte ett fastslaget modellval för framtida talgenerering. Återanvändning förutsätter åtkomst till det ElevenLabs-konto eller den arbetsyta där rösten sparats; röstmodellen följer inte med repositoryt.
+
+Valet gäller **röstens klang**, inte verifierat Dovahzul-uttal. Voice Designs språkkontroll avvisade det första försöket med Dovahzul och inga förslag skapades då. Användaren valde därefter engelska för att kunna bedöma klangen separat. Dovahzul återstår att prova med den sparade rösten och särskilt uttalsstöd. Rösten är genererad från beskrivningen och är inte en klon av en verklig talare.
+
+Här sparas profilens identifierare, beskrivning och provtext. Inga nya ljudfiler eller tillfälliga signerade provlänkar ingår i PR:n.
+
 ## Lokalt arbetsmaterial och publicerad omfattning
 
 De tidigare provfilerna har bevarats lokalt under `tmp/sprakprov-arkiv-2026-11-28/`, inklusive manus, betydelsebeskrivningar, skriftbilder, ljud, manifest och äldre granskningsanteckningar. Katalogen ingår inte i Git eller dokumentationsbygget. I den lokala kopian finns kortproven i underkatalogen `ljud/`. Sökvägen är en uppgift om arbetsarkivet, inte en nedladdningslänk eller ett löfte om att filerna följer med en kloning.

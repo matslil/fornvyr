@@ -10,6 +10,12 @@ Den nya speltexten placerades i Scientia Gentium och kontrollerades mot grundreg
 
 **Mänsklig återkoppling:** användaren har lyssnat och uttryckt att Dovahzul passade bättre som drakspråk. Ingen fullständig språkgranskning, historisk expertgranskning eller provspelning har genomförts. Agentens egen kontinuitetsgranskning är inte oberoende review.
 
+## Komplettering med sparad drakröst
+
+Kompletteringens bas är `3795db30a6e4` på PR #12. Användarens val av **ny röst 3** i den mer gutturala omgången har jämförts med Voice Designs svar och det efterföljande sparsvaret. Tjänsten bekräftade profilnamnet **Fornvyr – drake**, röst-ID `6xDqi6MKfjiqqRXRu6Cg` och profillänken. Beskrivningen och provtexten i [provsammanfattningen](README.md) återger genereringens inmatning. Provlängden kommer från tjänstens metadata.
+
+Detta är kontroll av dokumentation och sparad profilidentitet. Agenten har inte gjort en egen genomlyssning av de nya förslagen. Användaren har valt rösten för dess klang; korrekt Dovahzul-uttal har inte bedömts med den nya rösten. Ljudfiler och signerade provlänkar ingår inte i kompletteringen.
+
 ## Typsnitt och teknisk kontroll
 
 - Sju fontfiler har lästs med fontTools. Familjenamn, version, upphov och licensfält har kontrollerats mot medföljande licensmeddelanden och relevanta uppströmskällor. Fontfilerna är oförändrade; manifestets SHA-256 jämfördes med de hämtade eller tidigare lokalt bevarade filerna.

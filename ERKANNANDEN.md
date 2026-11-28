@@ -22,6 +22,8 @@ Filer, revisioner, källor och kontrollsummor anges i [manifestet](knowledge/typ
 
 De lokala ljudförsöken använde eSpeak NG och FFmpeg samt ElevenLabs `eleven_v4` med biblioteksrösterna Bloom och Magnus. Inga röstkloner skapades. Dessa ljudfiler och deras äldre skriftutkast är lokalt arkiverade och ingår inte i PR:n. [Provsammanfattningen](knowledge/sprakprov/README.md) bevarar metod, omfattning och användarens återkoppling.
 
+Den separat sparade profilen **Fornvyr – drake** skapades med ElevenLabs Voice Design (`eleven_ttv_v3`) från en AI-formulerad, av användaren godtagen beskrivning och användarens önskemål om mer guttural klang. Användaren valde vilket förslag som sparades. Det är en ny genererad röst, ingen bearbetning av Magnus eller klon av en verklig person. [Profilens uppgifter](knowledge/sprakprov/README.md) dokumenteras i repositoryt; själva röstmodellen och provljudet distribueras inte här och omfattas inte av projektets licens.
+
 ## Tidigare material
 
 Fornvyrs nya presentation, färdighetsurval, gruppregler, magisystem och spelvärld är bearbetningar och tillägg. Reglernas grund kommer från Fate Condensed. Originaltextens och andra källors rättigheter ändras inte av Fornvyrs projektlicens.
