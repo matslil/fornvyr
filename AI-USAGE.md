@@ -10,6 +10,8 @@ Det beställda kartarbetet omfattar också AI-ritad SVG-geografi, terräng- och 
 
 Den utökade landsinventeringen och detaljatlasen omfattar AI-författade landsbeskrivningar, urval av platser, namn, spelintressen och schematiska färdleder samt bearbetning av Natural Earths geografiska data. [Atlasunderlaget](knowledge/atlas/README.md) skiljer lästa platskällor, återanvänt Mundormaterial, modern geografisk utfyllnad och öppna dateringsluckor. Kartans moderna grundgeografi innebär inte att varje detalj eller namn har verifierats för 1280.
 
+Preciseringen av årtalsprincipen 2026-11-28 kommer från användaren. AI har formulerat den gemensamma instruktionen, anpassat berörda skills, gått igenom befintligt material och genomfört avgränsade käll- och innehållsrättelser. [Genomgången](knowledge/1280-genomgang.md) skiljer dessa kontroller från en fullständig historisk verifiering och dokumenterar vilka extrapoleringar och rimlighetsbedömningar som faktiskt har gjorts.
+
 Befintliga `LICENSE.md`, `CLA.md` och `CONTRIBUTING.md` har inte omklassificerats eller skrivits om. Deras tidigare författarskap bedöms inte här. En permanent författarskapspolicy, särskilt för nya bidragsgivare, behöver fastställas av projektansvarig.
 
 Dokumentationsbygget har på användarens uppdrag konfigurerats och kontrollerats av AI. Omfattningen är Sphinx/MyST-inställningar, Make- och Read the Docs-konfiguration, bygganvisningar samt teknisk verifiering. Ett felaktigt rubrikankare i `CONTRIBUTING.md` har rättats; villkoren har inte ändrats. Faktiska kontroller och begränsningen för molnverifieringen redovisas i [byggunderlaget](engineering/documentation/knowledge.md).

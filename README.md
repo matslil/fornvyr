@@ -21,6 +21,8 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 ## Utveckla Fornvyr
 
+År **1280** styr den historiska utgångspunkten. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga detaljer. Andra aspekter kräver mindre exakt årtalsöverensstämmelse. [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) beskriver hur principen används vid skapande, verifiering och validering.
+
 Bygg all dokumentation, inklusive `knowledge`, med `make docs` (Python 3.14 och GNU Make). HTML-resultatet finns i `_build/html/index.html`; `make docs-serve` startar en lokal förhandsvisning. [Bygganvisningen](engineering/documentation/README.md) beskriver installation, underhåll och Read the Docs-konfigurationen.
 
 [AGENTS.md](AGENTS.md) ger ingången och de gemensamma ramarna. [Skillindexet](skills/README.md) leder till de konkreta arbetsflödena, och [WoW-anpassningen](skills/anpassning.md) förklarar deras ursprung och lokala ändringar. [Story-skills](story/skills/README.md) hanterar spelmaterialet; [engineering-skills](engineering/skills/README.md) hanterar eventuella framtida verktyg, som ska skrivas i Topal.

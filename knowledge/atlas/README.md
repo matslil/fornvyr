@@ -6,6 +6,8 @@ Underlaget hör till [landförteckningen](../../story/varld/landatlas.md) och [M
 
 Användaren beställde landsvisa listor över bosättningar, vegetation, vatten, terräng, landmärken och färdvägar, med lokala namn och svenska namn inom parentes på kartan. Modern geografisk information får fylla luckor i det tidsenliga underlaget. Det innebär inte att en nutida ort, väg, reservoar eller namnform automatiskt är belagd år 1280.
 
+Preciseringen 2026-11-28 tillämpas enligt [1280 och rimlig utfyllnad](../../skills/referenser/1280-och-rimlighet.md). Dokumentation före eller efter året får användas för extrapolering; saknade detaljer får skapas om de är rimliga utifrån tid och plats. Källstatus och användbarhet för Mundor bedöms var för sig. Kända historiska förändringar väger tyngre än kravet på exakt återgivning av en vik, skogskant eller namnform.
+
 Inventeringen omfattar 67 länder och kartregioner, med 550 namngivna objekt. Den täcker den tidigare kartans geografiska områden och utvidgar dem med bland annat Sápmi, Grönland, Navarra, Goryeo, Guineakusten, Kongobäckenet och Aotearoa. Maya och Chimú har fått var sitt avsnitt. Detta är ett globalt urval för spelbruk, **inte en folkräkning över alla medeltida byar eller en fullständig förteckning över samtliga självständiga stater 1280**. Italien, Indien, Rus och flera andra rubriker samlar flera politiska enheter. Rubriker och utsnittsrektanglar är geografisk indelning, inte rekonstruerade statsgränser.
 
 ## Beslut om gällande karta
@@ -33,6 +35,8 @@ Den äldre kartans fiktiva byar och landmärken har inte automatiskt flyttats ti
 | M | Egen namnsättning eller sammanslagen plats för Mundor. | Ett identifierat historiskt ortnamn. |
 
 **A-posterna är öppna kunskapsluckor**, inte ”historiskt kontrollerade”. De tas med som världsval i spelmaterialet. Även H-poster kan ha öppna dateringsfrågor. [Källregistret](kallor.md) redovisar detta vid berörda platser. En arkeologisk lämning från antiken belägger inte automatiskt en bebodd by på samma plats år 1280.
+
+En A-kod kräver inte att platsen tas bort eller att allt arbete stoppas tills ett exakt årtal hittats. En rimlig bosättningsmiljö kan behållas som världsval, medan betydelsefulla uppgifter om exempelvis grundläggning, ödeläggelse eller huvudstadsfunktion undersöks närmare. Ingen av koderna är ensam ett godkännande av rimligheten; motiverade överföringar och konkreta rättelser finns i [årtalets genomgång](../1280-genomgang.md).
 
 Lokala namn återges främst med läsbar latinsk translitterering. Vi påstår inte att en viss modern translitterering eller dagens endonym användes av alla invånare under medeltiden. Svenska exonymer används i parentes, exempelvis `al-Qāhira (Kairo)`. Begripliga egennamn som Paris och Vänern upprepas inte. Där ett historiskt namn är okänt används etablerade moderna identifierare, till exempel Angel Mounds och Mesa Verde. Det är inte deras invånares belagda namn 1280. Generiska Mundornamn som Prärielandet har kod M.
 
@@ -71,4 +75,4 @@ Varje region har en `<view>` i samma SVG. [Landförteckningen](../../story/varld
 
 Ingen ny kartgenerator levereras som programverktyg. SVG, TSV, GeoJSON och JSON är redigerbara original och underlag; eventuella framtida implementerade verktyg ska fortsatt använda Topal. Dokumentationsbygget publicerar filerna och texterna, men ritar inte om kartan. Vid ändringar måste register, speltext och SVG granskas tillsammans så att namn och lägen fortsätter stämma.
 
-Faktiska kontroller och kvarstående frågor redovisas i [granskningen](granskning.md). Historisk expertgranskning, språkgranskning av alla endonymer, rekonstruktion av medeltida politiska gränser och heltäckande inventering av byar återstår. Inget av detta ersätts av att SVG-filen går att läsa eller att dokumentationsbygget passerar.
+Faktiska kontroller och kvarstående frågor redovisas i [granskningen](granskning.md) och [genomgången av årtalsprincipen](../1280-genomgang.md). Historisk expertgranskning, språkgranskning av alla endonymer, rekonstruktion av medeltida politiska gränser och heltäckande inventering av byar är inte genomförda. De är möjliga fördjupningar, inte generella förkrav för att använda rimliga detaljer i Mundor. Tekniska kontroller ersätter varken rimlighetsbedömning eller sådan fördjupad granskning.

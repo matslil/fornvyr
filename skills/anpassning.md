@@ -35,6 +35,8 @@ Sökvägarna i första kolumnen avser WoW-revisionen ovan.
 
 **Forskning och fiktion.** WoW:s råd att hålla belägg nära ägande implementation anpassas till två läsare: underlaget länkar till spelkapitlet, men spelkapitlet behöver ingen källhänvisning tillbaka. Verkliga kulturers historiska belägg granskas i knowledge; det som står i Mundors speltext gäller där. Forskningsluckor ska inte fyllas med obelagda historiska påståenden.
 
+**Riktår och rimlighet.** Användarens precisering 2026-11-28 införs i [1280 och rimlig utfyllnad](referenser/1280-och-rimlighet.md). Källkritiken behålls, men avsaknad av exakt årtalsbelägg ska inte fungera som ett allmänt underkännande. Historien prioriteras; dokumentation från före och efter året kan ge motiverade extrapoleringar, och luckor kan fyllas med rimliga världsval. Verifiering av belägg och intern överensstämmelse skiljs från validering av rimligheten. AGENTS och berörda skills leder till samma instruktion.
+
 **Granskning och mandat.** WoW:s skilländringar kan förberedas, kontrolleras och föreslås utan att arbetet stannar före ett granskningsbart resultat. Mänskligt accepterande registreras när det finns; agenten får inte själv ge sitt förslag sådan status. Användarens uttryckliga beslut gäller redan och kräver ingen extra bekräftelse för att tillämpas. Publicering eller merge av framtida material följer uppdragets mandat.
 
 **Upptäckt.** Lokala skills nås via AGENTS och skillindexen. Vi påstår inte att mappar med namnet skills automatiskt blir registrerade i alla agentklienter. Här ligger den bestående kopplingen i repositoryts agentinstruktioner.
@@ -62,7 +64,10 @@ Den operativa regeln finns i [forskningsunderlag och speltext](referenser/forskn
 | Återkoppling 2026-11-16 | Användaren konstaterar saknade skills och efterfrågar spårbar anpassning; kompletteringen fullföljer ursprungsuppdraget |
 | Denna komplettering | Sju lokala skills, index och gemensam presentationsinstruktion. Uppdelningen och processförenklingarna är redovisade lokala implementeringsval; ändringen lämnas i en ny PR för granskning. |
 | Följdfråga om arbetsformer.md | Den separata sammanfattningen tas bort i samma PR. Mandat samlas i AGENTS, leveransinstruktionen i handle-request och övriga arbetsflöden finns redan i respektive skill. |
+| Precisering 2026-11-28 om år 1280 | Uttryckligt användarbeslut: historisk korrekthet prioriteras, rimlig extrapolering och skapade tillägg tillåts. Instruktionens formulering och innehållsjusteringarna lämnas i PR; beslutet tillskrivs användaren, inte agentens granskning. |
 
 Vid nästa processändring: ange berörd instruktion, problem, ändring, underlag och status. Registrera uttryckligt accepterande med hänvisning till det faktiska beslutet när det ges; skriv inte en påhittad godkännare eller revision.
 
 Kontroller och begränsningar för kompletteringen finns i [granskningsunderlaget](../knowledge/processgranskning.md).
+
+Genomgången vid införandet av årtalsprincipen finns i [granskningen 2026-11-28](../knowledge/1280-genomgang.md).

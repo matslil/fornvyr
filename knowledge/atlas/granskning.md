@@ -2,6 +2,8 @@
 
 Basrevision: `79f928bb8026`. Granskningsdatum: 2026-11-19. Granskningen är utförd av samma AI-agent som tog fram materialet; den är inte oberoende expertgranskning eller ett mänskligt godkännande. Uppdrag och avgränsning finns i [atlasunderlaget](README.md).
 
+**Senare precisering, 2026-11-28:** nedanstående antal och kontroller beskriver den dåvarande leveransen. [Genomgången av riktåret 1280](../1280-genomgang.md) redovisar efterföljande rättelser och aktuella beläggsantal. Saknat stöd från exakt 1280 är inte ensamt ett fel; tidigare eller senare belägg och rimlig utfyllnad får användas enligt [den gemensamma principen](../../skills/referenser/1280-och-rimlighet.md). Öppna källfrågor kvarstår där, utan att alla berörda spelplatser därmed underkänns.
+
 ## Omfattning och källarbete
 
 Resultatet omfattar 67 länder och kartregioner, 550 namngivna platser och naturföreteelser samt 170 skapade färdleder. Samma platsregister används för landslistan och SVG-kartan. Bakgrundsgeografin innehåller 2 805 vattendragsobjekt, 1 905 sjö-, saltmarks- och kompletterande vattenytor samt 1 886 isfält. Ett objekt kan vara en del av ett större vatten eller isområde; talen är inte antalet olika namngivna floder eller glaciärer.

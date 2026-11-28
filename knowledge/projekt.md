@@ -7,6 +7,7 @@
 - Reglerna ska ge flyt och tillräcklig förutsägbarhet. Förklaringen ska prioritera pedagogik.
 - Världen inspireras av medeltida västerländska världsbilder och kartor. Övernaturliga väsen, krafter och gudar finns på riktigt.
 - Kampanjer börjar normalt 1280. Historien därefter får förändras av både grupp och spelledare.
+- Precisering 2026-11-28: Mundor ska återspegla världen 1280, med högsta möjliga korrekthet för historien och lägre krav på exakt årtalsöverensstämmelse för andra aspekter. Saknas exakt kunskap används dokumentation före eller efter året för extrapolering. Där korrektheten är okänd får rimliga detaljer skapas och skarvas in utifrån tidens förutsättningar. Detta styr skapande, verifiering och validering genom [den gemensamma årtalsprincipen](../skills/referenser/1280-och-rimlighet.md).
 - WoW ska vara processunderlag. Berättande och engineering ska hållas åtskilda. Eventuella implementerade verktyg ska använda Topal.
 - Svensk Fate Condensed och dess länkade engelska motsvarighet ska granskas.
 - Magi ska kunna omfatta gudomlig kraft, mirakel, ritualer, besvärjelser, fenomen, andar, runor, alkemi och andra världar.

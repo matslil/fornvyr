@@ -15,3 +15,5 @@ Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs 
 [WoW-anpassningen](anpassning.md) förklarar ursprung, lokala ändringar och avgränsningar. [Forskningsunderlag och speltext](referenser/forskning-och-speltext.md) är den gemensamma instruktionen för användarens uppdelning. Läs den vid forskning, världsskrivande, regelutveckling och granskning av sådant innehåll.
 
 Processförändringar lämnas för mänsklig granskning i PR. Agenten får färdigställa och kontrollera förslaget inom uppdraget; den behöver inte inhämta samma tillstånd igen. Förslaget kan inte ge sig självt nya befogenheter.
+
+[1280 och rimlig utfyllnad](referenser/1280-och-rimlighet.md) styr hur riktåret tillämpas vid skapande, forskning, verifiering och validering. Läs den när ett uppdrag berör historia, datering eller rimligheten i Mundors innehåll.

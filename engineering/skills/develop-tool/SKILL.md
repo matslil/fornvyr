@@ -13,6 +13,7 @@ Aktivera först när ett konkret programverktyg ingår i uppdraget. Läs [engine
 - Skriv implementerade verktyg i **Topal**. Läs det tillgängliga Topal-repositoryts aktuella dokumentation och relevanta exempel/implementation. Dokumentera verifierad revision och språkstöd; anta inte syntax eller funktioner. Ett saknat språkstöd är en fråga att lösa inom uppdraget, inte ett tillstånd att byta språk.
 - Låt tydliga, prövbara krav beskriva beteendet och koppla dem till behov, spelregel, implementation och kontroll. Använd korta identifierare när flera sådana samband behöver följas. En liten tabell kan räcka som systemmodell.
 - Håll verktygets kod, tekniska underlag och verifiering i engineering. Spelregeln i story är den normativa beskrivningen; länka till den och undvik konkurrerande regelkopior.
+- Om verktyget skapar eller granskar spelinnehåll ska dess innehållskrav följa [1280 och rimlig utfyllnad](../../../skills/referenser/1280-och-rimlighet.md). Inför inte en automatisk regel som underkänner allt utan exakt 1280-datering. Principen avser innehållet, inte verktygets moderna teknikval.
 - Implementera en sammanhängande del och kör relevanta bygg-, analys- och beteendekontroller med de kommandon som Topal-projektet faktiskt stöder. Lägg inte till låtsastester eller påhittade verktygskommandon.
 - Vid felrapport: reproducera mot rätt regelrevision, skilj kodfel från fel i förväntningen, rätta orsaken och kontrollera det felande fallet samt berörda gränser. En regeländring samordnas med [develop-rules](../../../story/skills/develop-rules/SKILL.md).
 
