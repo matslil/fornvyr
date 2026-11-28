@@ -19,6 +19,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Vilka väsen kan samtala, och vilka skapade språk passar dem? | [Väsen och språk](vasen-och-sprak.md): förteckning och föreslagna parningar |
 | Vilka slutsatser gav språk- och röstproven? | [Beslut och provsammanfattning](sprakprov/README.md), [leveransgranskning](sprakprov/granskning.md) |
 | Hur skriver vi med språkens tecken och vilka fontlicenser gäller? | [Typsnitt och inmatning](typsnitt/README.md), [filmanifest](typsnitt/manifest.json) |
+| Vilka skrifter hör till världen omkring 1280 och hur ser en hälsning ut? | [Global skriftförteckning och hälsningsgalleri](skrifter/README.md), [källor](skrifter/kallor.md) och [granskning](skrifter/granskning.md) |
 | Hur fungerar tregrunden och vilka alternativ finns? | [Magins grund](magins-grund.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |

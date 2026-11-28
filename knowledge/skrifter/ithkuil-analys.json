@@ -1,0 +1,28 @@
+{
+	"word": "wattáu",
+	"parse": {
+		"type": "UNF/K",
+		"shortcut": "IV/VI",
+		"stem": 1,
+		"version": "PRC",
+		"root": "tt",
+		"slotVAffixes": [],
+		"ca": {},
+		"illocutionValidation": "DEC"
+	},
+	"characters": [
+		{
+			"bottom": "UNF/K",
+			"version": "PRC",
+			"stem": 1,
+			"handwritten": false,
+			"isSentenceInitial": true
+		},
+		{
+			"handwritten": false,
+			"core": "t",
+			"bottom": "CORE_GEMINATE",
+			"superposed": "HORIZ_BAR"
+		}
+	]
+}

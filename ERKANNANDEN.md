@@ -1,5 +1,11 @@
 # Erkännanden och materialets ursprung
 
+## Skriftgalleri 2026-11-28
+
+[Skriftgalleriet](knowledge/skrifter/README.md) är nysatt med de tidigare krediterade språkfonterna samt Noto-projektets typsnitt, SIL:s Padauk och **Nithya Ranjana** av Ek Type med stöd av Callijatra. Ranjana-projektets huvudbidragsgivare är Tathagata Biswas, Noopur Datye, Ananda K. Maharjan och Sarang Kulkarni. Dessa historiska skriftfonter används enligt SIL OFL; galleriet distribuerar satta SVG-dokument, inga nya fontbinärer. [Registret](knowledge/skrifter/register.json) anger använda fontnamn, versioner och kontrollsummor. Typsnittslicenserna ändras inte av Fornvyrs projektlicens.
+
+Tengwar-sättningen använder Benjamin Babuts **Glǽmscribe** (AGPL) som arbetsverktyg. New Ithkuil-provet är komponerat med **@zsnout/ithkuil 0.1.122** av Zachary Sakowitz; [MIT-meddelandet](knowledge/skrifter/ITHKUIL-GLYPHS-LICENSE.txt) medföljer teckenbilden. HarfBuzz och fontTools har använts för sättning och konturuttag. Inga modifierade program eller webbtjänster distribueras med galleriet. [Källredovisningen](knowledge/skrifter/kallor.md) skiljer lästa originaltexter, facköversikter, ordböcker och egna rekonstruktioner. Ingen anknytning till eller granskning av källornas upphovspersoner påstås.
+
 ## Språkval och typsnitt 2026-11-28
 
 Språkunderlaget refererar till modeller skapade av J.R.R. Tolkien (Quenya, Sindarin, Khuzdul, Tengwar och Cirth), Paul Frommer (Na’vi), David J. Peterson (Dothraki och High Valyrian), Bethesda Game Studios (Dovahzul), François Sudre (Solresol), Suzette Haden Elgin (Láadan), Lojban-gemenskapen, John Quijada (New Ithkuil) och Sonja Lang (Toki Pona och sitelen pona). Lingua Ignotas historiska förebild är Hildegard av Bingen; det enokianska materialet kommer ur John Dee och Edward Kelleys tradition. De bortvalda modellerna Klingon och Esperanto skapades av Marc Okrand respektive L.L. Zamenhof. Ingen anknytning till eller granskning av upphovspersonerna påstås.
