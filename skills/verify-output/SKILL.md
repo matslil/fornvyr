@@ -17,6 +17,8 @@ Läs uppdraget, ändringen och dess berörda beroenden. Välj kontroller efter v
 
 För spelmaterial används [forskningsunderlag och speltext](../referenser/forskning-och-speltext.md). Kontrollera både att referenserna har rätt hem och att underlagets koppling till speltexten håller. En sökning efter URL:er hittar inte alla källhänvisningar. En sådan sökning ska avse spelkapitlen, inte förbjuda processreferenser i story/skills.
 
+Tillämpa [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md): verifiera belagd historia och återgivningen av källor, och validera extrapoleringar och skapade detaljer mot tidens och platsens förutsättningar. Bedöm källstatus och rimlighet separat. Underkänn inte en detalj enbart för att exakt stöd från 1280 saknas; rätta däremot en känd historisk motsägelse. Undantag måste följa Mundors etablerade premiss eller ett uttryckligt användarbeslut, inte bara vara bekväm utfyllnad. Omklassificera inte äldre belägg till säkrare fakta genom den nya bedömningen.
+
 Kontrollera relativlänkar, diffens blanksteg och relevant navigering. Läs [AI-användning](../../AI-USAGE.md) och redovisa vad agenten faktiskt har skrivit eller granskat; mänsklig review ändrar inte ursprunget. Bevara befintliga licensvillkor.
 
 Vid fel: avgör om resultatet är fel eller om kontrollen bygger på en inaktuell avsikt. Rätta den berörda kedjan och kontrollera på nytt. Ett godkänt räkneexempel visar inte att reglerna är balanserade eller begripliga för en nybörjare.

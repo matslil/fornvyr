@@ -13,6 +13,7 @@ Läs den aktuella regeln och dess användningar i [snabbstart](../../regler/snab
 4. Pröva ett normalt fall, ett relevant gränsfall och ett misslyckande. Räkna exemplen och följ effekter på resurser, varaktighet, återhämtning och senare handlingar. Kontrollera även en lösning utan egen magi när det är relevant.
 5. Uppdatera berörda tabeller, snabbstart, formulär och äventyr om de faktiskt påverkas. Verktyg under engineering använder spelregeln som norm; ändra inte regeln bara för att en implementation är enklare.
 6. Följ [forskningsunderlag och speltext](../../../skills/referenser/forskning-och-speltext.md). Fate-jämförelser, historiska referenser och alternativa modeller hör hemma i knowledge. Den valda regeln skrivs direkt i speltexten.
+   Regelns miljöer, utrustning och exempel följer [1280 och rimlig utfyllnad](../../../skills/referenser/1280-och-rimlighet.md). Tärningsmekanik behöver inte årtalsbelägg; pröva däremot om dess världsliga förutsättningar och följder passar Mundor.
 7. Använd [verify-output](../../../skills/verify-output/SKILL.md). Dokumentera vad skrivbordsprövningen visar och vilken fråga som återstår för människor vid spelbordet. Skapa inte programverktyg enbart för att kontrollera ett enkelt exempel.
 
 Detta är en lokal specialisering av WoW:s develop-story för användarens pedagogiska mål; se [anpassningen](../../../skills/anpassning.md). Regelutveckling tillhör berättelsespåret och får inga automatiska engineering-faser.

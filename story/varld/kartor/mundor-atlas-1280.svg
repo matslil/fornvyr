@@ -14722,7 +14722,7 @@ text{font-family:"Liberation Serif","Noto Serif",Georgia,"Times New Roman",serif
 			<circle cx="6593.6" cy="26581.2" r="3.5" fill="#833f32" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="danmark-resund" data-region="danmark" data-longitude="12.72" data-latitude="55.9">
-			<title>Øresund (Öresund) — Strömmar, tullar och tätt trafikerat vatten.</title>
+			<title>Øresund (Öresund) — Strömmar, fiske och tätt trafikerat vatten.</title>
 			<circle cx="6574" cy="26119.2" r="3.5" fill="#476b60" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="danmark-vadehavet" data-region="danmark" data-longitude="8.45" data-latitude="55.2">
@@ -16459,12 +16459,12 @@ text{font-family:"Liberation Serif","Noto Serif",Georgia,"Times New Roman",serif
 			<circle cx="11847.8" cy="23644" r="3.5" fill="#833f32" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="nubien-faras" data-region="nubien" data-longitude="31.48" data-latitude="22.2">
-			<title>Faras — Gammal kyrkostad vid Nilen.</title>
-			<use href="#ruin" transform="translate(11292 23485.8) scale(.65)" />
+			<title>Faras — Kyrkostad med katedral och målade helgedomar vid Nilen.</title>
+			<use href="#city" transform="translate(11292 23485.8) scale(.65)" />
 			<circle cx="11292" cy="23492.8" r="3.5" fill="#833f32" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="nubien-ghazali" data-region="nubien" data-longitude="31.94" data-latitude="18.44">
-			<title>Ghazālī (Ghazali) — Kloster i utkanten av flodbygden.</title>
+			<title>Ghazālī (Ghazali) — By vid äldre klosterbyggnader och begravningsplatser.</title>
 			<use href="#hamlet" transform="translate(11818.4 23421.4) scale(.65)" />
 			<circle cx="11818.4" cy="23428.4" r="3.5" fill="#833f32" stroke="#f2e3bc" stroke-width="1" />
 		</g>

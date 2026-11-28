@@ -23,13 +23,13 @@ Speltextens utsagor gäller inom Mundor oavsett historiskt ursprung. En person i
 4. Skriv världens företeelse och reglernas procedur direkt i speltexten. Ta inte med forskningsreferenser, källnoter eller etiketter som ”historiskt belagt”, ”senare uppteckning” eller ”påhittat för spelet”.
 5. Vid omarbetning: flytta relevanta referenser och reservationer till knowledge innan de tas bort ur speltexten. Uppdatera kopplingen till det nya avsnittet; behåll evidens som fortfarande är användbar.
 
-Om forskning inte ger tillräckligt stöd, dokumentera luckan. En företeelse kan ändå skapas inom uppdragets ramar och gälla i Mundor; beskriv den då som ett världsval i knowledge. Att skapa en ny världsdetalj kräver inte ett historiskt belägg.
+Om forskning inte ger tillräckligt stöd, dokumentera luckan. En företeelse kan ändå skapas inom uppdragets ramar och gälla i Mundor; beskriv den då som ett världsval i knowledge. Att skapa en ny världsdetalj kräver inte ett historiskt belägg. Tillämpa [1280 och rimlig utfyllnad](1280-och-rimlighet.md) för extrapolering från tidigare eller senare dokumentation och rimlighetsbedömning av tillägg. Det ska framgå vad källan stöder och vad överföringen till startåret tillför.
 
 ## Exempel som skiljer uppgifterna
 
 En historisk relik och föreställningar om helgonförbön kan ha källstöd. Att just en relik läker människor som deras gemenskap avvisat är Fornvyrs världsval. Knowledge dokumenterar båda delarna med olika status. Speltexten beskriver relikens verkan och villkor.
 
-Om ett nytt forskningsresultat ändrar dateringen av en ritual, rätta underlaget. Ändra inte automatiskt Mundor: bedöm om användaren beställt en ändring av världen eller en rättelse av dess historiska underlag.
+Om ett nytt forskningsresultat ändrar dateringen av en ritual, rätta underlaget och bedöm följden enligt årtalsprincipen. Senare bevarande är inte samma sak som senare uppkomst. En belagd anakronism väger däremot tyngre än avsaknad av exakt datering. Vid en beställd genomgång av världen rättas sådana konflikter inom uppdraget; rimliga extrapoleringar behöver inte tas bort.
 
 ## Kontroll före leverans
 

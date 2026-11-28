@@ -2,11 +2,15 @@
 
 Detta dokument kopplar världs- och regeltexten till dess ursprung. Historiska belägg avser vad människor trodde, gjorde, skrev eller avbildade. Att övernaturliga företeelser fungerar i Mundor är ett världsval, inte ett historiskt forskningsresultat.
 
+[1280 och rimlig utfyllnad](../skills/referenser/1280-och-rimlighet.md) styr användningen: historia prioriteras, medan miljödetaljer kan extrapoleras från tidigare eller senare dokumentation och fyllas ut rimligt. Underlagets osäkerheter anger vad vi vet, inte ett generellt förbud mot att använda företeelsen i spel.
+
 ## Kartor och vardag
 
 [Mundor år 1280](../story/varld/mundor.md) använder medeltida kartbildspråk. Herefordkartan dateras till omkring 1300 och förenar, enligt katedralens presentation, geografiskt och andligt innehåll. Detta stöder inspirationen till en karta med heliga centrum och andra betydelsebärande platser. Det visar inte att alla medeltida människor delade samma världsbild eller att kartan återger år 1280. [Hereford Cathedral, Mappa Mundi](https://www.herefordcathedral.org/mappa-mundi).
 
 Källåtkomst: vid den ursprungliga undersökningen lästes ett indexerat textutdrag; direkt hämtning nekades med 403. Ingen självständig analys av kartbilden har gjorts. Öster uppåt som form för Mundors västeuropeiska karta är här ett valt bildspråk, inte ett påstående om alla historiska kartors orientering.
+
+Herefordinspirationen bedöms som rimlig för bildspråket trots dateringen omkring 1300; den för inte automatiskt senare händelser in i startåret. Det gällande kartoriginalet är numera [detaljatlasen](atlas/README.md). Dess moderna grundgeografi och skapade färdleder bedöms som geografisk utfyllnad, med särskild kontroll av historiskt föränderliga anläggningar och bosättningar.
 
 | Del av världstexten | Ursprung och forskningsstatus |
 | --- | --- |

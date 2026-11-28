@@ -4,6 +4,8 @@ Läst 2026-11-19. H-posterna nedan hänvisar till UNESCO World Heritage Centre, 
 
 Se [metoden och kodförklaringen](README.md), [platsregistret](platser.tsv) och [datamanifestet](datamanifest.json).
 
+Komplettering 2026-11-28: H91, R11, R12 och uppgiften om Öresund nedan har lästs vid [genomgången av riktåret 1280](../1280-genomgang.md). Tidigare läsdatum gäller övriga poster.
+
 ## Platsanknutna UNESCO-källor
 
 | Kod och platsanknytning | Källa | Stöd i läst del | Begränsning |
@@ -18,6 +20,7 @@ Se [metoden och kodförklaringen](README.md), [platsregistret](platser.tsv) och 
 | H36: Tūnis | [UNESCO, objekt 36](https://whc.unesco.org/en/list/36/) | Tunis som rikt centrum från 1100-talet. | Nuvarande bebyggelse omfattar flera perioder. |
 | H86: Ahrām al-Jīza | [UNESCO, objekt 86](https://whc.unesco.org/en/list/86/) | Gizas forntida pyramidlandskap. | Medeltida tolkningar behandlas i äldre kartunderlag, inte som arkeologiska funktioner. |
 | H89: al-Qāhira | [UNESCO, objekt 89](https://whc.unesco.org/en/list/89/) | Kairo grundat på 900-talet. | 1300-talets senare storhetstid föregrips inte. |
+| H91: Roma (Rom) | [UNESCO, objekt 91](https://whc.unesco.org/en/list/91/), kortbeskrivning och inledande historik i Outstanding Universal Value. | Roms antika och kristna stadsmiljö och kontinuitet över medeltiden. | Stöder platsens historiska kärna, inte alla byggnader, broar eller dagens världsarvsgräns år 1280. Ersätter felkopplingen till R5, som gäller Gotlands Roma. |
 | H95: Dubrovnik | [UNESCO, objekt 95](https://whc.unesco.org/en/list/95/) | Dubrovnik som viktig sjömakt från 1200-talet. | Dagens stadsmurar är inte en exakt modell för 1280. |
 | H99: Ohridsko Ezero | [UNESCO, objekt 99](https://whc.unesco.org/en/list/99/) | Ohridsjön och mycket lång bosättningshistoria; kloster och medeltida konst. | Modern sjökontur används som geografisk utfyllnad. |
 | H116: Djenné | [UNESCO, objekt 116](https://whc.unesco.org/en/list/116/) | Djennés långa bosättnings- och handelshistoria. | Dagens stora moské får inte återges som en färdig 1280-byggnad. |
@@ -117,6 +120,8 @@ H192 har även kontrollerats mot *Outstanding Universal Value*, särskilt uppgif
 | R8 | [Secretaría de Cultura/INAH: Mayapán](https://sic.cultura.gob.mx/ficha.php?table=zona_arqueologica&table_id=131), Descripción, Ubicación och Reseña Histórica; uppdaterad 2026-01-16. | Storhetstid 1200–1450 och befäst stadsbebyggelse. Världskartans symbol återger inte alla byggnader. |
 | R9 | [University of Alabama Museums: Moundville, Ancient Site](https://moundville.museums.ua.edu/ancient-site/), daterings- och bebyggelsehistoriken. | Bosättning omkring 1000–1450, offentliga byggnader och palissad omkring 1200; förändrad funktion omkring 1350. |
 | R10 | [Indiana State Museum: Angel Mounds](https://www.indianamuseum.org/historic-sites/angel-mounds-historic-site/), Mississippian Communities och inledning. | Etablerat omkring 1100 och betydande centrum 1250. Källan säger uttryckligen att invånarnas eget stadsnamn är okänt; Angel Mounds är ett modernt namn. |
+| R11 | [National Museum in Warsaw: Faras Gallery](https://mnw.pl/en/collections/permanent-galleries/faras-gallery?lang=en), inledningen om staden, katedralen och målningarnas datering. | Faras beskrivs som medeltida stad; katedralmålningarna dateras till 700–1300-talen. Kontinuitet kring 1280 ligger till grund för kyrkostaden i Mundor, i stället för en generell ruin. Exakt befolkning och varje byggnads tillstånd 1280 är inte belagda här. |
+| R12 | [University of Warsaw: Archaeologists in Nubia](https://en.uw.edu.pl/archaeologists-in-nubia/), styckena om el-Ghazalis kloster och begravningsplatser. | Klostret dateras till 700–1200-talen. Spelplatsen får äldre klosterbyggnader och begravningsplatser; den nuvarande bybefolkningen i Mundor är rimlig utfyllnad, inte belagd av denna källa. Vi påstår inte att ett blomstrande kloster var verksamt exakt 1280 eller ett säkert nedläggningsår. |
 
 ## Geografi, namn och lednät
 
@@ -126,10 +131,11 @@ H192 har även kontrollerats mot *Outstanding Universal Value*, särskilt uppgif
 - [Olson med flera (2001), Terrestrial Ecoregions of the World](https://www.sfu.ca/geog315-new/readings/Olson.pdf), s. 933–938: global indelning av naturmiljöer. Konsulterat för begrepp och översikt, inte som verifiering av alla landsbeskrivningars arter eller medeltida skogsgränser.
 - [UNESCO: Chang’an–Tian Shan-korridoren](https://whc.unesco.org/en/list/1442/), kortbeskrivningen: ett lednät från antiken till 1500-talet. Stöd för historiska färdsamband, inte för atlasens konstruerade ledgeometrier.
 - [UNESCO: Santiagolederna](https://whc.unesco.org/en/list/669/), kortbeskrivningen, och H868 för Frankrike: pilgrimsvägar och infrastruktur. Kartans egna förbindelser ska inte förväxlas med inmätta historiska stigar.
+- [Jakob Seerup och Ole Ventegodt, Lex: Sundtolden](https://lex.dk/Sundtolden), faktarutan och avsnittet Øresundstoldens historie, läst 2026-11-28: sundtullen omkring 1429 skiljs från äldre avgifter vid Skånemarknaden, bland annat 1251. Atlasens allmänna ord ”tullar” ersätts med ”fiske” för att undvika att antyda den senare institutionen. Detta är ingen utsaga om att alla lokala tullar saknades 1280; Öresunds G-kod avser fortfarande geografiskt underlag.
 
 ## Öppna ortsbelägg
 
-Följande A-poster har verkliga platsidentifierare men saknar tillräckligt dokumenterade, platsspecifika belägg för 1280 i denna inventering. De är valda för Mundor och behöver fortsatt historisk kontroll innan de kan markeras som förankrade. Ingen automatisk geokodning eller modern turistbeskrivning räknas som bevis för medeltida existens.
+Följande A-poster har verkliga platsidentifierare men saknar tillräckligt dokumenterade, platsspecifika belägg för 1280 i denna inventering. De är valda för Mundor och behöver fortsatt historisk kontroll innan de kan markeras som förankrade. Tabellen är en förteckning över öppna beläggfrågor, inte en lista över underkända spelplatser. Enligt [årtalspreciseringen](../../skills/referenser/1280-och-rimlighet.md) får belägg från före eller efter 1280 användas för extrapolering och rimliga luckor fyllas. Ingen automatisk geokodning eller modern turistbeskrivning räknas ensam som bevis för medeltida existens.
 
 | Kartregion | Plats | Att kontrollera |
 | --- | --- | --- |
@@ -172,8 +178,6 @@ Följande A-poster har verkliga platsidentifierare men saknar tillräckligt doku
 | java | Palembang | Bosättningens existens, funktion och namn före/omkring 1280. |
 | java | Muaro Jambi | Bosättningens existens, funktion och namn före/omkring 1280. |
 | egypten | Aswān | Bosättningens existens, funktion och namn före/omkring 1280. |
-| nubien | Faras | Bosättningens existens, funktion och namn före/omkring 1280. |
-| nubien | Ghazālī | Bosättningens existens, funktion och namn före/omkring 1280. |
 | etiopien | Debre Damo | Bosättningens existens, funktion och namn före/omkring 1280. |
 | maghreb | Aït Ben Haddou | Bosättningens existens, funktion och namn före/omkring 1280. |
 | ostafrika | Mombasa | Bosättningens existens, funktion och namn före/omkring 1280. |

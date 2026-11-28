@@ -2,13 +2,13 @@
 
 Detta underlag dokumenterar vilka delar av [Mundors kulturbeskrivning](../story/varld/kulturer.md) som bygger på historisk forskning och vilka som har skapats för spelet. De 25 numrerade avsnitten motsvarar samma nummer i världsbeskrivningen. De tre ytterligare områdena motsvarar dess avsnitt ”Ytterligare landskap”. Varje avsnitt skiljer källunderlag från världsval. De stora regionerna rymmer många sinsemellan olika samhällen; beskrivningarna gäller de angivna sammanhangen, inte varje invånare.
 
-**Datering är avgörande.** Ett föremål från 1200-talet belägger föremålet och dess sammanhang, inte automatiskt en hel lära. En senare uppteckning kan bära äldre stoff men är ingen ordagrann inspelning från 1280. ”Magi” är här en praktisk samlingsrubrik; utövaren kan själv tala om bön, läkande, lärdom eller rätt relation till andra väsen.
+**Datering anger stödets räckvidd.** Ett föremål från 1200-talet belägger föremålet och dess sammanhang, inte automatiskt en hel lära. En senare uppteckning kan bära äldre stoff men är ingen ordagrann inspelning från 1280. Enligt [årtalspreciseringen](../skills/referenser/1280-och-rimlighet.md) får både äldre och yngre dokumentation användas för rimlig extrapolering till Mundor. Avsaknad av exakt årtalsbelägg är inte ett skäl att utesluta ett motiv; bedöm lokal kontinuitet och kända förändringar. ”Magi” är här en praktisk samlingsrubrik; utövaren kan själv tala om bön, läkande, lärdom eller rätt relation till andra väsen.
 
 Markeringarna betyder:
 
 - **Tidsnära belägg:** material från eller före medeltiden som är relevant för perioden; beläggets räckvidd anges.
 - **Blandat underlag:** äldre och yngre material eller breda översikter som kräver försiktig datering.
-- **Senare tradition:** användbar inspiration, men inte verifierad som specifik praktik 1280.
+- **Senare tradition:** underlag för inspiration eller motiverad extrapolering, men inte ett direkt belägg för specifik praktik 1280. Dateringen underkänner inte i sig användningen i Mundor.
 
 Alla stycken märkta **Världsval** dokumenterar fiktionens ursprung. I speltexten gäller företeelserna som sanna för Mundor. Historiska källor kan belägga föremål, föreställningar och praktiker; de belägger inte deras övernaturliga verkan. Samtliga konkreta magiska funktioner, villkor och konflikter i kulturbeskrivningen är Fornvyrs egna konstruktioner, även när grundmotivet har tidsnära stöd. Detsamma gäller verksamma kosmiska band i Cahokia, havets härskarinnas makt och förfäders närvaro i landskapet i de tre kortare beskrivningarna.
 
@@ -38,7 +38,7 @@ Alla stycken märkta **Världsval** dokumenterar fiktionens ursprung. I speltext
 
 **Senare tradition.** Kalevala bygger på muntlig diktning, men Lönnrot sammanfogade och bearbetade materialet. Utgåvorna från 1835 och 1849 är inte medeltida handböcker, och de upptecknade sångerna bildade inte själva en enda sammanhängande berättelse. [Finska Litteratursällskapet, Is the Kalevala oral tradition or literature?](https://tietava.finlit.fi/en/kalevala/is-the-kalevala-oral-tradition-or-literature/).
 
-**Världsval:** skapande och läkande sång kan vara en vald fantasytradition där kunskap om ett föremåls ursprung ger makt att ändra dess bindningar. Den precisa formen märks som rekonstruktion för spelet, inte som säker finsk praktik år 1280.
+**Världsval:** skapande och läkande sång är en rimlig gestaltning för Mundor med muntligt förmedlad kunskap som utgångspunkt. Överföringen gäller motivet att känna ett föremåls ursprung; Lönnrots senare sammanställning antas inte finnas som bok eller enhetlig berättelse 1280. Den precisa formen och den verksamma magin är skapade för spelet, inte verifierad finsk praktik vid startåret.
 
 ### 5. Wales och berättelserna om Annwn
 
@@ -106,7 +106,7 @@ Alla stycken märkta **Världsval** dokumenterar fiktionens ursprung. I speltext
 
 **Arkeologiskt underlag med tolkningsgränser.** Great Zimbabwe har heliga platser och välkända fågelskulpturer i täljsten. Forskare har tolkat fåglarna som religiösa och kungliga symboler. Ett sådant föremål ger inte på egen hand en komplett beskrivning av ritualerna eller en säker identifikation av en gud. [The Met, Great Zimbabwe](https://www.metmuseum.org/de/essays/great-zimbabwe), [UNESCO, Great Zimbabwe](https://whc.unesco.org/en/list/364/).
 
-**Världsval:** en helig plats och ett ämbete hör samman genom ett vårdansvar. Gruppen måste förstå vem som faktiskt får tala för platsen. Detaljer om en historisk regnritual lämnas öppna tills de fått specifikt stöd.
+**Världsval:** en helig plats och ett ämbete hör samman genom ett vårdansvar. Gruppen måste förstå vem som faktiskt får tala för platsen. En historisk regnritual är inte fastställd här, men en lokalt rimlig rit får gestaltas som tillägg för Mundor med motivering i underlaget.
 
 ## Asien
 
@@ -160,7 +160,7 @@ Buddhistisk filosofi kan uttryckligen avvisa ett varaktigt, självständigt jag.
 
 **Arkeologiska belägg med bred datering.** Ett rituellt föremål av jade och kopal från Chichén Itzás heliga cenote är katalogiserat till 650–1550 och försiktigt attribuerat till mayakultur. Det stöder att sådana vattenplatser kunde ta emot rituella gåvor, men varken ett exakt årtal eller en fullständig ritualbeskrivning. [National Museum of the American Indian, Ritual offering](https://americanindian.si.edu/collections-search/object/ark%3A/65665/ws65467edc9ab884b09b5f280bc9552e350).
 
-**Världsval:** en vattenplats är en kontaktpunkt där en gåva, tidpunkt och fråga måste passa ihop. Ytterligare lokala källor behövs för en namngiven kalendertradition. Mayaområden ska inte slås samman med ett senare mexikanskt imperium eller få en gemensam ”amerikansk” pantheon.
+**Världsval:** en vattenplats är en kontaktpunkt där en gåva, tidpunkt och fråga måste passa ihop. En namngiven historisk kalendertradition kräver lokalt stöd; saknade ritdetaljer får gestaltas rimligt för Mundor utan att framställas som belagda. Mayaområden ska inte slås samman med ett senare mexikanskt imperium eller få en gemensam ”amerikansk” pantheon.
 
 ### 24. Chimú och närliggande andinska samhällen
 

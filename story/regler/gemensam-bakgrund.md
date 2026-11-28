@@ -28,6 +28,8 @@ Skriv två till fyra meningar om en händelse före kampanjens början. Besvara:
 
 Lämna utrymme för andra deltagare. Ni kan bestämma utgången nu eller komplettera den tillsammans senare. Vänta med exakt årtal tills ni vet vilka som var med.
 
+Förlägg händelsen före kampanjstarten och låt den passa platsens maktförhållanden och det som redan har hänt. Ni får lägga till byar, personer och lokala händelser där världen ännu lämnar utrymme. Välj detaljer som passar traktens försörjning, färdvägar och levnadssätt.
+
 Välj en **förankring** som händelsen visar: en plats, gemenskap, övertygelse eller person som betyder något. Skriv den på rollformuläret.
 
 *Exempel:* Runa försökte föra mjölsäckar över älven när kvarnen brann. Hon räddade byns utsäde men förlorade båten som hon hade lånat. Hon skriver förankringen **Kvarnbyns folk är mitt ansvar**.

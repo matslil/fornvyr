@@ -153,7 +153,7 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 | Ribe | Hamn | Handel vid tidvattenkusten. |
 | København (Köpenhamn) | Hamn | Överfart över Öresund. |
 | Jelling | By | Runstenar och kungshögar. |
-| Øresund (Öresund) | Sund | Strömmar, tullar och tätt trafikerat vatten. |
+| Øresund (Öresund) | Sund | Strömmar, fiske och tätt trafikerat vatten. |
 | Vadehavet | Sankmark | Tidvattenleder och förrädiska bottnar. |
 | Rold Skov (Roldskogen) | Skog | Skogsvägar över Jylland. |
 
@@ -960,8 +960,8 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 | Plats eller landskap | Typ | Att möta och utforska |
 | --- | --- | --- |
 | Dunqulā (Gamla Dongola) | Stad | Kyrkor, palats och flodhandel. |
-| Faras | Ruin | Gammal kyrkostad vid Nilen. |
-| Ghazālī (Ghazali) | By | Kloster i utkanten av flodbygden. |
+| Faras | Stad | Kyrkostad med katedral och målade helgedomar vid Nilen. |
+| Ghazālī (Ghazali) | By | By vid äldre klosterbyggnader och begravningsplatser. |
 | al-Nīl (Nilen) | Flod | Katarakter och smala odlingsremsor. |
 | Ṣaḥrāʾ Bayūḍa (Bayudaöknen) | Öken | Karavanleder mellan flodens stora böjar. |
 | Marawī (Meroës pyramider) | Landmärke | Gravfält i den torra slätten. |

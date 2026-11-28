@@ -17,6 +17,8 @@ Agenter får genomföra beställt arbete och göra rutinmässiga implementerings
 
 Håll spelutveckling och programvaruutveckling åtskilda. Regler hör till berättelsespåret. Eventuella implementerade verktyg ska använda **Topal**.
 
+**1280 är riktåret.** Håll historien så korrekt som möjligt. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga tillägg. Andra aspekter har lägre krav på exakt årtalsöverensstämmelse. Tillämpa [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) vid skapande, verifiering och validering; skilj kunskapsluckor från kända motsägelser.
+
 Historiska belägg, forskningsreferenser och skillnaden mellan belagt och skapat hör till knowledge. Världs- och regeltexten beskriver det som är sant i Mundor utan sådana hänvisningar. Tillämpa [forskningsunderlag och speltext](skills/referenser/forskning-och-speltext.md) vid forskning, författande och granskning. Processfiler under story/skills är inte speltext.
 
 Befintliga licens- och bidragsvillkor gäller. Läs [AI-USAGE](AI-USAGE.md) för berörd omfattning; erkännanden behålls på projektnivå. Redovisa faktisk granskning och kunskapsändringar. Mänsklig provspelning eller historisk expertgranskning får inte ersättas med ett påstående om att agentens kontroller passerade.
