@@ -1,5 +1,7 @@
 # Typsnitt och inmatning för språkvalen
 
+För fullständiga korta hälsningar med teckenbilder, läsning och betydelse, se [skriftgalleriet](../skrifter/README.md). Det omfattar även historiska skrifter från hela världen för 1280 och äldre fynd. Ofärdiga prov har uteslutits; sökresultat och bortval finns i [fördjupningen](../skrifter/fordjupning.md).
+
 Kontrollerat 2026-11-28. Här finns **sju oförändrade typsnitt**, deras licensmeddelanden och [filmanifest med källor, revisioner och SHA-256](manifest.json). Licenstexternas radslut är normaliserade till LF och avslutande blanksteg borttagna; ordalydelsen är bevarad. De är skrivhjälp för [språkurvalet](../vasen-och-sprak.md), inte en översättare eller en garanti för korrekt grammatik. Typsnitten tillhör sina upphovspersoner och omfattas av sina egna villkor, inte Fornvyrs CC BY-NC-licens.
 
 ## Hämta och installera

@@ -1,0 +1,2332 @@
+[
+	{
+		"id": "latin",
+		"group": "Europa",
+		"script": "Latinsk skrift",
+		"period": "I bruk",
+		"language": "Latin",
+		"text": "Salve",
+		"reading": "salvē",
+		"meaning": "Var hälsad!",
+		"status": "belagd",
+		"notes": "Minuskler, gotiska bokformer och kursiver är stilar inom samma skrift; provet använder modern antikva.",
+		"sources": [
+			"U7",
+			"LAT"
+		],
+		"image": "prov/latin.svg",
+		"rendering": {
+			"font_family": "Noto Serif",
+			"font_sha256": "9374c4d81d2e21b03ac03fbc165458e8cf63e434a44c82193aa0305d20dc1037",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0053",
+				"U+0061",
+				"U+006C",
+				"U+0076",
+				"U+0065"
+			],
+			"font_version": "Version 2.015",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "greek",
+		"group": "Europa",
+		"script": "Grekisk skrift",
+		"period": "I bruk",
+		"language": "Grekiska",
+		"text": "χαῖρε",
+		"reading": "khaîre",
+		"meaning": "Var hälsad!",
+		"status": "belagd",
+		"notes": "Klassisk och bysantinsk hälsningsform; läsningen är translitterering, inte rekonstruerat 1280-uttal.",
+		"sources": [
+			"U7",
+			"GRE"
+		],
+		"image": "prov/greek.svg",
+		"rendering": {
+			"font_family": "Noto Serif",
+			"font_sha256": "9374c4d81d2e21b03ac03fbc165458e8cf63e434a44c82193aa0305d20dc1037",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+03C7",
+				"U+03B1",
+				"U+1FD6",
+				"U+03C1",
+				"U+03B5"
+			],
+			"font_version": "Version 2.015",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "cyrillic",
+		"group": "Europa",
+		"script": "Kyrillisk skrift",
+		"period": "I bruk",
+		"language": "Kyrkoslaviska",
+		"text": "миръ вамъ",
+		"reading": "mirŭ vamŭ",
+		"meaning": "Frid åt er!",
+		"status": "normaliserad",
+		"notes": "Biblisk hälsning med förenklad typografisk sättning; inte en avskrift av ett bestämt manuskript.",
+		"sources": [
+			"U7",
+			"SLAV"
+		],
+		"image": "prov/cyrillic.svg",
+		"rendering": {
+			"font_family": "Noto Serif",
+			"font_sha256": "9374c4d81d2e21b03ac03fbc165458e8cf63e434a44c82193aa0305d20dc1037",
+			"glyph_count": 9,
+			"direction": "ltr",
+			"codepoints": [
+				"U+043C",
+				"U+0438",
+				"U+0440",
+				"U+044A",
+				"U+0020",
+				"U+0432",
+				"U+0430",
+				"U+043C",
+				"U+044A"
+			],
+			"font_version": "Version 2.015",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "glagolitic",
+		"group": "Europa",
+		"script": "Glagolitisk skrift",
+		"period": "I bruk",
+		"language": "Kyrkoslaviska",
+		"text": "ⰿⰻⱃⱏ ⰲⰰⰿⱏ",
+		"reading": "mirŭ vamŭ",
+		"meaning": "Frid åt er!",
+		"status": "nysatt",
+		"notes": "Samma ord som i kyrilliska provet, här transkriberade till glagolitiska. Rundade och kantiga former är varianter.",
+		"sources": [
+			"U8",
+			"SLAV"
+		],
+		"image": "prov/glagolitic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Glagolitic",
+			"font_sha256": "66c6669a13df1f17429feac6ab286b428a69a8132b677dc4f42df01782466c56",
+			"glyph_count": 9,
+			"direction": "ltr",
+			"codepoints": [
+				"U+2C3F",
+				"U+2C3B",
+				"U+2C43",
+				"U+2C4F",
+				"U+0020",
+				"U+2C32",
+				"U+2C30",
+				"U+2C3F",
+				"U+2C4F"
+			],
+			"font_version": "Version 2.000; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D glag -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "runic",
+		"group": "Europa",
+		"script": "Medeltida runor",
+		"period": "I bruk",
+		"language": "Fornnordiska",
+		"text": "ᚼᛂᛁᛚᛚ",
+		"reading": "heill",
+		"meaning": "Var hälsad! / Hell!",
+		"status": "nysatt",
+		"notes": "Egen normaliserad runstavning av ett äldre hälsningsord. Äldre futhark används inte som 1280-talets normalalfabet.",
+		"sources": [
+			"U8",
+			"NOR"
+		],
+		"image": "prov/runic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Runic",
+			"font_sha256": "c4367d93c081d58c533ab01f4ef34a152fefebdc7a73862990d4c0551638af7d",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+16BC",
+				"U+16C2",
+				"U+16C1",
+				"U+16DA",
+				"U+16DA"
+			],
+			"font_version": "Version 2.001",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "ogham",
+		"group": "Europa",
+		"script": "Ogham",
+		"period": "Lärd överlevnad",
+		"language": "Forn-/medeliriska",
+		"text": "ᚁᚓᚅᚅᚐᚉᚈ",
+		"reading": "bennacht",
+		"meaning": "Välsignelse!",
+		"status": "nysatt",
+		"notes": "Egen alfabetisk omsättning. Medeltida lärd skrifttradition, inte påstående om vardaglig hälsning på en oghamsten.",
+		"sources": [
+			"U8",
+			"IRL"
+		],
+		"image": "prov/ogham.svg",
+		"rendering": {
+			"font_family": "Noto Sans Ogham",
+			"font_sha256": "1da5a359c6771d7cffc30159a787f432d89496122e689b2f07913693fb91d719",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+1681",
+				"U+1693",
+				"U+1685",
+				"U+1685",
+				"U+1690",
+				"U+1689",
+				"U+1688"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "hebrew",
+		"group": "Västasien och Afrika",
+		"script": "Hebreisk skrift",
+		"period": "I bruk",
+		"language": "Hebreiska",
+		"text": "שלום",
+		"reading": "šālōm",
+		"meaning": "Frid!",
+		"status": "normaliserad",
+		"notes": "Äldre ord för fred/välgång, använt som hälsning. Judiska språk kan dela skriften.",
+		"sources": [
+			"U9",
+			"HEB"
+		],
+		"image": "prov/hebrew.svg",
+		"rendering": {
+			"font_family": "Noto Serif Hebrew",
+			"font_sha256": "e7888a35e01652fd6703e6223f101f2f67a1120b09de422329987efce053c17f",
+			"glyph_count": 4,
+			"direction": "rtl",
+			"codepoints": [
+				"U+05E9",
+				"U+05DC",
+				"U+05D5",
+				"U+05DD"
+			],
+			"font_version": "Version 2.004",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "arabic",
+		"group": "Västasien och Afrika",
+		"script": "Arabisk skrift",
+		"period": "I bruk",
+		"language": "Arabiska",
+		"text": "السلام عليكم",
+		"reading": "al-salāmu ʿalaykum",
+		"meaning": "Frid vare med er!",
+		"status": "belagd",
+		"notes": "Kufiska former, naskh och andra bokhänder räknas som stilar. Persisk skrift är en utvidgning av alfabetet.",
+		"sources": [
+			"U9",
+			"ARA"
+		],
+		"image": "prov/arabic.svg",
+		"rendering": {
+			"font_family": "Noto Naskh Arabic",
+			"font_sha256": "fec2420694d3e9590e94489fe09484d3eb517c2422eefed2eea5a127b2d8e649",
+			"glyph_count": 13,
+			"direction": "rtl",
+			"codepoints": [
+				"U+0627",
+				"U+0644",
+				"U+0633",
+				"U+0644",
+				"U+0627",
+				"U+0645",
+				"U+0020",
+				"U+0639",
+				"U+0644",
+				"U+064A",
+				"U+0643",
+				"U+0645"
+			],
+			"font_version": "Version 2.020",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "persian",
+		"group": "Västasien och Afrika",
+		"script": "Persisk-arabisk skrift (variant)",
+		"period": "I bruk",
+		"language": "Persiska",
+		"text": "درود",
+		"reading": "durūd",
+		"meaning": "Hälsning!",
+		"status": "extrapolerad",
+		"notes": "Persiskt hälsningsord i normaliserad modern stavning; ingen daterad 1280-replik. Varianten redovisas för språklig skillnad.",
+		"sources": [
+			"U9",
+			"PER"
+		],
+		"image": "prov/persian.svg",
+		"rendering": {
+			"font_family": "Noto Naskh Arabic",
+			"font_sha256": "fec2420694d3e9590e94489fe09484d3eb517c2422eefed2eea5a127b2d8e649",
+			"glyph_count": 4,
+			"direction": "rtl",
+			"codepoints": [
+				"U+062F",
+				"U+0631",
+				"U+0648",
+				"U+062F"
+			],
+			"font_version": "Version 2.020",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "syriac",
+		"group": "Västasien och Afrika",
+		"script": "Syrisk skrift",
+		"period": "I bruk",
+		"language": "Klassisk syriska",
+		"text": "ܫܠܡܐ",
+		"reading": "šlāmā",
+		"meaning": "Frid!",
+		"status": "normaliserad",
+		"notes": "Estrangela, serto och östsyriska former tillhör samma skriftfamilj. Ett fredsord, inte en fullständig lokal hälsningsritual.",
+		"sources": [
+			"U9",
+			"SYR"
+		],
+		"image": "prov/syriac.svg",
+		"rendering": {
+			"font_family": "Noto Sans Syriac",
+			"font_sha256": "9f3e31827c791915e7a6482ea308cef228d1b794201914be4c80db3aa55cbcc0",
+			"glyph_count": 4,
+			"direction": "rtl",
+			"codepoints": [
+				"U+072B",
+				"U+0720",
+				"U+0721",
+				"U+0710"
+			],
+			"font_version": "Version 3.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "samaritan",
+		"group": "Västasien och Afrika",
+		"script": "Samaritansk skrift",
+		"period": "I bruk",
+		"language": "Samaritansk hebreiska",
+		"text": "ࠔࠋࠅࠌ",
+		"reading": "š-l-w-m",
+		"meaning": "Frid!",
+		"status": "nysatt",
+		"notes": "Egen omsättning av fredsordets konsonanter; läsningen anger konsonanter och påstår inte ett verifierat samaritanskt uttal.",
+		"sources": [
+			"U9",
+			"HEB"
+		],
+		"image": "prov/samaritan.svg",
+		"rendering": {
+			"font_family": "Noto Sans Samaritan",
+			"font_sha256": "d1b27cc0f7205a3ba55da79b0071c0b09c957ec95cb3065ea16e7b5706362768",
+			"glyph_count": 4,
+			"direction": "rtl",
+			"codepoints": [
+				"U+0814",
+				"U+080B",
+				"U+0805",
+				"U+080C"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "mandaic",
+		"group": "Västasien och Afrika",
+		"script": "Mandaisk skrift",
+		"period": "I bruk",
+		"language": "Klassisk mandaiska",
+		"text": "ࡔࡋࡀࡌࡀ",
+		"reading": "šlama",
+		"meaning": "Frid!",
+		"status": "extrapolerad",
+		"notes": "Fredshälsning ur religiös tradition, normaliserad skrift. Den exakta lokala hälsningsformen 1280 är inte belagd här.",
+		"sources": [
+			"U9",
+			"MAN"
+		],
+		"image": "prov/mandaic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Mandaic",
+			"font_sha256": "b0494a61ee4d5af8782f5cba9f73174634f27abcdc7ef535f4175189ebcad8ba",
+			"glyph_count": 5,
+			"direction": "rtl",
+			"codepoints": [
+				"U+0854",
+				"U+084B",
+				"U+0840",
+				"U+084C",
+				"U+0840"
+			],
+			"font_version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "armenian",
+		"group": "Västasien och Afrika",
+		"script": "Armenisk skrift",
+		"period": "I bruk",
+		"language": "Klassisk armeniska",
+		"text": "Ողջոյն",
+		"reading": "ołǰoyn",
+		"meaning": "Var hälsad!",
+		"status": "normaliserad",
+		"notes": "Erkatagir och bolorgir är bokformer, inte skilda språk.",
+		"sources": [
+			"U7",
+			"ARM"
+		],
+		"image": "prov/armenian.svg",
+		"rendering": {
+			"font_family": "Noto Serif Armenian",
+			"font_sha256": "a1f121b766cf047ee4e276911877b0c0c7cabf08c1ea2353ac72b624707973aa",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0548",
+				"U+0572",
+				"U+057B",
+				"U+0578",
+				"U+0575",
+				"U+0576"
+			],
+			"font_version": "Version 2.008",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "georgian",
+		"group": "Västasien och Afrika",
+		"script": "Georgisk skrift",
+		"period": "I bruk",
+		"language": "Georgiska",
+		"text": "მშვიდობა",
+		"reading": "mšvidoba",
+		"meaning": "Frid!",
+		"status": "extrapolerad",
+		"notes": "Provet använder mkhedruli och normaliserat fredsord. Asomtavruli och nuskhuri, tillsammans i khutsuri, är också relevanta 1280.",
+		"sources": [
+			"U7",
+			"GEO"
+		],
+		"image": "prov/georgian.svg",
+		"rendering": {
+			"font_family": "Noto Serif Georgian",
+			"font_sha256": "a053f1abbf145797d6f9a94c4269cf4f966cf1c385cfcf35794b7696a44f2fe6",
+			"glyph_count": 8,
+			"direction": "ltr",
+			"codepoints": [
+				"U+10DB",
+				"U+10E8",
+				"U+10D5",
+				"U+10D8",
+				"U+10D3",
+				"U+10DD",
+				"U+10D1",
+				"U+10D0"
+			],
+			"font_version": "Version 2.003",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "coptic",
+		"group": "Västasien och Afrika",
+		"script": "Koptisk skrift",
+		"period": "I bruk",
+		"language": "Koptiska",
+		"text": "ⲟⲩϫⲁⲓ",
+		"reading": "oujai",
+		"meaning": "Hälsa och välgång!",
+		"status": "extrapolerad",
+		"notes": "Hälsningsbruk i senare levande tradition; kontinuitet antas, exakt 1280-form är inte kontrollerad.",
+		"sources": [
+			"U7",
+			"COP"
+		],
+		"image": "prov/coptic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Coptic",
+			"font_sha256": "7f3e5f77493cdcd27ac58a5a647572e59fd1b62496d7b998b0101846a20b727a",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+2C9F",
+				"U+2CA9",
+				"U+03EB",
+				"U+2C81",
+				"U+2C93"
+			],
+			"font_version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D copt -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "ethiopic",
+		"group": "Västasien och Afrika",
+		"script": "Etiopisk skrift (fidäl)",
+		"period": "I bruk",
+		"language": "Geʿez",
+		"text": "ሰላም",
+		"reading": "salām",
+		"meaning": "Frid!",
+		"status": "normaliserad",
+		"notes": "Geʿez väljs som litterärt språk. Det är inte ett påstående att alla Etiopiens folk talar samma språk.",
+		"sources": [
+			"U19",
+			"ETH"
+		],
+		"image": "prov/ethiopic.svg",
+		"rendering": {
+			"font_family": "Noto Serif Ethiopic",
+			"font_sha256": "b4f29b62e9576b8911f8ec7b4a41d907e94487b5637e32fba38652e8b02b5c02",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+1230",
+				"U+120B",
+				"U+121D"
+			],
+			"font_version": "Version 2.102",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "old-nubian",
+		"group": "Västasien och Afrika",
+		"script": "Fornnubisk skrift",
+		"period": "I bruk",
+		"language": "Fornnubiska",
+		"text": "ⲇⲁⲟⲩⲙⲙⲉⲗⲟ",
+		"reading": "daummelo",
+		"meaning": "Jag hälsar dig!",
+		"status": "normaliserad",
+		"notes": "Standardformen för brevhälsningen anges i kommentaren till Mariames brev från Askut, preliminärt daterat till 1100-talet. Till jämbördig eller lägre ställd mottagare. Modern koptisk font återger bokstäverna; inte en avbildning av brevet.",
+		"sources": [
+			"U7",
+			"NUBLETTER"
+		],
+		"image": "prov/old-nubian.svg",
+		"rendering": {
+			"font_family": "Noto Sans Coptic",
+			"font_sha256": "7f3e5f77493cdcd27ac58a5a647572e59fd1b62496d7b998b0101846a20b727a",
+			"glyph_count": 9,
+			"direction": "ltr",
+			"codepoints": [
+				"U+2C87",
+				"U+2C81",
+				"U+2C9F",
+				"U+2CA9",
+				"U+2C99",
+				"U+2C99",
+				"U+2C89",
+				"U+2C97",
+				"U+2C9F"
+			],
+			"font_version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D copt -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "avestan",
+		"group": "Iran och Centralasien",
+		"script": "Avestisk skrift",
+		"period": "Religiöst bruk",
+		"language": "Avestiska",
+		"text": "𐬎𐬱𐬙𐬁",
+		"reading": "uštā",
+		"meaning": "Välgång!",
+		"status": "extrapolerad",
+		"notes": "Välgångsord ur Avesta används här som hälsning; ingen påstådd vardagsdialog från 1280.",
+		"sources": [
+			"U10",
+			"AVE"
+		],
+		"image": "prov/avestan.svg",
+		"rendering": {
+			"font_family": "Noto Sans Avestan",
+			"font_sha256": "d21ee63985d96de80e89dd7c378dcd13b839aabafd940f56ebd1e051f4a69839",
+			"glyph_count": 3,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10B0E",
+				"U+10B31",
+				"U+10B19",
+				"U+10B01"
+			],
+			"font_version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D avst -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "manichaean",
+		"group": "Iran och Centralasien",
+		"script": "Manikeisk skrift",
+		"period": "Sen överlevnad osäker",
+		"language": "Medeliranska språk m.fl.",
+		"text": "𐫅𐫡𐫇𐫅",
+		"reading": "drōd (skrivet drwd)",
+		"meaning": "Hälsa och välgång! / Hälsningar!",
+		"status": "nysatt",
+		"notes": "Medelpersiskt ord som används i hälsnings- och välsignelseformler. Egen alfabetisk sättning av ordbokens drwd, inte ett citerat manuskript. Skriften används också för andra språk.",
+		"sources": [
+			"U10",
+			"MANIDICT"
+		],
+		"image": "prov/manichaean.svg",
+		"rendering": {
+			"font_family": "Noto Sans Manichaean",
+			"font_sha256": "63f87e861b1f79126552f7770449db4f541d8afc7deec1ac47bfdfebf07b68a7",
+			"glyph_count": 4,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10AC5",
+				"U+10AE1",
+				"U+10AC7",
+				"U+10AC5"
+			],
+			"font_version": "Version 2.003; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "sogdian",
+		"group": "Iran och Centralasien",
+		"script": "Sogdisk skrift",
+		"period": "Sen användning",
+		"language": "Sogdiska",
+		"text": "𐼻𐼺𐼰𐼿𐼷𐼴",
+		"reading": "nmʾcyw (bokstavstranslitterering)",
+		"meaning": "Vördnadsfulla hälsningar!",
+		"status": "nysatt",
+		"notes": "Hälsningsord ur den sogdiska brevtraditionen. Här omsatt till senare sogdisk skrift; inte en faksimil av de äldre Ancient Letters. Läshjälpen återger konsonantstavningen och påstår inget rekonstruerat uttal.",
+		"sources": [
+			"U14",
+			"IRLET",
+			"SOGLET"
+		],
+		"image": "prov/sogdian.svg",
+		"rendering": {
+			"font_family": "Noto Sans Sogdian",
+			"font_sha256": "0fe39a6cc02feac0306f2535e03d3d18c5fabaf46dd63add6604b74e352736d3",
+			"glyph_count": 6,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10F3B",
+				"U+10F3A",
+				"U+10F30",
+				"U+10F3F",
+				"U+10F37",
+				"U+10F34"
+			],
+			"font_version": "Version 2.000; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "old-uyghur",
+		"group": "Iran och Centralasien",
+		"script": "Fornuigurisk skrift",
+		"period": "I bruk",
+		"language": "Fornuiguriska",
+		"text": "𐽰𐽸𐽷𐽳 𐽹𐽳 𐽰𐽻𐽰𐽺 𐽹𐽳",
+		"reading": "ädgü mü äsän mü",
+		"meaning": "Mår du väl?",
+		"status": "nysatt",
+		"notes": "Brevformel hos Moriyasu, typ 3a. Egen normaliserad sättning: ʾdkw mw ʾsʾn mw. Frågepartikeln särskrivs. Horisontell återgivning från höger till vänster; traditionen har även vertikalt bruk.",
+		"sources": [
+			"U14",
+			"UYGLET"
+		],
+		"image": "prov/old-uyghur.svg",
+		"rendering": {
+			"font_family": "Noto Serif Old Uyghur",
+			"font_sha256": "69b7251fc565b7dcf2a54bce7f6c61095b02850c22062b12e97f92b159f4ab03",
+			"glyph_count": 14,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10F70",
+				"U+10F78",
+				"U+10F77",
+				"U+10F73",
+				"U+0020",
+				"U+10F79",
+				"U+10F73",
+				"U+0020",
+				"U+10F70",
+				"U+10F7B",
+				"U+10F70",
+				"U+10F7A",
+				"U+0020",
+				"U+10F79",
+				"U+10F73"
+			],
+			"font_version": "Version 1.005; ttfautohint (v1.8.4.16-eb64)",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "mongolian",
+		"group": "Iran och Centralasien",
+		"script": "Mongolisk vertikalskrift",
+		"period": "I bruk sedan tidigt 1200-tal",
+		"language": "Mongoliska",
+		"text": "ᠮᠡᠨᠳᠦ",
+		"reading": "mendü",
+		"meaning": "Välgång!",
+		"status": "extrapolerad",
+		"notes": "Klassiskt mongoliskt välgångsord, nysatt som hälsning. Modern typografisk form, inte en kopia av en 1200-talsinskrift.",
+		"sources": [
+			"U13",
+			"MNG"
+		],
+		"image": "prov/mongolian.svg",
+		"rendering": {
+			"font_family": "Noto Sans Mongolian",
+			"font_sha256": "f82ad19e5653e710e0c30a031eebac2fc9d108a0406ca8bbc458559ef26136d4",
+			"glyph_count": 5,
+			"direction": "vertical-lr (horizontal shaping, rotated 90 degrees)",
+			"codepoints": [
+				"U+182E",
+				"U+1821",
+				"U+1828",
+				"U+1833",
+				"U+1826"
+			],
+			"font_version": "Version 2.001",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "phags-pa",
+		"group": "Iran och Centralasien",
+		"script": "’Phags-pa",
+		"period": "Införd 1269",
+		"language": "Sanskrit",
+		"text": "ꡋꡏꡡ",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "nysatt",
+		"notes": "En rituell salutationsform nysatt med na–ma–o. Skriften var avsedd för flera språk; provet är inte vardaglig mongoliska. Läs uppifrån och ned.",
+		"sources": [
+			"U14",
+			"SAN"
+		],
+		"image": "prov/phags-pa.svg",
+		"rendering": {
+			"font_family": "Noto Sans PhagsPa",
+			"font_sha256": "5092bab8568225ce9ecc16b6313a36bba298cd76a7e15e4450ae0ff3d69af1a0",
+			"glyph_count": 3,
+			"direction": "vertical-lr (horizontal shaping, rotated 90 degrees)",
+			"codepoints": [
+				"U+A84B",
+				"U+A84F",
+				"U+A861"
+			],
+			"font_version": "Version 2.002",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "nagari",
+		"group": "Sydasien",
+		"script": "Nagari / devanagari",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "नमस्ते",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Nordindiska bokformer; modern devanagari är en praktisk typografisk normalisering. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U12",
+			"SAN"
+		],
+		"image": "prov/nagari.svg",
+		"rendering": {
+			"font_family": "Noto Serif Devanagari",
+			"font_sha256": "3f197f51f354630db0011cd191f5eb48ab814a9af62b97e8c32aace82bc0de3c",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0928",
+				"U+092E",
+				"U+0938",
+				"U+094D",
+				"U+0924",
+				"U+0947"
+			],
+			"font_version": "Version 2.006",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "sharada",
+		"group": "Sydasien",
+		"script": "Sharada",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "𑆤𑆩𑆱𑇀𑆠𑆼",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Kashmir och nordvästra Sydasien. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U15",
+			"SAN"
+		],
+		"image": "prov/sharada.svg",
+		"rendering": {
+			"font_family": "Noto Sans Sharada",
+			"font_sha256": "2ae587b97aa16faa0918c449378b3df82ff7ae118cfbbf273483c2776e3f9aea",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+111A4",
+				"U+111A9",
+				"U+111B1",
+				"U+111C0",
+				"U+111A0",
+				"U+111BC"
+			],
+			"font_version": "Version 2.004",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "gaudi",
+		"group": "Sydasien",
+		"script": "Gaudi, tidig bengalisk-assamesisk tradition",
+		"period": "I bruk, former under utveckling",
+		"language": "Sanskrit",
+		"text": "নমস্তে",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Provet har modern bengalisk teckenform; det är inte en exakt Gaudi-faksimil. Bengaliska och assamesiska avgrenas senare. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U12",
+			"SAN"
+		],
+		"image": "prov/gaudi.svg",
+		"rendering": {
+			"font_family": "Noto Serif Bengali",
+			"font_sha256": "0ca9c22cdd624575bd5c3b348be0c43d6a23af1fd8934beafd03bec74d03288d",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+09A8",
+				"U+09AE",
+				"U+09B8",
+				"U+09CD",
+				"U+09A4",
+				"U+09C7"
+			],
+			"font_version": "Version 3.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "odia",
+		"group": "Sydasien",
+		"script": "Tidig odia / kalingatradition",
+		"period": "I bruk, former under utveckling",
+		"language": "Sanskrit",
+		"text": "ନମସ୍ତେ",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Modern odia-form återger orden; den fullt rundade moderna skriften får inte dateras oförändrad till 1280. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U12",
+			"SAN"
+		],
+		"image": "prov/odia.svg",
+		"rendering": {
+			"font_family": "Noto Serif Oriya",
+			"font_sha256": "fa6773c1492ed914e6b0e3616e65fc015f7884dbc55cee9ff9d21b14f1764fec",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0B28",
+				"U+0B2E",
+				"U+0B38",
+				"U+0B4D",
+				"U+0B24",
+				"U+0B47"
+			],
+			"font_version": "Version 1.051",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "newa",
+		"group": "Sydasien",
+		"script": "Nepalesiska bokhänder: bhujimol och Newa",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "𑐣𑐩𑐳𑑂𑐟𑐾",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Modern Newa-sättning representerar traditionen; den återger inte bhujimols historiska teckenformer exakt. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U13",
+			"SAN"
+		],
+		"image": "prov/newa.svg",
+		"rendering": {
+			"font_family": "Noto Sans Newa",
+			"font_sha256": "d3642459efc0b3cc92c3274a53daa3de5c22e98d65bd7c45d908d3d18141f459",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+11423",
+				"U+11429",
+				"U+11433",
+				"U+11442",
+				"U+1141F",
+				"U+1143E"
+			],
+			"font_version": "Version 2.004",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "siddham",
+		"group": "Sydasien",
+		"script": "Siddham",
+		"period": "Religiöst bruk",
+		"language": "Sanskrit",
+		"text": "𑖡𑖦𑖭𑖿𑖝𑖸",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Buddhistiska sammanhang, även i Östasien. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U15",
+			"SAN"
+		],
+		"image": "prov/siddham.svg",
+		"rendering": {
+			"font_family": "Noto Sans Siddham",
+			"font_sha256": "8eb1fcf004694e0db2e847a6d78def6b11bdc4a2effc34b81b303590850500a3",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+115A1",
+				"U+115A6",
+				"U+115AD",
+				"U+115BF",
+				"U+1159D",
+				"U+115B8"
+			],
+			"font_version": "Version 2.001",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "nandinagari",
+		"group": "Sydasien",
+		"script": "Nandinagari",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "𑧁𑧆𑧍𑧠𑦽𑧚",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Sydindiska sanskritmanuskript. Samma sanskritfras används avsiktligt för att jämföra skrifterna.",
+		"sources": [
+			"U15",
+			"SAN"
+		],
+		"image": "prov/nandinagari.svg",
+		"rendering": {
+			"font_family": "Noto Sans Nandinagari",
+			"font_sha256": "c4e29eab0b0ec308ad176d040fa5dd7005b129baabcb13b021f2f8ad51342b5b",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+119C1",
+				"U+119C6",
+				"U+119CD",
+				"U+119E0",
+				"U+119BD",
+				"U+119DA"
+			],
+			"font_version": "Version 1.000; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "grantha",
+		"group": "Sydasien",
+		"script": "Grantha",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "𑌨𑌮𑌸𑍍𑌤𑍇",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Sydindisk sanskrittradition; digital normalform.",
+		"sources": [
+			"U15",
+			"SAN"
+		],
+		"image": "prov/grantha.svg",
+		"rendering": {
+			"font_family": "Noto Sans Grantha",
+			"font_sha256": "2f20d41cb336beaab6491f402311f259d0a09261cd11e4109063cc551c5fd91b",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+11328",
+				"U+1132E",
+				"U+11338",
+				"U+1134D",
+				"U+11324",
+				"U+11347"
+			],
+			"font_version": "Version 2.001; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "ranjana",
+		"group": "Sydasien",
+		"script": "Ranjana / Lantsa",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "नमस्ते",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Egen nepalesisk skrift, inte ett annat namn för Newa. Bilden använder Nithya Ranjana DU: kopierad fontinmatning ser ut som devanagari tills rätt font väljs. Modern kalligrafisk tolkning, inte manuskriptfaksimil.",
+		"sources": [
+			"RAN",
+			"SAN"
+		],
+		"image": "prov/ranjana.svg",
+		"rendering": {
+			"font_family": "Nithya Ranjana DU",
+			"font_sha256": "8a2ebe626740270ac62c52815f2237326cdc0ed137041e833b6d404f9771b92b",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0928",
+				"U+092E",
+				"U+0938",
+				"U+094D",
+				"U+0924",
+				"U+0947"
+			],
+			"font_version": "Version 1.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "tamil",
+		"group": "Sydasien",
+		"script": "Tamilsk skrift",
+		"period": "I bruk",
+		"language": "Tamil",
+		"text": "வணக்கம்",
+		"reading": "vaṇakkam",
+		"meaning": "Vördnad / hälsning!",
+		"status": "extrapolerad",
+		"notes": "Äldre ord för vördnad används som salutationsprov i modern tamilsk typografi; dagens vardagliga hälsningsbruk backdateras inte.",
+		"sources": [
+			"U12",
+			"TAM"
+		],
+		"image": "prov/tamil.svg",
+		"rendering": {
+			"font_family": "Noto Serif Tamil",
+			"font_sha256": "bdf0df5bc421fef8a4594a280b406dc6760fbe66c993d205ff4140ee996f6a14",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0BB5",
+				"U+0BA3",
+				"U+0B95",
+				"U+0BCD",
+				"U+0B95",
+				"U+0BAE",
+				"U+0BCD"
+			],
+			"font_version": "Version 2.004",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "kannada",
+		"group": "Sydasien",
+		"script": "Telugu-kannada: kannadisk gren",
+		"period": "I bruk, närstående former",
+		"language": "Sanskrit",
+		"text": "ನಮಸ್ತೇ",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Modern kannadaform som jämförelseprov av den gemensamma äldre traditionen.",
+		"sources": [
+			"U12",
+			"SAN"
+		],
+		"image": "prov/kannada.svg",
+		"rendering": {
+			"font_family": "Noto Serif Kannada",
+			"font_sha256": "8ef7c2717820f3c2112ae10a76ff6ebdd93a81206851808d802c2978a831b0a7",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0CA8",
+				"U+0CAE",
+				"U+0CB8",
+				"U+0CCD",
+				"U+0CA4",
+				"U+0CC7"
+			],
+			"font_version": "Version 2.005",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "telugu",
+		"group": "Sydasien",
+		"script": "Telugu-kannada: telugisk gren",
+		"period": "I bruk, närstående former",
+		"language": "Sanskrit",
+		"text": "నమస్తే",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "Modern teluguform; tabellens två prov innebär inte två lika tydligt åtskilda alfabet 1280.",
+		"sources": [
+			"U12",
+			"SAN"
+		],
+		"image": "prov/telugu.svg",
+		"rendering": {
+			"font_family": "Noto Serif Telugu",
+			"font_sha256": "528f858be901e4bbc632bb421ce756cfd2515b38487a9e35b8ea52a4d86cce92",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0C28",
+				"U+0C2E",
+				"U+0C38",
+				"U+0C4D",
+				"U+0C24",
+				"U+0C47"
+			],
+			"font_version": "Version 2.005",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "sinhala",
+		"group": "Sydasien",
+		"script": "Singalesisk skrift",
+		"period": "I bruk",
+		"language": "Pali",
+		"text": "නමෝ",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "nysatt",
+		"notes": "Rituell salutation i normaliserad singalesisk skrift.",
+		"sources": [
+			"U13",
+			"PALI"
+		],
+		"image": "prov/sinhala.svg",
+		"rendering": {
+			"font_family": "Noto Serif Sinhala",
+			"font_sha256": "aace5bca7f2dc550b1ce865c02f89f70474b037022120ebfe44d0bf6c4a2d192",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0DB1",
+				"U+0DB8",
+				"U+0DDD"
+			],
+			"font_version": "Version 2.007",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "tibetan",
+		"group": "Sydasien",
+		"script": "Tibetansk skrift",
+		"period": "I bruk",
+		"language": "Tibetanska",
+		"text": "ཕྱག་འཚལ་ལོ།",
+		"reading": "phyag ’tshal lo",
+		"meaning": "Jag bugar mig vördnadsfullt.",
+		"status": "normaliserad",
+		"notes": "Rituell hälsning. Uchen och umê är skrivformer inom samma tradition; dagens tashi delek backdateras inte här.",
+		"sources": [
+			"U13",
+			"TIB"
+		],
+		"image": "prov/tibetan.svg",
+		"rendering": {
+			"font_family": "Noto Serif Tibetan",
+			"font_sha256": "3dd3876c670008cef5e29a79392fc8874d9bb9e349fc54755b2861c050c0fd7c",
+			"glyph_count": 10,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0F55",
+				"U+0FB1",
+				"U+0F42",
+				"U+0F0B",
+				"U+0F60",
+				"U+0F5A",
+				"U+0F63",
+				"U+0F0B",
+				"U+0F63",
+				"U+0F7C",
+				"U+0F0D"
+			],
+			"font_version": "Version 2.101",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "myanmar",
+		"group": "Sydöstasien",
+		"script": "Mon-burmesisk skrifttradition",
+		"period": "I bruk",
+		"language": "Pali",
+		"text": "နမော",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "nysatt",
+		"notes": "Modern burmesisk sättning för en äldre mon-burmesisk tradition; inte ett ordagrant Pagan-manuskript.",
+		"sources": [
+			"U16",
+			"PALI"
+		],
+		"image": "prov/myanmar.svg",
+		"rendering": {
+			"font_family": "Padauk",
+			"font_sha256": "60b34930e0977ebf9890abb13770a361a1d3764e4337ca907ee63fe514e8f4c4",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+1014",
+				"U+1019",
+				"U+1031",
+				"U+102C"
+			],
+			"font_version": "Version 3.003",
+			"font_license_metadata": "Released under the Open Font License."
+		}
+	},
+	{
+		"id": "khmer",
+		"group": "Sydöstasien",
+		"script": "Khmerskrift",
+		"period": "I bruk",
+		"language": "Pali",
+		"text": "នមោ",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "nysatt",
+		"notes": "Religiöst språk i modern khmerfont. Fornkhmer och modern khmer skiljer sig språkligt och grafiskt.",
+		"sources": [
+			"U16",
+			"PALI"
+		],
+		"image": "prov/khmer.svg",
+		"rendering": {
+			"font_family": "Noto Serif Khmer",
+			"font_sha256": "2f075918049536b835e0a89bb7e3eb0f0eff35c609287c712e61f9802bba5629",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+1793",
+				"U+1798",
+				"U+17C4"
+			],
+			"font_version": "Version 2.004",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "cham",
+		"group": "Sydöstasien",
+		"script": "Chamisk skrifttradition",
+		"period": "I bruk",
+		"language": "Sanskrit i Campās skrifttradition",
+		"text": "ꨘꨠꨯ",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "extrapolerad",
+		"notes": "Sanskritsalutation i Campās inskriftskorpus. Bokstäverna visas i en senare östchamisk typform som läsbar approximation; detta rekonstruerar inte 1200-talets lokala bokstavsgestalter. Inget påstående om vardagligt hej på cham.",
+		"sources": [
+			"U16",
+			"CHAMTEXT",
+			"SAN"
+		],
+		"image": "prov/cham.svg",
+		"rendering": {
+			"font_family": "Noto Sans Cham",
+			"font_sha256": "eac19ce3bd7fee897717b4ffeaed344abe35e453d2833b6dc5f334a8fdef1c2f",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+AA18",
+				"U+AA20",
+				"U+AA2F"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "kawi",
+		"group": "Sydöstasien",
+		"script": "Kawi",
+		"period": "I bruk",
+		"language": "Sanskrit",
+		"text": "𑼥𑼪𑼱𑽂𑼡𑼾",
+		"reading": "namas te",
+		"meaning": "Hälsning till dig!",
+		"status": "nysatt",
+		"notes": "En skrift för bland annat fornjavanesiska, sanskrit och fornmalajiska, med regionala former på Java, Bali och Sumatra. Sanskritprovet är nysatt med modern Kawi-font; inte en avskrift av en viss inskrift.",
+		"sources": [
+			"U17",
+			"KAW",
+			"SAN"
+		],
+		"image": "prov/kawi.svg",
+		"rendering": {
+			"font_family": "Noto Sans Kawi",
+			"font_sha256": "8261be9862d01826ad75af8596129eff72ab4ce098d72b42a4549e4a6292c518",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+11F25",
+				"U+11F2A",
+				"U+11F31",
+				"U+11F42",
+				"U+11F21",
+				"U+11F3E"
+			],
+			"font_version": "Version 1.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "thai",
+		"group": "Sydöstasien",
+		"script": "Thaiskrift",
+		"period": "Räknas som tillgänglig 1280",
+		"language": "Pali",
+		"text": "นโม",
+		"reading": "namo",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "nysatt",
+		"notes": "Tillkomståret 1283 ligger inom användarens godtagna närhet till 1280. Ramkhamhaeng-inskriften anges till 1292 av UNESCO. Provet använder modern thailändsk sättning av en äldre palisalutation, inte den moderna standardhälsningen sawatdi.",
+		"sources": [
+			"U16",
+			"THAI",
+			"PALI"
+		],
+		"image": "prov/thai.svg",
+		"rendering": {
+			"font_family": "Noto Sans Thai",
+			"font_sha256": "13f52f79b04f01f2751a81052a5dee2df639fd4e13f4ac30821ab45c8dd5f7e7",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0E19",
+				"U+0E42",
+				"U+0E21"
+			],
+			"font_version": "Version 2.002",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+		}
+	},
+	{
+		"id": "jawi",
+		"group": "Sydöstasien",
+		"script": "Jawi: arabisk skrift i malajiskt bruk",
+		"period": "Närliggande belägg, räknas till 1280",
+		"language": "Arabisk hälsningsformel i malajisk miljö",
+		"text": "السلام عليكم",
+		"reading": "al-salāmu ʿalaykum",
+		"meaning": "Frid vare med er!",
+		"status": "extrapolerad",
+		"notes": "Terengganu-inskriften dateras till 1303. Vi tar med skriftbruket enligt principen om närliggande belägg. Den lånade arabiska hälsningen är nysatt, inte hämtad ur stenen. Den visar gemensamma arabiska tecken, inte Jawis särskilda tilläggsbokstäver.",
+		"sources": [
+			"JAWI",
+			"ARA"
+		],
+		"image": "prov/jawi.svg",
+		"rendering": {
+			"font_family": "Noto Naskh Arabic",
+			"font_sha256": "fec2420694d3e9590e94489fe09484d3eb517c2422eefed2eea5a127b2d8e649",
+			"glyph_count": 13,
+			"direction": "rtl",
+			"codepoints": [
+				"U+0627",
+				"U+0644",
+				"U+0633",
+				"U+0644",
+				"U+0627",
+				"U+0645",
+				"U+0020",
+				"U+0639",
+				"U+0644",
+				"U+064A",
+				"U+0643",
+				"U+0645"
+			],
+			"font_version": "Version 2.020",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+		}
+	},
+	{
+		"id": "han",
+		"group": "Östasien",
+		"script": "Han-tecken: kinesisk skrift",
+		"period": "I bruk",
+		"language": "Kinesiska",
+		"text": "萬福",
+		"reading": "wànfú (modern mandarinläsning)",
+		"meaning": "Tiotusen välsignelser!",
+		"status": "normaliserad",
+		"notes": "Hälsning belagd i Song-poesi. Traditionella tecken används som praktisk grund; pinyin är en modern läshjälp.",
+		"sources": [
+			"U18",
+			"CHI",
+			"SONG"
+		],
+		"image": "prov/han.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 2,
+			"direction": "ltr",
+			"codepoints": [
+				"U+842C",
+				"U+798F"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "hanja",
+		"group": "Östasien",
+		"script": "Hanja (regional användning av Han)",
+		"period": "I bruk",
+		"language": "Litterär kinesiska i Korea",
+		"text": "平安",
+		"reading": "pyeong-an (modern koreansk teckenläsning)",
+		"meaning": "Frid och välgång!",
+		"status": "nysatt",
+		"notes": "Eget kort välgångsönskemål av äldre ord. Detta är inte en rekonstruerad medelkoreansk vardagshälsning. Idu och gugyeol är särskilda bruk av tecken.",
+		"sources": [
+			"U18",
+			"KOR"
+		],
+		"image": "prov/hanja.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 2,
+			"direction": "ltr",
+			"codepoints": [
+				"U+5E73",
+				"U+5B89"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "kanji",
+		"group": "Östasien",
+		"script": "Kanji (regional användning av Han)",
+		"period": "I bruk",
+		"language": "Sinojapansk buddhistisk formel",
+		"text": "南無阿彌陀佛",
+		"reading": "namu Amida Butsu",
+		"meaning": "Vördnad inför Buddha Amida.",
+		"status": "normaliserad",
+		"notes": "Rituell salutation, inte vardagligt hej; nembutsu är väl belagt före 1280.",
+		"sources": [
+			"U18",
+			"JAP"
+		],
+		"image": "prov/kanji.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+5357",
+				"U+7121",
+				"U+963F",
+				"U+5F4C",
+				"U+9640",
+				"U+4F5B"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "hiragana",
+		"group": "Östasien",
+		"script": "Hiragana",
+		"period": "I bruk",
+		"language": "Japanska",
+		"text": "なむあみだぶつ",
+		"reading": "namu Amida Butsu",
+		"meaning": "Vördnad inför Buddha Amida.",
+		"status": "nysatt",
+		"notes": "Samma rituella salutation som kanjiprovet. Modern kanaform och dakuten normaliserar äldre handskrift.",
+		"sources": [
+			"U18",
+			"JAP"
+		],
+		"image": "prov/hiragana.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+306A",
+				"U+3080",
+				"U+3042",
+				"U+307F",
+				"U+3060",
+				"U+3076",
+				"U+3064"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "katakana",
+		"group": "Östasien",
+		"script": "Katakana",
+		"period": "I bruk",
+		"language": "Japanska",
+		"text": "ナムアミダブツ",
+		"reading": "namu Amida Butsu",
+		"meaning": "Vördnad inför Buddha Amida.",
+		"status": "nysatt",
+		"notes": "Samma ord i den andra kanaformen. Hentaigana är teckenvarianter inom hiraganatraditionen.",
+		"sources": [
+			"U18",
+			"JAP"
+		],
+		"image": "prov/katakana.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+30CA",
+				"U+30E0",
+				"U+30A2",
+				"U+30DF",
+				"U+30C0",
+				"U+30D6",
+				"U+30C4"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "nom",
+		"group": "Östasien",
+		"script": "Chữ Nôm, jämte Hán",
+		"period": "Tidig användning",
+		"language": "Vietnamesiska",
+		"text": "嘲",
+		"reading": "chào (modern vietnamesisk läsning)",
+		"meaning": "Hälsningar!",
+		"status": "extrapolerad",
+		"notes": "Nôm-ordboken belägger tecknet med hälsningsverbet chào i senare texter. Den fristående salutation som visas här är vårt korta bruk av ordet. Överföringen till 1280 är rimlig utfyllnad, inte ett exakt medeltida ord- eller uttalsbelägg.",
+		"sources": [
+			"U18",
+			"NOMDICT"
+		],
+		"image": "prov/nom.svg",
+		"rendering": {
+			"font_family": "Noto Serif CJK JP",
+			"font_sha256": "24720ea76c8b13e822059d155cefb0f9f6be1cfdee1e2bb67b61c96067de42c9",
+			"glyph_count": 1,
+			"direction": "ltr",
+			"codepoints": [
+				"U+5632"
+			],
+			"font_version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "tangut",
+		"group": "Östasien",
+		"script": "Tangutisk skrift",
+		"period": "I bruk även efter 1227",
+		"language": "Tangutiska",
+		"text": "𗢰𘓩",
+		"reading": "namo (sanskritförlagans läshjälp)",
+		"meaning": "Vördnadsfull hälsning!",
+		"status": "normaliserad",
+		"notes": "De två inledande tecknen i en dokumenterad buddhistisk åkallan, motsvarande 南無. Sanskritförlagans namo används som läshjälp; det är inte en rekonstruktion av tangutiskt uttal. Rituell salutation, inte vardagligt hej.",
+		"sources": [
+			"U18",
+			"TANGUT"
+		],
+		"image": "prov/tangut.svg",
+		"rendering": {
+			"font_family": "Noto Serif Tangut",
+			"font_sha256": "d8a32fc0f7adab679d28bc14d3b798cf219a9479c088bd1b1be8378b19e4e808",
+			"glyph_count": 2,
+			"direction": "ltr",
+			"codepoints": [
+				"U+178B0",
+				"U+184E9"
+			],
+			"font_version": "Version 2.168; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D latn -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "gothic",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Gotiskt alfabet",
+		"period": "Äldre handskrifter",
+		"language": "Gotiska",
+		"text": "𐌷𐌰𐌹𐌻𐍃",
+		"reading": "hails",
+		"meaning": "Var hälsad!",
+		"status": "nysatt",
+		"notes": "Hälsningsord i Markus 15:18, bevarat i Codex Argenteus. Formen riktas till en man i singular. Bokstäverna är nysatta; inget allmänt bruk av gotiska påstås för 1280.",
+		"sources": [
+			"U8",
+			"GOT"
+		],
+		"image": "prov/gothic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Gothic",
+			"font_sha256": "a3ff9d9e48bbd509746439bdabd2528182e81c9690120fad051827cde85da84a",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+10337",
+				"U+10330",
+				"U+10339",
+				"U+1033B",
+				"U+10343"
+			],
+			"font_version": "Version 2.000; ttfautohint (v1.8) -l 8 -r 50 -G 200 -x 14 -D goth -f none -a qsq -X \"\"",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "imperial-aramaic",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Imperiearameiskt alfabet",
+		"period": "Antika brev och inskrifter",
+		"language": "Arameiska",
+		"text": "𐡔𐡋𐡌",
+		"reading": "šlm (konsonantläsning)",
+		"meaning": "Frid och välgång!",
+		"status": "nysatt",
+		"notes": "Kort fredsterm ur antik brevtradition, här nysatt som salutation. Denna äldre skriftform hålls isär från syriska, hebreiska och andra senare arameiska alfabet.",
+		"sources": [
+			"U10",
+			"IRLET"
+		],
+		"image": "prov/imperial-aramaic.svg",
+		"rendering": {
+			"font_family": "Noto Sans ImpAramaic",
+			"font_sha256": "a3b40fd3620c3ee8e813dbf861cfc1d836480493ff83d6c4908596d660ae4203",
+			"glyph_count": 3,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10854",
+				"U+1084B",
+				"U+1084C"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "phoenician",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Feniciskt alfabet",
+		"period": "Antika inskrifter och brev",
+		"language": "Feniciska/puniska",
+		"text": "𐤔𐤋𐤌",
+		"reading": "šlm (konsonantläsning)",
+		"meaning": "Frid och välgång!",
+		"status": "nysatt",
+		"notes": "Välgångsterm belagd i fenicisk brevformel. Här används ordet ensamt som kort salutation; uttalets vokaler har inte fyllts i. En modern fenicisk font visar grundtecknen, inte en daterad punisk skrivhand.",
+		"sources": [
+			"U10",
+			"PHOEN"
+		],
+		"image": "prov/phoenician.svg",
+		"rendering": {
+			"font_family": "Noto Sans Phoenician",
+			"font_sha256": "ccbc35dbe91011b0f1079c8a46959c8e64d1a4de27e60fea305ce566722d72f5",
+			"glyph_count": 3,
+			"direction": "rtl",
+			"codepoints": [
+				"U+10914",
+				"U+1090B",
+				"U+1090C"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "ugaritic",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Ugaritisk alfabetisk kilskrift",
+		"period": "Bronsålderstavlor",
+		"language": "Ugaritiska",
+		"text": "𐎊𐎌𐎍𐎎𐎟𐎍𐎋",
+		"reading": "yšlm lk",
+		"meaning": "Må det gå dig väl!",
+		"status": "nysatt",
+		"notes": "Formel i breven RS 15.008 och RS 18.031. Egen teckensättning med ordavskiljare; läshjälpen anger konsonanter. Detta är ett alfabet, skilt från akkadisk stavelsekilskrift.",
+		"sources": [
+			"U10",
+			"UGAR"
+		],
+		"image": "prov/ugaritic.svg",
+		"rendering": {
+			"font_family": "Noto Sans Ugaritic",
+			"font_sha256": "eb52a2bdaae028a81306bfc9b7a92e32f88ed2e17bfc7e4f5a934fb74f673bbf",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+1038A",
+				"U+1038C",
+				"U+1038D",
+				"U+1038E",
+				"U+1039F",
+				"U+1038D",
+				"U+1038B"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "cuneiform",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Mesopotamisk kilskrift",
+		"period": "Antika lertavlor",
+		"language": "Akkadiska",
+		"text": "𒋗𒌌𒈬",
+		"reading": "šulmu (šu-ul-mu)",
+		"meaning": "Välgång!",
+		"status": "nysatt",
+		"notes": "Ordets stavning kontrollerad i ORACC. Kort välgångsönskemål, inte avskrift av en hel brevöppning. Kilskrift används för flera språk; detta prov är akkadiskt. Den digitala fonten är en typografisk jämförelseform.",
+		"sources": [
+			"U11",
+			"AKK",
+			"AKKSIGN"
+		],
+		"image": "prov/cuneiform.svg",
+		"rendering": {
+			"font_family": "Noto Sans Cuneiform",
+			"font_sha256": "6c9b57503e0dc9e81e30a52011b64764515afc2a77ea7e77dae53c7e04291c18",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+122D7",
+				"U+1230C",
+				"U+1222C"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "egyptian",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Egyptiska hieroglyfer",
+		"period": "Antika monument och föremål",
+		"language": "Egyptiska",
+		"text": "𓋹𓍑𓋴",
+		"reading": "ꜥnḫ wḏꜣ snb",
+		"meaning": "Liv, välgång och hälsa!",
+		"status": "normaliserad",
+		"notes": "Välönskningsformel, ofta efter kungliga namn, i dess förkortade teckenskrivning S34–U28–S29. Här visas tecknen i en rad, inte i originalets gruppindelning. Translittereringen är ingen säker uttalsangivelse.",
+		"sources": [
+			"U11",
+			"EGY"
+		],
+		"image": "prov/egyptian.svg",
+		"rendering": {
+			"font_family": "Noto Sans EgyptHiero",
+			"font_sha256": "04108b2f009bcb917df82f6aa59eea4baf02af28cd5f07e7fffb6c162454c87b",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+132F9",
+				"U+13351",
+				"U+132F4"
+			],
+			"font_version": "Version 2.000",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "brahmi",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Brāhmī",
+		"period": "Äldre sydasiatiska inskrifter och manuskript",
+		"language": "Sanskrit",
+		"text": "𑀦𑀫𑀲𑁆𑀢𑁂",
+		"reading": "namas te",
+		"meaning": "Hälsning och vördnad till dig!",
+		"status": "nysatt",
+		"notes": "Egen alfabetisk sättning av sanskritfrasen i en digital Brāhmī-modell. Ingen specifik inskrift åberopas för just denna teckenföljd; lokala och tidsbundna former varierar.",
+		"sources": [
+			"U14",
+			"SAN"
+		],
+		"image": "prov/brahmi.svg",
+		"rendering": {
+			"font_family": "Noto Sans Brahmi",
+			"font_sha256": "9c5bb61ef842701ea8e7db9e63ccc0a5585f0b90e14367b81ccd2cdb0a20ae23",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+11026",
+				"U+1102B",
+				"U+11032",
+				"U+11046",
+				"U+11022",
+				"U+11042"
+			],
+			"font_version": "Version 2.002",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "bhaiksuki",
+		"group": "Äldre skrifter i fynd och lämningar",
+		"script": "Bhaiksuki",
+		"period": "Äldre buddhistiska manuskript, cirka 900–1200-tal",
+		"language": "Sanskrit",
+		"text": "𑰡𑰦𑰭𑰿𑰝𑰸",
+		"reading": "namas te",
+		"meaning": "Hälsning och vördnad till dig!",
+		"status": "nysatt",
+		"notes": "Den tidigare invändningen om osäkert fortsatt bruk 1280 faller bort när äldre fynd får ingå. Egen sättning av sanskritfrasen i den pilspetsformade skriften; inte ett manuskriptcitat.",
+		"sources": [
+			"U14",
+			"SAN"
+		],
+		"image": "prov/bhaiksuki.svg",
+		"rendering": {
+			"font_family": "Noto Sans Bhaiksuki",
+			"font_sha256": "aa12f89406eaa3a39f7b810094a19d824a3a5d4ddfe2938d2f1f1916c61a28d9",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+11C21",
+				"U+11C26",
+				"U+11C2D",
+				"U+11C3F",
+				"U+11C1D",
+				"U+11C38"
+			],
+			"font_version": "Version 2.001",
+			"font_license_metadata": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software."
+		}
+	},
+	{
+		"id": "quenya",
+		"group": "Väsendespråk",
+		"script": "Tengwar: Quenya",
+		"period": "Kandidat: alvers högtidsspråk",
+		"language": "Quenya",
+		"text": "",
+		"reading": "Aiya",
+		"meaning": "Var hälsad!",
+		"status": "belagd",
+		"notes": "Klassiskt Quenya-läge. Hälsningen är belagd; den grafiska sättningen är vår.",
+		"sources": [
+			"TOL"
+		],
+		"image": "prov/quenya.svg",
+		"rendering": {
+			"font_family": "Alcarin Tengwar",
+			"font_sha256": "0ff2b1049661933f1122fa075ccf22bc03ff90f06bbdef6d29b36e2499106b34",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+E02A",
+				"U+E040",
+				"U+E016",
+				"U+E043",
+				"U+E040"
+			],
+			"font_version": "0.83 2 Jul 2023\n- Added hwesta_tinco ligature.\n\n0.82 2 Jul 2023\n- Added missing bottom anchor to silme_harma.\n\n0.81 2 Jul 2023\n- Added secondary bottom anchor to Lambe and Alda to avoid second bottom diacritic to crash.\n- Renamed calma_thuule ligature to harma_tinco; the former was seemingly a misinterpretation.\n\n0.80 : 2 Jul 2023\n- Aligned the macron height in Silme and Aare (was previously higher).\n- Added top and bottom anchors to pusta, double pusta, and triple pusta, allowing them to carry diacritics.\n\n0.70 : 8 Apr 2022\n- Kerned /carrier/tehta/carrier/tehta combinations.\n- Added silme_harma-teng ligature for Old English.\n- Added discretionary ligature support by zerowidthjoiner in addition to the existing dlig feature.\n- Added vowel carrier as below combining mark when followed by zerowidthjoiner.\n- Added Unicode code points to the double acute marks above and below.\n\n0.68 : 7 Jan 2022\n- Set the existing letters to lowercase in anticipation of adding capitals.\n\n0.67 : 6 Jan 2022\n- Set the numerals to RTL (edit: this turned out to have no effect)\n- Set the Rumilian numerals to bidirectional (I don't know if it's exclusively RTL or LTR)\n- Set all diacritics to bidirectional (technically I could have set to RTL to only those used in the numerals, but I wanted to avoid making pockets of exceptions)\n\n0.66 : 5 Jan 2022\n- Hook-shaped tehtar are slightly enlarged for legibility.\n- Silme and reverse silme are slightly thickened for legibility.\n- Numerals with overscores can now be input by typing macron-teng (u+E050) after.\n- Minor glyphs’ codepoints have been fixed (there were typos in the codepoints). Since they go beyond the designated Tengwar table of ConScript’s unofficial Unicode registory, any characters beyond E07F are subject to yet another migration.\n\n0.65 : Jan 2022\n- Added Latin from Noto Serif to make the font appear on macOS.\n\n0.61 : 4 Jan 2022\n- Added Unicode-standard dot punctuations for three-dots and four-dots (⁝ ⁘).\n- silme and reversed silme spaced a little wider.\n- U and O tehta (the hook-shaped diacritics) and acutes have been slightly enlarged.\n\n0.6 : 4 Jan 2022\n- Initial public release.",
+			"font_license_metadata": "Open Font License 1.1"
+		}
+	},
+	{
+		"id": "sindarin",
+		"group": "Väsendespråk",
+		"script": "Tengwar: Sindarin",
+		"period": "Prioriterad kandidat: alver",
+		"language": "Sindarin",
+		"text": " ",
+		"reading": "Mae govannen",
+		"meaning": "Väl mött!",
+		"status": "belagd",
+		"notes": "Beleriand-läge. Inte samma ortografiska läge som Quenya.",
+		"sources": [
+			"TOL"
+		],
+		"image": "prov/sindarin.svg",
+		"rendering": {
+			"font_family": "Alcarin Tengwar",
+			"font_sha256": "0ff2b1049661933f1122fa075ccf22bc03ff90f06bbdef6d29b36e2499106b34",
+			"glyph_count": 11,
+			"direction": "ltr",
+			"codepoints": [
+				"U+E015",
+				"U+E032",
+				"U+E02A",
+				"U+0020",
+				"U+E006",
+				"U+E016",
+				"U+E00D",
+				"U+E032",
+				"U+E010",
+				"U+E02A",
+				"U+E014"
+			],
+			"font_version": "0.83 2 Jul 2023\n- Added hwesta_tinco ligature.\n\n0.82 2 Jul 2023\n- Added missing bottom anchor to silme_harma.\n\n0.81 2 Jul 2023\n- Added secondary bottom anchor to Lambe and Alda to avoid second bottom diacritic to crash.\n- Renamed calma_thuule ligature to harma_tinco; the former was seemingly a misinterpretation.\n\n0.80 : 2 Jul 2023\n- Aligned the macron height in Silme and Aare (was previously higher).\n- Added top and bottom anchors to pusta, double pusta, and triple pusta, allowing them to carry diacritics.\n\n0.70 : 8 Apr 2022\n- Kerned /carrier/tehta/carrier/tehta combinations.\n- Added silme_harma-teng ligature for Old English.\n- Added discretionary ligature support by zerowidthjoiner in addition to the existing dlig feature.\n- Added vowel carrier as below combining mark when followed by zerowidthjoiner.\n- Added Unicode code points to the double acute marks above and below.\n\n0.68 : 7 Jan 2022\n- Set the existing letters to lowercase in anticipation of adding capitals.\n\n0.67 : 6 Jan 2022\n- Set the numerals to RTL (edit: this turned out to have no effect)\n- Set the Rumilian numerals to bidirectional (I don't know if it's exclusively RTL or LTR)\n- Set all diacritics to bidirectional (technically I could have set to RTL to only those used in the numerals, but I wanted to avoid making pockets of exceptions)\n\n0.66 : 5 Jan 2022\n- Hook-shaped tehtar are slightly enlarged for legibility.\n- Silme and reverse silme are slightly thickened for legibility.\n- Numerals with overscores can now be input by typing macron-teng (u+E050) after.\n- Minor glyphs’ codepoints have been fixed (there were typos in the codepoints). Since they go beyond the designated Tengwar table of ConScript’s unofficial Unicode registory, any characters beyond E07F are subject to yet another migration.\n\n0.65 : Jan 2022\n- Added Latin from Noto Serif to make the font appear on macOS.\n\n0.61 : 4 Jan 2022\n- Added Unicode-standard dot punctuations for three-dots and four-dots (⁝ ⁘).\n- silme and reversed silme spaced a little wider.\n- U and O tehta (the hook-shaped diacritics) and acutes have been slightly enlarged.\n\n0.6 : 4 Jan 2022\n- Initial public release.",
+			"font_license_metadata": "Open Font License 1.1"
+		}
+	},
+	{
+		"id": "neo-khuzdul",
+		"group": "Väsendespråk",
+		"script": "Cirth: självständig Neo-Khuzdul",
+		"period": "Behållet spår: dvärgar",
+		"language": "Fornvyrs rekonstruktion",
+		"text": "",
+		"reading": "Zarun",
+		"meaning": "Välkommen!",
+		"status": "skapad",
+		"notes": "Zarun är ett eget ord ur det tidigare Fornvyr-provet. Cirth efter Angerthas Moria; inget lexikon från The Dwarrow Scholar.",
+		"sources": [
+			"LOCAL"
+		],
+		"image": "prov/neo-khuzdul.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 5,
+			"direction": "ltr",
+			"codepoints": [
+				"U+E090",
+				"U+E0B1",
+				"U+E08B",
+				"U+E0AA",
+				"U+E095"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "navi",
+		"group": "Väsendespråk",
+		"script": "Latinsk skrift: Na’vi",
+		"period": "Kandidat: skogsfolk",
+		"language": "Na’vi",
+		"text": "Kaltxì",
+		"reading": "Kaltxì",
+		"meaning": "Hej!",
+		"status": "belagd",
+		"notes": "Latinsk ortografi är det kontrollerade skrivsättet; inget fanalfabet införs.",
+		"sources": [
+			"NAVI"
+		],
+		"image": "prov/navi.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+004B",
+				"U+0061",
+				"U+006C",
+				"U+0074",
+				"U+0078",
+				"U+00EC"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "dothraki",
+		"group": "Väsendespråk",
+		"script": "Latinsk skrift: Dothraki",
+		"period": "Beslutat: jättar och bergtroll",
+		"language": "Dothraki",
+		"text": "M’athchomaroon",
+		"reading": "M’athchomaroon",
+		"meaning": "Med respekt! / Var hälsad!",
+		"status": "belagd",
+		"notes": "Samma språk och samma skrift för båda folken. Deras gemensamma språkursprung förblir olöst.",
+		"sources": [
+			"DOTH"
+		],
+		"image": "prov/dothraki.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 14,
+			"direction": "ltr",
+			"codepoints": [
+				"U+004D",
+				"U+2019",
+				"U+0061",
+				"U+0074",
+				"U+0068",
+				"U+0063",
+				"U+0068",
+				"U+006F",
+				"U+006D",
+				"U+0061",
+				"U+0072",
+				"U+006F",
+				"U+006F",
+				"U+006E"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "valyrian",
+		"group": "Väsendespråk",
+		"script": "Latinsk läsversion: High Valyrian",
+		"period": "Beslutat: ett lärt jinnhov",
+		"language": "High Valyrian",
+		"text": "Rytsas",
+		"reading": "Rytsas",
+		"meaning": "Hej!",
+		"status": "belagd",
+		"notes": "Bilden visar endast den latinska läsversionen. Egna logogram finns, men någon tillåtande fontlicens eller fristående hälsningsbild har inte verifierats; se originalets teckenguide.",
+		"sources": [
+			"VAL"
+		],
+		"image": "prov/valyrian.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 6,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0052",
+				"U+0079",
+				"U+0074",
+				"U+0073",
+				"U+0061",
+				"U+0073"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "dovahzul",
+		"group": "Väsendespråk",
+		"script": "Drakskrift: Dovahzul",
+		"period": "Beslutat: drakar",
+		"language": "Dovahzul",
+		"text": "drem yol lok",
+		"reading": "Drem yol lok",
+		"meaning": "Var hälsad! (ordagrant frid–eld–himmel)",
+		"status": "belagd",
+		"notes": "Tre ord i drakalfabetet. De använder grundtecken och behöver ingen osäker digrafkonvertering.",
+		"sources": [
+			"DOV"
+		],
+		"image": "prov/dovahzul.svg",
+		"rendering": {
+			"font_family": "ComicDragonRunes",
+			"font_sha256": "3125baa2a9f65777df1aaab2c9a20522aafffd2031ceadd0b78d07a77cc9abcf",
+			"glyph_count": 12,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0064",
+				"U+0072",
+				"U+0065",
+				"U+006D",
+				"U+0020",
+				"U+0079",
+				"U+006F",
+				"U+006C",
+				"U+0020",
+				"U+006C",
+				"U+006F",
+				"U+006B"
+			],
+			"font_version": "Version 1",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "solresol",
+		"group": "Väsendespråk",
+		"script": "Solresols siffernotation",
+		"period": "Kandidat: havsfolk och näckar",
+		"language": "Solresol",
+		"text": "73",
+		"reading": "si–mi (simi)",
+		"meaning": "God dag!",
+		"status": "belagd",
+		"notes": "7 = si, 3 = mi; 73 läses som två stavelser, inte talet sjuttiotre. Noter, färger och stenografiska tecken är andra möjliga notationer; här används den dokumenterade siffervarianten.",
+		"sources": [
+			"SOL"
+		],
+		"image": "prov/solresol.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 2,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0037",
+				"U+0033"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "laadan",
+		"group": "Väsendespråk",
+		"script": "Latinsk skrift: Láadan",
+		"period": "Kandidat: dröm- och minnesväsen",
+		"language": "Láadan",
+		"text": "Wil sha",
+		"reading": "Wil sha",
+		"meaning": "Låt det råda harmoni! / Hej!",
+		"status": "belagd",
+		"notes": "Latinsk skrift; denna korta fras råkar sakna tonaccent.",
+		"sources": [
+			"LAA"
+		],
+		"image": "prov/laadan.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 7,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0057",
+				"U+0069",
+				"U+006C",
+				"U+0020",
+				"U+0073",
+				"U+0068",
+				"U+0061"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "lojban",
+		"group": "Väsendespråk",
+		"script": "Latinsk skrift: Lojban",
+		"period": "Kandidat: skapade väktare och edsförhandlare",
+		"language": "Lojban",
+		"text": "coi",
+		"reading": "coi",
+		"meaning": "Hej!",
+		"status": "belagd",
+		"notes": "Ett möjligt kontaktspråk även för demoner; inte alla demoners modersmål.",
+		"sources": [
+			"LOJ"
+		],
+		"image": "prov/lojban.svg",
+		"rendering": {
+			"font_family": "Constructium",
+			"font_sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"glyph_count": 3,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0063",
+				"U+006F",
+				"U+0069"
+			],
+			"font_version": "Version 2026.09.21 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "ithkuil",
+		"group": "Väsendespråk",
+		"script": "New Ithkuils egen skrift",
+		"period": "Kandidat: urväsen och änglar",
+		"language": "New Ithkuil",
+		"text": "",
+		"reading": "Wattáu",
+		"meaning": "Hälsningar!",
+		"status": "gemenskapsprov",
+		"notes": "Hälsningsförslag i CALS, inte ett författarverifierat standarduttryck. Roten -TT- är belagd hos Quijada. Maskinell grammatik- och skriftanalys granskas separat.",
+		"sources": [
+			"ITH"
+		],
+		"image": "prov/ithkuil.svg"
+	},
+	{
+		"id": "toki-pona",
+		"group": "Väsendespråk",
+		"script": "Sitelen pona: Toki Pona",
+		"period": "Kandidat: husandar",
+		"language": "Toki Pona",
+		"text": "󱥬",
+		"reading": "toki",
+		"meaning": "Hej!",
+		"status": "belagd",
+		"notes": "Ett ordtecken. Den latinska läsversionen är också giltig ortografi.",
+		"sources": [
+			"TOK"
+		],
+		"image": "prov/toki-pona.svg",
+		"rendering": {
+			"font_family": "nasin-nanpa",
+			"font_sha256": "7963dc154a34c84dabe1c2f793214171d1e9d1104a505de4818a95e41e79c343",
+			"glyph_count": 1,
+			"direction": "ltr",
+			"codepoints": [
+				"U+F196C"
+			],
+			"font_version": "4.0.2",
+			"font_license_metadata": "\"MIT License\""
+		}
+	},
+	{
+		"id": "lingua-ignota",
+		"group": "Väsendespråk",
+		"script": "Litterae Ignotae",
+		"period": "Kandidat: mänskliga mystiker",
+		"language": "Fornvyrs fria Lingua Ignota-rekonstruktion",
+		"text": "Vela",
+		"reading": "Vela",
+		"meaning": "Var hälsad!",
+		"status": "skapad",
+		"notes": "Egen hälsningsform av det tidigare provets skapade vela. Inte ett ord belagt hos Hildegard; typsnittet återger den historiska alfabetmodellen. Lingua Ignota är från 1100-talet men dess allmänna bruk 1280 är inte belagt.",
+		"sources": [
+			"LOCAL",
+			"HIL"
+		],
+		"image": "prov/lingua-ignota.svg",
+		"rendering": {
+			"font_family": "Litterae Ignotae",
+			"font_sha256": "ac153ed1d815d4bbff796adf2c8e77928f00ddea016d2c0e3587202c6a2f018c",
+			"glyph_count": 4,
+			"direction": "ltr",
+			"codepoints": [
+				"U+0056",
+				"U+0065",
+				"U+006C",
+				"U+0061"
+			],
+			"font_version": "Version 001.000 ",
+			"font_license_metadata": null
+		}
+	},
+	{
+		"id": "enochian",
+		"group": "Väsendespråk",
+		"script": "Enokianskt alfabet",
+		"period": "Kandidat: änglar och mänskliga ritualister",
+		"language": "Enochian",
+		"text": "ZORGE",
+		"reading": "Zorge",
+		"meaning": "Var vänlig mot mig!",
+		"status": "tolkad",
+		"notes": "Rituell uppmaning används som hälsning; inte belagt vardagligt hej. 1500-talsmaterial, medvetet fantasyval. Tecknen läses från höger till vänster.",
+		"sources": [
+			"ENO"
+		],
+		"image": "prov/enochian.svg",
+		"rendering": {
+			"font_family": "EnochianOpen",
+			"font_sha256": "ca9cd3f3dbef9516f944b5a144e4b1e35715c509e8f4e7744590140312ad768b",
+			"glyph_count": 5,
+			"direction": "rtl",
+			"codepoints": [
+				"U+005A",
+				"U+004F",
+				"U+0052",
+				"U+0047",
+				"U+0045"
+			],
+			"font_version": "Version 001.000 ",
+			"font_license_metadata": "Copyright (c) 2020, Luke Meyers (lukem1900@gmail.com),\nwith Reserved Font Name EnochianOpen.\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttp://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE."
+		}
+	}
+]

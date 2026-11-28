@@ -31,6 +31,8 @@ Bygg all dokumentation, inklusive `knowledge`, med `make docs` (Python 3.14 och 
 
 [Kunskapsindexet](knowledge/README.md) samlar underlagen. [Kulturunderlag](knowledge/kulturunderlag.md) och [underlag för värld och regler](knowledge/varldsunderlag.md) skiljer historiska belägg från världsval. [Tregrunden och alternativen](knowledge/magins-grund.md) prövar magins modell och dess gränser.
 
+[Skrifter och hälsningar omkring 1280](knowledge/skrifter/README.md) visar historiska skrifter från hela världen och väsendespråkens tecken, med läshjälp, betydelse och märkta rekonstruktioner.
+
 [Designval och Fate-jämförelse](knowledge/designval.md), [källförteckning](knowledge/kallor.md) och [granskning och provspelningsplan](knowledge/granskning.md) gör underlaget granskningsbart. [AI-användning](AI-USAGE.md) redovisar omfattningen av denna leverans.
 
 Projektets material omfattas av [LICENSE.md](LICENSE.md), med tredjepartsuppgifter i [erkännanden](ERKANNANDEN.md). För bidrag gäller [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,0 +1,427 @@
+{
+	"U7": {
+		"title": "Unicode 17.0, kapitel 7",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-7/",
+		"note": "Lästa skriftintroduktioner om europeiska och närstående alfabet. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U8": {
+		"title": "Unicode 17.0, kapitel 8",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-8/",
+		"note": "Lästa skriftintroduktioner om historiska europeiska skrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U9": {
+		"title": "Unicode 17.0, kapitel 9",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-9/",
+		"note": "Lästa skriftintroduktioner om hebreiska, arabiska, syriska, samaritanska och mandaiska. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U10": {
+		"title": "Unicode 17.0, kapitel 10",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-10/",
+		"note": "Lästa skriftintroduktioner om iranska och andra historiska Mellanösternskrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U12": {
+		"title": "Unicode 17.0, kapitel 12",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+		"note": "Lästa skriftintroduktioner om sydasiatiska huvudskrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U13": {
+		"title": "Unicode 17.0, kapitel 13",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-13/",
+		"note": "Lästa skriftintroduktioner om bl.a. Newa, singalesiska, tibetanska och mongoliska. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U14": {
+		"title": "Unicode 17.0, kapitel 14",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-14/",
+		"note": "Lästa skriftintroduktioner om historiska centralasiatiska skrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U15": {
+		"title": "Unicode 17.0, kapitel 15",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-15/",
+		"note": "Lästa skriftintroduktioner om historiska sydasiatiska skrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U16": {
+		"title": "Unicode 17.0, kapitel 16",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-16/",
+		"note": "Lästa skriftintroduktioner om Sydöstasiens fastland. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U17": {
+		"title": "Unicode 17.0, kapitel 17",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-17/",
+		"note": "Lästa skriftintroduktioner om Sydöstasiens övärld. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U18": {
+		"title": "Unicode 17.0, kapitel 18",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/",
+		"note": "Lästa skriftintroduktioner om östasiatiska skrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"U19": {
+		"title": "Unicode 17.0, kapitel 19",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-19/",
+		"note": "Lästa skriftintroduktioner om afrikanska skrifter. Stöd för familjer, teknik och bred kronologi; inte belägg för våra hälsningsfraser eller en viss handstil 1280. Moderna kodningsgränser är inte automatiskt medeltida gränser."
+	},
+	"CHI": {
+		"title": "Chinese Character Simplification",
+		"url": "https://en.chinaculture.org/library/2008-01/24/content_41909.htm",
+		"note": "Historisk översikt, 2008. Lästa stycken om äldre förenklingar och planen publicerad 31 januari 1956. Stöder skillnaden mellan äldre kortformer och den moderna standarden."
+	},
+	"SONG": {
+		"title": "Su Jiong: Gaizi dian",
+		"url": "https://shicizhi.com/Sentence/e735f2529c4ac9f0",
+		"note": "Digital återgivning av Song-poesi: 萬福 förekommer i en hälsningsscen. Lästa versrader och författaruppgift; ingen handskriftskollation. Det korta provet är normaliserat, och modern mandarinläsning används bara som läshjälp."
+	},
+	"LAT": {
+		"title": "Wiktionary: salvē",
+		"url": "https://en.wiktionary.org/wiki/salve#Latin",
+		"note": "Uppslagskontroll av latinsk hälsning. Modern webbordbok; stödjer ordet, inte vår antikva som 1280-handstil."
+	},
+	"GRE": {
+		"title": "Perseus, Middle Liddell: χαίρω",
+		"url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Amiddle-liddell.perseus-eng2-n35426/",
+		"note": "Uppslagets uppgift om imperativet χαῖρε som hälsning, läst via sökresultat. Äldre lexikografisk källa; ingen specifik 1280-replik."
+	},
+	"SLAV": {
+		"title": "Johannes 20, kyrkoslavisk text",
+		"url": "https://azbyka.ru/biblia/?Jn.20&c",
+		"note": "Referensställe för fredshälsningen; provet är egen normalisering utan tryckutgåvans accenttecken. Det exakta 1280-manuskriptläget och glagolitisk stavning är inte kollationerade."
+	},
+	"NOR": {
+		"title": "Wiktionary: heill",
+		"url": "https://en.wiktionary.org/wiki/heill#Old_Norse",
+		"note": "Uppslagskontroll av det fornnordiska ordet. Vårt dubbla l och de valda medeltida runorna är en pedagogisk omsättning, inte ett citerat runfynd."
+	},
+	"IRL": {
+		"title": "Wiktionary: bennacht",
+		"url": "https://en.wiktionary.org/wiki/bennacht",
+		"note": "Uppslag för medeliriska bennacht, med äldre bendacht som föregångare. Oghamprovet är egen alfabetisk sättning av välsignelseordet."
+	},
+	"HEB": {
+		"title": "Sefaria: Domarboken 6:23",
+		"url": "https://www.sefaria.org/Judges.6.23",
+		"note": "Textställe för fredshälsningen שלום. Samaritanska provet är en grafisk omsättning av konsonanterna; regionalt uttal har inte fastställts."
+	},
+	"ARA": {
+		"title": "Koranen 6:54",
+		"url": "https://legacy.quran.com/6/54",
+		"note": "Textställe med salāmun ʿalaykum. Provet använder den vanliga bestämda hälsningsformen al-salāmu ʿalaykum, inte ett ordagrant korancitat."
+	},
+	"PER": {
+		"title": "Wiktionary: درود",
+		"url": "https://en.wiktionary.org/wiki/درود",
+		"note": "Läst uppslag. Persiskt hälsningsord; normaliserat uttal durūd. Specifikt hälsningsbruk 1280 är en extrapolering. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"SYR": {
+		"title": "Wiktionary: ܫܠܡܐ",
+		"url": "https://en.wiktionary.org/wiki/ܫܠܡܐ",
+		"note": "Läst uppslag. Uppslagets klassiskt syriska avsnitt; skiljs från dess moderna nyarameiska avsnitt. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"ARM": {
+		"title": "Wiktionary: ողջոյն",
+		"url": "https://en.wiktionary.org/wiki/ողջոյն",
+		"note": "Läst uppslag. Uppslag under Old Armenian, substantivets betydelse hälsning och välgång. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"GEO": {
+		"title": "Wiktionary: მშვიდობა",
+		"url": "https://en.wiktionary.org/wiki/მშვიდობა",
+		"note": "Läst uppslag. Georgiskt fredsord. Vår brukshälsning är en extrapolering, inte ett medeltida citat. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"COP": {
+		"title": "Wiktionary: ⲟⲩϫⲁⲓ",
+		"url": "https://en.wiktionary.org/wiki/ⲟⲩϫⲁⲓ",
+		"note": "Läst uppslag. Bohairiskt hälsningsord; samtida lexikografiskt stöd, inte exakt årtalsbelägg. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"ETH": {
+		"title": "Wiktionary: ሰላም",
+		"url": "https://en.wiktionary.org/wiki/ሰላም",
+		"note": "Läst uppslag. Uppslagets Geʿez-avsnitt, inte enbart den amhariska hälsningen. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"TAM": {
+		"title": "Wiktionary: வணக்கம்",
+		"url": "https://en.wiktionary.org/wiki/வணக்கம்",
+		"note": "Läst uppslag. Ordets vördnads- och hälsningsbetydelse. Dagens standardbruk får inte backdateras utan vidare. Ordboksartikeln är stödmaterial, inte primärkälla från 1280."
+	},
+	"MAN": {
+		"title": "Mandaisk fredsterm",
+		"url": "https://en.wikipedia.org/wiki/%C5%A0-L-M",
+		"note": "Sekundär jämförelse av fredstermer och teckensekvensen ࡔࡋࡀࡌࡀ, läst via sökträff. Svagare kontroll än övriga lexikonprov; bruk och ortografi behöver mandaisk sakkontroll."
+	},
+	"NUB": {
+		"title": "Unicode: koptisk och fornnubisk skrift",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-7/",
+		"note": "Läst presentation av fornnubisk utvidgning av det koptiska alfabetet. Ingen hälsningsfras har härletts ur enbart kodtabellen."
+	},
+	"AVE": {
+		"title": "Avesta.org: Avestan Dictionary",
+		"url": "https://www.avesta.org/avdict/avdict.htm",
+		"note": "Uppslag ushta/ushtâ: hälsa, välgång och hälsningsbetydelse. Rituell extrapolering till 1280; textens ordboksform är ingen tidsbestämd replik."
+	},
+	"MNG": {
+		"title": "Gruntov och Mazo: Khamnigan language in Mongolia",
+		"url": "https://altaica.ru/LIBRARY/khamnigan/Khamnigan_language_in_Mongolia_preprint.pdf",
+		"note": "Forskarförfattad fältrapport om 2019 års expedition, läst sökindexerat avsnitt med not 60: hälsning och rekonstruerat *mendü, hälsa. Stöd för ordval och jämförelse, inte exakt 1280-form. Se även [historiska korpusens uppslag](https://mongoliancorpus.org/lemma/mend%C3%BC), vars fullsida inte kunde hämtas."
+	},
+	"SAN": {
+		"title": "Sanskrit Documents: Bhagavadgītā med sandhiupplösning",
+		"url": "https://sanskritdocuments.org/doc_giitaa/gitAsandhivigraha.pdf",
+		"note": "Digital textutgåva, läst sökindexerat hälsningsavsnitt i kapitel 11. Den traditionella sanskritformen namas te betyder hälsning/vördnad till dig. [Modern undervisningsanvändning](https://sanskritdocuments.org/sites/samvadah/samvAdasangraha1.html) bekräftar hälsningsfunktionen. Samma språk skrivs med flera indiska skrifter; våra prov är nysatta, inte kopierade manuskript."
+	},
+	"PALI": {
+		"title": "SuttaCentral: Sūriyasutta, SN 2.10",
+		"url": "https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/sn/sn2/sn2.10_root-pli-ms.json",
+		"note": "Läst grundtextens segment 2.1 med namo; jämför [Piyadassi Theras översättning](https://www.accesstoinsight.org/tipitaka/sn/sn02/sn02.010.piya.html). Rituell salutation i proven; inte ett påstående om vardagligt hej på singalesiska, burmesiska eller khmer. SuttaCentrals interaktiva ordbok kunde inte läsas utan JavaScript, varför grundtexten användes."
+	},
+	"TIB": {
+		"title": "Rangjung Yeshe: phyag ’tshal lo",
+		"url": "https://rywiki.tsadra.org/index.php/phyag_%27tshal_lo",
+		"note": "Uppslag med betydelsen vördnadsbetygelse och salutation, läst via sökresultat. Provet har egen normaliserad tibetansk sättning."
+	},
+	"RAN": {
+		"title": "Nithya Ranjana, Type Directors Club",
+		"url": "https://tdc.org/winner/nithya-ranjana/",
+		"note": "Typformgivarens presentation anger skriftens ursprung kring 1000-talet och skiljer skriften från dess digitala implementation. Läst sökindexerat avsnitt; fontens DU-version och OFL-villkor kontrollerades därefter direkt i Ek Types källarkiv."
+	},
+	"VAT": {
+		"title": "Unicode 17.0: malayalam och tamil",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-12/",
+		"note": "Historisk skriftbakgrund. Vatteluttu/kolezhuthu kräver form- och regionbestämning; modern malayalam har därför inte fått fungera som en falsk faksimil."
+	},
+	"DIV": {
+		"title": "Pandey: Proposal to encode Dives Akuru, 2018",
+		"url": "https://www.unicode.org/L2/L2018/18016r-dives-akuru.pdf",
+		"note": "Läst historik om Eveyla Akuru och kopparplåtar 1194–1195. Skiljer tidigare former från den senare Dives Akuru-varianten och från Thaana."
+	},
+	"KAW": {
+		"title": "Unicode 17.0: Kawi",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-17/",
+		"note": "Skriftens introduktion: flera språk, bruk 700–1500-tal. Regionala varianter grupperas här. Sanskritfrasen har satts med Noto Sans Kawi; kodpunkter och konjunkttecken jämförda med [Unicode-kartan](https://www.unicode.org/Public/17.0.0/charts/PDF/U11F00.pdf). Ingen modern javanesisk hälsning har backdaterats."
+	},
+	"KOR": {
+		"title": "Unicode 17.0: Han i Korea",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/",
+		"note": "Skriftens regionala bruk. 平安 är vårt korta välgångsönskemål, inte ett källcitat; pyeong-an är modern koreansk läshjälp."
+	},
+	"JAP": {
+		"title": "Hawaii Council of Jodo Missions: Hōnen och Jōdo Shū",
+		"url": "https://www.hawaiijodo.net/home/honen-shonin-and-jodo-shu/",
+		"note": "Traditionens egen presentation av Hōnen (1133–1212) och nembutsu. [Rinkaian-templets ritualhäfte](https://www.rinkaian.jp/e/otsutome_2020.pdf) beskriver formelns betydelse. Vår kanaform är nysatt; ingen vardagshälsning påstås."
+	},
+	"NOM": {
+		"title": "Unicode 17.0: vietnamesiska Han-tecken",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/",
+		"note": "Stöd för teckenbruk och Nôm. Exakt 1280-hälsning och tidig lokal ortografi återstår att fastställa."
+	},
+	"JUR": {
+		"title": "Zaytsev och West: Jurchen Small Script, N5309, 2025",
+		"url": "https://www.unicode.org/wg2/docs/n5309-Proposal-JurchenSmallScript.pdf",
+		"note": "Läst historik, särskilt s. 8: skriftens promulgation 1119 och problemet med källornas namn på stora och lilla skriften. Kodningsförslag är forskningsunderlag, inte ett publicerat 1280-lexikon."
+	},
+	"KHI": {
+		"title": "Unicode 17.0: Khitan Small Script",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/",
+		"note": "Läst historik och varningen om kvarvarande tolkningsproblem. Stor och liten skrift hålls isär; deras praktiska kontinuitet fram till just 1280 lämnas öppen."
+	},
+	"MAYA": {
+		"title": "SLUB: The Dresden Maya Codex",
+		"url": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex",
+		"note": "Bibliotekets manuskriptpresentation och [informationsblad](https://www.slub-dresden.de/fileadmin/groups/slubsite/Service/PDF_Service/maya_flyer_de.pdf): ungefärlig datering kring 1200-talet. LOC:s katalog ger intervallet 1200–1250 i sökresultatet, men dess fullsida gav 403. Ingen hälsning har avlästs ur kodexen."
+	},
+	"MIX": {
+		"title": "British Museum: Codex Zouche-Nuttall",
+		"url": "https://artsandculture.google.com/asset/codex-zouche-nuttall/pwE84y1jATj0zw",
+		"note": "Läst museets katalogtext, tidsintervall 1200–1521 och beskrivning av genealogier och politiska händelser. Det vida intervallet bevisar inte att just denna bok skrevs 1280. Inga museibilder återpubliceras."
+	},
+	"MEX": {
+		"title": "Centralmexikansk avgränsning",
+		"url": "https://www.metmuseum.org/essays/aztec-stone-sculpture",
+		"note": "Separat geografisk inventeringspost, inte ett hälsningsbelägg. En säkrare identifiering av lokala skriftformer 1280 är öppen; senare aztekisk dokumentation får inte ensam avgöra den. Hänvisningen ger regional bakgrund, ingen använd kopierad bild."
+	},
+	"TOL": {
+		"title": "Tolkien: hälsningar och skriftlägen",
+		"url": "https://eldamo.org/intro-quenya/eldamo-intro-quenya-03.html",
+		"note": "Aiya och mae govannen är korta Tolkienhälsningar. [Eldamos Sindarinintroduktion](https://eldamo.org/intro-sindarin/eldamo-intro-sindarin-01.html) används som ingång. De bibliografiska primärkällorna är Sagan om ringen: Quenya-hälsningen till Eärendil i Honmonstret, Sindarinhälsningen till Glorfindel i Flykten till vadstället, samt appendix E för skrifterna. Våra bilder är ny sättning, inte Tolkien-faksimil."
+	},
+	"LOCAL": {
+		"title": "Fornvyrs tidigare språkprov",
+		"url": "../sprakprov/README.md",
+		"note": "Användarbeslut och lokalt arkiverade textutkast. Zarun och vela är egna påhitt i respektive rekonstruktion, inte externa historiska eller Tolkienbelägg."
+	},
+	"NAVI": {
+		"title": "Paul Frommer: Na’viteri",
+		"url": "https://naviteri.org/",
+		"note": "Språkskaparens egen användning av Kaltxì i inlägg. Den korta hälsningen återges; ingen ordlista importeras."
+	},
+	"DOTH": {
+		"title": "David J. Peterson: San Diego Comic-Fest",
+		"url": "https://dothraki.com/dl/sdcomicfest.pdf",
+		"note": "Språkskaparens presentation, s. 9, M’athchomaroon. [Living Language-lektion 1](https://www.livinglanguage.com/languagedemo/dothraki/11692/essential-basic-expressions/greetings) ger betydelse och samtalsbruk."
+	},
+	"VAL": {
+		"title": "David J. Peterson: High Valyrian Glyph Guide v7",
+		"url": "https://dedalvs.com/work/house-of-the-dragon/misc/hv_glyph_guide_v7.pdf",
+		"note": "Teckenguide läst som referens. [Uttalsguiden](https://dedalvs.com/work/house-of-the-dragon/misc/pronunciation_guide.pdf) hör till föregående provunderlag. Rytsas visas latinskt; teckenbilder eller den tidigare provfonten har inte kopierats."
+	},
+	"DOV": {
+		"title": "Thuum.org: Lok och belagd dialog",
+		"url": "https://www.thuum.org/word.php?w=941",
+		"note": "Drem Yol Lok med källhänvisning till Paarthurnax-dialog 0003F88B. [Frasöversikten](https://www.thuum.org/learn/practice/phrases.php) förklarar hälsningsfunktionen. Orddefinitionerna och dialoghänvisningen kontrollerade; inget nytt påstående om magiska effekter."
+	},
+	"SOL": {
+		"title": "Solresol: grammatik och hälsningsord",
+		"url": "https://www.ifost.org.au/~gregb/solresol/sorsoeng.htm",
+		"note": "Gajewskis grammatik i översättning: notation med sju stavelser och siffror. Simi kontrollerat i [Omniglots fraslista](https://www.omniglot.com/language/phrases/solresol.htm); sifferbilden är vår omsättning. Skillnader mellan olika ordlistor motiverar att varianten anges."
+	},
+	"LAA": {
+		"title": "Láadan Language och hälsningsförklaring",
+		"url": "https://laadanlanguage.com/",
+		"note": "Gemenskapens egen användning av Wil sha. Betydelsen stöds av [Láadan, lektion 1](https://en.wikibooks.org/wiki/L%C3%A1adan/Lessons/1). Ingen särskild egen skrift är beslutad för Fornvyr."
+	},
+	"LOJ": {
+		"title": "The Complete Lojban Language, 13.14",
+		"url": "https://www.lojban.org/publications/cll/cll_v1.1_xhtml-section-chunks/section-vocative-scales.html",
+		"note": "Läst definitionen av coi som hälsning. Utgivarens referensgrammatik."
+	},
+	"ITH": {
+		"title": "John Quijada: New Ithkuil Lexicon v1.0",
+		"url": "https://www.ithkuil.net/newithkuil_lexicon.pdf",
+		"note": "Läst rot -TT-, s. 120. Själva hälsningen Wattáu kommer från [CALS-bidrag av ryanlo713 och Wilh3lm](https://cals.info/translation/greeting/language/new-ithkuil/), inte från Quijadas äldre Ithkuil-hälsningssida. Parsern tolkar ordet som rot tt, stam 1, PRC och deklarativ illokution; detta är mekanisk kontroll, inte expertgodkännande."
+	},
+	"TOK": {
+		"title": "Sonja Lang: Toki Pona",
+		"url": "https://tokipona.org/",
+		"note": "Språkets och skriftens ursprung. Sitelen pona-tecknet toki sätts med nasin nanpas U+F196C; se medföljande fontmanifest. Ingen ny sammansatt fras behövs för denna hälsning."
+	},
+	"HIL": {
+		"title": "Geschichtsquellen: Lingua ignota",
+		"url": "https://geschichtsquellen.de/werk/2812",
+		"note": "Historiskt verkregister för Hildegards språk. Underlagets begränsade lexikon ger inte stöd för hälsningen vela; den är uttryckligen vår konstruktion."
+	},
+	"ENO": {
+		"title": "Benjamin Rowe: Enochian Dictionary, 1982–1998",
+		"url": "https://hermetic.net/norton/papers/endic",
+		"note": "Uppslag ZORGE med hänvisningar till Calls 1.86 och 11.42 och betydelsen var vänlig mot mig. Vår användning som hälsning är en tolkning av rituellt språk."
+	},
+	"U11": {
+		"title": "Unicode 17.0, kapitel 11",
+		"url": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-11/",
+		"note": "Kodningsreferens för kilskrift och egyptiska hieroglyfer. Teckennamn jämförda med Unicode-data; inga hälsningsbetydelser härledda ur kodningen ensam."
+	},
+	"NUBLETTER": {
+		"title": "Van Gerven Oei och Tsakos: An Old Nubian Letter from the Daughter of an Eparch (2018)",
+		"url": "https://escholarship.org/content/qt40k4d09h/qt40k4d09h.pdf",
+		"note": "Lästa s. 93–94: brevet, dateringen 1100-talet med frågetecken, och kommentaren till ⲇⲁⲟⲩⲙⲙⲉⲗⲱ. Galleriet använder standardformen ⲇⲁⲟⲩⲙⲙⲉⲗⲟ som anges i kommentaren, inte den avvikande brevformen. Endast kort språkform och eget referat återges; fotografier och artikeln importeras inte."
+	},
+	"IRLET": {
+		"title": "Aḥmad Tafażżolī: Correspondence i. In pre-Islamic Persia (1993, uppdaterad 2013)",
+		"url": "https://www.iranicaonline.org/articles/correspondence-i/",
+		"note": "Lästa avsnitt om arameiska, pahlavi och sogdiska brev. Stöd för šlm, drōd och nmʾcyw som delar av hälsningsformler. Galleriets korta ordprov är nysättningar; artikeln belägger inte vår typografi eller deras fortsatta bruk just 1280."
+	},
+	"SOGLET": {
+		"title": "Adam Benkato: Sogdian letter fragments in the Institute of Oriental Manuscripts, St. Petersburg (2017)",
+		"url": "https://journals.eco-vector.com/2410-0145/article/view/35123/en_US",
+		"note": "Läst artikelns textåtergivning och kommentar till L44, rader 8–9, där nmʾcyw ingår i en vördnadsformel. Ger jämförelse utöver Ancient Letters. Bokstäverna i galleriet är egen normalisering till senare sogdisk skrift."
+	},
+	"MANIDICT": {
+		"title": "Desmond Durkin-Meisterernst: Dictionary of Manichaean Middle Persian and Parthian (2004)",
+		"url": "https://www.dimilki.net/yonetim_paneli/my_documents/my_files/Dictionary%20of%20Manichaean%20Middle%20Persian%20and%20Parthian%2C%20by%20Desmond%20Durkin-Meisterernst.pdf",
+		"note": "Uppslaget drwd, tryckt s. 139, läst i sökindexerat utdrag: välgång/hälsa och bruk i hälsningsformler. PDF hämtad lokalt men den skannade ordbokssidan gav ingen användbar text vid extraktion; ingen fullständig genomläsning påstås. Egen sättning av fyra bokstäver, inget importerat lexikon."
+	},
+	"UYGLET": {
+		"title": "Takao Moriyasu: Epistolary Formulae of the Old Uighur Letters from the Eastern Silk Road, Part 2 (2012)",
+		"url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/23262/mgsl052_A001.pdf",
+		"note": "Lästa avsnitt om mottagarens hälsa, tryckta s. 7–10, särskilt formel 3a och exemplen MOTH 26, MOTH 21 och UBr Text A. Stöd för ädgü mü äsän mü. Vår konsonantstavning och orddelning är normaliserad Unicode-sättning, inte en kollationerad avskrift. [Noto Serif Old Uyghur](https://github.com/google/fonts/tree/main/ofl/notoserifolduyghur) är sättningsmodell."
+	},
+	"CHAMTEXT": {
+		"title": "TUFS: Index över Campās inskrifter",
+		"url": "https://www.aa.tufs.ac.jp/~tjun/khmercham/insc_cham_kwic.pdf",
+		"note": "Läst konkordansbladet med namo, PDF-sida 41: bland annat 0003_04, 0005_03, 0009_03 och 0106_03. Den sistnämnda läsningen är delvis restaurerad. Galleriet återanvänder en kort sanskritsalutation i senare östchamiska bokstavsformer, inte en exakt äldre inskriftshand."
+	},
+	"NOMDICT": {
+		"title": "Nguyễn Quang Hồng: Tự Điển Chữ Nôm Dẫn Giải, uppslag 嘲",
+		"url": "https://nomproject2.cloud.ibiblio.org/nom-tools/Tu-Dien-Chu-Nom-Dan_Giai?nom=%E5%98%B2&radicalNum=30&strokeCt=12&uiLang=vn",
+		"note": "Läst sökindexerat uppslag med chào och citat ur Thiên Nam, 130b, samt Lý hạng, 31a. Den direkta sidan kunde inte hämtas. [Chunom.orgs teckenuppslag](https://chunom.org/pages/5632/) bekräftar hälsningsbetydelsen. Senare lexikografiskt stöd; bruket 1280 extrapoleras uttryckligen. 130b är en sidhänvisning, inte år 130."
+	},
+	"TANGUT": {
+		"title": "Andrew West: dokumenterade tangutiska åkallanden, 2023",
+		"url": "https://www.babelstone.co.uk/Bluesky/Tangut.html",
+		"note": "Lästa inlägg 19 juli och 5–6 augusti 2023, med teckenföljd och motsvarande buddhistiska åkallan. Vi återger endast de två första tecknen, 𗢰𘓩, motsvarande namo/南無. Sanskritförlagan används som läshjälp; inget rekonstruerat tangutiskt uttal hävdas. Inga fotografier kopieras."
+	},
+	"THAI": {
+		"title": "UNESCO: The King Ram Khamhaeng Inscription",
+		"url": "https://www.unesco.org/en/memory-world/king-ram-khamhaeng-inscription",
+		"note": "Läst katalogtext: inskriften dateras till 1292. Tillkomstuppgiften 1283 hör till traditionen om skriften, se även Unicode kapitel 16. Användarens beslut gör den tillgänglig 1280 i Mundor; det ändrar inte källans datum. Paliordet namo har separat källstöd."
+	},
+	"JAWI": {
+		"title": "UNESCO: Batu Bersurat Terengganu",
+		"url": "https://www.unesco.org/en/memory-world/batu-bersurat-terengganu-inscribed-stone-terengganu",
+		"note": "Läst katalogtext om tidig Jawi och islams lokala spridning samt [nomineringens beskrivning, s. 2](https://media.unesco.org/sites/default/files/webform/mow001/malaysiaterengganu.pdf), som anger 702 hijra / 1303. Galleriet tillämpar användarens närhetsprincip även på detta riktmärke. Ingen hälsning påstås vara avskriven ur stenen."
+	},
+	"GOT": {
+		"title": "Project Wulfila, Antwerpens universitet: Markus 15:18",
+		"url": "https://www.wulfila.be/gothic/browse/text/04/15/18.html",
+		"note": "Läst grundtext och analys av hails, med hänvisning till Codex Argenteus fol. 184v. Stöd för hälsningen; modern nysättning av gotiska bokstäver. Skilt från gotisk handstil i latinska manuskript."
+	},
+	"PHOEN": {
+		"title": "Christopher Tuplin: The Arshama Letters, vol. 3, Commentary (2013)",
+		"url": "https://blogs.bodleian.ox.ac.uk/wp-content/uploads/sites/116/2013/10/Volume-3-Commentary-24.12.13.pdf",
+		"note": "Läst kommentaren till brevöppningarnas šlm och jämförelsen med feniciska wšlm ʾt ʾp ʾnk šlm, med hänvisning till Aimé-Giron och KAI. Detta belägger välgångsordet i brev; vårt ensamma šlm är ett förkortat salutationsprov, inte en hel citerad hälsningsfras."
+	},
+	"UGAR": {
+		"title": "Scuola Normale Superiore, Mnamon: Ugaritic – Examples of writing",
+		"url": "https://mnamon.sns.it/index.php?id=30&lang=en&page=Esempi",
+		"note": "Lästa transkriptioner och översättningar av RS 15.008, rad 4, och RS 18.031, rad 4: yšlm lk. Teckenföljden har satts om med Unicode-bokstäver; museifoton kopieras inte."
+	},
+	"AKK": {
+		"title": "ORACC ARMEP: šulmu",
+		"url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000003890.html",
+		"note": "Läst sökindexerad formförteckning, bland annat šu-ul-mu; direktåtkomst gav 502. Betydelserna välgång och hälsning kontrollerades också i Black, George och Postgate, A Concise Dictionary of Akkadian, s. 382, [digitalt uppslag](https://www.abualsoof.com/INP/Upload/pdf/Dictionary_of_Akkadian_language.pdf). Vårt korta välgångsönskemål är nysatt."
+	},
+	"AKKSIGN": {
+		"title": "ORACC Sign List: ul",
+		"url": "https://build-oracc.museum.upenn.edu/osl/signlist/selpages/h003430.html",
+		"note": "Läst teckenuppslag som kopplar värdet ul till |U.GUD|, 𒌌. Viktig kontroll eftersom Unicode-namnet är U GUD, inte UL. ŠU och MU kontrollerade mot sina Unicode-teckennamn."
+	},
+	"EGY": {
+		"title": "Maria Nilsson: artikel i Journal of Ancient Egyptian Architecture 5 (2021)",
+		"url": "https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA5/JAEA5_Nilsson.pdf",
+		"note": "Läst sökindexerat stycke om föremålets liv–välgång–hälsa-formel, med både 𓋹𓍑𓋴 och ꜥnḫ-wḏꜣ-snb. Full PDF överskred söktjänstens storleksgräns. Kontroll av samma förkortade följd i [TLA:s uppslag 859107](https://thesaurus-linguae-aegyptiae.de/lemma/859107). Egen linjär sättning; inga artikelbilder kopieras."
+	},
+	"TIFDEEP": {
+		"title": "Haut Commissariat à l’Amazighité: Kra n umawal amek yebna",
+		"url": "https://www.hcamazighite.dz/docs/document/tmp/Kra-n-umawal-amek-yebna8621.pdf",
+		"note": "Läst sökindexerat avsnitt s. 77 om ahul/azul, med hänvisningar till Foucauld s. 576, Motylinski s. 262 och Achab s. 360. Visar att den ofta upprepade etymologin och den moderna hälsningsformen behöver granskas. Ingen kontrollerad äldre teckenföljd färdigställd."
+	},
+	"PAHLFONT": {
+		"title": "Rosetta: Mehraban Book Pahlavi",
+		"url": "https://rosettatype.com/services/Mehraban-Book-Pahlavi",
+		"note": "Läst presentation av en särskild bokpahlavifont. Jämför [reviderat kodningsförslag 2024](https://www.unicode.org/L2/L2024/24040r-book-pahlavi.pdf). Drōd är språkligt belagt, men bokpahlavins heterogram, ligaturer och en återanvändbar sättningsmodell kunde inte kontrolleras till ett färdigt prov. Inskrifts- och psaltarpahlavi ersätter inte bokpahlavi."
+	},
+	"VATDEEP": {
+		"title": "Aksharamukha: Vatteluttu",
+		"url": "https://www.aksharamukha.com/describe/Vatteluttu",
+		"note": "Lästa skrift- och fontnoter: tamilkodad e-Vatteluttu och granthatillägg för vissa ljud. [Knipraths fontvillkor](https://www.aai.uni-hamburg.de/indtib/studium/materialien.html) kontrollerades i sökindexerad återgivning: freeware med begränsning till vetenskapligt/privat bruk, inte generell fri distribution. Sanskritöppningen svasti är dessutom skriven i Grantha i exempelvis Epigraphia Indica IX, s. 85, inte automatiskt i Vatteluttu. Ingen falsk ersättning med modern malayalam görs."
+	},
+	"DIVDEEP": {
+		"title": "Jost Gippert: Written Artefacts from the Maldives (2024)",
+		"url": "https://titus.uni-frankfurt.de/personal/jg/pdf/jg2023g.pdf",
+		"note": "Lästa avsnitt om buddhistiska föregångare och Isdū-kopparplåtarna, särskilt s. 19: svasti-formeln från omkring 1194 står i en Nāgarī-liknande skrift, medan huvuddokumentet använder äldre dhivehi/Evēla. Den kan därför inte utan vidare leverera ett Eveyla-hälsningsprov."
+	},
+	"KHIDEEP": {
+		"title": "Andrew West: Khitan Fragments from the Tomb of Yelü Pugu (2018)",
+		"url": "https://www.babelstone.co.uk/Blog/2018/12/yelv-pugu-tomb.html",
+		"note": "Lästa analyser av stora skriften och begränsningar i tydningen. Träffen på greeting avser en hovtjänst, inte en hälsningsfras. Den lilla skriften kontrollerades separat mot Unicode kapitel 18. Ingen sammanhängande kontrollerad hälsning färdigställd i någondera skriften."
+	},
+	"MAYADEEP": {
+		"title": "Marc Zender: The Raccoon Glyph in Classic Maya Writing (2005)",
+		"url": "https://www.precolumbia.org/pari/journal/archive/PARI0504.pdf",
+		"note": "Läst det sökbara avsnittet om en tvåglyfig hälsning i en avbildad scen: författaren lämnar texten otolkad. Uppföljande sökningar om pehk och hälsningar gav inte ett kontrollerat frasprov med säker stavning. Detta är ett resultat av denna undersökning, inte ett påstående att mayaskriften är odechiffrerad eller saknar möjligheter att uttrycka hälsningar."
+	},
+	"MIXDEEP": {
+		"title": "Pérez Jiménez och Jansen: Towards a Mixtec Reading of the Mixtec Codices (2025)",
+		"url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110792287-005/pdf?licenseType=open-access",
+		"note": "Lästa inledning och sökindexerat avsnitt s. 83 om den muntliga hälsningsprologen till framförandet. Ger inte en entydig teckenföljd för en fristående hälsning. Inget påstående att mixtekernas böcker är innehållslösa bilder eller omöjliga att läsa; det avgränsade hälsningsprovet utgår."
+	},
+	"MEXDEEP": {
+		"title": "University of Oregon: Visual Lexicon of Aztec Hieroglyphs",
+		"url": "https://aztecglyphs.wired-humanities.org/",
+		"note": "Läst databasens presentation och källomfång: huvudsakligen Mendoza, Huexotzinco och Florentinska kodexen. Sökning efter hälsning/välkomstfras gav ingen färdig kontrollerad glyfföljd. En talrulle som anger tal räcker inte för att skriva godtyckliga ord. Senare texter kan stödja forskning men en egen hälsningsortografi har inte fastställts här."
+	}
+}
