@@ -26,7 +26,7 @@ Fyra handlingar, aspekter, ödespoäng och följder som förändrar berättelsen
 
 ## Gemensam rollpersonsbakgrund
 
-Fornvyr kompletterar Condensed-grunden med en bearbetning av Fate Cores Phase Trio. [Underlaget för gemensam bakgrund](gemensam-bakgrund.md) anger källa, lokal aspektkoppling, tvåspelarvariant och granskade fall. Den spelbara proceduren finns i [reglerna](../story/regler/gemensam-bakgrund.md).
+Fornvyr kompletterar Condensed-grunden med en bearbetning av Fate Cores Phase Trio. [Underlaget för gemensam bakgrund](gemensam-bakgrund.md) anger källa, lokal aspektkoppling, tvåspelarvariant och granskade fall. Den spelbara proceduren finns i [reglerna](../story/bocker/ars-ludendi/gemensam-bakgrund.md).
 
 ## Skillnader i jämförelseunderlagen
 

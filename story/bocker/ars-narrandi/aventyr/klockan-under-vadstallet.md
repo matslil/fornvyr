@@ -1,6 +1,6 @@
 # Klockan under vadstället
 
-Ett startäventyr för Fornvyr 0.1, avsett för ett spelmöte. Använd [grundreglerna](../regler/grundregler.md) och [magireglerna](../regler/magi.md). Äventyret handlar om räddning, samarbete och kontakt med ett väsen. En ritual är en av flera vägar framåt.
+Ett startäventyr för Fornvyr 0.1, avsett för ett spelmöte. Använd [grundreglerna](../../ars-ludendi/grundregler.md) och [magireglerna](../../ars-magica-de-usu/magi.md). Äventyret handlar om räddning, samarbete och kontakt med ett väsen. En ritual är en av flera vägar framåt.
 
 ## Läs upp
 
@@ -25,7 +25,7 @@ Väktaren vill få överenskommelsen erkänd och verksam igen. Den har ingen ön
 
 Ragn har **Mitt sigill ger mig rätt**, Vältalighet +2, Vilja +1, Närstrid 0, tre kroppsliga och fyra själsliga stressrutor samt en lindrig konsekvens. Han slåss helst inte och ger sig hellre än att drunkna.
 
-Väktaren har **Bunden till löftet vid vadstället** och **Förstår ämbeten bättre än människor**. Den har Vävkunskap +3, Vilja +2 och Vältalighet +1. Förhandling förs vanligen mot Vilja. Dess grepp om färjan är en etablerad bindning med motstånd +4. Den kan endast påverka vatten vid vadstället. Den kan inte skadas av ett svärd; om gruppen vill skada den behövs först en upptäckt metod och avtalade insatser. Kontakt och frigörande av färjan går däremot att försöka direkt enligt nedan.
+Väktarens egenskaper och förmågor beskrivs i [Ars Magica — De Creaturis](../../ars-magica-de-creaturis/vadstallets-vaktare.md). Förhandling och räddningsinsatser följer scenerna nedan.
 
 ## Den första scenen
 
@@ -67,7 +67,7 @@ En annan lösning får fungera om den angriper ett faktiskt förhållande i situ
 
 ## Tre färdiga rollpersoner
 
-Alla har påfyllning 3, tre ödespoäng vid första mötet och konsekvensplatser 2/4/6. Alla onämnda färdigheter är 0. Använd [rollformuläret](../regler/rollformular.md) och låt spelarna justera relationerna tillsammans.
+Alla har påfyllning 3, tre ödespoäng vid första mötet och konsekvensplatser 2/4/6. Alla onämnda färdigheter är 0. Använd [rollformuläret](../../ars-ludendi/rollformular.md) och låt spelarna justera relationerna tillsammans.
 
 ### Liv, färdledare
 

@@ -5,6 +5,8 @@ description: Skapa eller revidera Mundors värld, kulturer och äventyr med spel
 
 # Utveckla värld och äventyr
 
+Placera innehållet enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Varelsetyper får ett huvudsakligt hem, regional förekomst och lokala varianter; kultur, dyrkan och spelvärden hålls samman genom hänvisningar mellan berörda böcker.
+
 Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md), berörda spelkapitel och [forskningsunderlag och speltext](../../../skills/referenser/forskning-och-speltext.md). Använd [develop-rules](../develop-rules/SKILL.md) om uppgiften ändrar spelmekanik.
 
 - Ange vad spelaren eller spelledaren ska kunna förstå och göra med materialet. Behåll redan etablerade samband om uppdraget inte ändrar dem. Kampanjens historia efter 1280 kan formas av gruppen.

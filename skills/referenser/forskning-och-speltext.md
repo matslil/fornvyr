@@ -6,9 +6,9 @@ Ursprung: användarens instruktion inför PR #2. Den gäller fortsatt; detta dok
 
 | Material | Placering | Innehåll |
 | --- | --- | --- |
-| Värld och kulturer | `story/varld/` | Det som gäller i Mundor, beskrivet direkt |
-| Regler, exempel och formulär | `story/regler/` | Hur spelet fungerar, utan forskningshänvisningar |
-| Äventyr | `story/aventyr/` | Spelbara förhållanden, personer, hemligheter och möjliga följder |
+| Värld, kulturer, religioner och varelser | Respektive bok under `story/bocker/`, enligt [bokindelningen](bokindelning.md) | Det som gäller i Mundor, beskrivet direkt |
+| Regler, exempel och formulär | `story/bocker/ars-ludendi/` och `story/bocker/ars-magica-de-usu/`; magins grund i `ars-magica-de-natura/` | Hur spelet fungerar, utan forskningshänvisningar |
+| Spelledarstöd och äventyr | `story/bocker/ars-narrandi/` | Spelbara förhållanden, personer, hemligheter och möjliga följder |
 | Forskningsunderlag och designresonemang | `knowledge/` | Referenser, stödets räckvidd, osäkerheter och skapade världsval |
 | Processinstruktioner | `skills/`, `story/skills/`, `engineering/skills/` | Hur agenter arbetar; dessa är inte speltext |
 | Licenser och erkännanden | Projektroten | Tredjepartsuppgifter och upphov; behåll dem |
@@ -35,4 +35,4 @@ Om ett nytt forskningsresultat ändrar dateringen av en ritual, rätta underlage
 
 Kontrollera att ändrade historiska anspråk har relevanta referenser och att de inte säger mer än källorna. Följ kopplingen till speltexten och kontrollera att även skapade delar redovisas som sådana i underlaget.
 
-Granska de ändrade filerna i `story/varld/`, `story/regler/` och `story/aventyr/` efter forskningshänvisningar, även fotnoter, bibliografiska parenteser och ursprungsmarkeringar utan URL. Interna länkar mellan spelkapitel är tillåtna. Processfiler i `story/skills/` och projektets erkännanden ska inte omfattas av ett generellt förbud mot länkar eller referenser.
+Granska de ändrade filerna i `story/bocker/` efter forskningshänvisningar, även fotnoter, bibliografiska parenteser och ursprungsmarkeringar utan URL. Interna länkar mellan spelkapitel är tillåtna. Processfiler i `story/skills/` och projektets erkännanden ska inte omfattas av ett generellt förbud mot länkar eller referenser.

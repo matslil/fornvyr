@@ -1,0 +1,17 @@
+# Fornvyrs böcker
+
+Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och det övernaturliga. *Scientia* beskriver Mundors värld, folk, religioner och mundana varelser. Båda beskriver det som gäller i Mundor.
+
+| Bok | Svensk titel | Innehåll |
+| --- | --- | --- |
+| [Ars Ludendi](ars-ludendi/README.md) | Konsten att spela | Regler, rollpersoner, gemensam bakgrund och formulär |
+| [Ars Magica — De Natura](ars-magica-de-natura/README.md) | Magins konst — Om dess natur | Magins grundfundament och världens övernaturliga samband |
+| [Ars Magica — De Usu](ars-magica-de-usu/README.md) | Magins konst — Om dess bruk | Förmågor, ritualer, mirakel och magins spelregler |
+| [Ars Magica — De Creaturis](ars-magica-de-creaturis/README.md) | Magins konst — Om varelserna | Magiska och övernaturliga väsen |
+| [Ars Narrandi](ars-narrandi/README.md) | Konsten att berätta | Spelledarstöd, mystik, kampanjer och äventyr |
+| [Scientia Mundi](scientia-mundi/README.md) | Kunskapen om världen | Atlas, platser, naturmiljöer, klimat och historia |
+| [Scientia Gentium](scientia-gentium/README.md) | Kunskapen om folken | Kulturer, samhällen, språk och relationer |
+| [Scientia Religionum](scientia-religionum/README.md) | Kunskapen om religionerna | Gudar, heliga väsen, riter och religiösa gemenskaper |
+| [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
+
+Börja med [snabbstarten](ars-ludendi/snabbstart.md). För det första äventyret finns [Klockan under vadstället](ars-narrandi/aventyr/klockan-under-vadstallet.md).

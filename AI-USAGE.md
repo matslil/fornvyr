@@ -1,5 +1,7 @@
 # AI-användning i grundutkastet
 
+På användarens beställning har AI genomfört [bokindelningen](knowledge/bokindelning.md): flyttat och delat befintlig speltext, skrivit bokingångar, uppdaterat hänvisningar, processinstruktioner och byggnavigering samt kontrollerat resultatet. Titlarna bygger på dialogen med användaren. Omorganisationen innebär inte ny historisk expertgranskning eller att böckernas planerade innehåll är färdigskrivet.
+
 Användarens uppdrag till AI omfattar att undersöka referensprojekten, utforma processförslag, skapa regler och undersöka och föreslå magi för Mundor. Denna avgränsning tillåter AI-genererad text och analys i det beställda grundutkastet. Den utgör inte ett löfte om hur framtida böcker ska författas.
 
 För denna leverans kommer namnen Fornvyr och Mundor, startåret 1280, den övergripande spelidén, önskan om god pedagogik, tre föreslagna grundfundament och kravet på Topal från användaren. De nytillkomna texternas formuleringar, spelregler, exempel, sammanställningar och granskning har genererats av AI utifrån uppdraget och de redovisade källorna.

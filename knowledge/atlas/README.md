@@ -1,6 +1,6 @@
 # Landsinventering och detaljatlas
 
-Underlaget hör till [landförteckningen](../../story/varld/landatlas.md) och [Mundors gällande SVG-original](../../story/varld/kartor/mundor-atlas-1280.svg). Atlasens ursprungliga basrevision är `79f928bb8026`. Efter den lokala leveransen i `1082306fe106` valde användaren atlasen som gällande karta och beställde publicering som PR.
+Underlaget hör till [landförteckningen](../../story/bocker/scientia-mundi/landatlas.md) och [Mundors gällande SVG-original](../../story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg). Atlasens ursprungliga basrevision är `79f928bb8026`. Efter den lokala leveransen i `1082306fe106` valde användaren atlasen som gällande karta och beställde publicering som PR.
 
 ## Uppdrag, omfattning och kartbild
 
@@ -15,7 +15,7 @@ Inventeringen omfattar 67 länder och kartregioner, med 550 namngivna objekt. De
 Användarens beslut är: **”Låt mundor-atlas-1280.svg vara den karta som gäller”**. Det ersätter det tidigare provisoriska valet att låta två kartbilder stå jämte varandra. Fortsatt geografiskt arbete och landsutsnitt ska utgå från atlasen. Vid skillnader mellan kartorna gäller atlasens lägen och former.
 
 - Detaljatlasen är en sammanhängande **färdkarta med modern geografisk grund**, öster uppåt och med medeltidsinspirerat bildspråk. Dess kontinentformer, slutna Kaspiska hav och avbildning av hela planeten är valda för Mundor; de är inte en rekonstruktion av en västeuropeisk karta från 1280.
-- [Rundkartan](../../story/varld/kartor/mundor-1280.svg) bevaras oförändrad som **arkiverat utkast**, med tillhörande käll- och granskningshistorik. Dess öppna Kaspiska hav och övriga avvikande geografi är inte längre gällande kartunderlag.
+- [Rundkartan](../../story/bocker/scientia-mundi/kartor/mundor-1280.svg) bevaras oförändrad som **arkiverat utkast**, med tillhörande käll- och granskningshistorik. Dess öppna Kaspiska hav och övriga avvikande geografi är inte längre gällande kartunderlag.
 
 Den äldre kartans fiktiva byar och landmärken har inte automatiskt flyttats till atlasen eller tilldelats verkliga koordinater. De finns bevarade i utkastet och kan prövas vid fortsatt regional utveckling. Detaljatlasen innehåller samtliga objekt i **den nya landsinventeringen**. Beslutet att använda kartan innebär inte historisk expertgranskning av dess innehåll.
 
@@ -71,7 +71,7 @@ Spelintresset i varje rad — handelsmöten, farliga vad, pilgrimer, passager, g
 
 SVG-originalet är fristående vektorgrafik med öster uppåt. Projektionen är en roterad ekvidistant cylindrisk avbildning: `x = 1800 + (90 − latitud) × 140`, `y = 2700 + (180 − longitud) × 140`. Den ger konsekventa lägen, men stora skalförvrängningar vid polerna. Använd inte kartans pappersavstånd som restid. Kartans söm ligger vid 180°; Öhavet har därför två utsnitt.
 
-Varje region har en `<view>` i samma SVG. [Landförteckningen](../../story/varld/landatlas.md) länkar till utsnitten. Utsnitt ska ändra `viewBox`, inte flytta platserna. Ortpricken behåller sitt läge även när etiketten flyttas för läsbarhet; en hänvisningslinje förbinder namn och prick. Symboler och etiketter ligger i separata grupper från bakgrundsgeografin.
+Varje region har en `<view>` i samma SVG. [Landförteckningen](../../story/bocker/scientia-mundi/landatlas.md) länkar till utsnitten. Utsnitt ska ändra `viewBox`, inte flytta platserna. Ortpricken behåller sitt läge även när etiketten flyttas för läsbarhet; en hänvisningslinje förbinder namn och prick. Symboler och etiketter ligger i separata grupper från bakgrundsgeografin.
 
 Ingen ny kartgenerator levereras som programverktyg. SVG, TSV, GeoJSON och JSON är redigerbara original och underlag; eventuella framtida implementerade verktyg ska fortsatt använda Topal. Dokumentationsbygget publicerar filerna och texterna, men ritar inte om kartan. Vid ändringar måste register, speltext och SVG granskas tillsammans så att namn och lägen fortsätter stämma.
 

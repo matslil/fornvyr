@@ -47,10 +47,10 @@ Före ett kommande slag kan du ge dig och förhandla en eftergift. Du kan förlo
 
 En invigd kan ha förmågan att tala med vattnets andar. Förmågan låter personen kontakta dem; den gör dem inte lydiga. Förhandling sker fortfarande med Vältalighet. Vill personen binda en farlig ande behövs en annan, uttrycklig förmåga.
 
-Inför magi sägs vad som ska hända, varför personen kan försöka, hur omfattande effekten är och vilka villkor som gäller. Därefter används samma fyra handlingar. Läs [magikapitlets första steg](magi.md) när någon väljer en magisk rollperson.
+Inför magi sägs vad som ska hända, varför personen kan försöka, hur omfattande effekten är och vilka villkor som gäller. Därefter används samma fyra handlingar. Läs [magikapitlets första steg](../ars-magica-de-usu/magi.md) när någon väljer en magisk rollperson.
 
 ## Spela första scenen
 
-Använd de färdiga rollpersonerna i [Klockan under vadstället](../aventyr/klockan-under-vadstallet.md). Fråga var och en vad hen försöker rädda. Avgör ett försök i taget. Efter scenen kan ni läsa de mer detaljerade regler som faktiskt kom upp.
+Använd de färdiga rollpersonerna i [Klockan under vadstället](../ars-narrandi/aventyr/klockan-under-vadstallet.md). Fråga var och en vad hen försöker rädda. Avgör ett försök i taget. Efter scenen kan ni läsa de mer detaljerade regler som faktiskt kom upp.
 
 Vill ni skapa egna rollpersoner tillsammans, använd [Skapa er gemensamma bakgrund](gemensam-bakgrund.md). Ni skriver korta historiesegment och byter dem för att bygga relationer och välja aspekter.

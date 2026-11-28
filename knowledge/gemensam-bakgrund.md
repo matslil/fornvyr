@@ -1,6 +1,6 @@
 # Underlag för gemensam rollpersonsbakgrund
 
-Användaren har bett att spelarna ska kunna skapa historiesegment och byta dem mellan sig vid rollpersonsskapandet. Spelproceduren finns i [Skapa er gemensamma bakgrund](../story/regler/gemensam-bakgrund.md), med [historiekort](../story/regler/historiekort.md) och plats för sammanfattningar på [rollformuläret](../story/regler/rollformular.md).
+Användaren har bett att spelarna ska kunna skapa historiesegment och byta dem mellan sig vid rollpersonsskapandet. Spelproceduren finns i [Skapa er gemensamma bakgrund](../story/bocker/ars-ludendi/gemensam-bakgrund.md), med [historiekort](../story/bocker/ars-ludendi/historiekort.md) och plats för sammanfattningar på [rollformuläret](../story/bocker/ars-ludendi/rollformular.md).
 
 ## Regelkällor
 

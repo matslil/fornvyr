@@ -2,7 +2,7 @@
 
 **Arkiverad revision:** [Detaljatlasen är nu Mundors gällande karta](atlas/README.md). Nedanstående beslut, kontroller och leveransvillkor avser arbetet med den äldre rundkartan.
 
-Datum: 2026-11-17. Basrevision: `327f5b4a5d9b`. Leverans: [världskartan](../story/varld/kartor/mundor-1280.svg) och [symbolbladet](../story/varld/kartor/karttecken.svg), på den lokala kartgrenen utan PR eller push. Detta underlag följer upp [den tidigare granskningen](kartvalidering-1280.md); dess slutsatser gäller den äldre revisionen.
+Datum: 2026-11-17. Basrevision: `327f5b4a5d9b`. Leverans: [världskartan](../story/bocker/scientia-mundi/kartor/mundor-1280.svg) och [symbolbladet](../story/bocker/scientia-mundi/kartor/karttecken.svg), på den lokala kartgrenen utan PR eller push. Detta underlag följer upp [den tidigare granskningen](kartvalidering-1280.md); dess slutsatser gäller den äldre revisionen.
 
 ## Beställning och bestående beslut
 
@@ -41,7 +41,7 @@ Samtliga 248 byar, 111 besöksplatser med `site-`-ID och tio kvarnar finns kvar,
 
 Även flertalet regionala floder och sjöar, skogarnas utbredning, delar av bergskedjorna och tätare ortnät är kompletteringar. En verklig ortidentitet innebär inte automatiskt belägg för dess kartläge, samtidiga namnform eller europeisk kunskap om den. Namn som Cathay och de avlägsna marginalorternas namn ska bedömas individuellt innan de ges starkare historisk status. De återstående frågorna om exempelvis Cahokias läsarnamn i den äldre granskningen är inte lösta genom flyttade kartpunkter.
 
-Det finns 17 nya symboldefinitioner: rundade höjder, klippkam, snöberg, platåberg, bergspass, grotta, kustklippor, stenhed, sanddyner, vassmark, rykande respektive flammande eldberg, vulkanisk ö, brinnande klippa, pyramider, fyrtorn och dubbelberg med ark. Alla används i huvudkartan. [Symbolbladet](../story/varld/kartor/karttecken.svg) visar dem tillsammans med tre befintliga trädsymboler. Symboldefinitionerna i världskartan är original; motsvarande definitioner i bladet ska hållas identiska vid framtida ändringar.
+Det finns 17 nya symboldefinitioner: rundade höjder, klippkam, snöberg, platåberg, bergspass, grotta, kustklippor, stenhed, sanddyner, vassmark, rykande respektive flammande eldberg, vulkanisk ö, brinnande klippa, pyramider, fyrtorn och dubbelberg med ark. Alla används i huvudkartan. [Symbolbladet](../story/bocker/scientia-mundi/kartor/karttecken.svg) visar dem tillsammans med tre befintliga trädsymboler. Symboldefinitionerna i världskartan är original; motsvarande definitioner i bladet ska hållas identiska vid framtida ändringar.
 
 ## Spårbarhet och koordinater
 

@@ -2,7 +2,7 @@
 
 Sammanställt 2026-11-16 på användarens begäran. Detta är en förteckning och ett förslag till matchningar, inte beslut om vilka språk som finns i Mundor. Språkens dokumenterade egenskaper skiljs nedan från våra omdömen om deras karaktär. Urvalet omfattar 17 språk eller språkvarianter, inte alla konstruerade språk som finns.
 
-Underlaget berör [Mundor](../story/varld/mundor.md), [kulturerna](../story/varld/kulturer.md), språk och Bildning i [grundreglerna](../story/regler/grundregler.md) samt begriplig andekontakt i [magireglerna](../story/regler/magi.md). Ingen av dessa speltexter ändras genom förslaget. Regionalt forskningsunderlag finns i [kulturunderlaget](kulturunderlag.md).
+Underlaget berör [Mundor](../story/bocker/scientia-mundi/mundor.md), [kulturerna](../story/bocker/scientia-religionum/traditioner.md), språk och Bildning i [grundreglerna](../story/bocker/ars-ludendi/grundregler.md) samt begriplig andekontakt i [magireglerna](../story/bocker/ars-magica-de-usu/magi.md). Ingen av dessa speltexter ändras genom förslaget. Regionalt forskningsunderlag finns i [kulturunderlaget](kulturunderlag.md).
 
 ## Vad menas med samtalsduglig?
 

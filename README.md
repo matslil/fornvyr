@@ -6,20 +6,22 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 ## Börja spela
 
-1. Läs [snabbstarten](story/regler/snabbstart.md) för att förstå hur ett tärningsslag och ett gemensamt beslut fungerar.
-2. Skapa grupp och rollpersoner med [grundreglerna](story/regler/grundregler.md), [gemensamma historiesegment](story/regler/gemensam-bakgrund.md) och [rollformuläret](story/regler/rollformular.md). Använd [historiekort](story/regler/historiekort.md) för det ni skickar mellan er.
-3. Välj en tradition och två förmågor om du vill använda [magi](story/regler/magi.md).
-4. Spela [Klockan under vadstället](story/aventyr/klockan-under-vadstallet.md), en kort startsituation med flera möjliga lösningar.
+1. Läs [snabbstarten](story/bocker/ars-ludendi/snabbstart.md) för att förstå hur ett tärningsslag och ett gemensamt beslut fungerar.
+2. Skapa grupp och rollpersoner med [grundreglerna](story/bocker/ars-ludendi/grundregler.md), [gemensamma historiesegment](story/bocker/ars-ludendi/gemensam-bakgrund.md) och [rollformuläret](story/bocker/ars-ludendi/rollformular.md). Använd [historiekort](story/bocker/ars-ludendi/historiekort.md) för det ni skickar mellan er.
+3. Välj en tradition och två förmågor om du vill använda [magi](story/bocker/ars-magica-de-usu/magi.md).
+4. Spela [Klockan under vadstället](story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md), en kort startsituation med flera möjliga lösningar.
 
 ## Lär känna Mundor
 
-- [Mundor år 1280](story/varld/mundor.md): världspremiss, kartor, vardag och spelarnas inflytande.
-- [Mundors gällande världskarta i SVG](story/varld/kartor/mundor-atlas-1280.svg): länder, vatten, terräng, platser och färdleder, med öster uppåt.
-- [Landsförteckning och landsutsnitt](story/varld/landatlas.md): 67 länder och kartregioner med platser, vegetation och färdleder. Alla landsutsnitt använder världskartans gemensamma SVG-original.
-- [Karttecken i SVG](story/varld/kartor/karttecken.svg): berg, markslag, skogar och landmärken i större skala.
-- [Kulturer och traditioner](story/varld/kulturer.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
+- [Mundor år 1280](story/bocker/scientia-mundi/mundor.md): världspremiss, kartor, vardag och spelarnas inflytande.
+- [Mundors gällande världskarta i SVG](story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg): länder, vatten, terräng, platser och färdleder, med öster uppåt.
+- [Landsförteckning och landsutsnitt](story/bocker/scientia-mundi/landatlas.md): 67 länder och kartregioner med platser, vegetation och färdleder. Alla landsutsnitt använder världskartans gemensamma SVG-original.
+- [Karttecken i SVG](story/bocker/scientia-mundi/kartor/karttecken.svg): berg, markslag, skogar och landmärken i större skala.
+- [Kulturer och traditioner](story/bocker/scientia-religionum/traditioner.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
 
 ## Utveckla Fornvyr
+
+[Fornvyrs nio böcker](story/bocker/README.md) samlar spelmaterialet i Ars- och Scientia-serierna. Varje bok har en egen katalog och innehållsingång.
 
 År **1280** styr den historiska utgångspunkten. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga detaljer. Andra aspekter kräver mindre exakt årtalsöverensstämmelse. [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) beskriver hur principen används vid skapande, verifiering och validering.
 
