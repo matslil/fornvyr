@@ -1,0 +1,131 @@
+{
+	"date": "2026-11-28",
+	"scope": "Unmodified font binaries; no audio or earlier script images",
+	"fonts": [
+		{
+			"id": "alcarin",
+			"file": "alcarin/AlcarinTengwar-Regular.ttf",
+			"family": "Alcarin Tengwar",
+			"version": "0.83 2 Jul 2023",
+			"license": "SIL OFL 1.1",
+			"license_file": "alcarin/OFL.txt",
+			"copyright_metadata": "",
+			"source": {
+				"repo": "Tosche/Alcarin-Tengwar",
+				"revision": "a4530d430ea01871b0b0a54d1de218d2ffde0ea5",
+				"upstream_path": "Fonts Static/AlcarinTengwar-Regular.ttf",
+				"url": "https://raw.githubusercontent.com/Tosche/Alcarin-Tengwar/a4530d430ea01871b0b0a54d1de218d2ffde0ea5/Fonts%20Static/AlcarinTengwar-Regular.ttf"
+			},
+			"sha256": "0ff2b1049661933f1122fa075ccf22bc03ff90f06bbdef6d29b36e2499106b34",
+			"bytes": 119104,
+			"modified": false
+		},
+		{
+			"id": "constructium",
+			"file": "constructium/Constructium.ttf",
+			"family": "Constructium",
+			"version": "Version 2026.09.21",
+			"license": "SIL OFL 1.1",
+			"license_file": "constructium/OFL.txt",
+			"copyright_metadata": "Gentium copyright (c) SIL International 2003-2005 under the Open Font License.\nConstructium copyright (c) Kreative Software 2008-2026 under the Open Font License.",
+			"source": {
+				"repo": "kreativekorp/open-relay",
+				"revision": "3fd892de31bb7903e736ba53ee2b5c3e923b2882",
+				"upstream_path": "Constructium/Constructium.ttf",
+				"url": "https://raw.githubusercontent.com/kreativekorp/open-relay/3fd892de31bb7903e736ba53ee2b5c3e923b2882/Constructium/Constructium.ttf"
+			},
+			"sha256": "ce37daf8e375f0cc0c685851621f3d139a6eb05467374cd0edbaa13644e82485",
+			"bytes": 797344,
+			"modified": false
+		},
+		{
+			"id": "comic-dragon",
+			"file": "comic-dragon/ComicDragonRunes_Medium.ttf",
+			"family": "ComicDragonRunes",
+			"version": "Version 1",
+			"license": "SIL OFL 1.1",
+			"license_file": "comic-dragon/OFL.txt",
+			"copyright_metadata": "SIL Open Font License",
+			"source": {
+				"repo": "posh-crouton/dovahzul-archive",
+				"revision": "3f51b5091ec3c12915d99c634e50fd28890b35ec",
+				"upstream_path": "fonts/comicdragonrunes/ComicDragonRunes/ComicDragonRunes_Medium.ttf",
+				"url": "https://raw.githubusercontent.com/posh-crouton/dovahzul-archive/3f51b5091ec3c12915d99c634e50fd28890b35ec/fonts/comicdragonrunes/ComicDragonRunes/ComicDragonRunes_Medium.ttf"
+			},
+			"sha256": "3125baa2a9f65777df1aaab2c9a20522aafffd2031ceadd0b78d07a77cc9abcf",
+			"bytes": 89212,
+			"modified": false
+		},
+		{
+			"id": "nasin-nanpa",
+			"file": "nasin-nanpa/nasin-nanpa-4.0.2.otf",
+			"family": "nasin-nanpa",
+			"version": "4.0.2",
+			"license": "MIT",
+			"license_file": "nasin-nanpa/LICENSE.txt",
+			"copyright_metadata": "jan Itan li mama. jan mute a li pona e pali ona.",
+			"source": {
+				"repo": "ETBCOR/nasin-nanpa",
+				"revision": "6273da70477b17a58fb3f98e605360df178cf3e9",
+				"upstream_path": "versions/nasin-nanpa-4.0.2.otf",
+				"url": "https://raw.githubusercontent.com/ETBCOR/nasin-nanpa/6273da70477b17a58fb3f98e605360df178cf3e9/versions/nasin-nanpa-4.0.2.otf"
+			},
+			"sha256": "7963dc154a34c84dabe1c2f793214171d1e9d1104a505de4818a95e41e79c343",
+			"bytes": 201660,
+			"modified": false
+		},
+		{
+			"id": "ithkuil-basic",
+			"file": "ithkuil-basic/IthkuilBasic.ttf",
+			"family": "IthkuilBasic",
+			"version": "Version",
+			"license": "SIL OFL 1.1",
+			"license_file": "ithkuil-basic/OFL.txt",
+			"copyright_metadata": "Shankar Sivarajan\nBased on glyphs by Kevin McCurdy and Zachary Sakowitz. Numbers by Pan Kamil",
+			"source": {
+				"repo": "shankarsivarajan/IthkuilBasic",
+				"revision": "0e94738ecfe5f3b89f5533b243b555d038500c65",
+				"upstream_path": "builds/IthkuilBasic.ttf",
+				"url": "https://raw.githubusercontent.com/shankarsivarajan/IthkuilBasic/0e94738ecfe5f3b89f5533b243b555d038500c65/builds/IthkuilBasic.ttf"
+			},
+			"sha256": "a87b9193981f000ae48e5c5b52d3b67c8decf9a4b7f5b127f2fd01ff97ed5897",
+			"bytes": 58092,
+			"modified": false
+		},
+		{
+			"id": "enochian",
+			"file": "enochian/EnochianOpen.otf",
+			"family": "EnochianOpen",
+			"version": "Version 001.000",
+			"license": "SIL OFL 1.1",
+			"license_file": "enochian/OFL.txt",
+			"copyright_metadata": "Copyright (c) 2020, Luke Meyers.",
+			"source": {
+				"repo": "https://gitlab.com/lukem/enochian-font",
+				"revision": "fa1897e4dc36933a7c12772b89d8cc69dabd5ab3",
+				"upstream_path": "EnochianOpen.otf",
+				"url": "https://gitlab.com/lukem/enochian-font/-/raw/fa1897e4dc36933a7c12772b89d8cc69dabd5ab3/EnochianOpen.otf"
+			},
+			"sha256": "ca9cd3f3dbef9516f944b5a144e4b1e35715c509e8f4e7744590140312ad768b",
+			"bytes": 22404,
+			"modified": false
+		},
+		{
+			"id": "litterae-ignotae",
+			"file": "litterae-ignotae/LitteraeIgnotae.ttf",
+			"family": "Litterae Ignotae",
+			"version": "Version 001.000",
+			"license": "Permission with attribution (font metadata)",
+			"license_file": "litterae-ignotae/PERMISSION.txt",
+			"copyright_metadata": "Created by WurdBendur with FontForge 2.0 (http://fontforge.sf.net). Do whatever you want with this font as long as you leave some attribution here. Don't ask me if you can do something with it. The answer is yes.",
+			"source": {
+				"url": "https://www.deviantart.com/wurdbendur/art/Litterae-Ignotae-Font-173602275",
+				"retrieval": "Preserved local font from earlier script work; author page now returns 403. Permission verified in font name table, not inferred from a directory label."
+			},
+			"sha256": "ac153ed1d815d4bbff796adf2c8e77928f00ddea016d2c0e3587202c6a2f018c",
+			"bytes": 13884,
+			"modified": false
+		}
+	],
+	"license_text_normalization": "License wording preserved; text line endings normalized to LF and trailing whitespace removed."
+}

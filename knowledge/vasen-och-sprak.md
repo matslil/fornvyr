@@ -1,8 +1,22 @@
 # Samtalsdugliga väsen och skapade språk
 
-Sammanställt 2026-11-16 på användarens begäran. Detta är en förteckning och ett förslag till matchningar, inte beslut om vilka språk som finns i Mundor. Språkens dokumenterade egenskaper skiljs nedan från våra omdömen om deras karaktär. Urvalet omfattar 17 språk eller språkvarianter, inte alla konstruerade språk som finns.
+Sammanställt 2026-11-16 och uppdaterat efter användarens språkval 2026-11-28. Förteckningen skiljer beslutade parningar från kvarvarande förslag. Språkens dokumenterade egenskaper skiljs nedan från våra omdömen om deras karaktär. Det aktuella urvalet omfattar 14 språk eller språkvarianter, inte alla konstruerade språk som finns.
 
-Underlaget berör [Mundor](../story/bocker/scientia-mundi/mundor.md), [kulturerna](../story/bocker/scientia-religionum/traditioner.md), språk och Bildning i [grundreglerna](../story/bocker/ars-ludendi/grundregler.md) samt begriplig andekontakt i [magireglerna](../story/bocker/ars-magica-de-usu/magi.md). Ingen av dessa speltexter ändras genom förslaget. Regionalt forskningsunderlag finns i [kulturunderlaget](kulturunderlag.md).
+[Besluts- och provsammanfattningen](sprakprov/README.md) redovisar bortval, röstförsök och användarens återkoppling. [Typsnitt och inmatning](typsnitt/README.md) ger installerbara filer och deras villkor. Ljudfiler och tidigare skriftutkast ingår inte i denna leverans.
+
+De överenskomna språkförhållandena beskrivs i [Väsendenas språk](../story/bocker/scientia-gentium/vasendenas-sprak.md). Övriga parningar nedan är fortsatt arbetsförslag. Språkvalen ändrar inte grundreglernas Bildning eller magireglernas begripliga andekontakt. Regionalt forskningsunderlag finns i [kulturunderlaget](kulturunderlag.md).
+
+## Beslut efter provlyssning
+
+- **Dovahzul för drakar.** Användaren föredrog det framför High Valyrian efter de två drakröstproven.
+- **High Valyrian för ett jinnhov**, med lärdom, arkiv, släkter och diplomati. Det är inte ett universellt modersmål för alla jinner.
+- **Dothraki för jättar och bergtroll.** Användaren föreslog att de delar språk och att de lärda får fundera över varför. Regionala varianter är möjliga; beslutet omfattar inte automatiskt varje väsen som kallas troll.
+- **Neo-Khuzdulspåret behålls för dvärgar; original-Khuzdul tas bort som separat kandidat.** Det framställda provet är fortfarande en självständig Fornvyr-rekonstruktion, inte The Dwarrow Scholars utbyggnad. Mer material i den senare är inte samma sak som att det ingår i vårt prov.
+- **Esperanto och Klingon utgår.** Esperanto var för likt samtida språk; Klingon passade inte världen. Sindarin behålls som prioriterat alvspråksförslag. Övriga kvarvarande kandidater har inte därmed blivit allmän språkkanon.
+
+Jättarnas och bergtrollens ömsesidiga begriplighet och det olösta ursprunget är nya världsval. Långsammare jättetal, tätare trolltal och gemensamma gamla eder är gestaltningar från samtalet, införda i speltexten som taltraditioner snarare än medfödda egenskaper. Gemensamt ursprung, gammal språköverföring och arv från ett försvunnet tredje folk är konkurrerande lärda förklaringar. Ingen är fastslagen som sann, inte heller i ett hemligt spelledarfacit.
+
+Klingons bortfall lämnar därmed inte längre jättar och bergtroll utan kandidat. Esperantos tidigare funktion som gemensamt handels- och kontaktspråk har däremot ingen utsedd ersättare. Lokala språk, flerspråkighet och tolkar räcker tills ett sådant språk faktiskt behövs.
 
 ## Vad menas med samtalsduglig?
 
@@ -51,7 +65,9 @@ Följande belägger berättelser och föreställningar om möjliga samtalspartne
 
 Alver, dvärgar och drakar hos moderna fantasyförfattare är inte oförändrade avbildningar av medeltida väsen. Vi kan välja deras språk som praktiska modeller utan att därmed importera författarens hela folk, historia eller kosmologi.
 
-## Förteckning över skapade språk
+## Aktuellt urval av skapade språk
+
+Efter provlyssning valde användaren bort Esperanto, som upplevdes för likt samtida språk, original-Khuzdul till förmån för Neo-Khuzdul samt Klingon, som inte passade världen. De tre ingår inte längre i kandidatlistan eller provsamlingen. Sindarin och Neo-Khuzdul prioriterades för de första korta röstförsöken; därefter jämfördes Dovahzul och High Valyrian.
 
 Källorna nedan har kontrollerats 2026-11-16. Granskningen gäller presentationer, angivna grammatikavsnitt och tillgång till material; inga fullständiga språk har lärts in eller provtalats. ”Dialogunderlag” betyder att det finns grammatik och resurser att arbeta med, inte att varje önskad mening kan översättas utan efterforskning. Enochian är ett gränsfall: det presenterades som uppenbarat, inte som ett öppet deklarerat språkbygge.
 
@@ -59,41 +75,36 @@ Källorna nedan har kontrollerats 2026-11-16. Granskningen gäller presentatione
 | --- | --- | --- |
 | **Quenya — J.R.R. Tolkien** | Ett av Tolkiens huvudsakliga alvspråk. [Carl Hostetters introduktion hos Tolkien Estate](https://www.tolkienestate.com/scholarship/carl-hostetter-tolkiens-invented-languages/), tillsammans med [Elvish Linguistic Fellowships FAQ](https://elvish.org/FAQ.html), skiljer det utvecklade materialet från föreställningen om ett färdigt, oföränderligt språk. | Ceremoniellt alvspråk är en bra estetisk matchning. För egen löpande dialog måste vi välja en tydlig rekonstruktion och skilja nytillägg från Tolkienbelägg. |
 | **Sindarin — J.R.R. Tolkien** | Det andra stora alvspråket i samma källor. Att båda kallas alviska gör dem inte till ett enda språk. | Förstahandsmodell för ett levande älvfolks vardagstal. Samma behov av avgränsad rekonstruktion som för Quenya. |
-| **Khuzdul — J.R.R. Tolkien** | Dvärgspråket har betydligt mindre publicerat material än de stora alvspråken; jämför Tolkienöversikten och [Dwarrow Scholars presentation av sin utbyggnad](https://thedwarrowscholar.com/2012/06/27/neo-khuzdul-dictionaries-for-lotro-dwarves/). | Främst namn och korta uttryck. Inte ett komplett originalspråk att fritt översätta all dialog till. |
-| **Neo-Khuzdul — här The Dwarrow Scholars variant** | En senare utbyggnad, med egna ord och regler; [presentation](https://thedwarrowscholar.com/2012/06/27/neo-khuzdul-dictionaries-for-lotro-dwarves/) och [bibliotek](https://www.dwarrowscholar.com/library/). Neo-Khuzdul är inte ett entydigt namn för en enda officiell Tolkienstandard. | Starkaste dvärgmatchningen om ett utvecklat dialogunderlag prioriteras. Materialets återanvändningsvillkor måste beaktas; se nedan. |
-| **Klingon — Marc Okrand** | Avsiktligt främmande men mänskligt uttalbart, med grammatik och en användargemenskap: [Klingon Language Institute, historia](https://www.kli.org/about-klingon/klingon-history/). | Bra dialogunderlag. Den skarpa klangen kan passa ett jättesamhälle med offentlig ordstrid och formella anspråk, utan att importera rymdmiljön. |
+| **Neo-Khuzdul — utbyggnader av Khuzdul** | The Dwarrow Scholars variant undersöktes som exempel på en senare utbyggnad med egna ord och regler; [presentation](https://thedwarrowscholar.com/2012/06/27/neo-khuzdul-dictionaries-for-lotro-dwarves/) och [bibliotek](https://www.dwarrowscholar.com/library/). Neo-Khuzdul är inte ett entydigt namn för en enda officiell Tolkienstandard. | Starkaste dvärgmatchningen om ett utvecklat dialogunderlag prioriteras. Materialets återanvändningsvillkor måste beaktas; se nedan. |
 | **Na’vi — Paul Frommer** | Skaparens [Na’viteri](https://naviteri.org/) publicerar fortsatt språkförklaring, ord och översättningar. Relevanta inlägg och resursingångar har lästs, inte hela arkivet. | Bra kandidat för ett skogsfolks vardagstal. Naturanknytningen är en estetisk matchning; grammatik ger inte talarna någon inneboende naturmoral. |
-| **Dothraki — David J. Peterson** | Utvecklat för tv med grammatik och officiellt läromedel: [skaparens presentation](https://dothraki.com/about-david-j-peterson/). | Möjligt dialogunderlag för ett vandrande väsenfolk. Denna matchning är mindre stark än dvärg- och alvparen och behöver en konkret lokal kultur. |
-| **High Valyrian — David J. Peterson** | Kasus och substantivklasser, med kurs utvecklad tillsammans med skaparen: [Duolingos språk- och kurspresentation, 2022](https://blog.duolingo.com/high-valyrian-course-updates/). Historiska kursuppgifter används inte som aktuella användarsiffror. | Bra kandidat för ett jinnhovs formella språk eller ett lärdomsspråk hos drakar. Den höviska karaktären är vårt omdöme. |
+| **Dothraki — David J. Peterson** | Utvecklat för tv med grammatik och officiellt läromedel: [skaparens presentation](https://dothraki.com/about-david-j-peterson/). | Vald språkmodell för jättar och bergtroll. Deras delade språk ger en olöst fråga om folkens förflutna; ursprungsverkets kultur följer inte med. |
+| **High Valyrian — David J. Peterson** | Kasus och substantivklasser, med kurs utvecklad tillsammans med skaparen: [Duolingos språk- och kurspresentation, 2022](https://blog.duolingo.com/high-valyrian-course-updates/). Historiska kursuppgifter används inte som aktuella användarsiffror. | Vald för ett jinnhovs formella språk. Dovahzul valdes för drakarna efter jämförelsen. Den höviska karaktären är vårt omdöme. |
 | **Dovahzul — drakspråket i Skyrim** | [Thuum.orgs communitymanual](https://www.thuum.org/manual.php) skiljer originalbelägg och olika slags tillägg; [läromedel](https://www.thuum.org/downloads.php) finns. Communitymaterial är inte automatiskt spelutgivarens material. | Mycket stark drakkaraktär. Bra för namn, eder och korta yttranden. Längre samtal kan kräva omskrivningar och en uttryckligen vald utbyggnad. |
 | **Solresol — François Sudre** | Sju grundstavelser motsvarar toner; språket kan förmedlas på flera sätt. [Boleslas Gajewskis grammatik i engelsk översättning](https://www.ifost.org.au/~gregb/solresol/sorsoeng.htm), grundprinciper och kommunikationssätt. 1800-talsprojekt. | Starkast för ett sjungande vattenfolk. Sång, vissling eller spelade toner kan gestalta tal; det innebär inte automatiskt magisk förtrollning eller fungerande ljudöverföring under vatten. |
 | **Láadan — Suzette Haden Elgin** | [Officiella referenssamlingen](https://laadanlanguage.com/laadan-reference/) och avsnittet om [evidensmarkörer](https://laadanlanguage.com/laadan-reference/evidence-morphemes/) skiljer exempelvis egen upplevelse, betrodd källa, föreställning och dröm. | Stark kandidat för dröm- och minnesväsen. Kan fånga vilken grund ett påstående har utan att garantera att talaren talar sanning. Inte begränsat till väsen av ett visst kön. |
 | **Lojban — kollektivt språkprojekt** | Grammatiskt entydig struktur och logiska relationer; [projektets undervisnings-FAQ](https://lojban.io/FAQ/), särskilt språkets syfte och vanliga missuppfattningar. Innehållet kan fortfarande vara vagt, felaktigt eller lögnaktigt. | Bra för ett gemensamt eds- eller avtalsspråk hos väktare och förhandlande makter. Kräver inlärning; är inte en automatisk sanningskontroll. |
 | **New Ithkuil — John Quijada** | [Skaparens aktuella grammatik](https://ithkuil.net/) beskriver ett språk för uttrycklig och koncentrerad semantisk precision. New Ithkuil väljs här, inte en ospecificerad blandning av äldre versioner. | Intressant för urväsen och komplicerade gudomliga utsagor. Vår bedömning är att inlärningströskeln gör förberedda fragment lämpligare än improviserad bordsdialog. |
 | **Toki Pona — Sonja Lang** | Ett språk med litet grundordförråd och stor betydelse för sammanhanget: [skaparens webbplats](https://tokipona.org/). | Kandidat för ett gemensamt vardags- och kontaktspråk mellan husandar. Få grundord innebär inte barnsligt tänkande eller låg intelligens. |
-| **Esperanto — L.L. Zamenhof** | Regelbunden ordbildning, omfattande grammatik och undervisning: [lernu!s grammatik](https://lernu.net/gramatiko?hl=en). Internationellt hjälpspråk från 1800-talet. | Bra praktisk modell för handel och resor mellan olika väsenfolk. Inte starkt knutet till ett visst väsen. |
 | **Lingua Ignota — Hildegard av Bingen** | Ett 1100-talsglossar med drygt tusen skapade ord, inte dokumentation av ett fullt vardagsspråk: [Bayerische Akademie der Wissenschaftens källkatalog](https://geschichtsquellen.de/werk/2812), beskrivning och datering. | Det tidsmässigt mest intressanta alternativet för Mundors mänskliga mystiker: heliga namn och särskilda beteckningar. Att kalla det ett faktiskt änglaspråk vore ett nytt världsval. |
 | **Enochian — John Dee och Edward Kelleys angeliska material** | [Oxford History of Science Museum](https://www.hsm.ox.ac.uk/marble-copy-of-john-dees-holy-table) beskriver deras påstådda änglasamtal 1582–1589. Material från tidigmodern tid, inte medeltida belägg för 1280. | Ritual- och inskriptionsinspiration för budbärare eller åkallare. Bör inte väljas som vardagsspråk utan betydande komplettering. Uppenbarat ursprung är ett historiskt anspråk, inte något forskningen här fastställer. |
 
-## Föreslagna parningar
+## Parningar och kvarvarande förslag
 
-Detta är en estetisk och spelpraktisk bedömning. Termer som högtidligt, kärvt eller musikaliskt beskriver önskad spelkänsla, inte objektiva mått på folks personlighet. Språket bestämmer inte talarens intelligens, moral eller samhällsskick. Ingen av parningarna påstås ha historiskt stöd.
+Besluten ovan styr drakar, jinnhovet samt jättar och bergtroll. Övriga rader är estetiska och spelpraktiska förslag. Termer som högtidligt, kärvt eller musikaliskt beskriver önskad spelkänsla, inte objektiva mått på folks personlighet. Språket bestämmer inte talarens intelligens, moral eller samhällsskick. Ingen av parningarna påstås ha historiskt stöd.
 
-| Väsen eller sammanhang | Förstahandsförslag | Varför det passar; alternativ eller begränsning |
+| Väsen eller sammanhang | Språkmodell | Varför det passar; alternativ eller begränsning |
 | --- | --- | --- |
 | Älvfolk med gamla hov och levande bygder | **Sindarin**, med **Quenya** som separat lärt eller ceremoniellt språk | Kombinationen ger både vardagsliv och långa minnen. Quenya ska inte bara beskrivas som en högtidligare dialekt av Sindarin. |
-| Dvärgsamhällen | **Neo-Khuzdul** | Stark tematisk koppling och mer dialogmaterial än Khuzdul. Välj en namngiven variant; använd original-Khuzdul som referens för belagda fragment. |
-| Jättesläkter och förhandlande bergtroll | **Klingon** | Dess markerade ljudbild passar den valda idén om offentliga utmaningar, anspråk och ordstrider. Samma språk måste kunna uttrycka vardag, ömhet och tvekan. |
-| Drakar | **Dovahzul** | Den starkaste matchningen för korta, tungt vägande yttranden och inskrifter. High Valyrian är ett alternativ om längre förberedda samtal och ett hovs lärdomstradition väger tyngre. |
+| Dvärgsamhällen | **Neo-Khuzdul** | Fortsatt dvärgkandidat efter användarens urval. Provet använder en självständig Fornvyr-rekonstruktion; The Dwarrow Scholars större lexikon har inte införlivats. |
+| Drakar | **Dovahzul** | Valt efter användarens provlyssning. Används för drakars samtal och inskrifter. |
 | Skogsfolk och gemenskaper av skogsandar | **Na’vi** | Lämplig klangmodell och aktivt språkunderlag. Ett ensamt skogsrå kan fortfarande tala grannarnas språk. |
 | Ett jinnhov med arkiv, släkter och diplomati | **High Valyrian** | Passar vår idé om ett formellt hovspråk med böjningsrikedom. Hovets språk behöver inte vara alla jinners modersmål. |
-| Ett vandrande väsenfolk, exempelvis vissa jättesläkter | **Dothraki**, som alternativ | Välj det först när en sådan kultur faktiskt utvecklas. Ingen anledning att införa ytterligare ett språk enbart för att kandidaten finns; inte ett standardspråk för människor från någon verklig region. |
+| Jättar och bergtroll | **Dothraki**, gemensamt språk | Beslutat efter samtalet. Skilda taltraditioner med ömsesidig begriplighet; språkets gemensamma ursprung är olöst. |
 | Ett sjungande havsfolk eller nätverk av vattenväsen | **Solresol** | Musik blir ett faktiskt sätt att formulera meddelanden. Näckens enskilda musiktradition behöver inte därför bli samma som hela havsfolkets. |
 | Dröm- och minnesväsen | **Láadan** | Skillnaden mellan upplevt, hört, föreställt och drömt kan vara central i deras samtal. Utmärkt för vittnesmål som kräver tolkning. |
 | Edsväktare och förhandlande makter med gemensamma avtal | **Lojban** | Tydligt angivna relationer passar överenskommelser. Föreslås som ett gränsöverskridande avtalsspråk, inte alla demoners modersmål. Kryphål och oärlighet försvinner inte. |
 | Urväsen och komplicerade gudomliga budskap | **New Ithkuil** | Precisionen kan gestalta att ett kort budskap innehåller många åtskillnader. Använd sparsamt; låt spelarnas förståelse bygga på översättning och scenen. |
 | Husandars kontakter över hushållsgränser | **Toki Pona** | Konkret, sammanhangsberoende uttryck kan ge ett användbart gemensamt språk. Hushållens mänskliga språk förblir ett minst lika rimligt förstaval. |
-| Marknader, färjor och diplomati mellan världar | **Esperanto** | Ett regelbundet hjälpspråk passar funktionen. Dess verkliga moderna historia behöver inte följa med in i fiktionen. |
 | Heliga namn hos mänskliga visionärer | **Lingua Ignota** | Medeltida anknytning och ordmaterial passar namngivning. Det ersätter inte ett komplett språk för alla himmelska samtal. |
 | Änglabud, sigill och åkallan | **Enochian**, som inspirationskälla | Passar den angeliska associationen, men är senare än Mundors startår och har begränsat dialogunderlag. Vi måste medvetet skapa den kopplingen i världen. |
 | Förfäder, spöken och hamnskiftare | **Tidigare eller lokala mänskliga språk** | Deras personliga historia förklarar språket bättre än väsendekategorin. Detsamma kan gälla en helig väktare eller ett besjälat föremål. |
@@ -102,7 +113,7 @@ För nāga, kami och andra regionalt förankrade väsen är lokalt språk eller 
 
 ## Hur mycket bör Fornvyr faktiskt använda?
 
-Min rekommendation är att börja med de väsen som kampanjen möter. **Sindarin, Neo-Khuzdul, Klingon, Dovahzul, Na’vi och High Valyrian** är sex tydliga kandidater till språk för olika gemenskaper. **Solresol och Láadan** är de mest intressanta tillskotten om språkens uttryckssätt också ska ge nya sorters scener. Övriga kandidater kan fylla särskilda funktioner utan att alla blir obligatoriska språk i världen.
+Börja med de väsen som kampanjen möter. **Dovahzul, High Valyrian och Dothraki** har nu valda gemenskaper. **Sindarin, Neo-Khuzdulspåret och Na’vi** är fortsatt prioriterade för andra gemenskaper. **Solresol och Láadan** är de mest intressanta tillskotten om språkens uttryckssätt också ska ge nya sorters scener. Övriga kandidater kan fylla särskilda funktioner utan att alla blir obligatoriska språk i världen.
 
 Det finns tre ambitionsnivåer:
 
@@ -118,6 +129,8 @@ En skrift är inte ett språk. Runor, egna alfabet och teckensystem kan använda
 
 Den här förteckningen refererar till språk och beskriver deras möjliga funktioner. Den kopierar inga ordlistor, alfabet, kursavsnitt eller dialoger. En tillgänglig ordbok innebär inte att materialet kan införlivas i Fornvyrs bok eller repository under projektets licens. Exempelvis anger [The Dwarrow Scholars villkor, 2026-06-05](https://www.dwarrowscholar.com/terms/), personlig studieanvändning och särskilda begränsningar för återpublicering. Neo-Khuzdul är därför en stark tematisk kandidat, inte ett konstaterande om fri rätt att importera dess läromaterial.
 
-Om ett språkval senare införs i speltexten dokumenterar knowledge modell, version, granskare och skillnaden mellan lånat underlag och skapade världsval. Speltexten beskriver därefter språket som en del av Mundor utan forskningsreferenser; upphov och villkor hör till projektets erkännanden och underlag.
+De nya språkvalen är införda i Scientia Gentium enligt länken ovan. Underlaget skiljer deras användarbeslut från språkens källbelagda egenskaper och de nyskapade taltraditionerna. Moderna språkmodeller är medvetna fiktionstillägg, inte påståenden om historiska språk år 1280. Upphov och villkor finns i projektets erkännanden och typsnittsunderlag.
 
-Granskningen utgår från basrevision `8667197276ff` efter merge av PR #5. Påståenden har jämförts med ovan angivna lästa delar, och förslagen har kontrollerats mot befintliga språk- och kontaktregler. Språkparningarna är AI-genererade designförslag. Ingen mänsklig språkgranskning, historisk expertgranskning eller provspelning har genomförts. Särskilt återstår att pröva igenkännbarhet från andra verk, uttalsbörda och vilka väsen den första kampanjen behöver.
+Granskningen utgår från basrevision `8667197276ff` efter merge av PR #5. Påståenden har jämförts med ovan angivna lästa delar, och förslagen har kontrollerats mot befintliga språk- och kontaktregler. De ursprungliga språkparningarna är AI-genererade designförslag. Användarens senare beslut anges ovan. Ingen mänsklig språkgranskning, historisk expertgranskning eller provspelning har genomförts. Särskilt återstår att pröva igenkännbarhet från andra verk, uttalsbörda och vilka väsen den första kampanjen behöver.
+
+Uppföljningens bas är `9b8bd204a9ac` (merge av PR #11). [Leveransgranskningen](sprakprov/granskning.md) redovisar kontroller av beslutsdokumentation, typsnitt och publiceringsomfattning.

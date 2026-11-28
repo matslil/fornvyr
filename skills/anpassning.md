@@ -23,7 +23,7 @@ Sökvägarna i första kolumnen avser WoW-revisionen ovan.
 | Samma story-skill: regler, förgrenat innehåll och användbarhet vid spelbordet | [develop-rules](../story/skills/develop-rules/SKILL.md) | Egen lokal specialisering för användarens pedagogiska mål: syfte → procedur → exempel → undantag. Regel- och magiföljder prövas separat från berättarteknik. |
 | engineering/README.md, engineering/core/ och develop-system-increment | [develop-tool](../engineering/skills/develop-tool/SKILL.md) | Behov → krav → realisering → verifiering behålls, liksom livscykelfrågor. Aktiveras först för ett faktiskt verktyg och använder Topal. |
 | core/output.md: modulstruktur och kunskapsägare | [kunskapsindex](../knowledge/README.md), scoped skills | Spelunderlag samlas i befintliga knowledge. Verktyg får eget tekniskt underlag under engineering när de finns. Inga tomma moduler skapas. |
-| core/output.md: AI-ursprung och tillfälliga filer | [AI-USAGE](../AI-USAGE.md), [verify-output](verify-output/SKILL.md), tmp/ i .gitignore | Befintlig avgränsning för AI-arbete respekteras; inget antagande om äldre författarskap. Tillfälliga arbetsfiler kan ligga i ignorerade tmp/. |
+| core/output.md: AI-ursprung och tillfälliga filer | [AI-USAGE](../AI-USAGE.md), [verify-output](verify-output/SKILL.md), [handle-request](handle-request/SKILL.md), tmp/ i .gitignore | Befintlig avgränsning för AI-arbete respekteras; inget antagande om äldre författarskap. Enligt användarens precisering 2026-11-28 ska tillfälliga arbetsfiler och verktygscacher ligga under repositoryts ignorerade tmp/, inte systemets potentiellt RAM-baserade /tmp. |
 
 ## Viktiga lokala avgränsningar
 

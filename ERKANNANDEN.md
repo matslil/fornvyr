@@ -1,5 +1,29 @@
 # Erkännanden och materialets ursprung
 
+## Språkval och typsnitt 2026-11-28
+
+Språkunderlaget refererar till modeller skapade av J.R.R. Tolkien (Quenya, Sindarin, Khuzdul, Tengwar och Cirth), Paul Frommer (Na’vi), David J. Peterson (Dothraki och High Valyrian), Bethesda Game Studios (Dovahzul), François Sudre (Solresol), Suzette Haden Elgin (Láadan), Lojban-gemenskapen, John Quijada (New Ithkuil) och Sonja Lang (Toki Pona och sitelen pona). Lingua Ignotas historiska förebild är Hildegard av Bingen; det enokianska materialet kommer ur John Dee och Edward Kelleys tradition. De bortvalda modellerna Klingon och Esperanto skapades av Marc Okrand respektive L.L. Zamenhof. Ingen anknytning till eller granskning av upphovspersonerna påstås.
+
+Fornvyrs tidigare Neo-Khuzdulprov är en självständig liten rekonstruktion efter användarbeslut. Det återanvänder inte The Dwarrow Scholars utbyggnad eller läromaterial. Språkbesluten innebär inte att ett sådant lexikon har importerats.
+
+De medföljande typsnitten i [typsnittskatalogen](knowledge/typsnitt/README.md) är oförändrade tredjepartsfiler med egna villkor:
+
+| Typsnitt | Upphov | Licens |
+| --- | --- | --- |
+| Alcarin Tengwar | Toshi Omagari | SIL OFL 1.1; reserverat namn Alcarin |
+| Constructium | Kreative Software; bygger på Gentium av SIL International | SIL OFL 1.1 |
+| Comic Dragon Runes | hiith | SIL OFL 1.1 enligt fontmetadata, distributionssida och arkivets licensmeddelande |
+| nasin nanpa 4.0.2 | jan Itan och bidragsgivare | MIT; både paketets licens och fontens metadata anger MIT |
+| Ithkuil Basic | Shankar Sivarajan; tecken av Kevin McCurdy och Zachary Sakowitz, siffror av Pan Kamil | SIL OFL 1.1, återgiven ur fontens metadata |
+| EnochianOpen | Luke Meyers | SIL OFL 1.1; reserverat namn EnochianOpen |
+| Litterae Ignotae | WurdBendur | Uttryckligt tillstånd i fonten till valfri användning med bevarat erkännande; meddelandet följer med |
+
+Filer, revisioner, källor och kontrollsummor anges i [manifestet](knowledge/typsnitt/manifest.json). Licens- och upphovsmeddelanden medföljer varje typsnitt. Projektets CC BY-NC-licens ersätter inte dessa villkor. High Valyrians tidigare provfont och skriftbilder återpubliceras inte eftersom tillåtande återdistributionsvillkor inte har verifierats.
+
+De lokala ljudförsöken använde eSpeak NG och FFmpeg samt ElevenLabs `eleven_v4` med biblioteksrösterna Bloom och Magnus. Inga röstkloner skapades. Dessa ljudfiler och deras äldre skriftutkast är lokalt arkiverade och ingår inte i PR:n. [Provsammanfattningen](knowledge/sprakprov/README.md) bevarar metod, omfattning och användarens återkoppling.
+
+## Tidigare material
+
 Fornvyrs nya presentation, färdighetsurval, gruppregler, magisystem och spelvärld är bearbetningar och tillägg. Reglernas grund kommer från Fate Condensed. Originaltextens och andra källors rättigheter ändras inte av Fornvyrs projektlicens.
 
 Fate Condensed ©2020 Evil Hat Productions, LLC.

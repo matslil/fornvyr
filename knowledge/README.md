@@ -17,6 +17,8 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur skiljer sig reglerna från Fate? | [Designval](designval.md) |
 | Hur har historiesegment och gästspel anpassats? | [Gemensam bakgrund](gemensam-bakgrund.md) |
 | Vilka väsen kan samtala, och vilka skapade språk passar dem? | [Väsen och språk](vasen-och-sprak.md): förteckning och föreslagna parningar |
+| Vilka slutsatser gav språk- och röstproven? | [Beslut och provsammanfattning](sprakprov/README.md), [leveransgranskning](sprakprov/granskning.md) |
+| Hur skriver vi med språkens tecken och vilka fontlicenser gäller? | [Typsnitt och inmatning](typsnitt/README.md), [filmanifest](typsnitt/manifest.json) |
 | Hur fungerar tregrunden och vilka alternativ finns? | [Magins grund](magins-grund.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |

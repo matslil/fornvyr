@@ -1,5 +1,7 @@
 # AI-användning i grundutkastet
 
+AI har på användarens beställning undersökt språk, framställt lokala text-, skrift- och ljudprov och dokumenterat [slutsatserna](knowledge/sprakprov/README.md). Användaren valde bort Esperanto, original-Khuzdul och Klingon, föredrog Dovahzul för drakar, godtog High Valyrian för ett jinnhov och föreslog Dothraki som gemensamt språk för jättar och bergtroll med olöst ursprung. AI har formulerat speltext och underlag utifrån detta, samt granskat och paketerat oförändrade tredjepartstypsnitt med licenser, inmatningsanvisningar och kontrollsummor. Typsnitten är inte AI-genererade. Provens ljudfiler och äldre skriftbilder ingår inte i PR:n. Ingen expertgranskning av språk eller fullständig mänsklig genomlyssning påstås; användarens faktiska lyssningsomdöme redovisas separat i [granskningen](knowledge/sprakprov/granskning.md).
+
 På användarens beställning har AI genomfört [bokindelningen](knowledge/bokindelning.md): flyttat och delat befintlig speltext, skrivit bokingångar, uppdaterat hänvisningar, processinstruktioner och byggnavigering samt kontrollerat resultatet. Titlarna bygger på dialogen med användaren. Omorganisationen innebär inte ny historisk expertgranskning eller att böckernas planerade innehåll är färdigskrivet.
 
 Användarens uppdrag till AI omfattar att undersöka referensprojekten, utforma processförslag, skapa regler och undersöka och föreslå magi för Mundor. Denna avgränsning tillåter AI-genererad text och analys i det beställda grundutkastet. Den utgör inte ett löfte om hur framtida böcker ska författas.
