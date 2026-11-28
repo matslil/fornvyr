@@ -9,6 +9,7 @@ Läs [AGENTS](../../AGENTS.md), [projektdefinitionen](../../knowledge/projekt.md
 
 - Formulera resultat, omfattning och hur det kan kontrolleras. Besvara rena frågor med belägg; gör dem inte till en oombedd implementation. Vid en konstaterad brist i redan beställt arbete: rätta inom det uppdragets ramar och förklara ändringen.
 - Välj från [skillindexet](../README.md). Värld och äventyr använder develop-story, regler använder develop-rules, faktiska programverktyg använder develop-tool. Ett regelsystem är inte programvaruutveckling.
+- Välj spelmaterialets hem enligt [bokindelningen](../referenser/bokindelning.md). En boktitel eller tom bokingång innebär inte i sig ett uppdrag att skriva nya kapitel.
 - Läs [AI-användning](../../AI-USAGE.md) för relevant omfattning. Bevara befintliga bidrag och skilj användarens val från egna antaganden.
 - Vid korrigerad avsikt, spåra berörda speltexter, knowledge och skills. Förändras förhållandet mellan forskning och fiktion, läs [den gemensamma instruktionen](../referenser/forskning-och-speltext.md). En flyttad referens måste ha ett nytt hem.
 - För innehåll i Mundor, använd [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md) för att välja historisk precision och granskningsnivå. Ett saknat exakt årtalsbelägg är inte i sig ett hinder för att färdigställa materialet.

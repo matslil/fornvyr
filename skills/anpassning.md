@@ -57,6 +57,8 @@ Den operativa regeln finns i [forskningsunderlag och speltext](referenser/forskn
 
 ## Besluts- och ändringshistorik
 
+**Bokindelningen:** spelmaterialets tidigare kataloger för regler, värld och äventyr ersätts av nio bokkataloger. [Bokindelningen](referenser/bokindelning.md) styr innehållets hem och regionala varelsevarianter. Arbetsflödenas ansvar är fortsatt skilt från boktitlarna: regler hör till berättelsespåret, källor till knowledge och tekniska verktyg till engineering. Detta följer användarens bokbeställning; den konkreta processanpassningen är agentens genomförande och inte ett separat mänskligt godkännande.
+
 | Datum/underlag | Status och innebörd |
 | --- | --- |
 | Ursprungligt uppdrag, dokumenterat i [projektdefinitionen](../knowledge/projekt.md) | Användarkrav: WoW som mall, separata domäner, pedagogiska regler och Topal för verktyg |

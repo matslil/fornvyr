@@ -23,6 +23,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**Bokindelning efter titeldiskussionen:** användaren har valt Ars-titlarna för spel, magi och berättande samt Scientia Mundi, Scientia Gentium och Scientia Religionum. Varelseboken delas i **Ars Magica — De Creaturis** för magiska/övernaturliga väsen och **Scientia Creaturarum** för mundana varelser. Magiböckernas undertitlar förkortas till **De Natura** och **De Usu**. Uppdraget omfattar en katalog per bok och omplacering av befintligt spelmaterial när namnen är överenskomna. Ars Narrandi tas med enligt användarens tidigare gillande av Ars-titlarna. [Bokunderlaget](bokindelning.md) anger de nio böckerna, avgränsningar och flyttens omfattning; [bokindexet](../story/bocker/README.md) är läsarens ingång.
+
 Målgruppen är nya och vana rollspelare som vill spela utan att först studera Fate. Förslaget använder 2–5 spelare och en spelledare. Vanliga rollpersoner har betydelsefulla men lokala förmågor. Större magi kräver gemensamma insatser och spelade förutsättningar.
 
 Grundmodellen gör övernaturliga fenomen verkliga men lämnar yttersta teologiska förklaringar öppna. Medeltida kartor ger världsstruktur och bildspråk; en faktisk världskarta och fullständig regional geografi ingår inte i uppdragets första regelsyntes.
@@ -34,13 +36,13 @@ Kulturförteckningen söker global bredd och redovisar källornas begränsningar
 | Beställd del | Leverans | Kontroll |
 | --- | --- | --- |
 | Processer | [Skills](../skills/README.md), [WoW-anpassning](../skills/anpassning.md), skilda story- och engineering-skills | Upptäckt via AGENTS, dokumenterade avsteg och [processgranskning](processgranskning.md) |
-| Anpassade och pedagogiska regler | [Grundregler](../story/regler/grundregler.md), [snabbstart](../story/regler/snabbstart.md), formulär | Regel- och räkneexempel; faktisk nybörjarprovspelning återstår |
-| Gemensamt rollpersonsskapande | [Bakgrundsprocess](../story/regler/gemensam-bakgrund.md), [historiekort](../story/regler/historiekort.md) | [Källjämförelse och genomgång](gemensam-bakgrund.md) av aspektägande, spelarantal och medgivande |
+| Anpassade och pedagogiska regler | [Grundregler](../story/bocker/ars-ludendi/grundregler.md), [snabbstart](../story/bocker/ars-ludendi/snabbstart.md), formulär | Regel- och räkneexempel; faktisk nybörjarprovspelning återstår |
+| Gemensamt rollpersonsskapande | [Bakgrundsprocess](../story/bocker/ars-ludendi/gemensam-bakgrund.md), [historiekort](../story/bocker/ars-ludendi/historiekort.md) | [Källjämförelse och genomgång](gemensam-bakgrund.md) av aspektägande, spelarantal och medgivande |
 | Väsen och skapade språk | [Förteckning och matchningar](vasen-och-sprak.md) | Källstödda egenskaper skiljs från föreslagna språkval; ingen ny språkkanon införd i speltexten |
-| Kulturvis översikt | [Kulturer](../story/varld/kulturer.md), [kulturunderlag](kulturunderlag.md), [källor](kallor.md) | Numrerade kulturavsnitt kopplar speltext till belägg och världsval |
-| Referensfri speltext | [Mundor](../story/varld/mundor.md), regler och [världsunderlag](varldsunderlag.md) | Forskningsreferenser i knowledge; företeelserna gäller som sanna i speltexten |
+| Kulturvis översikt | [Kulturer](../story/bocker/scientia-religionum/traditioner.md), [kulturunderlag](kulturunderlag.md), [källor](kallor.md) | Numrerade kulturavsnitt kopplar speltext till belägg och världsval |
+| Referensfri speltext | [Mundor](../story/bocker/scientia-mundi/mundor.md), regler och [världsunderlag](varldsunderlag.md) | Forskningsreferenser i knowledge; företeelserna gäller som sanna i speltexten |
 | Prövning av tregrunden | [Magins grund](magins-grund.md) | Fenomenmatris, motexempel och alternativ |
-| Användbar magi | [Magiregler](../story/regler/magi.md), [startäventyr](../story/aventyr/klockan-under-vadstallet.md) | Deklaration, kostnad, motstånd, utfall och samarbete |
+| Användbar magi | [Magiregler](../story/bocker/ars-magica-de-usu/magi.md), [startäventyr](../story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md) | Deklaration, kostnad, motstånd, utfall och samarbete |
 
 ## Beslut och kvarvarande osäkerhet
 

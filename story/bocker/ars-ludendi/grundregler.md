@@ -2,7 +2,7 @@
 
 Fornvyr handlar om vad gruppen väljer att göra och hur världen svarar. Spelarna bestämmer sina rollpersoners avsikter och handlingar. Spelledaren spelar omvärlden och dess personer, beskriver hinder och visar följderna. Alla får föreslå detaljer. Det är tillåtet att överraska varandra; ingen behöver följa en färdig berättelse.
 
-Detta är version 0.1. [Snabbstarten](snabbstart.md) lär ut det första slaget. [Magireglerna](magi.md) använder samma grundregler.
+Detta är version 0.1. [Snabbstarten](snabbstart.md) lär ut det första slaget. [Magireglerna](../ars-magica-de-usu/magi.md) använder samma grundregler.
 
 ## Förbered ett spel
 
@@ -30,7 +30,7 @@ Skriv namn, hemort och språk. Du har fem personliga aspektplatser:
 4. **Förankring:** en plats, gemenskap, övertygelse eller person som betyder något.
 5. **Fri aspekt:** något annat viktigt; kan lämnas tomt tills det blir tydligt i spel.
 
-En bra aspekt hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](magi.md).
+En bra aspekt hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/magi.md).
 
 ### Väv samman era historier
 
@@ -69,7 +69,7 @@ En specialförmåga ger ett avgränsat undantag. Välj tre; börja med dessa for
 
 - **+2 i en tydlig situation:** ”Jag får +2 på Läkekonst när jag behandlar fysiska konsekvenser med tillgång till min läkarväska.”
 - **Byt färdighet i ett snävt fall:** ”Jag får använda Hantverk i stället för Lönndom för att övervinna ett lås som jag själv har tillverkat.”
-- **En särskild möjlighet:** en magisk förmåga från [magikapitlet](magi.md). Den ger tillåtelse, ingen automatisk +2-bonus.
+- **En särskild möjlighet:** en magisk förmåga från [magikapitlet](../ars-magica-de-usu/magi.md). Den ger tillåtelse, ingen automatisk +2-bonus.
 
 En förmåga ska inte göra en annan spelares huvudsakliga färdighet överflödig. Alla godkänner omfattningen innan spel. Vill du börja med en fjärde förmåga minskar din påfyllning från 3 till 2; en femte minskar den till 1. Påfyllningen får aldrig bli lägre än 1.
 

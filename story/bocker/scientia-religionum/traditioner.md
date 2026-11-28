@@ -1,4 +1,4 @@
-# Kulturer och traditioner i Mundor
+# Religioner och traditioner i Mundor
 
 Mundor rymmer många sätt att leva med gudar, andar och heliga platser. Traditionerna ger människor kunskap och förpliktelser, men människor inom samma samhälle kan vilja olika saker. En invigning öppnar vissa vägar; den ger inte herravälde över allt som är heligt.
 
@@ -168,8 +168,4 @@ En resa kan återupprätta relationer mellan platser och personer. Rätt att ver
 
 **Australiens västliga ökenområden:** förfädernas handlingar lever i landskapets vägar och lagar. Jukurrpa hör till denna närvarande ordning; den som färdas möter platser med ansvar och minnen.
 
-## Möten i spel
-
-Börja med en lokal plats och två personer som vill olika saker. En helgedom kan vara ett hem, ett ansvar och en maktfråga samtidigt. Den som ber om hjälp behöver förstå vilka relationer som berörs.
-
-Två traditioner kan skydda mot samma väsen på olika sätt. Den ena förhandlar, den andra avgränsar och en tredje bryter ett band. Använd [magireglerna](../regler/magi.md) för handlingen och låt platsens människor och väsen ge den betydelse.
+För möten vid spelbordet, se [Möten och mystik](../ars-narrandi/moten-och-mystik.md).

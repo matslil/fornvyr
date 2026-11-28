@@ -21,6 +21,8 @@ Tillämpa [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md): veri
 
 Kontrollera relativlänkar, diffens blanksteg och relevant navigering. Läs [AI-användning](../../AI-USAGE.md) och redovisa vad agenten faktiskt har skrivit eller granskat; mänsklig review ändrar inte ursprunget. Bevara befintliga licensvillkor.
 
+Vid flytt mellan böcker, följ [bokindelningen](../referenser/bokindelning.md): kontrollera att innehåll och regler bevaras, att regionala varianter inte försvinner, att kunskapsunderlaget följer nya mål och att byggda länkar samt kartvyer fortfarande fungerar.
+
 Vid fel: avgör om resultatet är fel eller om kontrollen bygger på en inaktuell avsikt. Rätta den berörda kedjan och kontrollera på nytt. Ett godkänt räkneexempel visar inte att reglerna är balanserade eller begripliga för en nybörjare.
 
 Redovisa basrevision, omfattning, metod, resultat och begränsning i PR eller tillhörande knowledge. Använd vid behov WoW:s statusar pass, fail, inconclusive, not-applicable och pending-human för enskilda frågor. Påstå inte att egen genomläsning är oberoende granskning eller provspelning.

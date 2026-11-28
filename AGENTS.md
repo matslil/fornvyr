@@ -17,6 +17,8 @@ Agenter får genomföra beställt arbete och göra rutinmässiga implementerings
 
 Håll spelutveckling och programvaruutveckling åtskilda. Regler hör till berättelsespåret. Eventuella implementerade verktyg ska använda **Topal**.
 
+Spelmaterialet är indelat i nio böcker under `story/bocker/`. Använd [bokindexet](story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja magiska från mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
+
 **1280 är riktåret.** Håll historien så korrekt som möjligt. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga tillägg. Andra aspekter har lägre krav på exakt årtalsöverensstämmelse. Tillämpa [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) vid skapande, verifiering och validering; skilj kunskapsluckor från kända motsägelser.
 
 Historiska belägg, forskningsreferenser och skillnaden mellan belagt och skapat hör till knowledge. Världs- och regeltexten beskriver det som är sant i Mundor utan sådana hänvisningar. Tillämpa [forskningsunderlag och speltext](skills/referenser/forskning-och-speltext.md) vid forskning, författande och granskning. Processfiler under story/skills är inte speltext.

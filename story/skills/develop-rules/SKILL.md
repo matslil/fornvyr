@@ -5,7 +5,9 @@ description: Utforma och granska Fornvyrs regler och magimekanik med pedagogisk 
 
 # Utveckla regler
 
-Läs den aktuella regeln och dess användningar i [snabbstart](../../regler/snabbstart.md), [grundregler](../../regler/grundregler.md), [magi](../../regler/magi.md), formulär och berörda äventyr. Läs bara de jämförelser i [designval](../../../knowledge/designval.md) och [magins grund](../../../knowledge/magins-grund.md) som påverkar ändringen.
+Följ [bokindelningen](../../../skills/referenser/bokindelning.md): grundmotorn hör till Ars Ludendi, magins samband till De Natura och dess spelmekanik till De Usu. Böckernas gränser får inte skapa flera konkurrerande versioner av en regel.
+
+Läs den aktuella regeln och dess användningar i [snabbstart](../../bocker/ars-ludendi/snabbstart.md), [grundregler](../../bocker/ars-ludendi/grundregler.md), [magi](../../bocker/ars-magica-de-usu/magi.md), formulär och berörda äventyr. Läs bara de jämförelser i [designval](../../../knowledge/designval.md) och [magins grund](../../../knowledge/magins-grund.md) som påverkar ändringen.
 
 1. Ange vilket spelproblem ändringen löser och vilket handlingsutrymme den ger. Bevara målen samarbete, flyt, begripliga beslut och en central spelgrupp.
 2. Skriv i pedagogisk ordning: syfte, gör så här, kort exempel, därefter undantag. Håll termer konsekventa. Regelförklaringen ska gå att använda utan att först känna Fate eller läsa en berättande illustration.

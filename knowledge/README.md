@@ -5,6 +5,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Fråga | Underlag |
 | --- | --- |
 | Vad har användaren beställt och vad antar vi? | [Projektdefinition](projekt.md) |
+| Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |
 | Hur används år 1280 när exakt kunskap saknas, och vad har justerats? | [Årtalsprincip](../skills/referenser/1280-och-rimlighet.md) och [genomgång 2026-11-28](1280-genomgang.md) |
 | Hur byggs hela dokumentationen lokalt och i Read the Docs? | [Bygganvisning](../engineering/documentation/README.md) och [tekniskt underlag](../engineering/documentation/knowledge.md) |
 | Vad vet vi om olika kulturers föreställningar, och vad är tillagt? | [Kulturunderlag](kulturunderlag.md) |
