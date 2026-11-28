@@ -1,0 +1,15 @@
+<form class="book-search" action="{{ pathto('search') }}" method="get" role="search">
+  <label for="book-query">Sök i Fornvyr</label>
+  <div><input id="book-query" type="search" name="q" placeholder="Ord, platser, regler…"><button type="submit">Sök</button></div>
+</form>
+<details class="book-navigation" open>
+  <summary>Innehåll</summary>
+  {# Sphinx 8.2 emits caption headings without the required ARIA level. #}
+  {{ toctree(collapse=True, maxdepth=1, includehidden=True) | replace('class="caption" role="heading"', 'class="caption" role="heading" aria-level="2"') }}
+</details>
+{% if display_toc %}
+<details class="chapter-navigation">
+  <summary>På den här sidan</summary>
+  {{ toc }}
+</details>
+{% endif %}

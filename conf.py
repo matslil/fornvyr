@@ -12,7 +12,19 @@ nitpicky = True
 html_theme = "alabaster"
 html_title = "Fornvyr"
 html_show_sourcelink = False
-html_sidebars = {"**": ["about.html", "navigation.html", "searchfield.html"]}
-html_theme_options = {"description": "Regler, värld och kunskapsunderlag"}
+templates_path = ["engineering/documentation/templates"]
+html_static_path = ["engineering/documentation/static"]
+html_sidebars = {"**": ["fornvyr-navigation.html"]}
+html_theme_options = {
+    "description": "Ett rollspel i Mundor · 1280",
+    "base_bg": "#171512",
+    "body_bg": "#211e19",
+    "body_text": "#e8ddc5",
+    "link": "#dfbd78",
+    "link_hover": "#fff0ca",
+    "page_width": "1280px",
+    "sidebar_width": "260px",
+}
+pygments_style = "monokai"
 # Preserve SVG fragment navigation at the same relative paths as in the source.
 html_extra_path = ["engineering/documentation/assets"]

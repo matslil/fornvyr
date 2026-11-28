@@ -1,5 +1,11 @@
 # Erkännanden och materialets ursprung
 
+## Dokumentationsform och omslag 2026-11-28
+
+Webbmallens rubriker använder **Grenze Gotisch**, Copyright 2020 The Grenze Gotisch Project Authors (Omnibus-Type). Löptexten använder **Gentium Plus**, Copyright 2003–2022 SIL International, med reserverade fontnamn Gentium och SIL. De oförändrade fontfilerna distribueras under SIL OFL 1.1 med [Grenze Gotischs licens](engineering/documentation/static/fonts/GrenzeGotisch-OFL.txt), [Gentium Plus licens](engineering/documentation/static/fonts/GentiumPlus-OFL.txt) och [källmanifest](engineering/documentation/static/fonts/manifest.json). Fornvyrs projektlicens ersätter inte fontvillkoren.
+
+De nio nya bokomslagen är AI-genererade för Fornvyr. Inga historiska reproduktioner har importerats. Omslagen och webbmallens egna formgivning omfattas av projektets befintliga villkor. [Formunderlaget](knowledge/dokumentationsform.md) anger inspiration, motiv, prompter och avgränsningar; typsnittens upphovspersoner har inte granskat eller rekommenderat Fornvyr.
+
 ## Skriftgalleri 2026-11-28
 
 [Skriftgalleriet](knowledge/skrifter/README.md) är nysatt med de tidigare krediterade språkfonterna samt Noto-projektets typsnitt, SIL:s Padauk och **Nithya Ranjana** av Ek Type med stöd av Callijatra. Ranjana-projektets huvudbidragsgivare är Tathagata Biswas, Noopur Datye, Ananda K. Maharjan och Sarang Kulkarni. Dessa historiska skriftfonter används enligt SIL OFL; galleriet distribuerar satta SVG-dokument, inga nya fontbinärer. [Registret](knowledge/skrifter/register.json) anger använda fontnamn, versioner och kontrollsummor. Typsnittslicenserna ändras inte av Fornvyrs projektlicens.

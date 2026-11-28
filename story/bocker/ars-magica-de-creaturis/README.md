@@ -1,5 +1,7 @@
 # Ars Magica — De Creaturis
 
+![Omslag till Ars Magica — De Creaturis](ars-magica-de-creaturis.webp)
+
 *Magins konst — Om varelserna.*
 
 Magiska och övernaturliga väsen har egna förmågor, villkor och förbindelser till världen.

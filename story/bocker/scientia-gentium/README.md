@@ -1,5 +1,7 @@
 # Scientia Gentium
 
+![Omslag till Scientia Gentium](scientia-gentium.webp)
+
 *Kunskapen om folken — Kulturer, samhällen och språk.*
 
 [Folk och vardagsliv](folk-och-vardag.md) beskriver människors olika perspektiv, färdvägar och magins plats i samhällslivet.

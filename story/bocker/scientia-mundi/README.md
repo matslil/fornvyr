@@ -1,5 +1,7 @@
 # Scientia Mundi
 
+![Omslag till Scientia Mundi](scientia-mundi.webp)
+
 *Kunskapen om världen — Mundors geografi och landskap.*
 
 - [Mundor år 1280](mundor.md)

@@ -43,6 +43,28 @@ Repositoryts `.readthedocs.yaml` använder tjänstens inbyggda Sphinx-byggning, 
 
 Ingen projektslug eller publik adress är hårdkodad; relativa länkar fungerar även under tjänstens språk- och versionsprefix. Konfigurationen bygger HTML. PDF och EPUB ingår inte i denna leverans. Att filerna fungerar lokalt innebär inte att ett Read the Docs-projekt redan har importerats eller publicerats.
 
+## Mörk bokmall
+
+CLI och Read the Docs använder samma mörka Fornvyr-mall ovanpå det redan låsta Alabaster-temat. Ingen extra temainstallation eller inställning i Read the Docs behövs. `conf.py` anger katalogerna `engineering/documentation/templates` och `engineering/documentation/static`. Jinja-mallarna ger sidhuvud, sökning, boköversikt och sidnavigering; `static/custom.css` styr färger, typsnitt, mobilvisning och utskrift.
+
+Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler, licenser och [filmanifest](static/fonts/manifest.json) ligger lokalt under `static/fonts`; läsarens webbläsare hämtar inga Google Fonts-resurser. Georgia och systemets serif är reservtypsnitt. Utskrift växlar till ljus bakgrund. Det är en stilmall för webbläsarutskrift, inte ett separat PDF-bygge.
+
+Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen, länkat från dess `README.md`. Sphinx kopierar dessa unikt namngivna bilder till `_images`; startsidans bokhylla använder samma filer. Titlar och ordning för bokhyllan finns i `templates/books.html`. Vid namnbyte av en omslagsfil behöver även bokhyllans sökväg uppdateras. Kapitelnavigeringen hämtas fortsatt ur `index.rst`.
+
+### Prov med anfang
+
+[Snabbstartens inledning](../../story/bocker/ars-ludendi/snabbstart.md) har en anfang. För att använda samma form i ett annat kapitel, omslut endast dess första löptextstycke med MySTs standarddirektiv:
+
+````markdown
+```{container} anfang
+Här börjar kapitlets första stycke. Behåll hela första ordet som vanlig text.
+```
+````
+
+CSS väljer första bokstaven med `::first-letter` och låter texten löpa runt den. Ingen separat bokstavsbild, dubblerad text eller egen JavaScript behövs. Utan stilmallen förblir texten ett vanligt stycke. Endast snabbstarten använder formen i denna leverans; samma markering kan införas kapitelvis efter bedömning av provet. En automatisk regel för varje sidas första stycke skulle även kunna dekorera bildtexter, metadata eller tekniska inledningar. Därför är markeringen uttrycklig.
+
+Fler prov bör omfatta inledande citattecken, kursiv text, länkar och andra skriftsystem innan formen används generellt. Det nuvarande provet börjar med vanlig svensk löptext. [Formunderlaget](../../knowledge/dokumentationsform.md) beskriver historisk inspiration, omslagens motiv och moderna typografiska val.
+
 ## Lägga till och underhålla dokument
 
 Skriv vidare i de befintliga källfilerna. Relativa länkar till `.md`-filer skrivs som vanligt och översätts till HTML-länkar under bygget. Länkar till andra filer blir nedladdningar; de länkade filerna kopieras automatiskt. Metadata i skills-filerna läses som Markdown-frontmatter.

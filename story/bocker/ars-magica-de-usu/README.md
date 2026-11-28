@@ -1,5 +1,7 @@
 # Ars Magica — De Usu
 
+![Omslag till Ars Magica — De Usu](ars-magica-de-usu.webp)
+
 *Magins konst — Om dess bruk.*
 
 [Magireglerna](magi.md) beskriver tillgång till magi, handlingar, förmågor, ritualer, mirakel, villkor och följder. De används tillsammans med [grundreglerna](../ars-ludendi/grundregler.md).
