@@ -8,6 +8,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |
 | Hur används år 1280 när exakt kunskap saknas, och vad har justerats? | [Årtalsprincip](../skills/referenser/1280-och-rimlighet.md) och [genomgång 2026-11-28](1280-genomgang.md) |
 | Hur byggs hela dokumentationen lokalt och i Read the Docs? | [Bygganvisning](../engineering/documentation/README.md) och [tekniskt underlag](../engineering/documentation/knowledge.md) |
+| Vad bygger den mörka bokmallen, typsnitten och omslagen på? | [Bokform, omslag och anfangprov](dokumentationsform.md) |
 | Vad vet vi om olika kulturers föreställningar, och vad är tillagt? | [Kulturunderlag](kulturunderlag.md) |
 | Vad bygger kartor, metafysik, regler och äventyr på? | [Världsunderlag](varldsunderlag.md) |
 | Vilken karta gäller och vilket underlag har dess platser, naturföreteelser och färdleder? | [Beslut om atlasen, landsinventering och begränsningar](atlas/README.md), [platsregister](atlas/platser.tsv), [källor](atlas/kallor.md) och [granskning](atlas/granskning.md) |

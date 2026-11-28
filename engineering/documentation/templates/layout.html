@@ -1,0 +1,39 @@
+{% extends "!layout.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#171512">
+{% endblock %}
+
+{% block header %}
+<a class="skip-link" href="#fornvyr-content">Hoppa till innehållet</a>
+<header class="masthead">
+  <a class="wordmark" href="{{ pathto(root_doc) }}">Fornvyr</a>
+  <span class="masthead-motto">Mundor · Anno MCCLXXX</span>
+  <nav aria-label="Genvägar">
+    <a href="{{ pathto('story/bocker/README') }}">Böckerna</a>
+    <a href="{{ pathto('story/bocker/ars-ludendi/snabbstart') }}">Börja spela</a>
+    <a href="{{ pathto('search') }}">Sök</a>
+  </nav>
+</header>
+{% endblock %}
+
+{% block document %}
+<div class="documentwrapper">
+  <div class="bodywrapper">
+    <div class="body" role="main" id="fornvyr-content" tabindex="-1">
+      {% block body %}{% endblock %}
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block footer %}
+<footer class="footer">
+  <span>Fornvyr · Mundor 1280</span>
+  <a href="{{ pathto('LICENSE') }}">Licens</a>
+  <a href="{{ pathto('ERKANNANDEN') }}">Erkännanden</a>
+  <a href="{{ pathto('AI-USAGE') }}">AI-användning</a>
+</footer>
+{% endblock %}

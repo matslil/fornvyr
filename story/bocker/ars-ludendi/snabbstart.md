@@ -1,6 +1,8 @@
 # Lär dig Fornvyr vid spelbordet
 
+```{container} anfang
 Du behöver bara förstå denna ordning för att börja: **säg ditt mål → beskriv din metod → avgör risken → slå om det behövs → berätta vad som förändras.** Spelledaren beskriver världen. Du bestämmer vad din rollperson försöker göra. De andra spelarna kan hjälpa.
+```
 
 ## Ett första försök
 

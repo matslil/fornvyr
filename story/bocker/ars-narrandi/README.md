@@ -1,5 +1,7 @@
 # Ars Narrandi
 
+![Omslag till Ars Narrandi](ars-narrandi.webp)
+
 *Konsten att berätta — Mystik, kampanjer och äventyr.*
 
 - [Möten och mystik](moten-och-mystik.md): verkliga under, människors förklaringar och lokala konflikter.

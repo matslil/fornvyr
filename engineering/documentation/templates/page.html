@@ -1,0 +1,44 @@
+{% extends "!page.html" %}
+{% from "books.html" import books, shelf with context %}
+
+{% block body %}
+<div class="folio{% if pagename == 'index' %} library{% endif %}{% if pagename.startswith('story/bocker/') and pagename.endswith('/README') and pagename != 'story/bocker/README' %} book-opening{% endif %}">
+{% if pagename == 'index' %}
+  <section class="library-intro" aria-labelledby="library-title">
+    <p class="eyebrow">Nio böcker · En gemensam värld</p>
+    <h1 id="library-title">Fornvyr</h1>
+    <p class="lead">Människor, makter och märkliga väsen.<br>En värld som förändras av er berättelse.</p>
+    <p>Ett svenskt bordsrollspel i Mundor, med början år 1280.</p>
+    <a class="start-link" href="{{ pathto('story/bocker/ars-ludendi/snabbstart') }}">Öppna snabbstarten <span aria-hidden="true">→</span></a>
+  </section>
+  <section aria-labelledby="books-title">
+    <h2 id="books-title" class="shelf-title">Fornvyrs böcker</h2>
+    {{ shelf() }}
+  </section>
+  <aside class="library-notes" aria-label="Om projektet">
+    <p><a href="{{ pathto('knowledge/README') }}">Kunskapsunderlag</a><br>Källor, forskning och designval.</p>
+    <p><a href="{{ pathto('README') }}">Om Fornvyr</a><br>Projektet och hur du bidrar.</p>
+  </aside>
+  <details class="full-contents">
+    <summary>Fullständig innehållsförteckning</summary>
+    {{ toctree(collapse=False, maxdepth=1, includehidden=True) | replace('class="caption" role="heading"', 'class="caption" role="heading" aria-level="2"') }}
+  </details>
+{% else %}
+  {% if pagename.startswith('story/bocker/') and pagename != 'story/bocker/README' %}
+    <nav class="chapter-trail" aria-label="Bokens plats">
+      <a href="{{ pathto('story/bocker/README') }}">Böckerna</a>
+      {% for slug, name, subtitle in books if pagename.startswith('story/bocker/' ~ slug ~ '/') %}
+      <span aria-hidden="true"> / </span><a href="{{ pathto('story/bocker/' ~ slug ~ '/README') }}">{{ name }}</a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+  {{ super() }}
+{% endif %}
+</div>
+{% if pagename != 'index' and (prev or next) %}
+<nav class="page-turns" aria-label="Föregående och nästa sida">
+  {% if prev %}<a href="{{ prev.link|e }}"><span>← Föregående</span>{{ prev.title }}</a>{% endif %}
+  {% if next %}<a href="{{ next.link|e }}"><span>Nästa →</span>{{ next.title }}</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

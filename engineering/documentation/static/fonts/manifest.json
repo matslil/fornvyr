@@ -1,0 +1,44 @@
+{
+  "revision": "5026800714d07231937d92eb4cceabf06e05d74e",
+  "files": [
+    {
+      "file": "GrenzeGotisch.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/grenzegotisch/GrenzeGotisch%5Bwght%5D.ttf",
+      "sha256": "701b299d8dc002a2b4bea2ff0f1272c0e4081a2835914354804565c410d0c637"
+    },
+    {
+      "file": "GrenzeGotisch-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/grenzegotisch/OFL.txt",
+      "sha256": "9cf7c9ed6ffce550b62663cf49e61869d288ccd218d4ff472a7b721c61c9456a",
+      "upstream_sha256": "bca29af2c3c9e142d11f523f414902ab8fb9ab8ffa3c34c63b6b72aa4e7d6acc",
+      "normalization": "LF line endings and removal of trailing whitespace; license wording unchanged"
+    },
+    {
+      "file": "GentiumPlus-Regular.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gentiumplus/GentiumPlus-Regular.ttf",
+      "sha256": "845e06bb4673a908a5f3b3b4ac9f38841750a07faa9aa45bfcb5796893346f0b"
+    },
+    {
+      "file": "GentiumPlus-Italic.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gentiumplus/GentiumPlus-Italic.ttf",
+      "sha256": "18df1f3ddf09cf72338f25c45ca0d1922fb5e86cdd748522dbd6bede4fb1f99d"
+    },
+    {
+      "file": "GentiumPlus-Bold.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gentiumplus/GentiumPlus-Bold.ttf",
+      "sha256": "716c4a16887550b13f40b408df5dad6c410c72a00867c5fe802a9ed483e3fb8d"
+    },
+    {
+      "file": "GentiumPlus-BoldItalic.ttf",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gentiumplus/GentiumPlus-BoldItalic.ttf",
+      "sha256": "35e7ad6591694a832de59df1899bccc88e0af8ad5fff20533b63751747851c71"
+    },
+    {
+      "file": "GentiumPlus-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/5026800714d07231937d92eb4cceabf06e05d74e/ofl/gentiumplus/OFL.txt",
+      "sha256": "7068b3cb4a853c2ed91423202514fab750ea9330fdb28be352b90b697cbc7694",
+      "upstream_sha256": "c309a440be606e283ccacc746662d714b9c5b5a7a0a10dd2514b90206b55ddfe",
+      "normalization": "LF line endings and removal of trailing whitespace; license wording unchanged"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Ars Ludendi
 
+![Omslag till Ars Ludendi](ars-ludendi.webp)
+
 *Konsten att spela — Fornvyrs regelbok.*
 
 Skapa rollpersoner och en gemensam historia, avgör handlingar och låt gruppens val förändra Mundor.

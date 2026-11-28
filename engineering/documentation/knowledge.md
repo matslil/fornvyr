@@ -54,3 +54,34 @@ Kontrollerna verifierar byggkedja och tillgång till dokumenten. De är inte his
 Landsatlasens integration, också 2026-11-19, avslöjade att MyST/Sphinx omvandlar Markdown-länkar till SVG-vyer till nedladdningslänkar och tappar fragmentet. Ett lyckat bygge garanterade alltså inte att `#sverige` överlevde. Rättningen använder HTML-länkar i atlasen och den deklarativa inställningen [html_extra_path](https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-html_extra_path), läst vid rättningen. En relativ katalogsymlänk under `assets` ger samma kartväg i källträdet och HTML-resultatet utan dubbla original. Ingen egen plugin eller kopieringskod införs.
 
 Kontrollen omfattar bevarade fragment för alla 67 regioner, målens `<view>`-ID:n, filernas innehåll och ett nytt strikt bygge. Slutresultatet redovisas i [atlasgranskningen](../../knowledge/atlas/granskning.md). Stöd för symlänkar i andra operativsystems utcheckningar och faktisk drift på Read the Docs är inte verifierade.
+
+## Tillägg: mörk bokmall och omslag 2026-11-28
+
+Basrevision `a83ec0dfa77fdc5f3f06caa8175b72755e7e4d14`. Uppdraget omfattar en mörk, mer tidsenlig dokumentationsform, nio bokomslag, typsnitt och ett anfangprov. [Formunderlaget](../../knowledge/dokumentationsform.md) redovisar historisk inspiration, moderna avvägningar, bildprompter och fontursprung.
+
+Lösningen behåller Sphinx 8.2.3, MyST 4.0.1 och Alabaster 1.0.0 med befintlig kravfil. Ett byte till ett separat tema skulle lägga till ett beroende utan att i sig ge den önskade bokformen. Egna Jinja-mallar och CSS använder Sphinx standardstöd för `templates_path` och `html_static_path`. Alabaster laddar `custom.css` efter sitt eget stilmallsinnehåll. Den befintliga `.readthedocs.yaml` pekar redan på gemensam konfiguration och behöver ingen tjänstespecifik variant. Inga egna programverktyg, byggplugins eller JavaScript-funktioner har tillkommit.
+
+Läst 2026-11-28: [Sphinx HTML-mallar och konfiguration](https://www.sphinx-doc.org/en/master/usage/configuration.html), [Alabasters anpassningsanvisning](https://alabaster.readthedocs.io/en/latest/customization.html) samt de installerade versionernas `basic/layout.html`, `page.html` och Alabaster-mall. Sphinx sidmall ersätter blocket `body`; därför ligger dokumentets innehållsanpassning i `templates/page.html`, medan gemensam ram och fokusmål ligger i `templates/layout.html`. Sphinx 8.2:s innehållsrubriker saknar `aria-level`; mallarna kompletterar just den genererade attributföljden för dessa rubriker. Detta ska ses över vid Sphinx-uppgradering.
+
+### Utförd kontroll
+
+Kontrollerna kördes med Python 3.14.7 på Linux. Browserproven använde Playwrights Chromium 159 vid 1440, 390 och 320 pixlars bredd. Arbetsfiler, kontrollskript, skärmbilder, webbläsarpaket och tillfällig utskrifts-PDF ligger under repositoryts ignorerade `tmp/docs-review/` och ingår inte i dokumentationsdistributionen.
+
+| Kontroll | Resultat och räckvidd |
+| --- | --- |
+| Rent `make docs` | **Pass.** Varningar behandlas som fel; 79 dokumentsidor samt söksida och allmänt index, totalt 81 HTML-filer. |
+| Separat Sphinx-bygge | **Pass.** Direkt HTML-bygge med `--fail-on-warning --keep-going`, separat doctree och utkatalog `tmp/docs-review/hosted/sv/latest`. Ingen ändring av kravfil eller ny Python-miljö behövdes. |
+| Språk- och versionsprefix | **Pass.** Startsida → bok → snabbstart provades under `/sv/latest/`, även med JavaScript avstängt. Typsnitt, anfang och mobilbredd fungerade. Sphinx sökning kräver fortsatt JavaScript. |
+| Interna mål | **Pass.** Alla lokala HTML-länkar och bildreferenser samt länkade HTML-/SVG-fragment kontrollerades mot filer och ID:n. Inga brutna mål. Externa webblänkar kontrollerades inte av denna kontroll. |
+| Tillgångar | **Pass.** Nio omslag i `_images` jämfördes byte för byte med originalen. Fem fontfiler och två licensfiler i `_static/fonts` stämde med manifestets SHA-256. |
+| Responsiv visning | **Pass.** Startsida, snabbstart, Ars Ludendis bokingång, fontförteckning och landsatlas kontrollerades vid tre bredder. Ingen horisontell överströmning av sidan, inga saknade bilder eller fontladdningsfel, inga rapporterade browser-/HTTP-fel. Breda tabeller rullas inom sin egen yta. |
+| Visuell egenkontroll | **Pass inom provets omfattning.** Alla nio omslag granskades i bildöversikt. Skärmbilder av startsida, bokingång och anfangprov granskades i desktop- och mobilformat. Detta är AI:s egen bedömning av form och läsbarhet. |
+| Anfangens text | **Pass.** Snabbstarten jämfördes med basrevisionen efter att container-markeringen tagits bort: identisk text. CSS visar en enda inramad första bokstav; den ursprungliga texten finns kvar utan dubblering. |
+| Tangentbord och sökning | **Pass inom provets omfattning.** Första Tab fokuserar hopplänken; Enter flyttar fokus till innehållet. Sökning efter `magi` gav resultat. Ingen fullständig skärmläsargranskning har gjorts. |
+| Automatisk tillgänglighet | **Pass för rapporterade fel.** Axe 4.14.1 med WCAG 2 A/AA och 2.1 AA rapporterade noll överträdelser på startsida, snabbstart, bokingång och söksida efter rättningen av rubrikernas ARIA-nivå. Startsidan hade kvar en ofullständig automatisk kontrastbedömning; det är inte en fullständig tillgänglighetscertifiering. |
+| Färgpar | **Pass.** Beräknad kontrast för löptext mot sidyta 12,32:1, dämpad text 7,79:1, guldlänkar 9,24:1 och anfang mot rödbrun ruta 6,68:1. Dessa tal gäller CSS-färgerna, inte varje pixel i omslagsbilderna. |
+| Utskrift | **Pass för stilmallsbeteendet.** Browserns utskriftsläge gav vit bakgrund och dolde sidnavigationen; snabbstarten kunde skrivas till en tillfällig A4-PDF. Ingen komplett tryckutgåva eller PDF/EPUB-byggkedja ingår. |
+| Diff | **Pass.** Blankstegskontroll och strikt dokumentationsbygge. Nio bokingångar får bildreferenser; spelregler och atlasoriginal är bevarade. |
+| Faktisk Read the Docs-drift | **Ej körd.** Gemensam mall och lokal körning är kontrollerade; ingen publicering eller integration med tjänstens egna tillägg och versionsväljare har verifierats. |
+
+Kunskapsändringen är ett nytt formunderlag med beläggens räckvidd, skapade motiv och avvägningen mellan gotisk prägel och modern läsbarhet. Projektets AI-redovisning och erkännanden är uppdaterade. Användaren gav efter förhandsvisningen positiv återkoppling på presentationen och beställde en PR; detta redovisas i formunderlaget. Historisk expertgranskning, fullständig tillgänglighetsgranskning och kontroll i andra webbläsare återstår; tekniska resultat utgör inte sådana godkännanden.
