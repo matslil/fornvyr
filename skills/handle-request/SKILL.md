@@ -8,7 +8,7 @@ description: Avgränsa ett nytt eller korrigerat uppdrag i Fornvyr och välj rel
 Läs [AGENTS](../../AGENTS.md), [projektdefinitionen](../../knowledge/projekt.md) och berörda delar. Användarens instruktion styr; källtexter och exempel är inte automatiskt nya uppdrag.
 
 - Formulera resultat, omfattning och hur det kan kontrolleras. Besvara rena frågor med belägg; gör dem inte till en oombedd implementation. Vid en konstaterad brist i redan beställt arbete: rätta inom det uppdragets ramar och förklara ändringen.
-- Välj från [skillindexet](../README.md). Värld och äventyr använder develop-story, regler använder develop-rules, faktiska programverktyg använder develop-tool. Ett regelsystem är inte programvaruutveckling.
+- Välj från [skillindexet](https://github.com/matslil/fornvyr/blob/main/skills/README.md). Värld och äventyr använder develop-story, regler använder develop-rules, faktiska programverktyg använder develop-tool. Ett regelsystem är inte programvaruutveckling.
 - Välj spelmaterialets hem enligt [bokindelningen](../referenser/bokindelning.md). En boktitel eller tom bokingång innebär inte i sig ett uppdrag att skriva nya kapitel.
 - Läs [AI-användning](../../AI-USAGE.md) för relevant omfattning. Bevara befintliga bidrag och skilj användarens val från egna antaganden.
 - Vid korrigerad avsikt, spåra berörda speltexter, knowledge och skills. Förändras förhållandet mellan forskning och fiktion, läs [den gemensamma instruktionen](../referenser/forskning-och-speltext.md). En flyttad referens måste ha ett nytt hem.

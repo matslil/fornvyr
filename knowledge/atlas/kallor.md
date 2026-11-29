@@ -2,7 +2,7 @@
 
 Läst 2026-11-19. H-posterna nedan hänvisar till UNESCO World Heritage Centre, respektive objekts sida. Läst omfattning är sidans kortbeskrivning; där särskilt angivet även *Outstanding Universal Value* eller språkversion. Dessa är moderna institutionella sammanfattningar, inte samtida texter från 1280. Källorna stöder olika delar av platsurvalet; kolumnen med begränsningar ska läsas tillsammans med stödet. Spelintressen, kartornas symboler och schematiska färdleder är egna tillägg.
 
-Se [metoden och kodförklaringen](README.md), [platsregistret](platser.tsv) och [datamanifestet](datamanifest.json).
+Se [metoden och kodförklaringen](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md), [platsregistret](platser.tsv) och [datamanifestet](datamanifest.json).
 
 Komplettering 2026-11-28: H91, R11, R12 och uppgiften om Öresund nedan har lästs vid [genomgången av riktåret 1280](../1280-genomgang.md). Tidigare läsdatum gäller övriga poster.
 

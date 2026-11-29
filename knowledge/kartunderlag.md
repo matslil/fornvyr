@@ -1,6 +1,6 @@
 # Världskartan: Mundor 1280
 
-**Arkiverat kartutkast:** Användaren har valt [detaljatlasen](atlas/README.md) som Mundors gällande karta. Detta dokument och [revisionen efter Psalterkartan](kartrevision-1280.md) beskriver den äldre rundkartans utveckling. Dess [objektinventering](kartinventering.tsv), utkastbeskrivningar och tidigare leveransvillkor är historik.
+**Arkiverat kartutkast:** Användaren har valt [detaljatlasen](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md) som Mundors gällande karta. Detta dokument och [revisionen efter Psalterkartan](kartrevision-1280.md) beskriver den äldre rundkartans utveckling. Dess [objektinventering](kartinventering.tsv), utkastbeskrivningar och tidigare leveransvillkor är historik.
 
 ## Uppdrag och leverans
 

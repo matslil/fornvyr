@@ -5,7 +5,7 @@ language = "sv"
 extensions = ["myst_parser"]
 source_suffix = {".md": "markdown", ".rst": "restructuredtext"}
 root_doc = "index"
-exclude_patterns = ["_build", "tmp", ".*", "**/.*"]
+exclude_patterns = ["_build", "tmp", ".*", "**/.*", "README.md", "**/README.md"]
 myst_heading_anchors = 6
 nitpicky = True
 

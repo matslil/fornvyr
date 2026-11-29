@@ -1,6 +1,6 @@
 # Rättad grundkarta och utökade karttecken
 
-**Arkiverad revision:** [Detaljatlasen är nu Mundors gällande karta](atlas/README.md). Nedanstående beslut, kontroller och leveransvillkor avser arbetet med den äldre rundkartan.
+**Arkiverad revision:** [Detaljatlasen är nu Mundors gällande karta](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md). Nedanstående beslut, kontroller och leveransvillkor avser arbetet med den äldre rundkartan.
 
 Datum: 2026-11-17. Basrevision: `327f5b4a5d9b`. Leverans: [världskartan](../story/bocker/scientia-mundi/kartor/mundor-1280.svg) och [symbolbladet](../story/bocker/scientia-mundi/kartor/karttecken.svg), på den lokala kartgrenen utan PR eller push. Detta underlag följer upp [den tidigare granskningen](kartvalidering-1280.md); dess slutsatser gäller den äldre revisionen.
 

@@ -1,6 +1,6 @@
 # Fördjupning av skriftprov och bortval
 
-Undersökning 2026-11-28, efter användarens precisering av [skriftgalleriet](README.md). De sjutton tidigare historiska provluckorna har undersökts på nytt med sökningar efter brevformler, hälsningsord, inskriftsutgåvor, ordböcker, teckenkodning och användbar sättning. Resultatet är **sju färdigställda prov och tio borttagna galleriposter**. Bortvalen bevaras här för spårbarhet; de är inte tomma provkort i galleriet.
+Undersökning 2026-11-28, efter användarens precisering av [skriftgalleriet](https://github.com/matslil/fornvyr/blob/main/knowledge/skrifter/README.md). De sjutton tidigare historiska provluckorna har undersökts på nytt med sökningar efter brevformler, hälsningsord, inskriftsutgåvor, ordböcker, teckenkodning och användbar sättning. Resultatet är **sju färdigställda prov och tio borttagna galleriposter**. Bortvalen bevaras här för spårbarhet; de är inte tomma provkort i galleriet.
 
 ## Vad 1280 betyder i denna förteckning
 

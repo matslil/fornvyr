@@ -2,7 +2,7 @@
 
 Sammanställt 2026-11-16 och uppdaterat efter användarens språkval 2026-11-28. Förteckningen skiljer beslutade parningar från kvarvarande förslag. Språkens dokumenterade egenskaper skiljs nedan från våra omdömen om deras karaktär. Det aktuella urvalet omfattar 14 språk eller språkvarianter, inte alla konstruerade språk som finns.
 
-[Besluts- och provsammanfattningen](sprakprov/README.md) redovisar bortval, röstförsök och användarens återkoppling. [Typsnitt och inmatning](typsnitt/README.md) ger installerbara filer och deras villkor. Ljudfiler och tidigare skriftutkast ingår inte i denna leverans.
+[Besluts- och provsammanfattningen](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md) redovisar bortval, röstförsök och användarens återkoppling. [Typsnitt och inmatning](https://github.com/matslil/fornvyr/blob/main/knowledge/typsnitt/README.md) ger installerbara filer och deras villkor. Ljudfiler och tidigare skriftutkast ingår inte i denna leverans.
 
 De överenskomna språkförhållandena beskrivs i [Väsendenas språk](../story/bocker/scientia-gentium/vasendenas-sprak.md). Övriga parningar nedan är fortsatt arbetsförslag. Språkvalen ändrar inte grundreglernas Bildning eller magireglernas begripliga andekontakt. Regionalt forskningsunderlag finns i [kulturunderlaget](kulturunderlag.md).
 

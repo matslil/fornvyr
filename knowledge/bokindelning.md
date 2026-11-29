@@ -1,6 +1,6 @@
 # Bokindelning, titelval och flyttgranskning
 
-Datum: 2026-11-28. Basrevision: `5a0f32cd35e2`, main efter merge av atlas- och årtals-PR:erna. Användaren beställde latinska boktitlar, en bedömning av indelningen och därefter en katalog per bok med befintligt spelmaterial flyttat till rätt plats. [Bokindexet](../story/bocker/README.md) är läsarens ingång; [processinstruktionen](../skills/referenser/bokindelning.md) styr fortsatt författande och granskning.
+Datum: 2026-11-28. Basrevision: `5a0f32cd35e2`, main efter merge av atlas- och årtals-PR:erna. Användaren beställde latinska boktitlar, en bedömning av indelningen och därefter en katalog per bok med befintligt spelmaterial flyttat till rätt plats. [Bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) är läsarens ingång; [processinstruktionen](../skills/referenser/bokindelning.md) styr fortsatt författande och granskning.
 
 ## Beslut och tillämpning
 

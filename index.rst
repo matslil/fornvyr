@@ -5,92 +5,75 @@ Fornvyr är ett svenskt bordsrollspel i Mundor. Här finns spelmaterial,
 kunskapsunderlag och dokumentation för dem som utvecklar projektet.
 
 Börja med :doc:`snabbstarten <story/bocker/ars-ludendi/snabbstart>` eller
-:doc:`projektets översikt <README>`.
-
-.. toctree::
-   :caption: Spelmaterial
-   :maxdepth: 1
-
-   story/README
-   story/bocker/README
+:doc:`projektdefinitionen <knowledge/projekt>`.
 
 .. toctree::
    :caption: Ars Ludendi
    :maxdepth: 1
-   :glob:
 
-   story/bocker/ars-ludendi/README
-   story/bocker/ars-ludendi/**
+   story/bocker/ars-ludendi/snabbstart
+   story/bocker/ars-ludendi/grundregler
+   story/bocker/ars-ludendi/gemensam-bakgrund
+   story/bocker/ars-ludendi/historiekort
+   story/bocker/ars-ludendi/rollformular
 
 .. toctree::
    :caption: Ars Magica — De Natura
    :maxdepth: 1
-   :glob:
 
-   story/bocker/ars-magica-de-natura/README
-   story/bocker/ars-magica-de-natura/**
+   story/bocker/ars-magica-de-natura/tregrunden
 
 .. toctree::
    :caption: Ars Magica — De Usu
    :maxdepth: 1
-   :glob:
 
-   story/bocker/ars-magica-de-usu/README
-   story/bocker/ars-magica-de-usu/**
+   story/bocker/ars-magica-de-usu/magi
 
 .. toctree::
    :caption: Ars Magica — De Creaturis
    :maxdepth: 1
-   :glob:
 
-   story/bocker/ars-magica-de-creaturis/README
-   story/bocker/ars-magica-de-creaturis/**
+   story/bocker/ars-magica-de-creaturis/vadstallets-vaktare
 
 .. toctree::
    :caption: Ars Narrandi
    :maxdepth: 1
-   :glob:
 
-   story/bocker/ars-narrandi/README
-   story/bocker/ars-narrandi/**
+   story/bocker/ars-narrandi/moten-och-mystik
+   story/bocker/ars-narrandi/kampanjens-historia
+   story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet
 
 .. toctree::
    :caption: Scientia Mundi
    :maxdepth: 1
-   :glob:
 
-   story/bocker/scientia-mundi/README
-   story/bocker/scientia-mundi/**
+   story/bocker/scientia-mundi/mundor
+   story/bocker/scientia-mundi/landatlas
 
 .. toctree::
    :caption: Scientia Gentium
    :maxdepth: 1
-   :glob:
 
-   story/bocker/scientia-gentium/README
-   story/bocker/scientia-gentium/**
+   story/bocker/scientia-gentium/folk-och-vardag
+   story/bocker/scientia-gentium/vasendenas-sprak
 
 .. toctree::
    :caption: Scientia Religionum
    :maxdepth: 1
-   :glob:
 
-   story/bocker/scientia-religionum/README
-   story/bocker/scientia-religionum/**
+   story/bocker/scientia-religionum/traditioner
 
 .. toctree::
    :caption: Scientia Creaturarum
    :maxdepth: 1
-   :glob:
 
-   story/bocker/scientia-creaturarum/**
+   story/bocker/scientia-creaturarum/index
 
 .. toctree::
    :caption: Kunskapsunderlag
    :maxdepth: 1
    :glob:
 
-   knowledge/README
    knowledge/**
 
 .. toctree::
@@ -98,9 +81,7 @@ Börja med :doc:`snabbstarten <story/bocker/ars-ludendi/snabbstart>` eller
    :maxdepth: 1
    :glob:
 
-   engineering/README
    engineering/**
-   skills/README
    skills/**
    story/skills/**
 
@@ -109,5 +90,4 @@ Börja med :doc:`snabbstarten <story/bocker/ars-ludendi/snabbstart>` eller
    :maxdepth: 1
    :glob:
 
-   README
    *

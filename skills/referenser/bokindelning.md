@@ -1,6 +1,6 @@
 # Placera spelmaterial i rätt bok
 
-Bokindelningen följer användarens titelval och uppdelning mellan magiska och mundana varelser. [Bokindexet](../../story/bocker/README.md) anger de nio titlarna och deras kataloger under `story/bocker/`. [Besluts- och flyttunderlaget](../../knowledge/bokindelning.md) redovisar tillämpning, källor och granskning.
+Bokindelningen följer användarens titelval och uppdelning mellan magiska och mundana varelser. [Bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) anger de nio titlarna och deras kataloger under `story/bocker/`. [Besluts- och flyttunderlaget](../../knowledge/bokindelning.md) redovisar tillämpning, källor och granskning.
 
 ## Välj innehållets hem
 

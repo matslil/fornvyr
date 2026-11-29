@@ -17,7 +17,7 @@ Speltextens utsagor gäller inom Mundor oavsett historiskt ursprung. En person i
 
 ## När en företeelse införs eller ändras
 
-1. Hitta dess underlag via [kunskapsindexet](../../knowledge/README.md). Länka från underlaget till den konkreta speltexten och ange avsnitt, nummer eller annat stabilt kännetecken. Speltexten behöver ingen länk tillbaka.
+1. Hitta dess underlag via [kunskapsindexet](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md). Länka från underlaget till den konkreta speltexten och ange avsnitt, nummer eller annat stabilt kännetecken. Speltexten behöver ingen länk tillbaka.
 2. För historiska anspråk: ange vad källan stöder, referens, tid, plats och begränsning. Skilj daterat föremål eller text från en senare tolkning, muntlig tradition eller egen slutsats. Skriv vad som faktiskt har lästs, även om det bara är ett abstract.
 3. Ange vad som är skapat för Fornvyr: exempelvis verksam magi, dess villkor, namngivna personer eller förenklande metafysik. Uppgifter om historisk tro är inte belägg för faktisk övernaturlig verkan.
 4. Skriv världens företeelse och reglernas procedur direkt i speltexten. Ta inte med forskningsreferenser, källnoter eller etiketter som ”historiskt belagt”, ”senare uppteckning” eller ”påhittat för spelet”.

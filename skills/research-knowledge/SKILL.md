@@ -5,7 +5,7 @@ description: Undersök historiska eller tekniska kunskapsgap för Fornvyr och do
 
 # Undersök och dokumentera kunskap
 
-Utgå från den aktuella frågan och [kunskapsindexet](../../knowledge/README.md). För material om världen eller reglerna, läs [forskningsunderlag och speltext](../referenser/forskning-och-speltext.md) och [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md).
+Utgå från den aktuella frågan och [kunskapsindexet](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md). För material om världen eller reglerna, läs [forskningsunderlag och speltext](../referenser/forskning-och-speltext.md) och [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md).
 
 1. Skilj användarbeslut, repositoryuppgift, extern källa och egen slutsats. Formulera det historiska eller tekniska anspråket så att det går att pröva.
 2. Återanvänd granskat underlag och undersök väsentliga luckor. Prioritera historiska händelser och förhållanden för 1280. När exakt uppgift saknas, använd dokumentation före eller efter året och bedöm kontinuitet, lokalt sammanhang och kända förändringar. Ange överföringen som en slutsats; rimlig utfyllnad är tillåten utan att bli ett direkt belägg.
