@@ -41,7 +41,17 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :caption: Ars Magica — De Creaturis
    :maxdepth: 1
 
-   story/bocker/ars-magica-de-creaturis/index
+   story/bocker/ars-magica-de-creaturis/inledning
+   story/bocker/ars-magica-de-creaturis/elddrake
+   story/bocker/ars-magica-de-creaturis/basilisk
+   story/bocker/ars-magica-de-creaturis/enhorning
+   story/bocker/ars-magica-de-creaturis/grip
+   story/bocker/ars-magica-de-creaturis/mantikora
+   story/bocker/ars-magica-de-creaturis/fenix
+   story/bocker/ars-magica-de-creaturis/eldsalamander
+   story/bocker/ars-magica-de-creaturis/caladrius
+   story/bocker/ars-magica-de-creaturis/aspidokelon
+   story/bocker/ars-magica-de-creaturis/rokfagel
 
 .. toctree::
    :caption: Ars Narrandi

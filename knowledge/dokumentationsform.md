@@ -29,7 +29,7 @@ Alla nio bilder är genererade med det inbyggda bildverktyget `image_gen`. Ars L
 | [Ars Ludendi](../story/bocker/ars-ludendi/borja-har.md) | Tre människor vid ett bord med tärningar |
 | [De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md) | Träd med rötter och grenar mellan sol och måne |
 | [De Usu](../story/bocker/ars-magica-de-usu/magi.md) | Lärd med bok, örter och eldskål |
-| [De Creaturis](../story/bocker/ars-magica-de-creaturis/index.rst) | Bevingad drake i bestiarieform |
+| [De Creaturis](../story/bocker/ars-magica-de-creaturis/inledning.md) | Bevingad drake i bestiarieform |
 | [Ars Narrandi](../story/bocker/ars-narrandi/moten-och-mystik.md) | Berättare och lyssnare under ett träd |
 | [Scientia Mundi](../story/bocker/scientia-mundi/mundor.md) | Symboliskt världslandskap med berg, vatten och stad |
 | [Scientia Gentium](../story/bocker/scientia-gentium/folk-och-vardag.md) | Resenärer som möts vid en stadsport |

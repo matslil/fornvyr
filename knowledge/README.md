@@ -28,6 +28,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Vilka mänskliga magiutövare finns och hur skiljer sig deras värv? | [Inventering av yrken, ämbeten, konster och gåvor](manskliga-magiutovare.md) |
 | Hur blir De Naturas samband begripliga spelregler i De Usu? | [Pedagogisk omarbetning, regelspårning och gränsfallsgranskning](de-usu-pedagogik.md) |
 | Hur beskrivs verkliga djur, vilka belägg finns och hur fungerar porträttmallen? | [Varelseporträtt: källor, design och granskning](varelseportratt.md) |
+| Vilka sägendjur finns i De Creaturis och hur avgränsas deras gåvor? | [Sägnernas djur: belägg, Mundorval och granskning](sagnernas-djur.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
