@@ -57,6 +57,8 @@ Den operativa regeln finns i [forskningsunderlag och speltext](referenser/forskn
 
 ## Besluts- och ändringshistorik
 
+**Precisering vid granskningen av PR #18:** användaren vill hålla De Natura så regelfri som möjligt och lägga regelmekaniken i De Usu. Ändringshistorik och diskussioner om tidigare versioner hör till knowledge. Bokindelningen och den gemensamma presentationsinstruktionen förtydligas för att hindra att sådana avsnitt återkommer i speltexten. Detta dokumenterar användarens uttryckliga avgränsning; instruktionernas formulering lämnas för granskning i samma PR.
+
 **Bokindelningen:** spelmaterialets tidigare kataloger för regler, värld och äventyr ersätts av nio bokkataloger. [Bokindelningen](referenser/bokindelning.md) styr innehållets hem och regionala varelsevarianter. Arbetsflödenas ansvar är fortsatt skilt från boktitlarna: regler hör till berättelsespåret, källor till knowledge och tekniska verktyg till engineering. Detta följer användarens bokbeställning; den konkreta processanpassningen är agentens genomförande och inte ett separat mänskligt godkännande.
 
 | Datum/underlag | Status och innebörd |

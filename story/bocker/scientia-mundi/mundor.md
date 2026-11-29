@@ -12,6 +12,12 @@ Mundors kartor visar heliga centrum, minnesvärda resor, farliga randland och n�
 
 Den västeuropeiska världskartan har öster uppåt och heliga platser som framträdande orienteringspunkter. Lokala kartor kan visa praktiska vägar och segelleder. Avstånd för en vanlig resa är stabila; en passage till en annan värld kan följa löften, tidpunkter eller platsers samband. En port flyttar inte godtyckligt på sig bara för att spelledaren vill fördröja gruppen.
 
-Olika samhällen ritar olika kartor. En sjöfarare, en teolog och en bonde kan ha olika användbara kunskaper. Kartornas bild av världen och kosmos yttersta form är skilda frågor som de lärda tvistar om.
+Olika samhällen ritar olika kartor. En sjöfarare, en teolog och en bonde kan ha olika användbara kunskaper. Kartorna visar skilda vägar och förbindelser inom samma värld.
+
+## Om jordskivan och himlavalvet
+
+Mundors jord är en skiva under himlavalvet. Stjärnorna är öppningar till andra världar, där gudarna har sina boningar och där de kristnas himmel finns. Helvetet ligger långt under jordskivan. Naturens gudar är däremot invävda i lundar, berg, vatten och annat som omger oss; deras närvaro behöver inte sökas bortom stjärnorna.
+
+Att skåda en öppning är inte att kunna färdas genom den. Om dessa förbindelser, gudarnas kraft och själarnas färd handlar [Magins grundfundament](../ars-magica-de-natura/tregrunden.md).
 
 Läs vidare om [folk och vardagsliv](../scientia-gentium/folk-och-vardag.md), [religioner och traditioner](../scientia-religionum/traditioner.md) och [kampanjens fortsatta historia](../ars-narrandi/kampanjens-historia.md).

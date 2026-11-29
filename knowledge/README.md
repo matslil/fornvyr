@@ -23,6 +23,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur skriver vi med språkens tecken och vilka fontlicenser gäller? | [Typsnitt och inmatning](typsnitt/README.md), [filmanifest](typsnitt/manifest.json) |
 | Vilka skrifter hör till världen omkring 1280 och hur ser en hälsning ut? | [Global skriftförteckning och hälsningsgalleri](skrifter/README.md), [källor](skrifter/kallor.md) och [granskning](skrifter/granskning.md) |
 | Hur fungerar tregrunden och vilka alternativ finns? | [Magins grund](magins-grund.md) |
+| Hur fungerar andar, tillbedjans kraft och själens färd, och hur har den lärda rösten utformats? | [Andar och gudakraft](andar-och-gudakraft.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
