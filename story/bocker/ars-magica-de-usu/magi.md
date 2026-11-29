@@ -112,19 +112,27 @@ En **besvärjelse** utförs genom en inlärd metod. En **ritual** är en organis
 
 En gåva från en gud ger en avgränsad förmåga som kan användas förutsägbart inom sina uttalade villkor. En bön om något utanför förmågan är en begäran till en personlighet med egna mål. Ett framgångsrikt kontaktslag betyder att du blivit hörd, inte att guden måste lyda. Om spelmålet i stället är att vinna hjälp, fastställ vad hjälpen kräver före förhandlingen och respektera ett lyckat resultat.
 
+Gudar får magisk kraft genom sina anhängares tillbedjan och kan förmedla den till troende som verkar i deras namn. Många tillbedjare och få mottagare kan ge stor kraft åt de få; många mottagare kan dela på samma tillflöde. Detta samband beskrivs i [De Natura](../ars-magica-de-natura/tregrunden.md#om-tillbedjans-kraft-och-gudarnas-gåvor). Det ger ingen automatisk bonus utifrån religionens storlek. En rollpersons återkommande gåva behöver fortfarande ett förankrande faktum och en avgränsad specialförmåga. I en tradition där alla utövare kan ta emot gudakraft kan alla få sådan tillgång; det betyder inte att alla behärskar samma gåvor eller redan har dem.
+
+När guden vill satsa större kraft, exempelvis för att rädda en hotad lund, bestämmer gruppen vad hjälpen kan åstadkomma och vilka villkor som gäller innan rollpersonerna handlar. Inom de vanliga förmågornas område används reglerna för omfattning och ritualer. Hjälp som går utanför dessa gränser är ett enastående under enligt nästa stycke. Ett lyckat försök inom en redan etablerad gåva ska fortfarande ge det avtalade resultatet; gudens fördelning används inte som ett dolt skäl att dra tillbaka framgången.
+
 Ett enastående under kan överstiga vanliga ritualers förmåga. Det är då ett gemensamt accepterat inslag i kampanjen, med tydliga följder, inte en extraknapp som bara spelledarens favorit har. Yttersta skaparmakt får inga stridsvärden i grundspelet.
 
 ## Särskilda gränsfall
 
-**Andar och besatthet:** kalla på, förhandla med, binda och fördriva är olika mål. En ande med egen vilja kan säga nej, ljuga och ha relationer. Ett tvång att lämna en kropp kan vara en konflikt; ett enda övertag får inte ta bort den besattas kontroll för alltid. Spelaren behåller inflytande enligt gruppens gränser. En kallad hjälpare är i grundläget ett faktum med fria användanden. Om den ska agera själv behövs ett avtalat personblad; en direkt styrd hjälpares handling använder styrarens tur. Magi ger inga gratis arméer.
+**Andar och besatthet:** en ande utan kroppslig anknytning är svår att uppfatta och tala med. Regelmässig kontakt kräver en passande andemagisk förmåga; Vävkunskap ensam ger ingen sådan tillgång. Ett spöke med svag kroppslig anknytning kan däremot framträda så att även andra ser eller hör det. Vadställets samtal når bara andar knutna till det berörda vattnet, inte varje kroppslös ande. Kalla på, förhandla med, binda och fördriva är olika mål. En ande med egen vilja kan säga nej, ljuga och ha relationer. Ett tvång att lämna en kropp kan vara en konflikt; ett enda övertag får inte ta bort den besattas kontroll för alltid. Spelaren behåller inflytande enligt gruppens gränser. En kallad hjälpare är i grundläget ett faktum med fria användanden. Om den ska agera själv behövs ett avtalat personblad; en direkt styrd hjälpares handling använder styrarens tur. Magi ger inga gratis arméer.
 
 **Död och läkande:** ett rörligt lik kan vara ett vävmönster utan egen vilja. Ett återvänt spöke har egen vilja. Att återföra en viss död person kräver mer än att reparera kroppen: personens kontinuitet, vilja och vägen tillbaka måste hanteras i ett stort projekt. Modellen gör detta möjligt som berättelse men inte till en allmän startförmåga. Läkande återskapar inte förbrukade material eller ogjorda uppoffringar.
+
+En guds band till anhängaren kan bevara själen vid döden, men räddar inte kroppen i dödsögonblicket. Barmhärtighetens bön behandlar fortfarande en levande persons skada; den stoppar inte en redan inträffad död. Om gruppen senare försöker återföra den döde måste projektet också hantera var själen finns och gudens beslut om den. En grav ger inte automatiskt tillgång till en själ som förts till en annan boning. Andemagi kan nå en förfader som förenats med naturen om förmågan och den konkreta förbindelsen medger det; ett sådant samtal återuppväcker inte den döde.
 
 **Spådom:** ett lyckat försök ger en sann, användbar ledtråd inom den avtalade frågan. Spelledaren får beskriva ett villkorligt framtida skeende, men inte bestämma en spelares framtida val. Skriv gärna ”om ingen ingriper …”. Ett otydligt svar som inte kan användas är ingen framgång.
 
 **Illusion:** ändrar vad sinnen uppfattar, inte vad som kan bära vikt. En skenbro håller ingen vagn. Att faktiskt göra den bärande kräver fysisk form och en annan avgränsning.
 
 **Andra världar:** en port är en väg mellan platser med egna regler och invånare, inte en tom ficka där allt lyder besökaren. Bestäm destination, ankare, tidens gång, vem som kan passera och hur gruppen kan återvända. Pröva att öppna vägen; spela sedan resan. En rollperson i andegestalt lämnar en sårbar kropp och behöver en återväg.
+
+Stjärnorna är verkliga öppningar till andra världar, men att se en stjärna ger varken en förmåga att nå den eller ett fungerande portankare. Helvetet under jordskivan och naturgudarnas närvaro i landskapet har andra vägar. Samma krav på avgränsad förmåga, förbindelse och avtalad resa gäller.
 
 **Motmagi:** identifiera vad som bär effekten, nå det och bryt eller ändra det. Ett ankare kan ofta påverkas utan magi: slå sönder en ristad sten, släck ljuset eller få den bundna personen att uppfylla ett löfte. Vävkunskap är en möjlighet, inte det enda sättet för gruppen att handla.
 

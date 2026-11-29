@@ -1,5 +1,7 @@
 # Tregrunden och alternativa magisystem
 
+**Status efter preciseringen 2026-11-29:** detta är den tidigare alternativprövningen. [Andar och gudakraft](andar-och-gudakraft.md) dokumenterar de nya användarpremisserna och aktuell speltext: livsvilja (tidigare livskraft) utan kroppslig anknytning förekommer som andar, gudar får kraft genom tillbedjan och tar hand om anhängares själar, stjärnorna leder till gudavärldar, helvetet ligger under jordskivan och naturgudarna är invävda i naturen. Raderna nedan om öppen kosmologi och modellens kännedom återger det äldre arbetsläget; De Natura har nu en lärd berättarröst i världen. Mekanisk modell B och principerna om förbindelse, egen vilja och bestående verkan används fortsatt. De äldre alternativen ger inte konkurrerande regler till den nya texten.
+
 **Rekommendation:** behåll livskraft, fysisk form och magisk väv som en enkel modell för design och spel. Lägg till tydliga regler för förbindelser, kontinuitet och egen vilja. Låt lokala traditioner bestämma hur förmågor lärs, används och förstås. Gör inte modellen till en universell historisk troslära.
 
 Den föreslagna tregrunden kan beskriva de efterfrågade magiska fenomenen, men de tre orden ensamma räcker inte för att härleda regler eller lösa alla logiska motsägelser. Särskilt medvetande, eld, materia och gudomlighet behöver avgränsas. Detta dokument redovisar både fungerande tillämpningar och vad som kräver ett ytterligare designbeslut.
