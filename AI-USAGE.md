@@ -1,5 +1,7 @@
 # AI-användning i grundutkastet
 
+På användarens beställning 2026-11-29 har AI förtecknat atlasens 67 landsposter med kultur, religion och sociala normer, föreslagit 36 regionala landsböcker och skrivit **Nordens ting och kyrkor** i elva kapitel. AI har valt indelning och berättarröst, gjort kompletterande historiska källkontroller, skrivit regional natur- och handelsprosa samt gestaltat lokala väsen utifrån Mundors premisser. [Underlaget](knowledge/landsbocker-och-norden.md) skiljer atlasens täckning från en fullständig historisk statsförteckning och redovisar belägg, extrapolering, världsval och faktisk egenkontroll. Bokantalet är ett förslag; de nio huvudböckerna består. Mänsklig historisk expertgranskning och läsarprövning är inte genomförda.
+
 Som andra del av samma beställning har AI skrivit tio illustrerade sägendjur i Ars Magica — De Creaturis med den gemensamma porträttmallen. AI har granskat äldre motiv, skapat tio bilder och avgränsade väsensförmågor samt jämfört dem med De Natura och De Usu. [Källor, val och egen granskning](knowledge/sagnernas-djur.md) redovisar också senare belägg och begränsningar. Ingen mänsklig expertgranskning eller provspelning påstås.
 
 
