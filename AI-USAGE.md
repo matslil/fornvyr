@@ -1,5 +1,8 @@
 # AI-användning i grundutkastet
 
+Som andra del av samma beställning har AI skrivit tio illustrerade sägendjur i Ars Magica — De Creaturis med den gemensamma porträttmallen. AI har granskat äldre motiv, skapat tio bilder och avgränsade väsensförmågor samt jämfört dem med De Natura och De Usu. [Källor, val och egen granskning](knowledge/sagnernas-djur.md) redovisar också senare belägg och begränsningar. Ingen mänsklig expertgranskning eller provspelning påstås.
+
+
 På användarens beställning efter PR #21 har AI skrivit en gemensam varelsemall och tolv djurporträtt i Scientia Creaturarum, skapat tolv bilder med det inbyggda bildverktyget och utformat separata regelrutor. AI har granskat historiska motiv och zoologiskt underlag samt skapat spelvärden och mötesförslag. [Underlag och faktisk granskning](knowledge/varelseportratt.md) skiljer belägg, extrapolering och nya designval. Mänsklig expertgranskning och provspelning återstår. Befintliga licensvillkor gäller.
 
 

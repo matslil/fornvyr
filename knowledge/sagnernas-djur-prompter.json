@@ -1,0 +1,72 @@
+[
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/elddrake.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One medieval fire dragon, dark moss-green scales and rusty red wing membranes, long sinuous neck and tail, four clawed legs and two distinct bat-like wings folded upward, standing in profile, a small single flame escaping its mouth. Thoughtful intelligent eyes, not cartoonish.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/basilisk.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One medieval basilisk, a small chimeric creature with a rooster-like crested head and hooked beak, two bird legs, two small folded membranous wings, and a single long snake tail; ochre and dark green, tiny crown-shaped red comb, piercing amber eye. No laser beams.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/enhorning.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One small goat-like medieval unicorn, white coat, slender cloven hooves, small beard, one single long straight spiralled ivory horn in the middle of the forehead, long tufted tail, alert graceful posture in profile. Four legs, no extra horns, not a modern white riding horse.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/grip.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One griffin, eagle head with small pointed feather ears, hooked beak, golden eagle wings partly spread, two eagle front legs with talons and two lion hind legs, tawny lion hindquarters and long lion tail, standing in heraldic three-quarter profile. Coherent six-limbed anatomy: four legs and two wings, no extra limbs.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/mantikora.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One medieval manticore, blood-russet lion body, a strangely human but non-specific adult male face with blue-grey eyes, small rounded ears and a short mane; four leonine legs, a single segmented scorpion tail curving over its back with a pointed sting. Mouth slightly open showing several rows of sharp teeth. No wings, no clothing, no gore, no recognizable person.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/fenix.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One phoenix, elegant eagle-sized bird with red and gold feathers, small golden crest and long flowing tail, standing above a little nest of aromatic twigs with a few low flames. Two bird legs and two half-open feathered wings, full body visible, no fire covering the anatomy.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/eldsalamander.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One legendary fire salamander, a small sleek black amphibian with clear golden-yellow spots, four short legs and one long continuous tail, walking calmly over a small patch of glowing coals and low flames without injury. Smooth skin, no wings, no dragon horns.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/caladrius.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One caladrius, a pure white legendary healing bird about the size of a thrush, with entirely white plumage, slim pale beak, two pale bird legs, dark small eyes, standing alert in three-quarter profile, one wing partly lifted toward a subtle sunlit glow. Not an angel, no halo, no cross, no human face.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/aspidokelon.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One enormous mythical island-whale as a small clear cutaway-style bestiary vignette: a whale-shaped gray sea creature with broad back covered in a small layer of sand, tufts of grass and two tiny shrubs. Show entire whale body, two pectoral fins and horizontal tail flukes just below a thin turquoise waterline, and its island-like back above water. One tiny empty medieval wooden boat beside it for scale, no people, no buildings, no labels.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  },
+  {
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/rokfagel.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One colossal roc bird resembling a tawny golden eagle with exactly two legs and two broad feathered wings fully spread, powerful hooked beak and enormous talons, landing on a small rocky ledge. A few tiny shrubs and one naturally shed huge feather at the ledge suggest extraordinary scale. Full wingspan, feet and tail within frame. It must be entirely a bird, no lion body, no dragon anatomy, no rider.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i sagnernas-djur.md."
+  }
+]
