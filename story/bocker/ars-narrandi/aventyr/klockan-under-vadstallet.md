@@ -87,7 +87,7 @@ Fakta: **Invigd hos vadställets väktare**; **Lovar för mycket för att slippa
 
 Färdigheter: Undersöka +4; Vävkunskap och Vilja +3; Empati, Bildning och Vältalighet +2; Hantverk, Smidighet, Färdas och Vildmark +1.
 
-Förmågor: Vadställets samtal; Väktarens gräns; Bindningens upplösare, enligt magikapitlet.
+Förmågor: Vadställets samtal; Väktarens gräns; Bindningens upplösare, enligt [förmågeförteckningen](../../ars-magica-de-usu/formagor.md#förmågor-att-börja-med).
 
 Stress: kropp 3, själ 6. Utrustning: stav, märksnöre, krita och en silverring som betyder mycket för henne. Ringen kan erbjudas i en större ritual men är ingen obegränsad bränslereserv.
 

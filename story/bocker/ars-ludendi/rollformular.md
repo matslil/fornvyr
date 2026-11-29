@@ -58,9 +58,9 @@ Vid Styrka eller Vilja +5: ytterligare lindrig plats för motsvarande skadetyp. 
 
 ## För magiska utövare
 
-Faktum om traditionen: __________
+Faktum om tillgången (egen natur, lärdom, förbund eller gudagåva): __________
 
-För varje magisk förmåga: vad får den göra, med vilken handling och färdighet, på vem eller vad, med vilket medel, och vad ligger utanför?
+För varje magisk förmåga: vad får den göra, med vilken handling och färdighet, på vem eller vad, med vilket medel, och vad ligger utanför? Använd [förmågemallen](../ars-magica-de-usu/formagor.md#skriv-en-egen-förmåga).
 
 Aktiva bindningar (högst två upprätthållna effekter per person):
 
@@ -70,6 +70,8 @@ Aktiva bindningar (högst två upprätthållna effekter per person):
 | | | | | |
 
 Löften, skulder och förbannelser med bestående följder:
+
+Aktiva permanenta magiska föremål (högst två på personen): __________
 
 ## Grupp och kampanj
 

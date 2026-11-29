@@ -16,6 +16,7 @@ Fyra handlingar, fakta (Fates aspekter), ödespoäng och följder som förändra
 | Rollpersonsbakgrund | Egen händelse och två gästspel som fyller förankring, relation och fritt faktum | Gemensamma minnen och relationer med oförändrat antal platser för personliga fakta; kräver en stunds gemensam förberedelse |
 | Färdigheter | 16 breda färdigheter, bland annat Färdas, Vildmark och Läkekonst | Passar resor och lokala samhällen; Lönndom och Vältalighet blir bredare och behöver följas i provspelning |
 | Magi | Vävkunskap och avgränsade förmågor | Kunskap ensam ger inte allmän övernaturlig tillåtelse |
+| De Usu som läsväg | Introduktion → förmågor → användning → ritualer → fenomen | De Naturas samband omsätts i direkt regelprosa; [spårning och preciseringar](de-usu-pedagogik.md) redovisar tillämpning och kvarvarande provspelningsbehov. |
 | Komplikation | Gratis att avböja erbjudandet | Mer spelarinflytande; kan ge för få ödespoäng om gruppen sällan accepterar problem |
 | Stress | Två spår, enpoängsrutor, Styrka/Vilja | Bekant Fate-struktur och tydlig skillnad mot riktiga skador |
 | Utrustning | Ingen generell vapen- eller rustningsräkning | Färre bonusar; särskilt viktig utrustning beskrivs med faktum/förmåga |

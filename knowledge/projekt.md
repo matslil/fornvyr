@@ -28,6 +28,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**De Usu efter merge av PR #20:** användaren beställer en regelteknisk tillämpning av De Natura och en pedagogisk omstrukturering för nya spelare. De Usu ska använda direkt och enkelt språk till spelarna, inte en lärd mans röst från tidsåldern. [Regelspårningen](de-usu-pedagogik.md) redovisar den femdelade läsordningen, bevarade grundvärden och förmågor, nya preciseringar och faktisk kontroll. [Bokens introduktion](../story/bocker/ars-magica-de-usu/magi.md) börjar med tillgång och ett konkret försök; specialfallen läses vid behov.
+
 **Komplettering efter merge av PR #19:** användaren beställer en samlad genomgång av mänskliga yrken och utövare som kan använda magi, som tillägg till utredningen om verkningssätt. [Inventeringen](manskliga-magiutovare.md) spårar de utspridda omnämnandena och skiljer befintliga uppgifter från härledda benämningar. [Kapitlet](../story/bocker/ars-magica-de-natura/manskliga-utovare.md) placeras efter verkningssätten och förklarar lärande, metoder, förbindelser och begränsningar i samma lärda, regelfria form. Yrke eller religiöst ämbete ger inte automatiskt magisk förmåga; värven överlappar och blir inte nya regelklasser.
 
 **Utredning efter De Natura:** användaren beställer en genomgång av övernaturliga fenomen och förmågor hos väsen och raser, en förklaring av hur de behöver fungera enligt befintlig De Natura och en lärd kategorisering omkring 1280. Uppdraget omfattar en utredande speltext om vilka som använder mekanismerna och hur. [Inventeringen](magins-verkningssatt.md) redovisar omfattning, källor och agentens föreslagna indelning; [kapitlet](../story/bocker/ars-magica-de-natura/verkningssatt.md) är regelfri världsprosa.
