@@ -12,8 +12,8 @@
   <a class="wordmark" href="{{ pathto(root_doc) }}">Fornvyr</a>
   <span class="masthead-motto">Mundor · Anno MCCLXXX</span>
   <nav aria-label="Genvägar">
-    <a href="{{ pathto('story/bocker/README') }}">Böckerna</a>
-    <a href="{{ pathto('story/bocker/ars-ludendi/snabbstart') }}">Börja spela</a>
+    <a href="{{ pathto('index').rstrip('#') }}#books-title">Böckerna</a>
+    <a href="{{ pathto('story/bocker/ars-ludendi/snabbstart').rstrip('#') }}#chapter-start">Börja spela</a>
     <a href="{{ pathto('search') }}">Sök</a>
   </nav>
 </header>

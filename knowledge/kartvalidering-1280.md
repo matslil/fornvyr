@@ -2,7 +2,7 @@
 
 **Historisk granskningsrapport:** den här bedömningen avser revisionen nedan. Efterföljande rättelser redovisas i [kartrevisionen](kartrevision-1280.md). Den länkade TSV-inventeringen har uppdaterats till den nya kartan; den äldre inventeringen med 490 objekt finns i Git vid `327f5b4a5d9b`.
 
-**Arkiverad granskning:** [Detaljatlasen är nu Mundors gällande karta](atlas/README.md). Följande granskning avser det äldre kartutkastet och dess dåvarande leveransvillkor.
+**Arkiverad granskning:** [Detaljatlasen är nu Mundors gällande karta](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md). Följande granskning avser det äldre kartutkastet och dess dåvarande leveransvillkor.
 
 Granskat 2026-11-17. Basrevision: `f5e1ee13f438`, andra kartutkastet. Berört spelmaterial: [Mundor 1280, SVG-original](../story/bocker/scientia-mundi/kartor/mundor-1280.svg). Uppdraget omfattar förbättrade båtar och drakar samt kontroll av geografi och namn. Leveransen stannade på den lokala kartgrenen utan PR.
 

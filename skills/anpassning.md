@@ -14,7 +14,7 @@ Sökvägarna i första kolumnen avser WoW-revisionen ovan.
 
 | WoW-underlag | Lokalt hem | Anpassning och skäl |
 | --- | --- | --- |
-| AGENTS.md, skills/README.md, workflows/adopt-existing-project.md | [AGENTS](../AGENTS.md), [skillindex](README.md), [projektdefinition](../knowledge/projekt.md) | Uppdrag väljer ett arbetsflöde; instruktionerna finns i repot och kan läsas utan global skillinstallation. Befintliga dokument återanvänds. |
+| AGENTS.md, skills/README.md, workflows/adopt-existing-project.md | [AGENTS](../AGENTS.md), [skillindex](https://github.com/matslil/fornvyr/blob/main/skills/README.md), [projektdefinition](../knowledge/projekt.md) | Uppdrag väljer ett arbetsflöde; instruktionerna finns i repot och kan läsas utan global skillinstallation. Befintliga dokument återanvänds. |
 | core/authority.md och core/change-workflow.md | [AGENTS](../AGENTS.md), [handle-request](handle-request/SKILL.md) | Användarens mandat, avgränsade uppdrag och granskade ändringar behålls. Svar på frågor kräver ingen PR. Redan beställd implementation fortsätter utan upprepade tillståndsfrågor; processförslag granskas i PR. |
 | skills/research-knowledge/SKILL.md | [research-knowledge](research-knowledge/SKILL.md) | Källkritik specialiseras för kultur, plats och tid omkring 1280. Tro och praktik skiljs från verklig övernaturlig verkan, som är ett världsval. |
 | skills/verify-output/SKILL.md | [verify-output](verify-output/SKILL.md) | Räkneexempel, begriplighet, alternativa handlingar och kontinuitet ersätter programtester för speltext. Teknisk kontroll kan inte bevisa spelglädje. |
@@ -22,7 +22,7 @@ Sökvägarna i första kolumnen avser WoW-revisionen ovan.
 | story/skills/develop-story/SKILL.md och story/knowledge/guidelines.md | [develop-story](../story/skills/develop-story/SKILL.md) | Värld, kulturer och äventyr behandlas som spelbart material. Aktörers motiv, ledtrådar, oväntade val och bestående följder får egna kontroller. |
 | Samma story-skill: regler, förgrenat innehåll och användbarhet vid spelbordet | [develop-rules](../story/skills/develop-rules/SKILL.md) | Egen lokal specialisering för användarens pedagogiska mål: syfte → procedur → exempel → undantag. Regel- och magiföljder prövas separat från berättarteknik. |
 | engineering/README.md, engineering/core/ och develop-system-increment | [develop-tool](../engineering/skills/develop-tool/SKILL.md) | Behov → krav → realisering → verifiering behålls, liksom livscykelfrågor. Aktiveras först för ett faktiskt verktyg och använder Topal. |
-| core/output.md: modulstruktur och kunskapsägare | [kunskapsindex](../knowledge/README.md), scoped skills | Spelunderlag samlas i befintliga knowledge. Verktyg får eget tekniskt underlag under engineering när de finns. Inga tomma moduler skapas. |
+| core/output.md: modulstruktur och kunskapsägare | [kunskapsindex](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md), scoped skills | Spelunderlag samlas i befintliga knowledge. Verktyg får eget tekniskt underlag under engineering när de finns. Inga tomma moduler skapas. |
 | core/output.md: AI-ursprung och tillfälliga filer | [AI-USAGE](../AI-USAGE.md), [verify-output](verify-output/SKILL.md), [handle-request](handle-request/SKILL.md), tmp/ i .gitignore | Befintlig avgränsning för AI-arbete respekteras; inget antagande om äldre författarskap. Enligt användarens precisering 2026-11-28 ska tillfälliga arbetsfiler och verktygscacher ligga under repositoryts ignorerade tmp/, inte systemets potentiellt RAM-baserade /tmp. |
 
 ## Viktiga lokala avgränsningar

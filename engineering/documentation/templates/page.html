@@ -1,38 +1,41 @@
 {% extends "!page.html" %}
-{% from "books.html" import books, shelf with context %}
+{% from "books.html" import books, shelf, cover, contents with context %}
 
 {% block body %}
-<div class="folio{% if pagename == 'index' %} library{% endif %}{% if pagename.startswith('story/bocker/') and pagename.endswith('/README') and pagename != 'story/bocker/README' %} book-opening{% endif %}">
+<div class="folio{% if pagename == 'index' %} library{% endif %}">
 {% if pagename == 'index' %}
   <section class="library-intro" aria-labelledby="library-title">
     <p class="eyebrow">Nio böcker · En gemensam värld</p>
     <h1 id="library-title">Fornvyr</h1>
     <p class="lead">Människor, makter och märkliga väsen.<br>En värld som förändras av er berättelse.</p>
     <p>Ett svenskt bordsrollspel i Mundor, med början år 1280.</p>
-    <a class="start-link" href="{{ pathto('story/bocker/ars-ludendi/snabbstart') }}">Öppna snabbstarten <span aria-hidden="true">→</span></a>
+    <a class="start-link" href="{{ pathto('story/bocker/ars-ludendi/snabbstart') }}#chapter-start">Öppna snabbstarten <span aria-hidden="true">→</span></a>
   </section>
   <section aria-labelledby="books-title">
     <h2 id="books-title" class="shelf-title">Fornvyrs böcker</h2>
     {{ shelf() }}
   </section>
   <aside class="library-notes" aria-label="Om projektet">
-    <p><a href="{{ pathto('knowledge/README') }}">Kunskapsunderlag</a><br>Källor, forskning och designval.</p>
-    <p><a href="{{ pathto('README') }}">Om Fornvyr</a><br>Projektet och hur du bidrar.</p>
+    <p><a href="{{ pathto('knowledge/projekt') }}">Om Fornvyr</a><br>Projektets inriktning och omfattning.</p>
+    <p><a href="{{ pathto('CONTRIBUTING') }}">Bidra till Fornvyr</a><br>Villkor för bidrag till projektet.</p>
   </aside>
   <details class="full-contents">
     <summary>Fullständig innehållsförteckning</summary>
-    {{ toctree(collapse=False, maxdepth=1, includehidden=True) | replace('class="caption" role="heading"', 'class="caption" role="heading" aria-level="2"') }}
+    {{ contents(collapse=False) }}
   </details>
 {% else %}
-  {% if pagename.startswith('story/bocker/') and pagename != 'story/bocker/README' %}
+  {% if pagename.startswith('story/bocker/') %}
     <nav class="chapter-trail" aria-label="Bokens plats">
-      <a href="{{ pathto('story/bocker/README') }}">Böckerna</a>
-      {% for slug, name, subtitle in books if pagename.startswith('story/bocker/' ~ slug ~ '/') %}
-      <span aria-hidden="true"> / </span><a href="{{ pathto('story/bocker/' ~ slug ~ '/README') }}">{{ name }}</a>
+      <a href="{{ pathto('index') }}#books-title">Böckerna</a>
+      {% for slug, name, subtitle, first in books if pagename.startswith('story/bocker/' ~ slug ~ '/') %}
+      <span aria-hidden="true"> / </span><a href="{{ pathto('story/bocker/' ~ slug ~ '/' ~ first) }}">{{ name }}</a>
       {% endfor %}
     </nav>
   {% endif %}
-  {{ super() }}
+  {% for slug, name, subtitle, first in books if pagename == 'story/bocker/' ~ slug ~ '/' ~ first %}
+    {{ cover(slug, name, subtitle) }}
+  {% endfor %}
+  <div id="chapter-start" tabindex="-1">{{ super() }}</div>
 {% endif %}
 </div>
 {% if pagename != 'index' and (prev or next) %}

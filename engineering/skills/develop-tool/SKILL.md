@@ -5,7 +5,7 @@ description: Utveckla eller rätta ett faktiskt beställt Topal-verktyg för For
 
 # Utveckla ett Topal-verktyg
 
-Aktivera först när ett konkret programverktyg ingår i uppdraget. Läs [engineering](../../README.md), [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md) och berörda spelregler. Ett nytt spelkapitel eller en handräknad regelkontroll är inte ett verktygsuppdrag.
+Aktivera först när ett konkret programverktyg ingår i uppdraget. Läs [engineering](https://github.com/matslil/fornvyr/blob/main/engineering/README.md), [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md) och berörda spelregler. Ett nytt spelkapitel eller en handräknad regelkontroll är inte ett verktygsuppdrag.
 
 ## Behov, lösning och implementation
 

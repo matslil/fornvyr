@@ -85,3 +85,25 @@ Kontrollerna kördes med Python 3.14.7 på Linux. Browserproven använde Playwri
 | Faktisk Read the Docs-drift | **Ej körd.** Gemensam mall och lokal körning är kontrollerade; ingen publicering eller integration med tjänstens egna tillägg och versionsväljare har verifierats. |
 
 Kunskapsändringen är ett nytt formunderlag med beläggens räckvidd, skapade motiv och avvägningen mellan gotisk prägel och modern läsbarhet. Projektets AI-redovisning och erkännanden är uppdaterade. Användaren gav efter förhandsvisningen positiv återkoppling på presentationen och beställde en PR; detta redovisas i formunderlaget. Historisk expertgranskning, fullständig tillgänglighetsgranskning och kontroll i andra webbläsare återstår; tekniska resultat utgör inte sådana godkännanden.
+
+## Tillägg: boknavigering utan README 2026-11-29
+
+Basrevision `409cb8035d32`, efter merge av PR #14. Användaren vill att boktiteln i innehållet öppnar omslaget följt av första kapitlet och att kapitellänken öppnar texten direkt. Användaren preciserade: **alla README-filer ska endast användas i repot**. Detta ersätter DOC-1:s tidigare omfattning för just README-filer.
+
+`conf.py` undantar både rotens och underkatalogernas `README.md`. De nio bokrubrikerna länkar till respektive första kapitels sida; omslaget infogas före kapiteltexten av sidmallen. Kapitellänken får ankaret `#chapter-start`. Samma makro används i sidnavigationen och startsidans fullständiga innehållsförteckning. Bokhyllan och brödsmulorna öppnar också boken. Scientia Creaturarum saknar ännu kapitel och får därför en minimal omslagssida utan kapitellänk. Inga nya spelkapitel har skrivits.
+
+Kapitelordningen anges uttryckligen i `index.rst`, enligt böckernas befintliga README-listor. I Ars Ludendi kommer snabbstarten först. Omslagen kopieras genom relativa symboliska länkar under `assets/_images`, med samma standardmekanism som atlasen. De är därmed oberoende av README-publicering. Böckernas README-filer och alla befintliga spelkapitel är oförändrade.
+
+Hänvisningar från publicerade dokument till README-underlag går till motsvarande filer under GitHubs `main`. Detta omfattar även referenser till forskningsgallerier och processindex som ligger i README-filer. Innehållet kopieras inte till ersättningssidor. För lokal agentanvändning förtydligar AGENTS att motsvarande README läses ur utcheckningen. Övriga ändringar i skills är endast länkbyten, utan nya befogenheter eller ändrade arbetsflöden. Formunderlagets boklänkar öppnar istället de publicerade böckerna.
+
+### Kontroller och begränsningar
+
+- **Pass:** rent `make docs` med varningar som fel. 58 dokumentsidor plus söksida och allmänt index. Samtliga 22 README-filer saknas i Sphinx dokumentmängd och i publicerade HTML-, käll- och nedladdningsfiler.
+- **Pass:** lokala HTML-länkar, bildmål och HTML-/SVG-ankare kontrollerades över hela bygget. Nio omslag samt font- och licensfiler stämmer byte för byte respektive med manifestets kontrollsummor. GitHub-hänvisningarnas filsökvägar kontrollerades mot repot; extern tillgänglighet ingår inte i den kontrollen.
+- **Pass:** Chromium 159 via Playwright, alla nio böcker vid 1440, 390 och 320 pixlars bredd. Boktiteln öppnar omslaget; de åtta böcker som har kapitel har fungerande hopp till första kapiteltexten, även från samma sida. Scientia Creaturarum har ingen dubblerad innehållspost. Inga sidbredder svämmade över. Korta kapitel kan nå sidans slut innan rubriken når fönstrets överkant; texten blir synlig direkt.
+- **Pass inom provets omfattning:** Axe 4.14.1 rapporterade inga WCAG 2 A/AA- eller 2.1 AA-överträdelser på startsidan, snabbstarten och den kapitellösa bokens sida. Startsidan hade en ofullständig automatisk kontrastbedömning. Ingen fullständig tillgänglighetsgranskning påstås.
+- **Pass:** separat strikt Sphinx-bygge och samma browserprov under språk- och versionsprefixet `/sv/latest/`. Desktop- och mobilbilder av omslaget följt av snabbstarten granskades visuellt.
+- **Pass:** bok- och kapitellänkar fungerar utan JavaScript. Sökning efter `magi` ger dokumentträffar utan README-mål; kapitlen har inte dubblerats i sökindexet.
+- **Befintligt fel:** efter att sökträffarna visats kastar Sphinx 8.2.3 ett JavaScript-fel i `_finishSearch` när den svenska pluralöversättningen används för statusraden. Felet reproducerades även i det sparade bygget från föregående leverans; `translations.js`, `doctools.js` och `searchtools.js` är identiska mellan byggena. Detta rättar den tidigare granskningens alltför breda uppgift om avsaknad av browserfel. Sökresultaten och deras länkar fungerar; statusfelet återstår i standardberoendet.
+
+Granskningen är AI:s egen tekniska kontroll. Faktiskt bygge och tjänstetillägg på Read the Docs samt mänsklig bedömning av navigationen ingår inte i de lokala resultaten. Tillfälliga kontrollskript och skärmbilder finns under `tmp/docs-review` och distribueras inte.

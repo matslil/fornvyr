@@ -8,7 +8,7 @@ De nio nya bokomslagen är AI-genererade för Fornvyr. Inga historiska reprodukt
 
 ## Skriftgalleri 2026-11-28
 
-[Skriftgalleriet](knowledge/skrifter/README.md) är nysatt med de tidigare krediterade språkfonterna samt Noto-projektets typsnitt, SIL:s Padauk och **Nithya Ranjana** av Ek Type med stöd av Callijatra. Ranjana-projektets huvudbidragsgivare är Tathagata Biswas, Noopur Datye, Ananda K. Maharjan och Sarang Kulkarni. Dessa historiska skriftfonter används enligt SIL OFL; galleriet distribuerar satta SVG-dokument, inga nya fontbinärer. [Registret](knowledge/skrifter/register.json) anger använda fontnamn, versioner och kontrollsummor. Typsnittslicenserna ändras inte av Fornvyrs projektlicens.
+[Skriftgalleriet](https://github.com/matslil/fornvyr/blob/main/knowledge/skrifter/README.md) är nysatt med de tidigare krediterade språkfonterna samt Noto-projektets typsnitt, SIL:s Padauk och **Nithya Ranjana** av Ek Type med stöd av Callijatra. Ranjana-projektets huvudbidragsgivare är Tathagata Biswas, Noopur Datye, Ananda K. Maharjan och Sarang Kulkarni. Dessa historiska skriftfonter används enligt SIL OFL; galleriet distribuerar satta SVG-dokument, inga nya fontbinärer. [Registret](knowledge/skrifter/register.json) anger använda fontnamn, versioner och kontrollsummor. Typsnittslicenserna ändras inte av Fornvyrs projektlicens.
 
 Tengwar-sättningen använder Benjamin Babuts **Glǽmscribe** (AGPL) som arbetsverktyg. New Ithkuil-provet är komponerat med **@zsnout/ithkuil 0.1.122** av Zachary Sakowitz; [MIT-meddelandet](knowledge/skrifter/ITHKUIL-GLYPHS-LICENSE.txt) medföljer teckenbilden. HarfBuzz och fontTools har använts för sättning och konturuttag. Inga modifierade program eller webbtjänster distribueras med galleriet. [Källredovisningen](knowledge/skrifter/kallor.md) skiljer lästa originaltexter, facköversikter, ordböcker och egna rekonstruktioner. Ingen anknytning till eller granskning av källornas upphovspersoner påstås.
 
@@ -18,7 +18,7 @@ Språkunderlaget refererar till modeller skapade av J.R.R. Tolkien (Quenya, Sind
 
 Fornvyrs tidigare Neo-Khuzdulprov är en självständig liten rekonstruktion efter användarbeslut. Det återanvänder inte The Dwarrow Scholars utbyggnad eller läromaterial. Språkbesluten innebär inte att ett sådant lexikon har importerats.
 
-De medföljande typsnitten i [typsnittskatalogen](knowledge/typsnitt/README.md) är oförändrade tredjepartsfiler med egna villkor:
+De medföljande typsnitten i [typsnittskatalogen](https://github.com/matslil/fornvyr/blob/main/knowledge/typsnitt/README.md) är oförändrade tredjepartsfiler med egna villkor:
 
 | Typsnitt | Upphov | Licens |
 | --- | --- | --- |
@@ -32,9 +32,9 @@ De medföljande typsnitten i [typsnittskatalogen](knowledge/typsnitt/README.md) 
 
 Filer, revisioner, källor och kontrollsummor anges i [manifestet](knowledge/typsnitt/manifest.json). Licens- och upphovsmeddelanden medföljer varje typsnitt. Projektets CC BY-NC-licens ersätter inte dessa villkor. High Valyrians tidigare provfont och skriftbilder återpubliceras inte eftersom tillåtande återdistributionsvillkor inte har verifierats.
 
-De lokala ljudförsöken använde eSpeak NG och FFmpeg samt ElevenLabs `eleven_v4` med biblioteksrösterna Bloom och Magnus. Inga röstkloner skapades. Dessa ljudfiler och deras äldre skriftutkast är lokalt arkiverade och ingår inte i PR:n. [Provsammanfattningen](knowledge/sprakprov/README.md) bevarar metod, omfattning och användarens återkoppling.
+De lokala ljudförsöken använde eSpeak NG och FFmpeg samt ElevenLabs `eleven_v4` med biblioteksrösterna Bloom och Magnus. Inga röstkloner skapades. Dessa ljudfiler och deras äldre skriftutkast är lokalt arkiverade och ingår inte i PR:n. [Provsammanfattningen](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md) bevarar metod, omfattning och användarens återkoppling.
 
-Den separat sparade profilen **Fornvyr – drake** skapades med ElevenLabs Voice Design (`eleven_ttv_v3`) från en AI-formulerad, av användaren godtagen beskrivning och användarens önskemål om mer guttural klang. Användaren valde vilket förslag som sparades. Det är en ny genererad röst, ingen bearbetning av Magnus eller klon av en verklig person. [Profilens uppgifter](knowledge/sprakprov/README.md) dokumenteras i repositoryt; själva röstmodellen och provljudet distribueras inte här och omfattas inte av projektets licens.
+Den separat sparade profilen **Fornvyr – drake** skapades med ElevenLabs Voice Design (`eleven_ttv_v3`) från en AI-formulerad, av användaren godtagen beskrivning och användarens önskemål om mer guttural klang. Användaren valde vilket förslag som sparades. Det är en ny genererad röst, ingen bearbetning av Magnus eller klon av en verklig person. [Profilens uppgifter](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md) dokumenteras i repositoryt; själva röstmodellen och provljudet distribueras inte här och omfattas inte av projektets licens.
 
 ## Tidigare material
 

@@ -4,12 +4,14 @@
 
 ## Läs och välj arbetsflöde
 
-1. Läs [README](README.md) och [projektdefinitionen](knowledge/projekt.md). Användarens instruktioner styr uppdraget.
-2. Välj relevant arbetsflöde i [skills/README.md](skills/README.md) och läs dess SKILL.md. Vid nytt eller korrigerat uppdrag används [handle-request](skills/handle-request/SKILL.md).
+1. Läs [README](https://github.com/matslil/fornvyr/blob/main/README.md) och [projektdefinitionen](knowledge/projekt.md). Användarens instruktioner styr uppdraget.
+2. Välj relevant arbetsflöde i [skills/README.md](https://github.com/matslil/fornvyr/blob/main/skills/README.md) och läs dess SKILL.md. Vid nytt eller korrigerat uppdrag används [handle-request](skills/handle-request/SKILL.md).
 3. För värld och äventyr används [develop-story](story/skills/develop-story/SKILL.md); för regler används [develop-rules](story/skills/develop-rules/SKILL.md). För faktiska programverktyg används [develop-tool](engineering/skills/develop-tool/SKILL.md).
-4. Läs bara berört underlag via [knowledge](knowledge/README.md). Granska resultat med [verify-output](skills/verify-output/SKILL.md). Vid processfrågor eller processändringar, läs [WoW-anpassningen](skills/anpassning.md).
+4. Läs bara berört underlag via [knowledge](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md). Granska resultat med [verify-output](skills/verify-output/SKILL.md). Vid processfrågor eller processändringar, läs [WoW-anpassningen](skills/anpassning.md).
 
 Skills läses från repot via dessa länkar; de förutsätter ingen global installation. Deras existens innebär inte ett uppdrag att skapa ytterligare verktyg eller spelmaterial.
+
+README-filer läses från den lokala utcheckningen när den finns. Deras GitHub-länkar gör hänvisningarna användbara även i dokumentationsbygget, där README-filerna inte publiceras.
 
 Agenter får genomföra beställt arbete och göra rutinmässiga implementeringsval inom uppdraget. Processändringar dokumenteras i berörda skills och lämnas som kontrollerade förslag för mänsklig granskning i PR; de får inte ge sig själva status som mänskligt godkända. Uttryckliga användarbeslut gäller utan upprepad tillståndsfråga.
 
@@ -19,7 +21,7 @@ Håll spelutveckling och programvaruutveckling åtskilda. Regler hör till berä
 
 Tillfälliga arbetsfiler ska ligga under `<reporoot>/tmp/`, inte under systemets `/tmp`, som kan vara RAM-baserat. Styr även hämtningar, uppackningar och verktygscacher dit när de behövs för arbetet. Katalogen är redan undantagen från Git.
 
-Spelmaterialet är indelat i nio böcker under `story/bocker/`. Använd [bokindexet](story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja magiska från mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
+Spelmaterialet är indelat i nio böcker under `story/bocker/`. Använd [bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja magiska från mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
 
 **1280 är riktåret.** Håll historien så korrekt som möjligt. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga tillägg. Andra aspekter har lägre krav på exakt årtalsöverensstämmelse. Tillämpa [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) vid skapande, verifiering och validering; skilj kunskapsluckor från kända motsägelser.
 

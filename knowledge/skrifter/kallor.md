@@ -1,6 +1,6 @@
 # Källor till skriftöversikten
 
-Kontroller och uppslag gjorda 2026-11-28. Käll-ID återfinns vid varje [prov](README.md) och i [registret](register.json). Om bara ett sökindexerat utdrag kunde läsas står det nedan; detta räknas inte som genomläsning av hela verket. Unicode är primärkälla för kodning och en fackmässig sammanställning för skrifthistoria, inte en medeltida källa. Webbordböcker kompletterar språkläsningen; de kan inte ensamma datera en hälsningssed.
+Kontroller och uppslag gjorda 2026-11-28. Käll-ID återfinns vid varje [prov](https://github.com/matslil/fornvyr/blob/main/knowledge/skrifter/README.md) och i [registret](register.json). Om bara ett sökindexerat utdrag kunde läsas står det nedan; detta räknas inte som genomläsning av hela verket. Unicode är primärkälla för kodning och en fackmässig sammanställning för skrifthistoria, inte en medeltida källa. Webbordböcker kompletterar språkläsningen; de kan inte ensamma datera en hälsningssed.
 
 ## U7
 
@@ -196,7 +196,7 @@ Kontroller och uppslag gjorda 2026-11-28. Käll-ID återfinns vid varje [prov](R
 
 ## LOCAL
 
-[Fornvyrs tidigare språkprov](../sprakprov/README.md). Användarbeslut och lokalt arkiverade textutkast. Zarun och vela är egna påhitt i respektive rekonstruktion, inte externa historiska eller Tolkienbelägg.
+[Fornvyrs tidigare språkprov](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md). Användarbeslut och lokalt arkiverade textutkast. Zarun och vela är egna påhitt i respektive rekonstruktion, inte externa historiska eller Tolkienbelägg.
 
 ## NAVI
 

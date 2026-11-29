@@ -12,7 +12,7 @@ Efter bokindelningen finns vardagsbeskrivningen i [Folk och vardag](../story/boc
 
 Källåtkomst: vid den ursprungliga undersökningen lästes ett indexerat textutdrag; direkt hämtning nekades med 403. Ingen självständig analys av kartbilden har gjorts. Öster uppåt som form för Mundors västeuropeiska karta är här ett valt bildspråk, inte ett påstående om alla historiska kartors orientering.
 
-Herefordinspirationen bedöms som rimlig för bildspråket trots dateringen omkring 1300; den för inte automatiskt senare händelser in i startåret. Det gällande kartoriginalet är numera [detaljatlasen](atlas/README.md). Dess moderna grundgeografi och skapade färdleder bedöms som geografisk utfyllnad, med särskild kontroll av historiskt föränderliga anläggningar och bosättningar.
+Herefordinspirationen bedöms som rimlig för bildspråket trots dateringen omkring 1300; den för inte automatiskt senare händelser in i startåret. Det gällande kartoriginalet är numera [detaljatlasen](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md). Dess moderna grundgeografi och skapade färdleder bedöms som geografisk utfyllnad, med särskild kontroll av historiskt föränderliga anläggningar och bosättningar.
 
 | Del av världstexten | Ursprung och forskningsstatus |
 | --- | --- |

@@ -26,20 +26,20 @@ Alla nio bilder är genererade med det inbyggda bildverktyget `image_gen`. Ars L
 
 | Bok och omslag | Skapat motiv |
 | --- | --- |
-| [Ars Ludendi](../story/bocker/ars-ludendi/README.md) | Tre människor vid ett bord med tärningar |
-| [De Natura](../story/bocker/ars-magica-de-natura/README.md) | Träd med rötter och grenar mellan sol och måne |
-| [De Usu](../story/bocker/ars-magica-de-usu/README.md) | Lärd med bok, örter och eldskål |
-| [De Creaturis](../story/bocker/ars-magica-de-creaturis/README.md) | Bevingad drake i bestiarieform |
-| [Ars Narrandi](../story/bocker/ars-narrandi/README.md) | Berättare och lyssnare under ett träd |
-| [Scientia Mundi](../story/bocker/scientia-mundi/README.md) | Symboliskt världslandskap med berg, vatten och stad |
-| [Scientia Gentium](../story/bocker/scientia-gentium/README.md) | Resenärer som möts vid en stadsport |
-| [Scientia Religionum](../story/bocker/scientia-religionum/README.md) | Öppen bok, ljus och valvbåge |
-| [Scientia Creaturarum](../story/bocker/scientia-creaturarum/README.md) | Hjort, räv och fåglar bland bladverk |
+| [Ars Ludendi](../story/bocker/ars-ludendi/snabbstart.md) | Tre människor vid ett bord med tärningar |
+| [De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md) | Träd med rötter och grenar mellan sol och måne |
+| [De Usu](../story/bocker/ars-magica-de-usu/magi.md) | Lärd med bok, örter och eldskål |
+| [De Creaturis](../story/bocker/ars-magica-de-creaturis/vadstallets-vaktare.md) | Bevingad drake i bestiarieform |
+| [Ars Narrandi](../story/bocker/ars-narrandi/moten-och-mystik.md) | Berättare och lyssnare under ett träd |
+| [Scientia Mundi](../story/bocker/scientia-mundi/mundor.md) | Symboliskt världslandskap med berg, vatten och stad |
+| [Scientia Gentium](../story/bocker/scientia-gentium/folk-och-vardag.md) | Resenärer som möts vid en stadsport |
+| [Scientia Religionum](../story/bocker/scientia-religionum/traditioner.md) | Öppen bok, ljus och valvbåge |
+| [Scientia Creaturarum](../story/bocker/scientia-creaturarum/index.rst) | Hjort, räv och fåglar bland bladverk |
 
 Miniatyrerna är tematiska illustrationer, inga nya regler eller bestämningar av världens metafysik. Tärningarna på omslaget är dekorativa vanliga tärningar; spelets ödestärningar beskrivs i reglerna. Scientia Mundis omslagsbild ersätter inte den gällande atlasen och ska inte läsas som geografi. Religionernas bok får ett gemensamt handskriftsmotiv, inte ett påstående att alla Mundors religioner delar en rit eller en helig bok. Västerländsk bokkonst är seriens valda formram, inte en bild av all världens bokproduktion.
 
 ## Anfang och granskning
 
-[Snabbstarten](../story/bocker/ars-ludendi/snabbstart.md) är enda aktiverade kapitelprovet. Första styckets D blir större, guldfärgat och inramat mot en rödbrun yta. Hela ordet och stycket finns kvar som vanlig text i läsordningen. Formen kan tillämpas på fler kapitel med samma markering enligt [bygganvisningen](../engineering/documentation/README.md#prov-med-anfang).
+[Snabbstarten](../story/bocker/ars-ludendi/snabbstart.md) är enda aktiverade kapitelprovet. Första styckets D blir större, guldfärgat och inramat mot en rödbrun yta. Hela ordet och stycket finns kvar som vanlig text i läsordningen. Formen kan tillämpas på fler kapitel med samma markering enligt [bygganvisningen](https://github.com/matslil/fornvyr/blob/main/engineering/documentation/README.md#prov-med-anfang).
 
 AI har granskat alla nio omslag i en gemensam bildöversikt samt läst titlar och motiv. Teknisk och visuell egenkontroll av webbsidor, mobilvisning, typsnitt och anfang redovisas i [bygggranskningen](../engineering/documentation/knowledge.md). Det är inte mänsklig paleografisk expertgranskning, tillgänglighetscertifiering eller provspelning.

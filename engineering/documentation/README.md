@@ -2,6 +2,8 @@
 
 Bygget använder Sphinx och MyST för att göra repositoryts Markdown-filer till en sökbar HTML-webbplats. Spelmaterial, `knowledge`, skills, engineering och projektets villkor ingår. SVG-kartor och TSV-underlag följer med som länkade nedladdningar. Speltext och forskningsunderlag behåller sina separata sidor.
 
+Alla `README.md` är endast till för repot och undantas från dokumentationsbygget, även i underkataloger. Hänvisningar till sådana underlag från publicerade dokument går till filerna på GitHub. De blir varken HTML-sidor, sökträffar eller nedladdade Markdown-filer på dokumentationswebbplatsen.
+
 ## Från kommandoraden
 
 Kör från repositoryts rot. Den verifierade miljön är Linux med Python 3.14, `venv` och `pip`, samt GNU Make. Samma Python-version används i Read the Docs.
@@ -49,7 +51,11 @@ CLI och Read the Docs använder samma mörka Fornvyr-mall ovanpå det redan lås
 
 Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler, licenser och [filmanifest](static/fonts/manifest.json) ligger lokalt under `static/fonts`; läsarens webbläsare hämtar inga Google Fonts-resurser. Georgia och systemets serif är reservtypsnitt. Utskrift växlar till ljus bakgrund. Det är en stilmall för webbläsarutskrift, inte ett separat PDF-bygge.
 
-Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen, länkat från dess `README.md`. Sphinx kopierar dessa unikt namngivna bilder till `_images`; startsidans bokhylla använder samma filer. Titlar och ordning för bokhyllan finns i `templates/books.html`. Vid namnbyte av en omslagsfil behöver även bokhyllans sökväg uppdateras. Kapitelnavigeringen hämtas fortsatt ur `index.rst`.
+Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen. Relativa symboliska länkar under `assets/_images` låter Sphinx kopiera omslagen till `_images` utan att läsa böckernas README. Bokhyllan och boksidorna använder samma bildfiler. Titlar, bokordning och varje boks första kapitel finns i `templates/books.html`; hela kapitelordningen anges i rotens `index.rst`.
+
+Boktiteln i innehållsförteckningen och omslaget i bokhyllan öppnar första kapitlets sida från början, med omslaget överst. Kapitellänken går till `#chapter-start` på samma sida, direkt efter omslaget. Kapitlets text har ett enda original och en enda sida i sökindexet. Scientia Creaturarum saknar ännu kapitel och har därför en separat omslagssida, `story/bocker/scientia-creaturarum/index.rst`, utan någon kapitellänk.
+
+Makrot `contents` anpassar Sphinx 8.2:s genererade innehållsförteckning i Jinja: bokrubriker blir länkar och första kapitlets länk får sitt ankare. Vid uppgradering av Sphinx ska både aktuell och annan sida kontrolleras, liksom startsidans fullständiga innehållsförteckning. Vid byte av första kapitel uppdateras både `index.rst` och bokmetadata; vid namnbyte av omslag uppdateras även dess symboliska länk.
 
 ### Prov med anfang
 
@@ -71,7 +77,7 @@ Skriv vidare i de befintliga källfilerna. Relativa länkar till `.md`-filer skr
 
 SVG-länkar med namngivna vyer, exempelvis `#sverige`, behöver behålla fragmentet och öppnas i webbläsaren. Landsatlasen använder därför vanliga HTML-länkar till `kartor/mundor-atlas-1280.svg#sverige`. `html_extra_path` kopierar kartorna till samma relativa plats i HTML-resultatet. Katalogen `assets/story/bocker/scientia-mundi/kartor` är en relativ symbolisk länk till originalens katalog, så inga dubbla SVG-original behöver underhållas. Git-utcheckningen måste bevara symboliska länkar; detta har kontrollerats på Linux, som också används i Read the Docs. Vanliga nedladdningslänkar finns kvar för övriga användningsfall.
 
-Rotens `index.rst` grupperar spelmaterialet efter de nio böckerna och behåller separata grupper för kunskapsunderlag, utveckling/processer och projekt/villkor. Rekursiva globmönster tar med nya kapitel i varje bok utan att varje sida behöver listas. Även Scientia Creaturarum, som ännu saknar artkapitel, har ett sådant mönster. Vid en ny bok eller huvudkatalog behöver innehållsförteckningen kompletteras; byggets varning för föräldralösa dokument hjälper att upptäcka det. Dolda kataloger, `tmp` och `_build` är undantagna. Dokument ska inte läggas där.
+Rotens `index.rst` grupperar spelmaterialet efter de nio böckerna och behåller separata grupper för kunskapsunderlag, utveckling/processer och projekt/villkor. Bokkapitlen listas uttryckligen i läsordning; lägg nya kapitel på rätt plats där. Övriga grupper använder globmönster. Byggets varning för föräldralösa dokument hjälper att upptäcka saknade poster. Dolda kataloger, `tmp`, `_build` och alla `README.md` är undantagna.
 
 `conf.py` innehåller enbart deklarativa inställningar för Sphinx. Ingen egen Python-generator, plugin eller dokumentkopierare har implementerats. Kravet på Topal gäller fortfarande för egna programverktyg; här används befintliga byggverktyg och deras standardkonfiguration.
 

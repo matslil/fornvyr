@@ -1,6 +1,6 @@
 # Granskning av språkbeslut och typsnittsleverans
 
-Datum: 2026-11-28. Bas: `9b8bd204a9ac`, efter merge av PR #11. Granskningen gäller denna PR:s dokumentation, speltext och sju typsnitt. Tidigare lokala manus, ljudkontroller och skriftbilder ligger kvar i arbetsarkivet enligt [provsammanfattningen](README.md).
+Datum: 2026-11-28. Bas: `9b8bd204a9ac`, efter merge av PR #11. Granskningen gäller denna PR:s dokumentation, speltext och sju typsnitt. Tidigare lokala manus, ljudkontroller och skriftbilder ligger kvar i arbetsarkivet enligt [provsammanfattningen](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md).
 
 ## Beslut, kontinuitet och faktisk återkoppling
 
@@ -12,7 +12,7 @@ Den nya speltexten placerades i Scientia Gentium och kontrollerades mot grundreg
 
 ## Komplettering med sparad drakröst
 
-Kompletteringens bas är `3795db30a6e4` på PR #12. Användarens val av **ny röst 3** i den mer gutturala omgången har jämförts med Voice Designs svar och det efterföljande sparsvaret. Tjänsten bekräftade profilnamnet **Fornvyr – drake**, röst-ID `6xDqi6MKfjiqqRXRu6Cg` och profillänken. Beskrivningen och provtexten i [provsammanfattningen](README.md) återger genereringens inmatning. Provlängden kommer från tjänstens metadata.
+Kompletteringens bas är `3795db30a6e4` på PR #12. Användarens val av **ny röst 3** i den mer gutturala omgången har jämförts med Voice Designs svar och det efterföljande sparsvaret. Tjänsten bekräftade profilnamnet **Fornvyr – drake**, röst-ID `6xDqi6MKfjiqqRXRu6Cg` och profillänken. Beskrivningen och provtexten i [provsammanfattningen](https://github.com/matslil/fornvyr/blob/main/knowledge/sprakprov/README.md) återger genereringens inmatning. Provlängden kommer från tjänstens metadata.
 
 Detta är kontroll av dokumentation och sparad profilidentitet. Agenten har inte gjort en egen genomlyssning av de nya förslagen. Användaren har valt rösten för dess klang; korrekt Dovahzul-uttal har inte bedömts med den nya rösten. Ljudfiler och signerade provlänkar ingår inte i kompletteringen.
 
