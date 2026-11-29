@@ -67,6 +67,7 @@ Den operativa regeln finns i [forskningsunderlag och speltext](referenser/forskn
 | Denna komplettering | Sju lokala skills, index och gemensam presentationsinstruktion. Uppdelningen och processförenklingarna är redovisade lokala implementeringsval; ändringen lämnas i en ny PR för granskning. |
 | Följdfråga om arbetsformer.md | Den separata sammanfattningen tas bort i samma PR. Mandat samlas i AGENTS, leveransinstruktionen i handle-request och övriga arbetsflöden finns redan i respektive skill. |
 | Precisering 2026-11-28 om år 1280 | Uttryckligt användarbeslut: historisk korrekthet prioriteras, rimlig extrapolering och skapade tillägg tillåts. Instruktionens formulering och innehållsjusteringarna lämnas i PR; beslutet tillskrivs användaren, inte agentens granskning. |
+| Precisering 2026-11-29 om varelseböcker | Uttryckligt användarbeslut: världens varelser och äventyrsspecifika väsen ska hållas isär; Vadställets väktare hör lokalt till äventyret. Den tidigare bokindelningsinstruktionen tillät felaktigt ett sådant väsen i en varelsebok bara genom platsanknytning. Bokindelning, develop-story och verify-output förtydligas; formulering och flytt lämnas i PR för granskning. |
 
 Vid nästa processändring: ange berörd instruktion, problem, ändring, underlag och status. Registrera uttryckligt accepterande med hänvisning till det faktiska beslutet när det ges; skriv inte en påhittad godkännare eller revision.
 

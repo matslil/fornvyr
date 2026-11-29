@@ -53,7 +53,7 @@ Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler
 
 Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen. Relativa symboliska länkar under `assets/_images` låter Sphinx kopiera omslagen till `_images` utan att läsa böckernas README. Bokhyllan och boksidorna använder samma bildfiler. Titlar, bokordning och varje boks första kapitel finns i `templates/books.html`; hela kapitelordningen anges i rotens `index.rst`.
 
-Boktiteln i innehållsförteckningen och omslaget i bokhyllan öppnar första kapitlets sida från början, med omslaget överst. Kapitellänken går till `#chapter-start` på samma sida, direkt efter omslaget. Kapitlets text har ett enda original och en enda sida i sökindexet. Scientia Creaturarum saknar ännu kapitel och har därför en separat omslagssida, `story/bocker/scientia-creaturarum/index.rst`, utan någon kapitellänk.
+Boktiteln i innehållsförteckningen och omslaget i bokhyllan öppnar första kapitlets sida från början, med omslaget överst. Kapitellänken går till `#chapter-start` på samma sida, direkt efter omslaget. Kapitlets text har ett enda original och en enda sida i sökindexet. De Creaturis och Scientia Creaturarum saknar ännu kapitel och har därför varsin separat omslagssida, `index.rst` i respektive bokkatalog, utan någon kapitellänk.
 
 Makrot `contents` anpassar Sphinx 8.2:s genererade innehållsförteckning i Jinja: bokrubriker blir länkar och första kapitlets länk får sitt ankare. Vid uppgradering av Sphinx ska både aktuell och annan sida kontrolleras, liksom startsidans fullständiga innehållsförteckning. Vid byte av första kapitel uppdateras både `index.rst` och bokmetadata; vid namnbyte av omslag uppdateras även dess symboliska länk.
 

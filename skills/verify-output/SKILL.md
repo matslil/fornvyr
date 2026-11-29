@@ -23,6 +23,8 @@ Kontrollera relativlänkar, diffens blanksteg och relevant navigering. Läs [AI-
 
 Vid flytt mellan böcker, följ [bokindelningen](../referenser/bokindelning.md): kontrollera att innehåll och regler bevaras, att regionala varianter inte försvinner, att kunskapsunderlaget följer nya mål och att byggda länkar samt kartvyer fortfarande fungerar.
 
+Kontrollera att varelseböckerna beskriver varelser som hör till världen och att äventyrsspecifika väsen med sina individuella spelvärden ligger hos äventyret. En lokal äventyrsaktör ska inte ges status som allmän varelsetyp genom sin placering i bokstrukturen.
+
 Vid fel: avgör om resultatet är fel eller om kontrollen bygger på en inaktuell avsikt. Rätta den berörda kedjan och kontrollera på nytt. Ett godkänt räkneexempel visar inte att reglerna är balanserade eller begripliga för en nybörjare.
 
 Redovisa basrevision, omfattning, metod, resultat och begränsning i PR eller tillhörande knowledge. Använd vid behov WoW:s statusar pass, fail, inconclusive, not-applicable och pending-human för enskilda frågor. Påstå inte att egen genomläsning är oberoende granskning eller provspelning.

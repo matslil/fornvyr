@@ -5,7 +5,7 @@ description: Skapa eller revidera Mundors värld, kulturer och äventyr med spel
 
 # Utveckla värld och äventyr
 
-Placera innehållet enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Varelsetyper får ett huvudsakligt hem, regional förekomst och lokala varianter; kultur, dyrkan och spelvärden hålls samman genom hänvisningar mellan berörda böcker.
+Placera innehållet enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Etablerade varelsetyper i världen får ett huvudsakligt hem, regional förekomst och lokala varianter; kultur, dyrkan och spelvärden hålls samman genom hänvisningar mellan berörda böcker. Väsen som bara hör till ett visst äventyr beskrivs lokalt där, inte i världens varelseböcker.
 
 Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md), berörda spelkapitel och [forskningsunderlag och speltext](../../../skills/referenser/forskning-och-speltext.md). Använd [develop-rules](../develop-rules/SKILL.md) om uppgiften ändrar spelmekanik.
 

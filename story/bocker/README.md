@@ -14,4 +14,6 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | [Scientia Religionum](scientia-religionum/README.md) | Kunskapen om religionerna | Gudar, heliga väsen, riter och religiösa gemenskaper |
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
 
+Varelseböckerna beskriver Mundors värld. Väsen och individer som är skapade för ett särskilt äventyr hålls lokalt tillsammans med det äventyret i Ars Narrandi.
+
 Börja med [snabbstarten](ars-ludendi/snabbstart.md). För det första äventyret finns [Klockan under vadstället](ars-narrandi/aventyr/klockan-under-vadstallet.md).
