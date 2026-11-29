@@ -32,7 +32,7 @@ Kulturernas konkreta magiska funktioner är skapade för Mundor. Exempelvis är 
 
 ## Tregrunden och spelreglerna
 
-Speltextens grundförklaring finns i [Ars Magica — De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md). Väktarens spelvärden har flyttats till [Ars Magica — De Creaturis](../story/bocker/ars-magica-de-creaturis/vadstallets-vaktare.md); de har samma skapade ursprung som startäventyret.
+Speltextens grundförklaring finns i [Ars Magica — De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md). [Vadställets väktares spelvärden](../story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md#vadställets-väktare) hör till startäventyret, där väktaren är en lokal aktör. Den är inte en etablerad varelsetyp för Mundors varelseböcker och har samma skapade ursprung som äventyret.
 
 Livskraft, fysisk form och magisk väv är användarens föreslagna byggstenar, bearbetade till Fornvyrs modell. Att vanlig eld beskrivs som väv och att väv kan förena livskraft med kropp är egna metafysiska val. Ingen granskad källa belägger att alla medeltida kulturer delade denna lära. [Magins grund](magins-grund.md) prövar modellen och dess alternativ, inklusive förhållandet till jainisk och buddhistisk filosofi.
 

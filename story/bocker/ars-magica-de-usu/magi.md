@@ -10,7 +10,7 @@ Läs om [de tre grundfundamenten](../ars-magica-de-natura/tregrunden.md) i *Ars 
 
 Du behöver två saker för att själv åstadkomma en övernaturlig effekt:
 
-1. En **aspekt som förankrar förmågan**, exempelvis **Lärling i Sankt Edvins läkande brödraskap** eller **Invigd hos vadställets väktare**.
+1. En **aspekt som förankrar förmågan**, exempelvis **Lärling i Sankt Edvins läkande brödraskap** eller **Invigd hos en flodande**.
 2. En **specialförmåga som anger vad du kan göra**. Den använder en av dina vanliga förmågeplatser.
 
 Aspekten förklarar tillgång, lärare, plikter och sammanhang. Specialförmågan avgränsar det praktiskt möjliga. Vävkunskap anger hur väl du utför det under press. En hög färdighet utan invigning kan hjälpa dig att undersöka en ritual, men ger inte automatiskt ritualens kraft.

@@ -33,7 +33,7 @@ Börja med :doc:`snabbstarten <story/bocker/ars-ludendi/snabbstart>` eller
    :caption: Ars Magica — De Creaturis
    :maxdepth: 1
 
-   story/bocker/ars-magica-de-creaturis/vadstallets-vaktare
+   story/bocker/ars-magica-de-creaturis/index
 
 .. toctree::
    :caption: Ars Narrandi

@@ -25,7 +25,9 @@ Väktaren vill få överenskommelsen erkänd och verksam igen. Den har ingen ön
 
 Ragn har **Mitt sigill ger mig rätt**, Vältalighet +2, Vilja +1, Närstrid 0, tre kroppsliga och fyra själsliga stressrutor samt en lindrig konsekvens. Han slåss helst inte och ger sig hellre än att drunkna.
 
-Väktarens egenskaper och förmågor beskrivs i [Ars Magica — De Creaturis](../../ars-magica-de-creaturis/vadstallets-vaktare.md). Förhandling och räddningsinsatser följer scenerna nedan.
+### Vadställets väktare
+
+Väktaren har **Bunden till löftet vid vadstället** och **Förstår ämbeten bättre än människor**. Den har Vävkunskap +3, Vilja +2 och Vältalighet +1. Förhandling förs vanligen mot Vilja. Dess grepp om färjan är en etablerad bindning med motstånd +4. Den kan endast påverka vatten vid vadstället. Den kan inte skadas av ett svärd; om gruppen vill skada den behövs först en upptäckt metod och avtalade insatser. Kontakt och frigörande av färjan går däremot att försöka direkt enligt [äventyrets första scen](#den-första-scenen).
 
 ## Den första scenen
 
