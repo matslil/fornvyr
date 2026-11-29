@@ -2,7 +2,7 @@
 
 Fornvyr handlar om vad gruppen väljer att göra och hur världen svarar. Spelarna bestämmer sina rollpersoners avsikter och handlingar. Spelledaren spelar omvärlden och dess personer, beskriver hinder och visar följderna. Alla får föreslå detaljer. Det är tillåtet att överraska varandra; ingen behöver följa en färdig berättelse.
 
-Detta är version 0.1. [Snabbstarten](snabbstart.md) lär ut det första slaget. [Magireglerna](../ars-magica-de-usu/magi.md) använder samma grundregler.
+Detta är version 0.1. Börja med [spelintroduktionen](borja-har.md) och [Fakta — det som är sant och spelar roll](fakta.md). [Snabbstarten](snabbstart.md) lär sedan ut det första slaget. Här samlas de fullständiga reglerna. [Magireglerna](../ars-magica-de-usu/magi.md) använder samma grundregler.
 
 ## Förbered ett spel
 
@@ -10,33 +10,33 @@ Ni behöver papper, pennor, marker för ödespoäng och fyra ödestärningar. Va
 
 Välj tillsammans en plats i Mundor och ett problem som berör alla rollpersonerna. Säg vilken sorts faror ni vill möta och vad ni vill lämna utanför spelet. Vem som helst får pausa och begära att innehåll ändras utan att betala spelresurser. Bestäm särskilt om död, tvång och förlust av rollpersonens kontroll kan förekomma.
 
-Skriv ett första förslag till tre gemensamma **gruppaspekter**. Ni kan justera dem när rollpersonernas gemensamma bakgrund har vuxit fram:
+Skriv ett första förslag till tre gemensamma **gruppfakta**. Ni kan justera dem när rollpersonernas gemensamma bakgrund har vuxit fram:
 
 - Ett band: varför ni håller ihop, exempelvis **Vi svor att föra pilgrimerna hem**.
 - Ett hem eller en gemenskap: vad ni kan få hjälp av och vad ni kan förlora.
 - Ett olöst problem: något som kräver beslut, exempelvis **Vår beskyddare har sålt samma löfte två gånger**.
 
-En aspekt är en kort, sann och betydelsefull beskrivning. Gruppaspekterna fungerar som andra aspekter; gruppen har ingen egen poängpott. Varje spelare lägger till en person, plats eller fråga som hen vill se i spel. Spelledaren förbereder hot mot det ni bryr er om, utan att bestämma hur ni måste lösa dem.
+Ett faktum är en kort, sann och betydelsefull beskrivning. Gruppfakta fungerar som andra fakta; gruppen har ingen egen poängpott. Varje spelare lägger till en person, plats eller fråga som hen vill se i spel. Spelledaren förbereder hot mot det ni bryr er om, utan att bestämma hur ni måste lösa dem.
 
 ## Skapa en rollperson
 
 ### Beskriv vem du är
 
-Skriv namn, hemort och språk. Du har fem personliga aspektplatser:
+Skriv namn, hemort och språk. Du har plats för fem personliga fakta:
 
 1. **Grundidé:** yrke, ställning eller särskild identitet.
 2. **Bekymmer:** något som gör livet svårt och som du vill spela på.
 3. **Relation:** ett band till en annan rollperson, med den spelarens medgivande.
 4. **Förankring:** en plats, gemenskap, övertygelse eller person som betyder något.
-5. **Fri aspekt:** något annat viktigt; kan lämnas tomt tills det blir tydligt i spel.
+5. **Fritt faktum:** något annat viktigt som du själv väljer ämne för; platsen kan lämnas tom tills det blir tydligt i spel. ”Fritt” handlar här om ämnesvalet, inte om ett kostnadsfritt åberopande.
 
-En bra aspekt hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/magi.md).
+Ett bra faktum hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/magi.md).
 
 ### Väv samman era historier
 
-När ni skapar nya rollpersoner tillsammans, börja med grundidé och bekymmer. Följ sedan [Skapa er gemensamma bakgrund](gemensam-bakgrund.md): skriv varsin händelse, byt historiesegment och låt rollpersonerna gästspela hos varandra. Er egen händelse ger förankring, det första gästspelet relation och det andra fri aspekt. Ni behåller era fem aspektplatser.
+När ni skapar nya rollpersoner tillsammans, börja med grundidé och bekymmer. Följ sedan [Skapa er gemensamma bakgrund](gemensam-bakgrund.md): skriv varsin händelse, byt historiesegment och låt rollpersonerna gästspela hos varandra. Er egen händelse ger förankring, det första gästspelet relation och det andra ett fritt faktum. Ni behåller era fem platser för fakta.
 
-Kapitlet innehåller ett exempel och en variant för två spelare. Använd gärna [historiekortet](historiekort.md) för det ni skickar runt och behåll [rollformuläret](rollformular.md) hos er själva. Vill ni börja direkt går det också att välja aspekterna ovan utan historiesegment.
+Kapitlet innehåller ett exempel och en variant för två spelare. Använd gärna [historiekortet](historiekort.md) för det ni skickar runt och behåll [rollformuläret](rollformular.md) hos er själva. Vill ni börja direkt går det också att välja fakta ovan utan historiesegment.
 
 ### Välj vad du kan
 
@@ -88,7 +88,7 @@ Du har också tre gemensamma platser för **konsekvenser**: lindrig (2), måttli
 
 Påfyllningen är normalt 3. Börja varje spelmöte med det högsta av din påfyllning och de ödespoäng som blev kvar förra gången.
 
-Skriv normal utrustning som passar din bakgrund. Vapen avgör vad du kan hota och på vilket avstånd; de ger ingen generell skadebonus. Rustning kan motivera en aspekt eller specialförmåga men ger inget automatiskt avdrag. Betydande resursbrist blir ett konkret problem i berättelsen. Vanliga vardagsinköp behöver ingen ekonomisk bokföring.
+Skriv normal utrustning som passar din bakgrund. Vapen avgör vad du kan hota och på vilket avstånd; de ger ingen generell skadebonus. Rustning kan motivera ett faktum eller specialförmåga men ger inget automatiskt avdrag. Betydande resursbrist blir ett konkret problem i berättelsen. Vanliga vardagsinköp behöver ingen ekonomisk bokföring.
 
 ## Avgör en handling
 
@@ -104,7 +104,7 @@ Spelledaren väljer ett fast motstånd för opersonliga hinder: 0 för lätt und
 
 **Resultat = färdighet + summan av fyra ödestärningar + eventuella bonusar.**
 
-Du får använda relevanta aspekter efter att tärningarna slagits. När alla är klara jämförs slutresultatet med motståndet. Skillnaden kallas marginal.
+Du får använda relevanta fakta efter att tärningarna slagits. När alla är klara jämförs slutresultatet med motståndet. Skillnaden kallas marginal.
 
 | Marginal | Utfall |
 | --- | --- |
@@ -126,14 +126,14 @@ Du får använda relevanta aspekter efter att tärningarna slagits. När alla ä
 
 **Skapa övertag:** förändra situationen till hjälp för nästa steg, exempelvis spänna ett rep över strömmen, upptäcka andens namn eller få vakten att se åt fel håll.
 
-| Utfall | Ny aspekt eller upptäckt av okänd aspekt | En redan känd aspekt |
+| Utfall | Nytt faktum eller upptäckt av okänt faktum | Ett redan känt faktum |
 | --- | --- | --- |
-| Misslyckande | Ingen fördel; eller aspekten uppstår men motståndaren får ett fritt användande, om detta erbjuds och accepteras | Inget nytt användande; motståndaren får ett fritt användande om det är rimligt i situationen |
-| Lika | En tillfällig fördel, ingen bestående ny aspekt | Ett fritt användande |
-| Framgång | Aspekten och ett fritt användande | Ett fritt användande |
-| Med stil | Aspekten och två fria användanden | Två fria användanden |
+| Misslyckande | Ingen fördel; eller faktumet uppstår men motståndaren får ett fritt användande, om detta erbjuds och accepteras | Inget nytt användande; motståndaren får ett fritt användande om det är rimligt i situationen |
+| Lika | En tillfällig fördel, inget bestående nytt faktum | Ett fritt användande |
+| Framgång | Faktumet och ett fritt användande | Ett fritt användande |
+| Med stil | Faktumet och två fria användanden | Två fria användanden |
 
-En okänd aspekt som redan finns blir inte osann för att slaget misslyckas. Spelledaren avgör vilken del ni upptäcker. Övertag kan begränsa möjliga handlingar, men får inte ersätta en hel besegrad motståndare med formuleringen **Redan död**, **Min eviga slav** eller liknande.
+Ett okänt faktum som redan finns blir inte osant för att slaget misslyckas. Spelledaren avgör vilken del ni upptäcker. Övertag kan begränsa möjliga handlingar, men får inte ersätta en hel besegrad motståndare med formuleringen **Redan död**, **Min eviga slav** eller liknande.
 
 **Attackera:** försök slå ut någon ur en konflikt genom kroppslig eller själslig skada. Närstrid och Skytte används för fysiska angrepp. Vältalighet kan skada genom ett verksamt hot när sådan konflikt är avtalad; vanlig oenighet är inte en attack. Magiska attacker kräver en förmåga som tillåter dem.
 
@@ -150,21 +150,22 @@ Vid lägre resultat gäller angriparens utfall. Vid lika gäller den handlandes 
 
 En **tillfällig fördel**, exempelvis **Ur balans**, ger ett kostnadsfritt +2 eller ett omslag en gång när den hjälper. Därefter försvinner den. Den försvinner också om läget upphör, senast vid scenens slut. Den kan inte köpas igen med ödespoäng.
 
-Ett **fritt användande** hör till en riktig aspekt och ger samma val utan ödespoäng. När användandet är förbrukat kan aspekten fortfarande vara sann. Du kan låta en allierad använda din fördel när det passar handlingen.
+Ett **fritt användande** hör till ett riktigt faktum och ger samma val utan ödespoäng. När användandet är förbrukat kan faktumet fortfarande vara sant. Du kan låta en allierad använda din fördel när det passar handlingen.
 
-## Aspekter och ödespoäng
+(aspekter-och-odespoang)=
+## Fakta och ödespoäng
 
-En aspekt som **Dörren är igenbommad** gäller även utan betalning. Dörren öppnas inte bara för att dess fria användanden är slut. Ändra omständigheterna för att ta bort aspekten; använd Övervinna när det finns ett intressant hinder.
+Ett faktum som **Dörren är igenbommad** gäller även utan betalning. Dörren öppnas inte bara för att dess fria användanden är slut. Ändra omständigheterna för att ta bort faktumet; använd Övervinna när det finns ett intressant hinder.
 
-**Åberopa en aspekt:** förklara varför den hjälper och betala 1 ödespoäng för +2 eller för att slå om alla fyra tärningarna. Du måste behålla omslaget. Du får åberopa flera olika aspekter, men betala för samma aspekt högst en gång per handling. Fria användanden får kombineras med varandra och med ett betalt användande. Relevansen måste hålla varje gång.
+**Åberopa ett faktum:** förklara varför det hjälper och betala 1 ödespoäng för +2 eller för att slå om alla fyra tärningarna. Du måste behålla omslaget. Du får åberopa flera olika fakta, men betala för samma faktum högst en gång per handling. Fria användanden får kombineras med varandra och med ett betalt användande. Relevansen måste hålla varje gång.
 
-Om du betalar för att använda en motståndares personliga aspekt mot hen får motståndaren poängen efter scenen. Ett fritt användande ger ingen sådan överföring. Spelledaren har vid varje scen lika många poäng för sina personer som antalet närvarande rollpersoner; oanvända scenpoäng försvinner. Ersättningar för komplikationer tas ur en separat, obegränsad förrådspott. Poäng som spelledarpersoner får genom fientliga användanden läggs till nästa scens pott en gång.
+Om du betalar för att använda en motståndares personliga faktum mot hen får motståndaren poängen efter scenen. Ett fritt användande ger ingen sådan överföring. Spelledaren har vid varje scen lika många poäng för sina personer som antalet närvarande rollpersoner; oanvända scenpoäng försvinner. Ersättningar för komplikationer tas ur en separat, obegränsad förrådspott. Poäng som spelledarpersoner får genom fientliga användanden läggs till nästa scens pott en gång.
 
-**Acceptera en komplikation:** någon föreslår hur en aspekt orsakar ett verkligt problem. Om du accepterar får du 1 ödespoäng. Exempel: **Skyldig fogden en tjänst** gör att fogden kräver eskort just när du behöver resa åt andra hållet. Förslaget måste innehålla ett problem, inte bara gestalta din personlighet.
+**Acceptera en komplikation:** någon föreslår hur ett faktum orsakar ett verkligt problem. Om du accepterar får du 1 ödespoäng. Exempel: **Skyldig fogden en tjänst** gör att fogden kräver eskort just när du behöver resa åt andra hållet. Förslaget måste innehålla ett problem, inte bara gestalta din personlighet.
 
 I Fornvyr får du avböja erbjudna komplikationer utan kostnad. Försök hitta ett annat problem som du vill spela på. Redan etablerade faror och misslyckade slag kan däremot inte avböjas genom denna regel. Samma problem betalar bara ut poäng en gång; att upprepa ett ofarligt ritualbrott ger ingen poängmotor.
 
-**Lägg till en detalj:** föreslå en rimlig, ännu obestämd detalj kopplad till en aspekt. Med gruppens samtycke kan 1 ödespoäng etablera exempelvis att en gammal lärare finns i staden. Betala först när förslaget godkänts. Det får inte upphäva en fastslagen händelse, köpa framgång i ett pågående slag eller bestämma en annan rollpersons vilja. Självklara detaljer behöver ingen betalning.
+**Lägg till en detalj:** föreslå en rimlig, ännu obestämd detalj kopplad till ett faktum. Med gruppens samtycke kan 1 ödespoäng etablera exempelvis att en gammal lärare finns i staden. Betala först när förslaget godkänts. Det får inte upphäva en fastslagen händelse, köpa framgång i ett pågående slag eller bestämma en annan rollpersons vilja. Självklara detaljer behöver ingen betalning.
 
 ## Hjälp varandra
 
@@ -172,7 +173,7 @@ Den med högst relevant färdighet kan leda ett gemensamt försök. Varje hjälp
 
 Andra slags bidrag görs genom att skapa övertag. Läkaren kan bedöma kroppen, båtkarlen hålla pråmen stilla och runlärlingen bryta en bindning. Alla behöver inte Vävkunskap för att vara viktiga vid en ritual.
 
-Förberedelser ger ingen oändlig stapel bonusar. Utan risk får en användbar förberedelse en aspekt och högst ett fritt användande. Samma oförändrade förberedelse ger inte fler. Nya fria användanden kräver en ny konkret förbättring och en meningsfull risk eller resursinsats; spelledaren gör den synlig.
+Förberedelser ger ingen oändlig stapel bonusar. Utan risk får en användbar förberedelse ett faktum och högst ett fritt användande. Samma oförändrade förberedelse ger inte fler. Nya fria användanden kräver en ny konkret förbättring och en meningsfull risk eller resursinsats; spelledaren gör den synlig.
 
 ## När ett slag inte räcker
 
@@ -194,7 +195,7 @@ En **miljöfara**, som eld eller rasande vatten, kan antingen vara ett hinder at
 
 En träff gör skada lika med attackens positiva marginal. Markera valfritt antal lediga stressrutor i rätt spår och/eller ta lediga konsekvenser så att summan täcker hela skadan. Överbliven absorption sparas inte. Kan eller vill du inte täcka allt blir du **utslagen**.
 
-Stress visar ansträngning och nära ögat, inte köttsår. En konsekvens är en verklig aspekt: **Stukad handled** (2), **Brutna revben** (4), **Förlorad tillit till min beskyddare** (6). Den som orsakar konsekvensen får ett fritt användande. Samma plats kan inte ta en ny skada förrän den gamla läkt.
+Stress visar ansträngning och nära ögat, inte köttsår. En konsekvens är ett verkligt faktum: **Stukad handled** (2), **Brutna revben** (4), **Förlorad tillit till min beskyddare** (6). Den som orsakar konsekvensen får ett fritt användande. Samma plats kan inte ta en ny skada förrän den gamla läkt.
 
 **Exempel:** attack 6 mot försvar 1 ger 5 skada. En ledig måttlig konsekvens tar 4 och en kroppslig stressruta tar 1. Rollpersonen är kvar i konflikten med en verklig skada.
 
@@ -212,8 +213,8 @@ Vid framgång döps konsekvensen om så att läkningen syns. Platsen är fortfar
 
 ## Utveckling
 
-Efter ett spelmöte får du göra **en** justering som berättelsen stödjer: byta värde på två färdigheter, byta en +1-färdighet mot en som var 0, skriva om en specialförmåga eller skriva om en aspekt utom grundidén. Du kan i stället köpa en förmåga för 1 permanent påfyllning, aldrig under 1. Vanliga justeringar höjer inga färdighetsvärden totalt.
+Efter ett spelmöte får du göra **en** justering som berättelsen stödjer: byta värde på två färdigheter, byta en +1-färdighet mot en som var 0, skriva om en specialförmåga eller skriva om ett faktum utom grundidén. Du kan i stället köpa en förmåga för 1 permanent påfyllning, aldrig under 1. Vanliga justeringar höjer inga färdighetsvärden totalt.
 
 Vid ett **genombrott**, när ett större problem avgjorts och världen ändrats, får alla dessutom en färdighetspoäng. Den höjer en färdighet ett steg eller sparas. Antalet färdigheter på varje positiv nivå får inte överstiga antalet på nivån under, utom att 0-nivån är obegränsad. Starttaket +4 gäller tills gruppen tillsammans väljer en mäktigare kampanj. Ni får också skriva om grundidén om utvecklingen motiverar det; svåra behandlade konsekvenser kan nu läka. Påfyllningen ökar inte automatiskt.
 
-Gruppen skriver vad som faktiskt förändrats i Mundor och uppdaterar berörda gruppaspekter. Belöningen följer avgörande val och förändring, oavsett om gruppen segrade, förhandlade, offrade något eller upptäckte att den ställt fel fråga.
+Gruppen skriver vad som faktiskt förändrats i Mundor och uppdaterar berörda gruppfakta. Belöningen följer avgörande val och förändring, oavsett om gruppen segrade, förhandlade, offrade något eller upptäckte att den ställt fel fråga.

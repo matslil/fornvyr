@@ -6,7 +6,7 @@ Ett startäventyr för Fornvyr 0.1, avsett för ett spelmöte. Använd [grundreg
 
 Det ringer under vattnet. En klocka som ingen har sett på femtio år slår mot strömmen, och färjans rep börjar glöda blekt. På andra stranden väntar människor med en sjuk kvinna på en bår. Färjkarlen ropar att någon måste kapa repet. Från vattnet hörs en annan röst: ”Ingen går härifrån med minnet av sin skuld orört.”
 
-Fråga varje spelare vem eller vad rollpersonen först försöker hjälpa. Börja där. Alla känner vadstället och har lovat att hjälpa resenärerna över. Gruppen kan använda aspekterna **Vi för människor hem**, **Vadställets by litar på oss** och **Bron bär en obetald skuld**.
+Fråga varje spelare vem eller vad rollpersonen först försöker hjälpa. Börja där. Alla känner vadstället och har lovat att hjälpa resenärerna över. Gruppen kan använda följande fakta **Vi för människor hem**, **Vadställets by litar på oss** och **Bron bär en obetald skuld**.
 
 ## Vad som hänt
 
@@ -73,7 +73,7 @@ Alla har påfyllning 3, tre ödespoäng vid första mötet och konsekvensplatser
 
 ### Liv, färdledare
 
-Aspekter: **Uppvuxen på flodens pråmar**; **Överger aldrig någon i vattnet**; **Siv räddade mig och jag vet inte varför**; **Vadställets familjer är mina egna**; **En kniv och ett rep räcker långt**.
+Fakta: **Uppvuxen på flodens pråmar**; **Överger aldrig någon i vattnet**; **Siv räddade mig och jag vet inte varför**; **Vadställets familjer är mina egna**; **En kniv och ett rep räcker långt**.
 
 Färdigheter: Färdas +4; Vildmark och Hantverk +3; Närstrid, Smidighet och Vältalighet +2; Styrka, Undersöka, Kontakter och Vilja +1.
 
@@ -83,7 +83,7 @@ Stress: kropp 4, själ 4. Utrustning: rep, båtshake, kniv, lykta.
 
 ### Siv, väktarlärling
 
-Aspekter: **Invigd hos vadställets väktare**; **Lovar för mycket för att slippa strid**; **Liv visar mig världen utanför stranden**; **Min lärare lämnade mig en sönderskuren karta**; **Varje gräns har två sidor**.
+Fakta: **Invigd hos vadställets väktare**; **Lovar för mycket för att slippa strid**; **Liv visar mig världen utanför stranden**; **Min lärare lämnade mig en sönderskuren karta**; **Varje gräns har två sidor**.
 
 Färdigheter: Undersöka +4; Vävkunskap och Vilja +3; Empati, Bildning och Vältalighet +2; Hantverk, Smidighet, Färdas och Vildmark +1.
 
@@ -93,7 +93,7 @@ Stress: kropp 3, själ 6. Utrustning: stav, märksnöre, krita och en silverring
 
 ### Tor, läkekunnig budbärare
 
-Aspekter: **Klostrets utsända läkekunniga**; **Vägrar erkänna när jag behöver hjälp**; **Liv känner vägarna jag litar på**; **Jag skriver till min syster efter varje resa**; **Ett vittnesmål är värt att skydda**.
+Fakta: **Klostrets utsända läkekunniga**; **Vägrar erkänna när jag behöver hjälp**; **Liv känner vägarna jag litar på**; **Jag skriver till min syster efter varje resa**; **Ett vittnesmål är värt att skydda**.
 
 Färdigheter: Läkekonst +4; Empati och Vältalighet +3; Bildning, Vilja och Kontakter +2; Undersöka, Smidighet, Styrka och Färdas +1.
 

@@ -1,5 +1,7 @@
 # AI-användning i grundutkastet
 
+På användarens beställning 2026-11-29 har AI jämfört svenska benämningar för aspekter, föreslagit faktum/fakta, skrivit en kort spelpresentation och ett introduktionskapitel samt anpassat läsordning och terminologi i spelböckerna. Regelgrundens kostnader, utfall och begränsningar har behållits. [Det pedagogiska underlaget](knowledge/fakta-och-pedagogik.md) redovisar källjämförelse, förslagets status och faktisk granskning. Ingen nybörjarläsare har ännu provat det nya kapitlet.
+
 Efter användarens precisering 2026-11-29 har AI återfört Vadställets väktare till startäventyret och förtydligat varelseböckernas avgränsning i bokindex, projektdefinition och skills. Väktarens spelvärden och villkor är bevarade; magireglernas aspektexempel har gjorts generellt. [Flyttgranskningen](knowledge/bokindelning.md#rättelse-äventyrslokala-väsen-2026-11-29) redovisar omfattning och kontroller. Ingen ny folkloreforskning eller provspelning ingår.
 
 På användarens beställning 2026-11-29 har AI ändrat boknavigeringen: boktitlar öppnar omslaget följt av första kapitlet, kapitellänkar hoppar direkt till texten och alla README-filer används enbart i repot. AI har anpassat mallar, byggkonfiguration och berörda länkar samt utfört kontroller enligt [bygggranskningen](engineering/documentation/knowledge.md). Bokkapitlens och böckernas README-texter är bevarade.

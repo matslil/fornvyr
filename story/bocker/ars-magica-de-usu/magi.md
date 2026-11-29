@@ -1,6 +1,6 @@
 # Magi
 
-Magi låter dig försöka göra något som annars vore omöjligt. Den använder samma fyra handlingar, tärningar, aspekter och konsekvenser som [grundreglerna](../ars-ludendi/grundregler.md). Du behöver kunna din egen tradition och dina egna förmågor, inte lära dig en katalog över alla världens besvärjelser.
+Magi låter dig försöka göra något som annars vore omöjligt. Den använder samma fyra handlingar, tärningar, fakta och konsekvenser som [grundreglerna](../ars-ludendi/grundregler.md). Du behöver kunna din egen tradition och dina egna förmågor, inte lära dig en katalog över alla världens besvärjelser.
 
 Magin bygger på **tre grundfundament, avgränsade förmågor och ritualer för stora förändringar**. Mundors traditioner har egna namn och förklaringar till de krafter som de möter.
 
@@ -10,10 +10,10 @@ Läs om [de tre grundfundamenten](../ars-magica-de-natura/tregrunden.md) i *Ars 
 
 Du behöver två saker för att själv åstadkomma en övernaturlig effekt:
 
-1. En **aspekt som förankrar förmågan**, exempelvis **Lärling i Sankt Edvins läkande brödraskap** eller **Invigd hos en flodande**.
+1. Ett **faktum som förankrar förmågan**, exempelvis **Lärling i Sankt Edvins läkande brödraskap** eller **Invigd hos en flodande**.
 2. En **specialförmåga som anger vad du kan göra**. Den använder en av dina vanliga förmågeplatser.
 
-Aspekten förklarar tillgång, lärare, plikter och sammanhang. Specialförmågan avgränsar det praktiskt möjliga. Vävkunskap anger hur väl du utför det under press. En hög färdighet utan invigning kan hjälpa dig att undersöka en ritual, men ger inte automatiskt ritualens kraft.
+Faktumet förklarar tillgång, lärare, plikter och sammanhang. Specialförmågan avgränsar det praktiskt möjliga. Vävkunskap anger hur väl du utför det under press. En hög färdighet utan invigning kan hjälpa dig att undersöka en ritual, men ger inte automatiskt ritualens kraft.
 
 Alla kan be, lämna en gåva, tala med ett synligt väsen eller undersöka en helgedom. Den som vill ha en återkommande, regelmässigt tillgänglig övernaturlig effekt behöver en förmåga. Ett spontant under kan inträffa i berättelsen utan att vara en rollpersons ägda kraft.
 
@@ -48,13 +48,13 @@ Om ingen försvarar sig används grundmotståndet. Om en person eller en etabler
 
 Exempel: lokal eldattack har grundmotstånd +2. Målet slår Smidighet och får 4. Magikern slår Vävkunskap och får 5. Motståndet är 4, marginalen 1 och skadan 1. Hade målet slagit 0 hade motståndet varit 2 och skadan 3. Magi får alltså ingen automatisk träff bara för att målet försvarar sig illa.
 
-Försvar med egen magi kräver en passande förmåga men inget separat skapelseslag: slå försvar direkt. Om du försöker stoppa en motståndares magiska handling ska angriparens resultat fortfarande möta dess grundmotstånd. Ett skapat skydd ger normalt en aspekt med fria användanden, inte ytterligare ett separat försvarsslag eller dubbel bonus.
+Försvar med egen magi kräver en passande förmåga men inget separat skapelseslag: slå försvar direkt. Om du försöker stoppa en motståndares magiska handling ska angriparens resultat fortfarande möta dess grundmotstånd. Ett skapat skydd ger normalt ett faktum med fria användanden, inte ytterligare ett separat försvarsslag eller dubbel bonus.
 
 En utvidgad attack delar sin positiva marginal mellan målen; den multipliceras inte. Varje mål försvarar sig; använd högsta tillämpliga försvarsresultat som gemensamt motstånd. Angriparen fördelar skadan efter slaget. Detta är ett medvetet enkelt grundläge. Angreppet behöver förberedas som ritual och ger inte gratis turer åt magikern.
 
 ## Villkor och priser
 
-Lokal magi kräver förmågans normala medel. Den har ingen automatisk stresskostnad. Osäkerhet, tidsåtgång, begränsad tillgång och motstånd gör den betydelsefull. Betala inte ödespoäng bara för att du använder magi; poängen används som vanligt för aspekter.
+Lokal magi kräver förmågans normala medel. Den har ingen automatisk stresskostnad. Osäkerhet, tidsåtgång, begränsad tillgång och motstånd gör den betydelsefull. Betala inte ödespoäng bara för att du använder magi; poängen används som vanligt för fakta.
 
 Utvidgad magi behöver ett konkret betydande villkor utöver tiden. Välj med spelledaren något som faktiskt spelar roll: förbruka ett sällsynt preparat, få den berörda andens hjälp, avlägga ett kostsamt löfte eller ta en på förhand beskriven lindrig konsekvens. Ett allmänt ”jag blir lite trött” är ingen betydande kostnad.
 
@@ -97,7 +97,7 @@ Här finns förmågor för flera traditioner. Välj dem som hör till din rollpe
 | Vadställets samtal | Övervinna med Vävkunskap för att kontakta en ande knuten till det vatten du berör | En skål från platsen eller fysisk kontakt. Ger begriplig kontakt, inte sanningsplikt eller lydnad; förhandla sedan med Vältalighet. |
 | Väktarens gräns | Skapa övertag eller försvara med Vävkunskap mot ett namngivet slags andeväsen som försöker passera en markerad gräns | Obruten markering och känt väsen/mönster. Blockerar inte människor eller alla sorters magi. |
 | Den ristade spärren | Skapa övertag med Vävkunskap: en dörr eller kista hålls sluten mot en angiven inkräktare | Runan måste ristas i föremålet. Ger inte språket runor en universell automatisk magi. Ristningen går att skada. |
-| Barmhärtighetens bön | Behandla en fysisk konsekvens med Vävkunskap i stället för Läkekonst och kunna inleda läkning när vanliga medel inte räcker | Kontakt, uttalad bön och traditionsaspekt. Samma behandlingsmotstånd och återhämtningstider som vanligt, ingen återuppväckning. |
+| Barmhärtighetens bön | Behandla en fysisk konsekvens med Vävkunskap i stället för Läkekonst och kunna inleda läkning när vanliga medel inte räcker | Kontakt, uttalad bön och faktum om traditionen. Samma behandlingsmotstånd och återhämtningstider som vanligt, ingen återuppväckning. |
 | Alkemistens beredning | Skapa ett övertag med Vävkunskap genom ett preparat som ändrar **en vald egenskap** hos ett material | Välj egenskap vid inlärning, exempelvis hårdhet. Kräver råmaterial, laboratorium och minst en scen. Kan inte skapa liv eller godtyckliga nya ämnen. |
 | Bindningens upplösare | Övervinna med Vävkunskap för att lösa ett identifierat övernaturligt band | Kräver tillgång till ankaret och kunskap om bandets funktion. Oidentifierade band behöver först undersökas. |
 | Drömmens vittne | Övervinna med Vävkunskap för att se ett spår av en namngiven händelse genom ett föremål som varit där | En sovande, ostörd stund. Ger spår och perspektiv, inte fullständig objektiv film eller säker kunskap om framtiden. |
@@ -116,7 +116,7 @@ Ett enastående under kan överstiga vanliga ritualers förmåga. Det är då et
 
 ## Särskilda gränsfall
 
-**Andar och besatthet:** kalla på, förhandla med, binda och fördriva är olika mål. En ande med egen vilja kan säga nej, ljuga och ha relationer. Ett tvång att lämna en kropp kan vara en konflikt; ett enda övertag får inte ta bort den besattas kontroll för alltid. Spelaren behåller inflytande enligt gruppens gränser. En kallad hjälpare är i grundläget en aspekt med fria användanden. Om den ska agera själv behövs ett avtalat personblad; en direkt styrd hjälpares handling använder styrarens tur. Magi ger inga gratis arméer.
+**Andar och besatthet:** kalla på, förhandla med, binda och fördriva är olika mål. En ande med egen vilja kan säga nej, ljuga och ha relationer. Ett tvång att lämna en kropp kan vara en konflikt; ett enda övertag får inte ta bort den besattas kontroll för alltid. Spelaren behåller inflytande enligt gruppens gränser. En kallad hjälpare är i grundläget ett faktum med fria användanden. Om den ska agera själv behövs ett avtalat personblad; en direkt styrd hjälpares handling använder styrarens tur. Magi ger inga gratis arméer.
 
 **Död och läkande:** ett rörligt lik kan vara ett vävmönster utan egen vilja. Ett återvänt spöke har egen vilja. Att återföra en viss död person kräver mer än att reparera kroppen: personens kontinuitet, vilja och vägen tillbaka måste hanteras i ett stort projekt. Modellen gör detta möjligt som berättelse men inte till en allmän startförmåga. Läkande återskapar inte förbrukade material eller ogjorda uppoffringar.
 
@@ -136,4 +136,4 @@ Liv knyter ett rep med kläppar runt färjan och skapar **Gränsen hörs även i
 
 Siv använder repet för +2 och får resultat **5**, marginal **1**. Handlingen är Skapa övertag: **Anden kan inte korsa färjans märkta gräns** uppstår med ett fritt användande. Effekten är verklig även efter att användandet är slut. Den upptar en av Sivs två platser, varar överfartsscenen och bryts om det sammanhängande repet kapas. Anden kan fortfarande förhandla, påverka vattnet utanför eller försöka få någon att kapa repet. Skydd till soluppgången skulle dessutom utvidga varaktigheten och därför kräva stor magi.
 
-Utan repets bonus hade Siv misslyckats. Skyddet hade då uteblivit, eller uppstått med ett erbjudet och accepterat fritt användande åt motståndaren i en rimlig, omformulerad aspekt. Ringen hade redan varit förbrukad. Misslyckandet skapar inte ett fungerande absolut skydd som anden samtidigt får ignorera.
+Utan repets bonus hade Siv misslyckats. Skyddet hade då uteblivit, eller uppstått med ett erbjudet och accepterat fritt användande åt motståndaren i ett rimligt, omformulerat faktum. Ringen hade redan varit förbrukad. Misslyckandet skapar inte ett fungerande absolut skydd som anden samtidigt får ignorera.

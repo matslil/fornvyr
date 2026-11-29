@@ -4,13 +4,15 @@ Fornvyr
 Fornvyr är ett svenskt bordsrollspel i Mundor. Här finns spelmaterial,
 kunskapsunderlag och dokumentation för dem som utvecklar projektet.
 
-Börja med :doc:`snabbstarten <story/bocker/ars-ludendi/snabbstart>` eller
+Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
 :doc:`projektdefinitionen <knowledge/projekt>`.
 
 .. toctree::
    :caption: Ars Ludendi
    :maxdepth: 1
 
+   story/bocker/ars-ludendi/borja-har
+   story/bocker/ars-ludendi/fakta
    story/bocker/ars-ludendi/snabbstart
    story/bocker/ars-ludendi/grundregler
    story/bocker/ars-ludendi/gemensam-bakgrund

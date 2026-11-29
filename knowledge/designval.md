@@ -4,21 +4,21 @@ Version 0.1 är en egen speltext med Fate Condensed som regelgrund. Jämförelse
 
 ## Varför grundmotorn behålls
 
-Fyra handlingar, aspekter, ödespoäng och följder som förändrar berättelsen passar målet om gemensamt skapande. Fria användanden ger ett konkret värde åt att hjälpa en annan spelare. Möjligheten att ge sig gör förlust till en väg framåt och minskar behovet att vinna varje strid. Grundmotorn behöver därför en tydligare pedagogisk väg och begränsade miljöanpassningar snarare än ett helt nytt tärningssystem.
+Fyra handlingar, fakta (Fates aspekter), ödespoäng och följder som förändrar berättelsen passar målet om gemensamt skapande. Fria användanden ger ett konkret värde åt att hjälpa en annan spelare. Möjligheten att ge sig gör förlust till en väg framåt och minskar behovet att vinna varje strid. Grundmotorn behöver därför en tydligare pedagogisk väg och begränsade miljöanpassningar snarare än ett helt nytt tärningssystem.
 
 ## Avsiktliga val för Fornvyr
 
 | Del | Val | Avsikt och kostnad |
 | --- | --- | --- |
-| Förklaringsordning | Mål, metod, risk, slag, följd; kort räkneexempel tidigt | Nybörjaren får en handlingsmodell innan alla termer introduceras |
-| Aspekter | Samma term genomgående; svenskans ”fakta” förklaras som jämförelse | Tydlig skillnad mellan allmänna fakta om världen och särskilt markerade spelaspekter |
+| Förklaringsordning | Kort spelpresentation → fakta med konkreta exempel → snabbstartens mål, metod, risk, slag och följd → fullständiga grundregler | Fakta förklaras innan läsaren behöver använda dem; ordning efter användarens återkoppling 2026-11-29 |
+| Aspekter → fakta | Förslaget använder faktum/fakta genomgående i speltexten, inklusive formulär och äventyr | Ordet betonar vad som gäller i berättelsen. Kapitlet skiljer utpekade, betydelsefulla fakta från allt annat som också är sant. [Termval och pedagogik](fakta-och-pedagogik.md) motiverar ändringen av det tidigare valet att behålla aspekt. |
 | Grupp | Band, gemenskap och olöst problem | Gruppens historia blir gemensamt spelmaterial; ingen extra poängekonomi |
-| Rollpersonsbakgrund | Egen händelse och två gästspel som fyller förankring, relation och fri aspekt | Gemensamma minnen och relationer med oförändrat antal aspektplatser; kräver en stunds gemensam förberedelse |
+| Rollpersonsbakgrund | Egen händelse och två gästspel som fyller förankring, relation och fritt faktum | Gemensamma minnen och relationer med oförändrat antal platser för personliga fakta; kräver en stunds gemensam förberedelse |
 | Färdigheter | 16 breda färdigheter, bland annat Färdas, Vildmark och Läkekonst | Passar resor och lokala samhällen; Lönndom och Vältalighet blir bredare och behöver följas i provspelning |
 | Magi | Vävkunskap och avgränsade förmågor | Kunskap ensam ger inte allmän övernaturlig tillåtelse |
 | Komplikation | Gratis att avböja erbjudandet | Mer spelarinflytande; kan ge för få ödespoäng om gruppen sällan accepterar problem |
 | Stress | Två spår, enpoängsrutor, Styrka/Vilja | Bekant Fate-struktur och tydlig skillnad mot riktiga skador |
-| Utrustning | Ingen generell vapen- eller rustningsräkning | Färre bonusar; särskilt viktig utrustning beskrivs med aspekt/förmåga |
+| Utrustning | Ingen generell vapen- eller rustningsräkning | Färre bonusar; särskilt viktig utrustning beskrivs med faktum/förmåga |
 | Förberedelser | Ingen upprepad bonus för oförändrad riskfri förberedelse | Hindrar att oändlig förberedelsetid ersätter allt motstånd |
 | Magisk omfattning | Tre spelrelevanta storlekar; högsta av grundmotstånd och aktivt försvar | Begriplig gräns, utan två slag för samma effekt |
 | Förluster | Sanna följder men inget automatiskt ägande av en rollpersons inre vilja | Social konflikt och besatthet behöver avtalade insatser |
@@ -26,7 +26,7 @@ Fyra handlingar, aspekter, ödespoäng och följder som förändrar berättelsen
 
 ## Gemensam rollpersonsbakgrund
 
-Fornvyr kompletterar Condensed-grunden med en bearbetning av Fate Cores Phase Trio. [Underlaget för gemensam bakgrund](gemensam-bakgrund.md) anger källa, lokal aspektkoppling, tvåspelarvariant och granskade fall. Den spelbara proceduren finns i [reglerna](../story/bocker/ars-ludendi/gemensam-bakgrund.md).
+Fornvyr kompletterar Condensed-grunden med en bearbetning av Fate Cores Phase Trio. [Underlaget för gemensam bakgrund](gemensam-bakgrund.md) anger källa, koppling till personliga fakta, tvåspelarvariant och granskade fall. Den spelbara proceduren finns i [reglerna](../story/bocker/ars-ludendi/gemensam-bakgrund.md).
 
 ## Skillnader i jämförelseunderlagen
 

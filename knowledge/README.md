@@ -16,6 +16,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur rättades rundkartans geografi och vilka Mundortillägg hade den? | [Tidigare kartrevision och symboler](kartrevision-1280.md), [utkastets objektinventering](kartinventering.tsv) och [tidigare granskning](kartvalidering-1280.md) |
 | Vilka källor har använts och hur långt räcker de? | [Källor](kallor.md) |
 | Hur skiljer sig reglerna från Fate? | [Designval](designval.md) |
+| Varför föreslås faktum i stället för aspekt, och hur lärs begreppet ut? | [Termval och pedagogisk introduktion](fakta-och-pedagogik.md) |
 | Hur har historiesegment och gästspel anpassats? | [Gemensam bakgrund](gemensam-bakgrund.md) |
 | Vilka väsen kan samtala, och vilka skapade språk passar dem? | [Väsen och språk](vasen-och-sprak.md): förteckning och föreslagna parningar |
 | Vilka slutsatser gav språk- och röstproven? | [Beslut och provsammanfattning](sprakprov/README.md), [leveransgranskning](sprakprov/granskning.md) |

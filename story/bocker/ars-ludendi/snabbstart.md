@@ -1,7 +1,9 @@
 # Lär dig Fornvyr vid spelbordet
 
+Läs först [Att spela Fornvyr](borja-har.md) och [Fakta — det som är sant och spelar roll](fakta.md). Här använder vi begreppen i ett första tärningsslag och en kort spelsituation.
+
 ```{container} anfang
-Du behöver bara förstå denna ordning för att börja: **säg ditt mål → beskriv din metod → avgör risken → slå om det behövs → berätta vad som förändras.** Spelledaren beskriver världen. Du bestämmer vad din rollperson försöker göra. De andra spelarna kan hjälpa.
+Du följer denna ordning vid spelbordet: **säg ditt mål → beskriv din metod → avgör risken → slå om det behövs → berätta vad som förändras.** Spelledaren beskriver världen. Du bestämmer vad din rollperson försöker göra. De andra spelarna kan hjälpa.
 ```
 
 ## Ett första försök
@@ -10,9 +12,9 @@ En pråm driver mot en sönderfallen bro. Liv vill hoppa ombord och få fast fö
 
 Liv har **Smidighet +2**. Hon slår fyra ödestärningar: +, +, 0, −. Tärningarnas summa är +1. Lägg till färdigheten: **2 + 1 = 3**. Det är lika med motståndet.
 
-Lika betyder här att Liv kan nå båten till ett mindre pris, exempelvis tappa sin lykta. Hon vill undvika det. På formuläret står **Uppvuxen på flodens pråmar**. En sådan viktig beskrivning kallas **aspekt**. Hon förklarar hur erfarenheten hjälper, betalar 1 **ödespoäng** och får +2. Resultatet blir **5 mot 3**: hon lyckas utan det extra priset.
+Lika betyder här att Liv kan nå båten till ett mindre pris, exempelvis tappa sin lykta. Hon vill undvika det. På formuläret står faktumet **Uppvuxen på flodens pråmar**. Hon förklarar hur erfarenheten hjälper, betalar 1 **ödespoäng** och får +2. Resultatet blir **5 mot 3**: hon lyckas utan det extra priset.
 
-Aspekten är sann även om hon inte betalar. Poängen köper dess hjälp med just slaget. En aspekt låter henne inte göra något omöjligt.
+Faktumet är sant även om hon inte betalar. Poängen köper dess hjälp med just slaget. Ett faktum låter henne inte göra något omöjligt.
 
 ## Fyra sätt att agera
 
@@ -29,7 +31,7 @@ Du behöver inte säga regelns namn. Börja med vad rollpersonen gör.
 
 ## Hjälp gör skillnad
 
-Siv spänner repet innan Liv hoppar. Det skapar aspekten **Säkert rep över strömmen** med ett fritt användande vid framgång. Liv får då använda +2 utan att betala en poäng. Repet finns kvar även sedan bonusen använts.
+Siv spänner repet innan Liv hoppar. Det skapar faktumet **Säkert rep över strömmen** med ett fritt användande vid framgång. Liv får då använda +2 utan att betala en poäng. Repet finns kvar även sedan bonusen använts.
 
 Detta är spelets viktigaste samarbete: gör något som hjälper en annan, och låt den personen ta nästa steg. Att skapa övertag kostar en handling när ni räknar turer.
 
@@ -55,4 +57,4 @@ Inför magi sägs vad som ska hända, varför personen kan försöka, hur omfatt
 
 Använd de färdiga rollpersonerna i [Klockan under vadstället](../ars-narrandi/aventyr/klockan-under-vadstallet.md). Fråga var och en vad hen försöker rädda. Avgör ett försök i taget. Efter scenen kan ni läsa de mer detaljerade regler som faktiskt kom upp.
 
-Vill ni skapa egna rollpersoner tillsammans, använd [Skapa er gemensamma bakgrund](gemensam-bakgrund.md). Ni skriver korta historiesegment och byter dem för att bygga relationer och välja aspekter.
+Vill ni skapa egna rollpersoner tillsammans, använd [Skapa er gemensamma bakgrund](gemensam-bakgrund.md). Ni skriver korta historiesegment och byter dem för att bygga relationer och välja fakta.
