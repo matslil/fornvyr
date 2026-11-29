@@ -30,7 +30,7 @@ Skriv namn, hemort och språk. Du har plats för fem personliga fakta:
 4. **Förankring:** en plats, gemenskap, övertygelse eller person som betyder något.
 5. **Fritt faktum:** något annat viktigt som du själv väljer ämne för; platsen kan lämnas tom tills det blir tydligt i spel. ”Fritt” handlar här om ämnesvalet, inte om ett kostnadsfritt åberopande.
 
-Ett bra faktum hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/magi.md).
+Ett bra faktum hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/formagor.md).
 
 ### Väv samman era historier
 
@@ -59,7 +59,7 @@ Välj en färdighet på +4, två på +3, tre på +2 och fyra på +1. Övriga är
 | Vildmark | Mat, väder, djur och överlevnad utanför bebyggelsen. |
 | Vilja | Hålla fokus och stå emot skräck eller påverkan på sinnet. |
 | Vältalighet | Förhandla, ljuga, hota och övertyga. Metoden avgör följderna och vem som kan försvara sig. |
-| Vävkunskap | Känna igen övernaturliga mönster och utföra sina inlärda magiska förmågor. Ger ensam ingen rätt att trolla. |
+| Vävkunskap | Känna igen övernaturliga mönster och utföra sina magiska förmågor. Ger ensam ingen rätt att trolla. |
 
 Välj färdighet efter handlingen. Vävkunskap ersätter inte Vältalighet för att förhandla med en ande eller Läkekonst för att förstå en skada. Hög färdighet räcker inte när något kräver en konkret förutsättning, som språk, verktyg eller tillgång till en bok.
 
@@ -69,7 +69,7 @@ En specialförmåga ger ett avgränsat undantag. Välj tre; börja med dessa for
 
 - **+2 i en tydlig situation:** ”Jag får +2 på Läkekonst när jag behandlar fysiska konsekvenser med tillgång till min läkarväska.”
 - **Byt färdighet i ett snävt fall:** ”Jag får använda Hantverk i stället för Lönndom för att övervinna ett lås som jag själv har tillverkat.”
-- **En särskild möjlighet:** en magisk förmåga från [magikapitlet](../ars-magica-de-usu/magi.md). Den ger tillåtelse, ingen automatisk +2-bonus.
+- **En särskild möjlighet:** en magisk förmåga från [De Usu](../ars-magica-de-usu/formagor.md). Den ger tillåtelse, ingen automatisk +2-bonus.
 
 En förmåga ska inte göra en annan spelares huvudsakliga färdighet överflödig. Alla godkänner omfattningen innan spel. Vill du börja med en fjärde förmåga minskar din påfyllning från 3 till 2; en femte minskar den till 1. Påfyllningen får aldrig bli lägre än 1.
 

@@ -32,6 +32,10 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :maxdepth: 1
 
    story/bocker/ars-magica-de-usu/magi
+   story/bocker/ars-magica-de-usu/formagor
+   story/bocker/ars-magica-de-usu/magi-i-spel
+   story/bocker/ars-magica-de-usu/ritualer-och-bindningar
+   story/bocker/ars-magica-de-usu/fenomen
 
 .. toctree::
    :caption: Ars Magica — De Creaturis

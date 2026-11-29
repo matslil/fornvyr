@@ -26,6 +26,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur fungerar andar, tillbedjans kraft och själens färd, och hur har den lärda rösten utformats? | [Andar och gudakraft](andar-och-gudakraft.md) |
 | Vilka mekanismer förklarar väsens och folks övernaturliga förmågor? | [Inventering, härledning och källor för magins verkningssätt](magins-verkningssatt.md) |
 | Vilka mänskliga magiutövare finns och hur skiljer sig deras värv? | [Inventering av yrken, ämbeten, konster och gåvor](manskliga-magiutovare.md) |
+| Hur blir De Naturas samband begripliga spelregler i De Usu? | [Pedagogisk omarbetning, regelspårning och gränsfallsgranskning](de-usu-pedagogik.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
