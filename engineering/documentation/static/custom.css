@@ -272,3 +272,38 @@ div.body .shelf-title { margin: 2.2rem 0 1.6rem; text-align: center; }
   .anfang > p:first-child::first-letter { background: white; color: #513918; }
   div.body pre, code, .highlight { background: #f4f1eb; color: black; }
 }
+
+/* Shared bestiary portraits and deliberately modern rules panels. */
+div.body img.creature-portrait {
+  float: right;
+  width: 240px;
+  max-width: 42%;
+  height: auto;
+  margin: 0 0 1.4rem 1.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+div.body .creature-rules {
+  clear: both;
+  margin: 1.8rem 0;
+  padding: 1.2rem 1.4rem;
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--gold);
+  font-family: system-ui, sans-serif;
+  font-size: .88em;
+  line-height: 1.65;
+}
+div.body .creature-rules > .admonition-title {
+  font-family: system-ui, sans-serif;
+  font-weight: 700;
+  color: var(--text);
+}
+@media (max-width: 560px) {
+  div.body img.creature-portrait { float: none; display: block; max-width: 100%; margin: 1rem auto 1.5rem; }
+  div.body .creature-rules { padding: 1rem; }
+}
+@media print {
+  div.body img.creature-portrait { width: 160px; }
+  div.body .creature-rules { background: #f4f1eb; }
+}

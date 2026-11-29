@@ -27,6 +27,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Vilka mekanismer förklarar väsens och folks övernaturliga förmågor? | [Inventering, härledning och källor för magins verkningssätt](magins-verkningssatt.md) |
 | Vilka mänskliga magiutövare finns och hur skiljer sig deras värv? | [Inventering av yrken, ämbeten, konster och gåvor](manskliga-magiutovare.md) |
 | Hur blir De Naturas samband begripliga spelregler i De Usu? | [Pedagogisk omarbetning, regelspårning och gränsfallsgranskning](de-usu-pedagogik.md) |
+| Hur beskrivs verkliga djur, vilka belägg finns och hur fungerar porträttmallen? | [Varelseporträtt: källor, design och granskning](varelseportratt.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
