@@ -28,6 +28,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**Komplettering efter merge av PR #19:** användaren beställer en samlad genomgång av mänskliga yrken och utövare som kan använda magi, som tillägg till utredningen om verkningssätt. [Inventeringen](manskliga-magiutovare.md) spårar de utspridda omnämnandena och skiljer befintliga uppgifter från härledda benämningar. [Kapitlet](../story/bocker/ars-magica-de-natura/manskliga-utovare.md) placeras efter verkningssätten och förklarar lärande, metoder, förbindelser och begränsningar i samma lärda, regelfria form. Yrke eller religiöst ämbete ger inte automatiskt magisk förmåga; värven överlappar och blir inte nya regelklasser.
+
 **Utredning efter De Natura:** användaren beställer en genomgång av övernaturliga fenomen och förmågor hos väsen och raser, en förklaring av hur de behöver fungera enligt befintlig De Natura och en lärd kategorisering omkring 1280. Uppdraget omfattar en utredande speltext om vilka som använder mekanismerna och hur. [Inventeringen](magins-verkningssatt.md) redovisar omfattning, källor och agentens föreslagna indelning; [kapitlet](../story/bocker/ars-magica-de-natura/verkningssatt.md) är regelfri världsprosa.
 
 **Precisering vid granskningen av PR #18:** användaren vill ta bort ”Vid spelbordet” ur De Natura och hålla boken så regelfri som möjligt för stämningens skull. Spelmekanik diskuteras i De Usu. Ändringshistorik och diskussioner om spelets utveckling hör till knowledge; speltexten ska kunna läsas utan kännedom om tidigare versioner. Användaren bedömer i övrigt De Natura positivt.

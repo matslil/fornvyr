@@ -25,6 +25,7 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
 
    story/bocker/ars-magica-de-natura/tregrunden
    story/bocker/ars-magica-de-natura/verkningssatt
+   story/bocker/ars-magica-de-natura/manskliga-utovare
 
 .. toctree::
    :caption: Ars Magica — De Usu
