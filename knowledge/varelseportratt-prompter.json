@@ -1,0 +1,86 @@
+[
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/varg.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset: small square animal portrait for a medieval Swedish roleplaying bestiary. Subject: one anatomically recognizable gray wolf (Canis lupus), entire animal in three-quarter side view, four legs, long muzzle, thick gray-brown fur, alert and wary rather than snarling. Style: refined naturalistic pen-and-ink and muted watercolor on warm parchment, reminiscent of a learned medieval bestiary but with correct animal anatomy, delicate dark contour, restrained detail readable as a 240px thumbnail. Plain warm parchment background, a small ground shadow, no frame, no lettering, no symbols, no people, no gore. Composition: animal fills most of square with clear margin around ears, paws and tail. This is a real nonmagical animal, no fantasy anatomy.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/brunbjorn.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset: a small square animal portrait for a medieval Swedish roleplaying bestiary. Style: refined naturalistic pen-and-ink and muted watercolor on warm parchment, learned medieval bestiary mood but correct real animal anatomy, delicate dark contour and restrained detail readable at 240px. Plain warm parchment background and small ground shadow. Entire animal clearly in view with margin around paws, ears and tail. No frame, lettering, symbols, people, gore or fantasy anatomy. Subject: One adult brown bear (Ursus arctos), muscular shoulder hump, rounded ears, long claws, thick brown fur, four legs, walking in side view with nose lowered. Wary, not snarling.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/vildsvin.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset: a small square animal portrait for a medieval Swedish roleplaying bestiary. Style: refined naturalistic pen-and-ink and muted watercolor on warm parchment, learned medieval bestiary mood but correct real animal anatomy, delicate dark contour and restrained detail readable at 240px. Plain warm parchment background and small ground shadow. Entire animal clearly in view with margin around paws, ears and tail. No frame, lettering, symbols, people, gore or fantasy anatomy. Subject: One adult wild boar (Sus scrofa), dark bristly coat, powerful shoulders, long snout, small curved tusks, short thin tail and four cloven-hoofed legs, standing in profile. Not a domestic pig.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/huggorm.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset: a small square animal portrait for a medieval Swedish roleplaying bestiary. Style: refined naturalistic pen-and-ink and muted watercolor on warm parchment, learned medieval bestiary mood but correct real animal anatomy, delicate dark contour and restrained detail readable at 240px. Plain warm parchment background and small ground shadow. Entire animal clearly in view with margin around paws, ears and tail. No frame, lettering, symbols, people, gore or fantasy anatomy. Subject: One European adder (Vipera berus), a single moderately coiled stocky snake with continuous connected body and one tapering tail, dark zigzag stripe along gray-brown back, triangular head, no hood. Entire snake visible.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/lejon.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin around paws and tail. Subject: An adult male lion (Panthera leo), tawny body, brown mane, tufted tail, standing in profile, alert but not snarling.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/leopard.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin around paws and tail. Subject: An adult leopard (Panthera pardus), sleek yellow-gold body with black rosettes lacking central dots, very long curled tail, four legs, crouching alert in three-quarter profile.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/tiger.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin around paws and tail. Subject: An adult Bengal tiger (Panthera tigris), orange fur with black stripes, white cheeks and belly, four legs, powerful body, walking in profile.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/jaguar.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire real animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin. Subject: An adult jaguar (Panthera onca), very stocky golden spotted cat, large head, short thick legs, moderately short tail, rosettes with small central black dots, standing three-quarter profile.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/flackig-hyena.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire real animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin. Subject: An adult spotted hyena (Crocuta crocuta), powerful high shoulders and sloping back, rounded ears, tan gray coat with dark round spots, short mane, four legs, in side profile.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/nilkrokodil.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire real animal, anatomically accurate, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin. Subject: One Nile crocodile (Crocodylus niloticus), broad long snout, rough armored olive-brown back, four short legs, one long tapering scaly tail, lying low in a three-quarter view, entire body clearly visible.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/flodhast.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire anatomically accurate real animal, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin. Subject: One adult common hippopotamus (Hippopotamus amphibius), bulky round gray-purple body, broad head, tiny high-set eyes and ears, four short sturdy legs, small tail, full body side view, mouth slightly open enough to see large lower tusks. Not a pig or rhinoceros.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  },
+  {
+    "file": "story/bocker/scientia-creaturarum/bilder/indisk-kobra.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Small square bestiary illustration, one entire anatomically accurate real animal, delicate pen and ink with muted watercolor on plain warm parchment. No text, frame, people or gore. Readable as a 240px thumbnail, generous margin. Subject: One Indian spectacled cobra (Naja naja), a single connected coiled dark brown snake body with one tail, raised forebody and fully spread hood, view from the back and slightly side so the pale spectacle marking is clearly visible on the back of the hood, head turned slightly sideways. No extra snakes or heads.",
+    "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",
+    "review": "Visuell kontroll redovisas i varelseportratt.md."
+  }
+]

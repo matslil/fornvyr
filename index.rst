@@ -75,7 +75,19 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :caption: Scientia Creaturarum
    :maxdepth: 1
 
-   story/bocker/scientia-creaturarum/index
+   story/bocker/scientia-creaturarum/inledning
+   story/bocker/scientia-creaturarum/varg
+   story/bocker/scientia-creaturarum/brunbjorn
+   story/bocker/scientia-creaturarum/vildsvin
+   story/bocker/scientia-creaturarum/huggorm
+   story/bocker/scientia-creaturarum/lejon
+   story/bocker/scientia-creaturarum/leopard
+   story/bocker/scientia-creaturarum/tiger
+   story/bocker/scientia-creaturarum/jaguar
+   story/bocker/scientia-creaturarum/flackig-hyena
+   story/bocker/scientia-creaturarum/nilkrokodil
+   story/bocker/scientia-creaturarum/flodhast
+   story/bocker/scientia-creaturarum/indisk-kobra
 
 .. toctree::
    :caption: Kunskapsunderlag
