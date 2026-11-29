@@ -28,6 +28,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**Precisering vid granskningen av PR #18:** användaren vill ta bort ”Vid spelbordet” ur De Natura och hålla boken så regelfri som möjligt för stämningens skull. Spelmekanik diskuteras i De Usu. Ändringshistorik och diskussioner om spelets utveckling hör till knowledge; speltexten ska kunna läsas utan kännedom om tidigare versioner. Användaren bedömer i övrigt De Natura positivt.
+
 **Regelpedagogik, beställning 2026-11-29:** användaren beskriver aspekter som svåra att förstå både på grund av ordet och begreppets genomgripande användning. Uppdraget är att bedöma ”faktum” och andra benämningar samt skriva ett förklarande kapitel efter spelpresentationen, innan begreppet behövs. Användaren anger att Öde använde ”faktum” för att betona vad som faktiskt är. Agentens förslag använder **faktum/fakta** och läsordningen spelpresentation → faktakapitel → snabbstart → grundregler; ordvalet är ännu inte ett separat användarbeslut. [Underlaget](fakta-och-pedagogik.md) redovisar motivering, kontroller och kvarvarande behov av nybörjarläsning.
 
 **Dokumentationsnavigering, precisering 2026-11-29:** alla README-filer används endast i repot. I dokumentationsbygget ska en boktitel öppna boken med omslaget följt av första kapitlet; kapitlets egen innehållslänk ska gå direkt till kapiteltexten. [Byggunderlaget](../engineering/documentation/knowledge.md) beskriver tillämpningen.

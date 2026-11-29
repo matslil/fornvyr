@@ -1,5 +1,7 @@
 # AI-användning i grundutkastet
 
+Efter användarens granskning av PR #18 har AI tagit bort ”Vid spelbordet” ur De Natura och förtydligat presentationsinstruktionerna: spelmekanik hör till De Usu och ändringshistorik till knowledge. Övrig kapiteltext är bevarad. Användarens positiva omdöme om boken och rättelsens omfattning redovisas i [ämnesunderlaget](knowledge/andar-och-gudakraft.md).
+
 På användarens beställning 2026-11-29 har AI utvecklat De Natura med en lärd berättarröst kring livsvilja, andar, himlavalvet, tillbedjan och själens färd. Användaren har angett världens samband; AI har formulerat text och exempel, samordnat De Usu, Scientia Mundi och Scientia Religionum samt gjort en avgränsad källkontroll av lärd framställning och Valhallmotivet. Regelbeskrivningarna behåller modernt bruksspråk och befintliga numeriska värden. [Ämnesunderlaget](knowledge/andar-och-gudakraft.md) redovisar ursprung, källornas räckvidd och faktisk granskning. Ingen mänsklig expertgranskning eller provspelning har genomförts för ändringen.
 
 På användarens beställning 2026-11-29 har AI jämfört svenska benämningar för aspekter, föreslagit faktum/fakta, skrivit en kort spelpresentation och ett introduktionskapitel samt anpassat läsordning och terminologi i spelböckerna. Regelgrundens kostnader, utfall och begränsningar har behållits. [Det pedagogiska underlaget](knowledge/fakta-och-pedagogik.md) redovisar källjämförelse, förslagets status och faktisk granskning. Ingen nybörjarläsare har ännu provat det nya kapitlet.

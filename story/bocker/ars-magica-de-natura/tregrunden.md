@@ -59,9 +59,3 @@ Andra gudar tar emot sina anhängare i andra boningar. Oden väljer fallna till 
 En själ som har mottagits av sin gud behöver inte dröja vid graven. En grav kan därför vara tyst, medan förfadern svarar på en annan plats. Ett spöke vittnar i stället om ett band som ännu låter den döda framträda här. Att kalla en själ till samtal, att föra den till en annan boning och att återförena den med en levande kropp är skilda verk.
 
 Den som har lärt sig namnen form, livsvilja och väv har därmed fått en början till förståelse. Till kunnandet hör också att urskilja vilken förbindelse som finns, vem som svarar genom den och vad denne vill.
-
-## Vid spelbordet
-
-**Livsvilja** är benämningen på det som tidigare kallats livskraft. Den är ingen poängmätare. Beskrivningen av tillbedjan förklarar gudarnas resurser och handlingsutrymme; ni räknar inte anhängare för att få en tärningsbonus.
-
-En rollpersons återkommande magiska gåvor avgränsas av fakta och specialförmågor. Ett större gudomligt ingripande hanteras som ritual eller enastående under enligt [magireglerna i De Usu](../ars-magica-de-usu/magi.md#mirakel-besvärjelse-och-ritual). Där finns också regler för [andekontakt, läkande och andra världar](../ars-magica-de-usu/magi.md#särskilda-gränsfall).
