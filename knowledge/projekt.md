@@ -28,6 +28,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**Utredning efter De Natura:** användaren beställer en genomgång av övernaturliga fenomen och förmågor hos väsen och raser, en förklaring av hur de behöver fungera enligt befintlig De Natura och en lärd kategorisering omkring 1280. Uppdraget omfattar en utredande speltext om vilka som använder mekanismerna och hur. [Inventeringen](magins-verkningssatt.md) redovisar omfattning, källor och agentens föreslagna indelning; [kapitlet](../story/bocker/ars-magica-de-natura/verkningssatt.md) är regelfri världsprosa.
+
 **Precisering vid granskningen av PR #18:** användaren vill ta bort ”Vid spelbordet” ur De Natura och hålla boken så regelfri som möjligt för stämningens skull. Spelmekanik diskuteras i De Usu. Ändringshistorik och diskussioner om spelets utveckling hör till knowledge; speltexten ska kunna läsas utan kännedom om tidigare versioner. Användaren bedömer i övrigt De Natura positivt.
 
 **Regelpedagogik, beställning 2026-11-29:** användaren beskriver aspekter som svåra att förstå både på grund av ordet och begreppets genomgripande användning. Uppdraget är att bedöma ”faktum” och andra benämningar samt skriva ett förklarande kapitel efter spelpresentationen, innan begreppet behövs. Användaren anger att Öde använde ”faktum” för att betona vad som faktiskt är. Agentens förslag använder **faktum/fakta** och läsordningen spelpresentation → faktakapitel → snabbstart → grundregler; ordvalet är ännu inte ett separat användarbeslut. [Underlaget](fakta-och-pedagogik.md) redovisar motivering, kontroller och kvarvarande behov av nybörjarläsning.

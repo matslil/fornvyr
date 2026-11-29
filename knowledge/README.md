@@ -24,6 +24,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Vilka skrifter hör till världen omkring 1280 och hur ser en hälsning ut? | [Global skriftförteckning och hälsningsgalleri](skrifter/README.md), [källor](skrifter/kallor.md) och [granskning](skrifter/granskning.md) |
 | Hur fungerar tregrunden och vilka alternativ finns? | [Magins grund](magins-grund.md) |
 | Hur fungerar andar, tillbedjans kraft och själens färd, och hur har den lärda rösten utformats? | [Andar och gudakraft](andar-och-gudakraft.md) |
+| Vilka mekanismer förklarar väsens och folks övernaturliga förmågor? | [Inventering, härledning och källor för magins verkningssätt](magins-verkningssatt.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
