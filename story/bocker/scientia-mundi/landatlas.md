@@ -8,6 +8,8 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 
 ## Välj landsblad
 
+[Ländernas kulturer, religioner och seder](../scientia-gentium/lander-och-kulturkretsar.md) följer samma landsblad. [Nordens ting och kyrkor](norden/inledning.md) beskriver de nordliga landens liv och historia utförligare.
+
 | Land eller kartregion | Öppna karta |
 | --- | --- |
 | [Svear och götar](#sverige) | <a href="kartor/mundor-atlas-1280.svg#sverige">Landsutsnitt</a> |
@@ -166,7 +168,7 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 
 | Plats eller landskap | Typ | Att möta och utforska |
 | --- | --- | --- |
-| Turku (Åbo) | Stad | Marknad vid Aura å. |
+| Turku (Åbo) | Bygd | Marknad vid Aura å; biskopens säte ligger uppströms vid Korois. |
 | Nousiainen (Nousis) | By | Kyrkby och farled mot kusten. |
 | Aurajoki (Aura å) | Flod | Småbåtar och broövergångar. |
 | Kokemäenjoki (Kumo älv) | Flod | Vattenväg mellan inland och hav. |

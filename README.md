@@ -18,6 +18,8 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 - [Landsförteckning och landsutsnitt](story/bocker/scientia-mundi/landatlas.md): 67 länder och kartregioner med platser, vegetation och färdleder. Alla landsutsnitt använder världskartans gemensamma SVG-original.
 - [Karttecken i SVG](story/bocker/scientia-mundi/kartor/karttecken.svg): berg, markslag, skogar och landmärken i större skala.
 - [Kulturer och traditioner](story/bocker/scientia-religionum/traditioner.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
+- [Länder och kulturkretsar](story/bocker/scientia-gentium/lander-och-kulturkretsar.md): atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer, följda av ett [förslag till 36 landsböcker](story/bocker/scientia-gentium/landsbocker.md).
+- [Nordens ting och kyrkor](story/bocker/scientia-mundi/norden/inledning.md): den första landsboken, med åtta landskapitel, gemensam tros- och sedeskildring samt regentlängder fram till 1280.
 
 ## Utveckla Fornvyr
 

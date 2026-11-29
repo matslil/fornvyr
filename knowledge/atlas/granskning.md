@@ -1,5 +1,7 @@
 # Granskning av landsinventering och detaljatlas
 
+**Landsbokens precisering, 2026-11-29:** Åbo/Turku har ändrats från stad till by/handelsbygd i landsblad, platsregister och SVG-symbol. Biskopssätet vid Korois anges särskilt. Lägesankare och färdleder är bevarade. [Landsbokens underlag](../landsbocker-och-norden.md) redovisar det arkeologiska stödet och den nya kontrollen; äldre antals- och källgranskning nedan gäller fortfarande sin angivna revision.
+
 Basrevision: `79f928bb8026`. Granskningsdatum: 2026-11-19. Granskningen är utförd av samma AI-agent som tog fram materialet; den är inte oberoende expertgranskning eller ett mänskligt godkännande. Uppdrag och avgränsning finns i [atlasunderlaget](https://github.com/matslil/fornvyr/blob/main/knowledge/atlas/README.md).
 
 **Senare precisering, 2026-11-28:** nedanstående antal och kontroller beskriver den dåvarande leveransen. [Genomgången av riktåret 1280](../1280-genomgang.md) redovisar efterföljande rättelser och aktuella beläggsantal. Saknat stöd från exakt 1280 är inte ensamt ett fel; tidigare eller senare belägg och rimlig utfyllnad får användas enligt [den gemensamma principen](../../skills/referenser/1280-och-rimlighet.md). Öppna källfrågor kvarstår där, utan att alla berörda spelplatser därmed underkänns.

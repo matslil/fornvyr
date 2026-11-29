@@ -10,6 +10,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur byggs hela dokumentationen lokalt och i Read the Docs? | [Bygganvisning](../engineering/documentation/README.md) och [tekniskt underlag](../engineering/documentation/knowledge.md) |
 | Vad bygger den mörka bokmallen, typsnitten och omslagen på? | [Bokform, omslag och anfangprov](dokumentationsform.md) |
 | Vad vet vi om olika kulturers föreställningar, och vad är tillagt? | [Kulturunderlag](kulturunderlag.md) |
+| Hur grupperas atlasens länder, och vad bygger den första landsboken om Norden på? | [Landsböcker och Norden: källor, avgränsning och granskning](landsbocker-och-norden.md) |
 | Vad bygger kartor, metafysik, regler och äventyr på? | [Världsunderlag](varldsunderlag.md) |
 | Vilken karta gäller och vilket underlag har dess platser, naturföreteelser och färdleder? | [Beslut om atlasen, landsinventering och begränsningar](atlas/README.md), [platsregister](atlas/platser.tsv), [källor](atlas/kallor.md) och [granskning](atlas/granskning.md) |
 | Hur utvecklades det äldre, arkiverade kartutkastet? | [Tidigare kartunderlag och landsutsnitt](kartunderlag.md) |

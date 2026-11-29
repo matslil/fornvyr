@@ -14736,8 +14736,8 @@ text{font-family:"Liberation Serif","Noto Serif",Georgia,"Times New Roman",serif
 			<circle cx="6448" cy="26521" r="3.5" fill="#476b60" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="finland-turku" data-region="finland" data-longitude="22.27" data-latitude="60.45">
-			<title>Turku (Åbo) — Marknad vid Aura å.</title>
-			<use href="#city" transform="translate(5937 24775.2) scale(.65)" />
+			<title>Turku (Åbo) — Marknad vid Aura å; biskopens säte ligger uppströms vid Korois.</title>
+			<use href="#hamlet" transform="translate(5937 24775.2) scale(.65)" />
 			<circle cx="5937" cy="24782.2" r="3.5" fill="#833f32" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="finland-nousiainen" data-region="finland" data-longitude="22.08" data-latitude="60.6">

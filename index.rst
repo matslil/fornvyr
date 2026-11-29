@@ -67,12 +67,25 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
 
    story/bocker/scientia-mundi/mundor
    story/bocker/scientia-mundi/landatlas
+   story/bocker/scientia-mundi/norden/inledning
+   story/bocker/scientia-mundi/norden/tro-och-sed
+   story/bocker/scientia-mundi/norden/svear-och-gotar
+   story/bocker/scientia-mundi/norden/gotland
+   story/bocker/scientia-mundi/norden/danmark
+   story/bocker/scientia-mundi/norden/norge
+   story/bocker/scientia-mundi/norden/finland
+   story/bocker/scientia-mundi/norden/sapmi
+   story/bocker/scientia-mundi/norden/island
+   story/bocker/scientia-mundi/norden/gronland
+   story/bocker/scientia-mundi/norden/regentlangder
 
 .. toctree::
    :caption: Scientia Gentium
    :maxdepth: 1
 
    story/bocker/scientia-gentium/folk-och-vardag
+   story/bocker/scientia-gentium/lander-och-kulturkretsar
+   story/bocker/scientia-gentium/landsbocker
    story/bocker/scientia-gentium/vasendenas-sprak
 
 .. toctree::

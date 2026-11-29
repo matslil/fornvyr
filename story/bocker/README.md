@@ -14,6 +14,8 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | [Scientia Religionum](scientia-religionum/README.md) | Kunskapen om religionerna | Gudar, heliga väsen, riter och religiösa gemenskaper |
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
 
+[Förslaget till landsböcker](scientia-gentium/landsbocker.md) delar atlasens 67 landsposter i 36 regionala kulturkretsar inom Scientia-serien. [Nordens ting och kyrkor](scientia-mundi/norden/inledning.md) är den första skrivna volymen, placerad under Scientia Mundi med sammanhängande regionala kultur- och religionskapitel. De nio huvudböckerna består.
+
 Varelseböckerna beskriver Mundors värld. Väsen och individer som är skapade för ett särskilt äventyr hålls lokalt tillsammans med det äventyret i Ars Narrandi.
 
 Börja med [Att spela Fornvyr](ars-ludendi/borja-har.md), följt av [fakta](ars-ludendi/fakta.md) och [snabbstarten](ars-ludendi/snabbstart.md). För det första äventyret finns [Klockan under vadstället](ars-narrandi/aventyr/klockan-under-vadstallet.md).
