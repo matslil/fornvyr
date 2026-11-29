@@ -2,25 +2,25 @@
 
 Namn: __________  Hemort och språk: __________  Spelare: __________
 
-## Aspekter
+## Fakta
 
 - Grundidé:
 - Bekymmer:
 - Relation till annan rollperson:
 - Förankring:
-- Fri aspekt:
+- Fritt faktum:
 
 ## Gemensam bakgrund
 
 Följ [bakgrundsprocessen](gemensam-bakgrund.md) och skicka runt separata [historiekort](historiekort.md). Behåll detta formulär.
 
-| Omgång | Historien och mitt bidrag, i korthet | Aspektplats ovan |
+| Omgång | Historien och mitt bidrag, i korthet | Plats på formuläret ovan |
 | --- | --- | --- |
 | Min egen händelse | | Förankring |
 | Mitt första gästspel: hos __________ | | Relation |
-| Mitt andra gästspel: hos __________ | | Fri aspekt |
+| Mitt andra gästspel: hos __________ | | Fritt faktum |
 
-Vid två spelare används en gemensam tredje händelse i sista raden. Historierna fyller de befintliga aspektplatserna; de ger inga extra aspekter.
+Vid två spelare används en gemensam tredje händelse i sista raden. Historierna fyller de befintliga platserna för fakta; de ger inga extra fakta.
 
 ## Färdigheter
 
@@ -48,7 +48,7 @@ Kroppslig stress: □ □ □ (lägg till 1 ruta vid Styrka +1/+2; 3 vid +3/+4).
 
 Själslig stress: □ □ □ (lägg till 1 ruta vid Vilja +1/+2; 3 vid +3/+4).
 
-| Konsekvens | Aspekt | Behandling och tid kvar |
+| Konsekvens | Faktum | Behandling och tid kvar |
 | --- | --- | --- |
 | Lindrig, 2 | | |
 | Måttlig, 4 | | |
@@ -58,7 +58,7 @@ Vid Styrka eller Vilja +5: ytterligare lindrig plats för motsvarande skadetyp. 
 
 ## För magiska utövare
 
-Traditionsaspekt: __________
+Faktum om traditionen: __________
 
 För varje magisk förmåga: vad får den göra, med vilken handling och färdighet, på vem eller vad, med vilket medel, och vad ligger utanför?
 

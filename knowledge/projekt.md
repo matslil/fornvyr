@@ -27,6 +27,8 @@
 
 ## Arbetsantaganden för version 0.1
 
+**Regelpedagogik, beställning 2026-11-29:** användaren beskriver aspekter som svåra att förstå både på grund av ordet och begreppets genomgripande användning. Uppdraget är att bedöma ”faktum” och andra benämningar samt skriva ett förklarande kapitel efter spelpresentationen, innan begreppet behövs. Användaren anger att Öde använde ”faktum” för att betona vad som faktiskt är. Agentens förslag använder **faktum/fakta** och läsordningen spelpresentation → faktakapitel → snabbstart → grundregler; ordvalet är ännu inte ett separat användarbeslut. [Underlaget](fakta-och-pedagogik.md) redovisar motivering, kontroller och kvarvarande behov av nybörjarläsning.
+
 **Dokumentationsnavigering, precisering 2026-11-29:** alla README-filer används endast i repot. I dokumentationsbygget ska en boktitel öppna boken med omslaget följt av första kapitlet; kapitlets egen innehållslänk ska gå direkt till kapiteltexten. [Byggunderlaget](../engineering/documentation/knowledge.md) beskriver tillämpningen.
 
 **Varelseböckernas omfattning, precisering 2026-11-29:** de ska beskriva varelser som hör till världen, typiskt med anknytning till verkliga världens legender och sägner. Vadställets väktare hör däremot till ett visst äventyr och ska bara beskrivas lokalt tillsammans med det. [Bokindelningsinstruktionen](../skills/referenser/bokindelning.md) skiljer världens varelser från äventyrsspecifika aktörer och behåller uppdelningen mellan övernaturliga och mundana varelser.

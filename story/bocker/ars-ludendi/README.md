@@ -6,6 +6,8 @@
 
 Skapa rollpersoner och en gemensam historia, avgör handlingar och låt gruppens val förändra Mundor.
 
+- [Att spela Fornvyr](borja-har.md)
+- [Fakta — det som är sant och spelar roll](fakta.md)
 - [Snabbstart](snabbstart.md)
 - [Grundregler](grundregler.md)
 - [Skapa er gemensamma bakgrund](gemensam-bakgrund.md)

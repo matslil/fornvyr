@@ -6,7 +6,7 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 ## Börja spela
 
-1. Läs [snabbstarten](story/bocker/ars-ludendi/snabbstart.md) för att förstå hur ett tärningsslag och ett gemensamt beslut fungerar.
+1. Läs [Att spela Fornvyr](story/bocker/ars-ludendi/borja-har.md), följt av [Fakta — det som är sant och spelar roll](story/bocker/ars-ludendi/fakta.md). Fortsätt sedan till [snabbstarten](story/bocker/ars-ludendi/snabbstart.md) för det första tärningsslaget.
 2. Skapa grupp och rollpersoner med [grundreglerna](story/bocker/ars-ludendi/grundregler.md), [gemensamma historiesegment](story/bocker/ars-ludendi/gemensam-bakgrund.md) och [rollformuläret](story/bocker/ars-ludendi/rollformular.md). Använd [historiekort](story/bocker/ars-ludendi/historiekort.md) för det ni skickar mellan er.
 3. Välj en tradition och två förmågor om du vill använda [magi](story/bocker/ars-magica-de-usu/magi.md).
 4. Spela [Klockan under vadstället](story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md), en kort startsituation med flera möjliga lösningar.
