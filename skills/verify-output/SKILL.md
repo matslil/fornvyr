@@ -21,6 +21,8 @@ Tillämpa [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md): veri
 
 Kontrollera relativlänkar, diffens blanksteg och relevant navigering. Läs [AI-användning](../../AI-USAGE.md) och redovisa vad agenten faktiskt har skrivit eller granskat; mänsklig review ändrar inte ursprunget. Bevara befintliga licensvillkor.
 
+Vid ändrade termer eller beskrivna namn ska [maintain-index](../maintain-index/SKILL.md) vara genomförd. Kontrollera åt båda håll: saktextens ändringar ska återfinnas i registret, och registerlänkarna ska leda till rätt definition och utlovad aspekt. Ta med namnbyten, flyttar och borttagna definitioner; en fungerande länk till en sida som inte längre förklarar ordet är ett fel.
+
 Vid flytt mellan böcker, följ [bokindelningen](../referenser/bokindelning.md): kontrollera att innehåll och regler bevaras, att regionala varianter inte försvinner, att kunskapsunderlaget följer nya mål och att byggda länkar samt kartvyer fortfarande fungerar.
 
 Kontrollera att varelseböckerna beskriver varelser som hör till världen och att äventyrsspecifika väsen med sina individuella spelvärden ligger hos äventyret. En lokal äventyrsaktör ska inte ges status som allmän varelsetyp genom sin placering i bokstrukturen.

@@ -58,6 +58,8 @@ Kulturförteckningen söker global bredd och redovisar källornas begränsningar
 
 ## Resultat att kunna granska
 
+**Ordregister efter merge av PR #26:** användaren beställer index över alla termer som definieras och alla namn som introduceras och beskrivs i spelböckerna. Flerstegsdefinitioner ska få flera länkar med angiven aspekt. Namn som endast används i exempel utesluts. Indexet får en egen bok; efter önskemål om kortare latinskt namn används förslaget **Index Verborum — Ordregistret**. Agentinstruktioner och en egen skill ska säkerställa uppdatering och validering vid införande, ändring, namnbyte och borttagning. [Registerunderlaget](index-verborum.md) redovisar omfattning och faktisk kontroll.
+
 | Beställd del | Leverans | Kontroll |
 | --- | --- | --- |
 | Processer | [Skills](https://github.com/matslil/fornvyr/blob/main/skills/README.md), [WoW-anpassning](../skills/anpassning.md), skilda story- och engineering-skills | Upptäckt via AGENTS, dokumenterade avsteg och [processgranskning](processgranskning.md) |

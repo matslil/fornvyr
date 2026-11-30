@@ -198,6 +198,14 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/scientia-creaturarum/indisk-kobra
 
 .. toctree::
+   :caption: Index Verborum
+   :maxdepth: 1
+
+   story/bocker/index-verborum/inledning
+   story/bocker/index-verborum/termer
+   story/bocker/index-verborum/namn
+
+.. toctree::
    :caption: Kunskapsunderlag
    :maxdepth: 1
    :glob:

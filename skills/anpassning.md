@@ -1,5 +1,11 @@
 # WoW-anpassningen för Fornvyr
 
+## Ordregister, beställning efter PR #26
+
+Användaren beställer ett register över termer och beskrivna namn samt varaktiga agentinstruktioner för tillägg, namnbyte och borttagning. Den lokala skillen [maintain-index](maintain-index/SKILL.md) gör underhåll och validering till en del av samma ändring som saktexten. Den nås från AGENTS, skillindexet, handle-request, develop-story, develop-rules och verify-output. Det är en lokal utvidgning, inte ett påstående om att motsvarande skill finns i WoW.
+
+Valideringen går från ändrad saktext till register och från register tillbaka till faktiskt definitionsinnehåll. Sphinx-bygget kontrollerar länkar, men kan inte avgöra om en förklaring saknas eller om ett namn endast tillhör ett exempel. [Registerunderlaget](../knowledge/index-verborum.md) redovisar första inventeringen och processprövningen. Registrets Markdown är original; inget nytt programverktyg eller parallellt generatororiginal införs. Instruktionerna är ett kontrollerat processförslag för mänsklig granskning i PR och ger ingen ny publiceringsbefogenhet.
+
 ## Ursprung och rättelse
 
 Metodkälla: [matslil/wow](https://github.com/matslil/wow/tree/fc5408cb617114cd8ec8ae030bd94f25c2e7e88a), revision `fc5408cb617114cd8ec8ae030bd94f25c2e7e88a`. Den revisionen användes i grundutkastet och kontrollerades igen 2026-11-16. WoW:s LICENSE är Unlicense. Lokala skills är egna svenska bearbetningar; inget fullständigt mallträd eller externa kunskapsbibliotek har importerats.

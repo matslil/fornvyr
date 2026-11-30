@@ -14,8 +14,9 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | [Scientia Stirpium](scientia-stirpium/README.md) | Kunskapen om släktena | Spelbara arter, människan och regionala hembygder |
 | [Scientia Religionum](scientia-religionum/README.md) | Kunskapen om religionerna | Gudar, heliga väsen, riter och religiösa gemenskaper |
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
+| [Index Verborum](index-verborum/README.md) | Ordregistret | Termer och beskrivna namn med länkar till sina definitioner |
 
-[Förslaget till landsböcker](scientia-gentium/landsbocker.md) delar atlasens 67 landsposter i 36 regionala kulturkretsar inom Scientia-serien. [Nordens ting och kyrkor](scientia-mundi/norden/inledning.md) är den första skrivna volymen, placerad under Scientia Mundi med sammanhängande regionala kultur- och religionskapitel. Med den nya spelarorienterade Scientia Stirpium omfattar serien tio huvudböcker. Dess latinska titel är ett förslag.
+[Förslaget till landsböcker](scientia-gentium/landsbocker.md) delar atlasens 67 landsposter i 36 regionala kulturkretsar inom Scientia-serien. [Nordens ting och kyrkor](scientia-mundi/norden/inledning.md) är den första skrivna volymen, placerad under Scientia Mundi med sammanhängande regionala kultur- och religionskapitel. Serien omfattar tio sakböcker och den gemensamma registerboken Index Verborum, sammanlagt elva böcker. Index Verborum är föreslaget arbetsnamn.
 
 Varelseböckerna beskriver Mundors värld. Väsen och individer som är skapade för ett särskilt äventyr hålls lokalt tillsammans med det äventyret i Ars Narrandi.
 

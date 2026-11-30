@@ -4,6 +4,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 
 | Fråga | Underlag |
 | --- | --- |
+| Var definieras termer och namn, och hur underhålls registret? | [Index Verborum: urval, underhåll och granskning](index-verborum.md) |
 | Vad har användaren beställt och vad antar vi? | [Projektdefinition](projekt.md) |
 | Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |
 | Hur används år 1280 när exakt kunskap saknas, och vad har justerats? | [Årtalsprincip](../skills/referenser/1280-och-rimlighet.md) och [genomgång 2026-11-28](1280-genomgang.md) |

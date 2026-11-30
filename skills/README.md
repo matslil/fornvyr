@@ -1,6 +1,6 @@
 # Skills för Fornvyr
 
-Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de tio böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
+Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de elva böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
 
 Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs bara berörda delar. Dessa repositorylokala skills läses via länkarna här; de förutsätter ingen global installation eller automatisk registrering i en agents verktygslista.
 
@@ -9,6 +9,7 @@ Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs 
 | Nytt uppdrag eller korrigerad avsikt | [handle-request](handle-request/SKILL.md) | Avgränsning, berörda arbetsflöden och kontroller |
 | Historisk uppgift eller annat kunskapsgap | [research-knowledge](research-knowledge/SKILL.md) | Källstöd och avgränsningar i knowledge |
 | Leverans eller ändring behöver granskas | [verify-output](verify-output/SKILL.md) | Kontroller och deras faktiska begränsningar |
+| Term eller beskrivet namn införs, ändras, döps om, flyttas eller tas bort i spelböckerna | [maintain-index](maintain-index/SKILL.md) | Samtidigt uppdaterat och validerat term- och namnregister |
 | Brist i processen eller återkommande friktion | [run-methodology-retrospective](run-methodology-retrospective/SKILL.md) | Orsak, avgränsad processändring och spårbar motivering |
 | Värld, kulturer eller äventyr | [develop-story](../story/skills/develop-story/SKILL.md) | Sammanhängande speltext och tillhörande kunskapsunderlag |
 | Regler, magimekanik eller pedagogiska exempel | [develop-rules](../story/skills/develop-rules/SKILL.md) | Begripliga regler med kontrollerade följder |

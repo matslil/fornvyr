@@ -20,4 +20,6 @@ Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../.
 
 Leverera speltext, uppdaterat underlag och relevant granskningsresultat tillsammans. [Anpassningen](../../../skills/anpassning.md) beskriver hur WoW:s berättelsespår har avgränsats för Fornvyr.
 
+När texten inför, ändrar, döper om, flyttar eller tar bort en term eller ett beskrivet namn, uppdatera och validera Index Verborum genom [maintain-index](../../../skills/maintain-index/SKILL.md) i samma ändring. Detta omfattar även namn i löptext, porträtt och tabeller, inte bara rubriker.
+
 Spelbara släkten inklusive människan placeras i Scientia Stirpium enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Ge varje art eget porträtt, geografiskt namnbruk, typiskt utseende, särskiljande drag och bilder enligt porträttmallen. Mötesprofilen hålls i samma porträtt; övriga mötesvarelser hör till rätt varelsebok.
