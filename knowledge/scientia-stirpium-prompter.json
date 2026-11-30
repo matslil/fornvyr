@@ -1,0 +1,988 @@
+[
+  {
+    "id": "alver-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/alver-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Nordic elf messenger, tall human proportions, clearly tapered pointed ears visible through braided dark hair, moss green wool tunic, grey cloak, leather shoes, leather message pouch, calm thoughtful stance beside a low boundary stone.",
+    "alt": "Alvkvinna med spetsiga öron, grön tunika och budväska.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "alvor-man",
+    "file": "story/bocker/scientia-stirpium/bilder/alvor-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male meadow elf, small slender body the height of a human child but mature face and adult proportions, faint pearly sheen on skin, round ears, no wings. Ochre wool tunic green mantle, bare feet on grass among tall clover. Holding a slender dancing staff.",
+    "alt": "Älvman med pärlemorskimrande hud och liten vuxen gestalt bland klöver.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "dvargar-man",
+    "file": "story/bocker/scientia-stirpium/bilder/dvargar-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic dwarf stoneworker, short broad body, very deep chest, large hands and short powerful limbs, brown beard in a simple braid, grey wool tunic leather apron, mallet in one hand, stone block at his feet.",
+    "alt": "Dvärgman med bred bröstkorg, korta kraftiga lemmar och stenhuggarverktyg.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vattar-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vattar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Nordic subterranean smallfolk, about forty centimeters tall, mature weathered face, large rounded ears, slight build and very long thin fingers, dark blue wool tunic grey cap, a small wicker basket, an ordinary large turnip beside her indicating tiny adult scale. No wings.",
+    "alt": "Vättekvinna med stora rundade öron och långa smala fingrar, intill en rova.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "tomtar-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/tomtar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Nordic farm guardian, small stout adult about sixty centimeters tall, very long arms with knobby hands, visibly grey downy hair along cheeks and wrists, brown wool cap and simple grey dress with leather apron, carrying a feed bucket beside hay. Mature wrinkled face, not child, no wings.",
+    "alt": "Tomtekvinna med grå kindfjun, långa armar och foderhink.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "jattar-man",
+    "file": "story/bocker/scientia-stirpium/bilder/jattar-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic giant traveler, immense broad muscular figure with large hands and long sturdy legs, reddish wool tunic brown cloak, wooden walking staff, a tiny ordinary farm gate and low boulder by his feet to demonstrate his enormous scale, no horns.",
+    "alt": "Jätteman med vandringsstav, avbildad intill en liten gårdsgrind.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "bergtroll-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/bergtroll-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Nordic mountain troll farmer, stout heavy torso and long arms, big rounded ears, broad blunt nose, greyish olive skin, long visible tufted tail, brown wool dress green apron, carrying a wooden rake and small woven basket. Fully clothed practical farmer.",
+    "alt": "Bergtrollskvinna med stora öron, gråoliv hud och synlig svans.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "skogsran-man",
+    "file": "story/bocker/scientia-stirpium/bilder/skogsran-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in edit",
+    "prompt": "Use case: precise-object-edit. Edit this male skogsrå portrait. Remove ONLY all deer antlers from his head. He has no horns or antlers. Preserve his exact face, hair, clothing, pose, hollow wood-textured back, long tail, tree, ink-and-watercolor rendering and warm parchment background. Fill removed antler area with matching parchment and hair where appropriate. No lettering.",
+    "alt": "Manligt skogsrå med barkklädd hålrygg och svans.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md.",
+    "initial_prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic forest guardian, seen in three quarter rear view with his face in profile, humanlike bearded face, bark-lined hollow in his upper back clearly visible through an open-backed dark green cloak, long tail visible beneath tunic, wool trousers leather boots, one hand on an oak trunk. Hollow is woody not a wound; no gore.",
+    "edit_reason": "Oönskade hjorthorn borttagna, hålrygg och övrigt motiv bevarat."
+  },
+  {
+    "id": "havsfolk-man",
+    "file": "story/bocker/scientia-stirpium/bilder/havsfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male merman, bearded human head and fully clothed human upper torso wearing ochre linen wrap, exactly two human arms and one continuous green fish tail instead of legs, seated on a small rock by calm water, modest simple necklace, holding a fishing net. No wings, no human legs.",
+    "alt": "Manligt havsfolk med klädd överkropp, nät och grön fiskstjärt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "salfolk-man",
+    "file": "story/bocker/scientia-stirpium/bilder/salfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male selkie in human form, broad face with very large dark eyes, slightly webbed fingers visible, blue-grey wool tunic trousers, holds his empty grey spotted seal skin with visible flippers draped across forearms, standing on a low shore stone, no living seal companion.",
+    "alt": "Sälman i människohamn med mörka ögon och sin sälhamn över armarna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "svanfolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/svanfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female swan-person in human form, very long graceful neck, small white feathers clearly visible at temples and behind ears, blue wool dress, holds a folded white feather cloak with two long wing-shaped panels in her arms; these wings are part of the garment and not attached to her body. Small reed sprig at feet.",
+    "alt": "Svankvinna med små fjädrar vid tinningarna och en vit fjäderhamn i famnen.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "gengangare-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/gengangare-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female corporeal revenant traveler, solid grey waxen skin, still face with open dark eyes, worn brown cloak dark wool dress leather boots, keeps an old ring on a cord in her raised hand. A small gravestone behind her feet, no gore, no translucency, no skeletal body.",
+    "alt": "Kroppslig kvinnlig gengångare med vaxgrå hud och en ring som ankare.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "nackar-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/nackar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Nordic water spirit standing barefoot on a river stone, long naturally moss-green hair with clear droplets falling from its ends, pale cool skin, human feet WITHOUT webbing, plain blue-grey wool dress, holding a wooden flute. Humanlike body, no fish tail.",
+    "alt": "Näckkvinna med grönt droppande hår, människofötter och träflöjt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "varulvar-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/varulvar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female medieval werewolf in HUMAN form, mature traveler in brown wool tunic green cloak trousers, black narrow fur edging on outer ears, short strip of stiff grey wolf fur along the backs of both hands, hands clearly visible, no animal head or tail, a folded cloth beside a low oak stump.",
+    "alt": "Varulvskvinna i människohamn, med mörk öronkant och päls på handryggarna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "sidfolk-man",
+    "file": "story/bocker/scientia-stirpium/bilder/sidfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Irish fairy mound emissary, human height and round human ears, each iris has a fine glowing golden ring, braided reddish hair, green wool cloak fastened by small plain brooch, yellow tunic, holding a small wooden gift casket. Standing beside a grassy mound stone. No wings or crown.",
+    "alt": "Man av sídfolket med guldring i iris, rundade öron och gåvoskrin.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "annwnfolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/annwnfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female emissary from Welsh Annwn, humanlike face, cool porcelain skin with strongly red outer edges of both rounded ears, dark hair drawn back so ears visible, grey-blue tunic over mail, red-brown cloak, holds a horse bridle, no horse, no crown, no wings.",
+    "alt": "Kvinna från Annwn med porslinssval hud och röda öronkanter.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "feer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/feer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male French medieval fay healer, humanlike proportions, rounded ears, clearly opalescent irises with narrow vertical diamond-shaped pupils, burgundy wool tunic dark green mantle, holds a small herb pouch beside a spring stone. No wings, no elf ears, no crown.",
+    "alt": "Manlig fé med opalskimrande ögon, rombformade pupiller och örtbörs.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "kentaurer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/kentaurer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female centaur healer, human head and fully clothed human torso in modest blue linen tunic with exactly two human arms joined to a chestnut horse's complete body with exactly FOUR horse legs and hooves plus one horse tail, one hand rests on a small medicine pouch. Entire anatomy visible, no extra arms or wings.",
+    "alt": "Kentaurkvinna med klädd människolik överkropp, fyra hästben och läkebörs.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "fauner-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/fauner-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female faun musician, small curved goat horns, humanlike face and exactly two human hands, clothed ochre tunic green short mantle, two shaggy goat legs ending in cloven hooves and a short goat tail, wooden flute held in hands, small clump of grass. No horse tail or wings.",
+    "alt": "Faunkvinna med små horn, getben, klövar och flöjt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "jinner-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/jinner-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female corporeal jinn scholar from medieval Persian-Arabic caravan lands, ordinary human body and two human feet, dark hair under cream headscarf, teal and ochre layered robe, amber ember-glowing irises and a very subtle heat shimmer close around her visible hands, holds a bound manuscript. No flames, smoke tail or wings.",
+    "alt": "Kvinnlig jinn med glödande iris, svagt värmedaller och en bok.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "perier-man",
+    "file": "story/bocker/scientia-stirpium/bilder/perier-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Persian peri traveler, humanlike face with rounded ears, long black hair with subtle pearl iridescent highlights, wine-red robe and ochre cloak, holds a small wrapped gift, thin rose sprig on the ground. Wingless, no pointed ears, no halo.",
+    "alt": "Manlig peri med pärlglans i håret, lång dräkt och inslagen gåva.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "diver-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/diver-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Persian div guardian, very large broad hairy body, two upward-curving tusks and dark claw nails, small ears, no tail or horns, fully clothed in long rust-red robe trousers and boots, one heavy hand rests on a stone gatepost. No gore or nudity.",
+    "alt": "Kvinnlig div med betar, mörka klonaglar och kraftig hårbeklädd kropp.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "shedim-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/shedim-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female corporeal shed from medieval Mesopotamia, humanlike upper body, brown robe and plain headcloth, two clearly visible bird feet each with three forward toes and one rear toe, no wings, holding a closed parchment scroll. Calm full-body scholarly portrait.",
+    "alt": "Kvinnlig shed med människolik överkropp och fågelfötter.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "naga-man",
+    "file": "story/bocker/scientia-stirpium/bilder/naga-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male naga water guardian, human head and clothed ochre-green torso with exactly two human arms, lower body ONE long green snake tail instead of legs, three raised cobra hoods behind shoulders, vertical pupils, small scales at sides of neck, holding a small plain water bowl. No human legs or wings.",
+    "alt": "Manlig nāga med ormsvans, kobrahättor och klädd överkropp.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "yaksha-man",
+    "file": "story/bocker/scientia-stirpium/bilder/yaksha-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male South Asian yaksha guardian, strong humanlike body, ochre draped robe green shawl, dark wavy hair, holding a small rooted sapling with fingers visible: translucent green leaflike fingernails with fine leaf veins. Modest brass ornaments, bare human feet.",
+    "alt": "Yakshaman med gröna bladnerver i naglarna och en liten planta.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "rakshasa-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/rakshasa-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female medieval Javanese rakshasa guard, powerful humanlike body, two large curved tusks, normal forward-facing hands with strong curved claw nails, russet and gold wrap fully covering chest and hips, simple bronze ornaments, plain wooden club. No tiger head or backwards hands.",
+    "alt": "Rakshasakvinna med betar, klonaglar och enkel träklubba.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "gandharver-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/gandharver-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female South Asian gandharva musician, humanlike body, cream and ochre layered draped clothes green shawl, dark braided hair, seated on a low rock playing an early long-necked lute with simple rounded wood body, no modern frets or hardware, tiny flowering sprig nearby. No wings.",
+    "alt": "Kvinnlig gandharv med långhalsad luta och draperade kläder.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "kinnarer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/kinnarer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male bird kinnara with human face and two human arms wearing modest teal and ochre cloth, lower body covered in brown feathers, exactly TWO bird legs, ONE long feather tail and TWO separate feathered wings on his back, holds a simple wooden flute in his human hands. All anatomy readable.",
+    "alt": "Manlig fågelkinnara med människohänder, fågelben och eget vingpar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "garudafolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/garudafolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female garuda courier, eagle head with broad curved golden beak, exactly two human arms, two bird legs with claws, two large feather wings separate from arms, modest red and ochre draped clothing over torso and hips, holds a small message case. No human face.",
+    "alt": "Kvinnligt garuḍaväsen med örnhuvud, människohänder och fjädervingar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "asuror-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/asuror-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female asura guardian with exactly THREE human faces arranged around ONE head, exactly SIX human arms and TWO human legs, fully clothed ochre draped dress and blue shawl. The front two hands support a small wood casket, the other four arms extend relaxed to sides with empty hands. No other limbs or heads.",
+    "alt": "Asurakvinna med tre ansikten, sex armar och träskrin.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mahoraga-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/mahoraga-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female mahoraga guardian with a cobra head and broad cobra hood over a humanlike TWO-legged body, exactly two human arms, green and ochre draped dress, holds a small hand drum. Human feet visible, NO snake tail, no wings. Forked tongue barely visible.",
+    "alt": "Kvinnlig mahoraga med ormhuvud, två människoben och handtrumma.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vidyadhara-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vidyadhara-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female South Asian vidyadhara scholar, humanlike body, pale blue and ochre draped clothing, hair loosely braided, holds a palm-leaf manuscript bundle, both bare feet hovering only one finger-width above a low stone with a thin clear air gap and shadow directly below. No wings or halo.",
+    "alt": "Kvinnlig vidyādhara med manuskript och fötterna en fingerbredd över stenen.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "ravfolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/ravfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female fox spirit in HUMAN form from medieval Japan, human face with a narrow black line around each iris, small red fox-fur patches behind rounded human ears, long dark hair drawn back to show ears, simple layered muted red and cream kosode and long skirt, a small messenger pouch. No animal tail in this human form, no modern fashion.",
+    "alt": "Kvinna av de ensvansade rävfolken i människohamn, med röda pälsfält bakom öronen.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "tanukifolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/tanukifolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female tanuki spirit in HUMAN form in medieval Japan, humanlike face with dark soft fur mask around eyes and rounded furry raccoon-dog ears, grey-brown kosode and dark skirt, holding a cloth food bundle, no tail displayed, no large belly, no hat or bottle, mature person not child.",
+    "alt": "Tanukikvinna i människohamn med mörk pälsmask och rundade hårklädda öron.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "tengu-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/tengu-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female crow tengu mountain guide, slender black crow beak and face, exactly two human hands, two black bird feet, two separate broad black feather wings, modest rust red robe and grey trousers, holding a wood walking staff. No long human nose.",
+    "alt": "Kvinnlig tengu med korpnäbb, svarta vingar och vandringsstav.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "oni-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/oni-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female oni gatekeeper, powerful broad adult body with muted blue skin, two small ivory forehead horns and two upward tusks, ordinary human feet, simple brown-grey tunic and trousers tied by cloth sash, holding an iron gate key. No wings or goat hooves.",
+    "alt": "Onikvinna med blå hud, två horn, betar och portnyckel.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "yunwi-tsunsdi-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/yunwi-tsunsdi-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Cherokee Little Person from pre-contact eastern North American mountain country, very small mature adult, long dense dark hair reaching the ground, small ears close to head and short strong fingers, simple undecorated woven-fiber dress with hide shawl, holding a plain wooden flute beside a low cave opening and tall grass. No feathers, no modern tribal regalia.",
+    "alt": "Kvinna av Yunwi Tsunsdi med marklångt hår, små öron och flöjt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "aluxer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/aluxer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male alux field guardian from medieval Yucatan, tiny mature adult with large rounded head, nearly hairless scalp, distinctly outward-folded leaf-shaped ears, human hands and forward-facing feet, plain cream cotton tunic and wrap, holding a small clay bowl beside a maize plant taller than he is. No headdress or modern objects.",
+    "alt": "Aluxman med stor nästan hårlös hjässa och bladformade öron vid en majsplanta.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "aluxer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/aluxer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female alux field guardian from medieval Yucatan, tiny mature adult woman with large rounded head and almost hairless scalp, clearly outward-folded leaf-shaped ears, mature wrinkled face, plain cream cotton huipil and wrap skirt, small clay bowl, standing beside maize taller than her. Human hands and normal feet. No elaborate headdress, no child.",
+    "alt": "Aluxkvinna med nästan hårlös hjässa, bladformade öron och lerskål.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mimih-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/mimih-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female mimih from Arnhem Land, extraordinarily slender elongated body and extremely long thin arms legs and fingers, mature face, dark skin, simple undecorated woven fiber wrap covering torso and hips, leaning lightly on a long plain staff beside a sheltered rock crack. No copied sacred painting, no body patterns.",
+    "alt": "Kvinnlig mimih med mycket smal långsträckt kropp vid en skyddande klippspricka.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "patupaiarehe-man",
+    "file": "story/bocker/scientia-stirpium/bilder/patupaiarehe-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male patupaiarehe from early Aotearoa, tall slender humanlike man with cool pearly grey skin undertone, long reddish brown hair, plain reddish woven plant-fiber cloak over cream fiber wrap, holding a simple wooden flute, fine mist beads cling to visible hands and face, minimal wisp of mist at feet. No European elf ears or metal crown.",
+    "alt": "Manlig patupaiarehe med pärlgrå hudton, rödaktigt hår och växtfibermantel.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "elddrake-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/elddrake-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female medieval European fire dragon, sturdy naturalistic dark copper-red scaled body with exactly FOUR clawed legs and TWO separate membranous wings, long tail, two backswept horns and smaller neck spines, resting beside a low stone and small chest for scale. Full entire body, wings folded enough to fit, calm alert eye, no fire or lettering. No sexualized human features.",
+    "alt": "Elddrakshona med kopparröda fjäll, fyra ben och ett eget vingpar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mandebele-man",
+    "file": "story/bocker/scientia-stirpium/bilder/mandebele-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male small West African nature spirit in medieval Senufo country, mature short person in plain ochre woven tunic cream wrap, full-body THREE-QUARTER SIDE VIEW, his chest knees and face point toward the right but BOTH bare feet are anatomically reversed with toes pointing LEFT behind him and heels pointing RIGHT in front. Show reversed feet very clearly, no normal forward feet, holds a wood bowl. No sculpture imitation or ceremonial patterns.",
+    "alt": "Manlig mandebele med bakåtvända fötter och träskål.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mandebele-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/mandebele-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female small West African nature spirit in medieval Senufo country, mature short woman in plain cream woven wrap dress and ochre shawl, full-body THREE-QUARTER SIDE VIEW, her chest knees and face point right while BOTH bare feet are reversed with toes pointing LEFT behind her and heels toward RIGHT. Clearly visible reverse-foot anatomy, holding a plain wood bowl, no copied sculpture or sacred pattern.",
+    "alt": "Kvinnlig mandebele med bakåtvända fötter och enkel vävd dräkt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vila-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vila-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female South Slavic vila, humanlike woman with very long dark hair floating gently in a wind of its own, cream linen dress and green cloak, ankles visible with a clearly visible narrow collar of small WHITE FEATHERS growing around EACH ankle, human bare feet not bird feet, holding a clay water jug beside a small spring stone. No wings on body.",
+    "alt": "Vila med vindrört hår och en krans vita fjädrar kring vristerna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "apsaror-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/apsaror-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female South Asian apsara dancer, mature humanlike woman fully clothed in red and ochre draped dress with modest jewelry, flowing clear-water-like luminous patterns visible across skin of arms and hands, graceful poised dance step, TWO normal human arms and legs, no wings, no extra limbs, minimal lotus plant near feet.",
+    "alt": "Apsara med rinnande vattenglans över huden och rödockra dräkt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "tomtar-man",
+    "file": "story/bocker/scientia-stirpium/bilder/tomtar-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic tomte farm guardian, small broad elderly adult with grey cheek fuzz and short grey beard, very long arms reaching below the knees with knobby hands, brown wool cap, grey wool tunic leather apron short trousers and boots, holds a feed bucket beside hay, about sixty centimeters tall, no wings.",
+    "alt": "Tomteman med grå kindfjun, långa armar och foderhink.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vattar-man",
+    "file": "story/bocker/scientia-stirpium/bilder/vattar-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic subterranean vatte, tiny slender adult forty centimeters tall with large ROUNDED ears, very long thin fingers, mature weathered face, blue wool tunic grey cap, small bell on a short wooden staff, standing by an ordinary large turnip and low root door to show scale. No pointed elf ears, no wings.",
+    "alt": "Vätteman med stora rundade öron, smala långfingrade händer och bjällerstav.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vittror-man",
+    "file": "story/bocker/scientia-stirpium/bilder/vittror-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male northern Scandinavian hidden person, human height, ordinary human ears, distinctly pale GREEN whites of the eyes around dark irises, long loose dark hair, layered undyed wool clothing. A boundary cairn nearby.",
+    "alt": "Vittra med gröna ögonvitor. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vittror-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vittror-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female northern Scandinavian hidden person, human height, ordinary human ears, distinctly pale GREEN whites of the eyes around dark irises, long loose dark hair, layered undyed wool clothing. A boundary cairn nearby.",
+    "alt": "Vittra med gröna ögonvitor. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "ulddat-man",
+    "file": "story/bocker/scientia-stirpium/bilder/ulddat-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male northern mountain hidden person, human proportions, subtle stone-grey lustre on skin, conspicuously translucent hexagonal quartz fingernails on exposed hands, plain wool and reindeer-hide travelling clothes appropriate to northern Fennoscandia around 1280, no modern gákti.",
+    "alt": "Ulddat med kristallika naglar och stengrå hudlyster. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "ulddat-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/ulddat-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female northern mountain hidden person, human proportions, subtle stone-grey lustre on skin, conspicuously translucent hexagonal quartz fingernails on exposed hands, plain wool and reindeer-hide travelling clothes appropriate to northern Fennoscandia around 1280, no modern gákti.",
+    "alt": "Ulddat med kristallika naglar och stengrå hudlyster. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "kobolder-man",
+    "file": "story/bocker/scientia-stirpium/bilder/kobolder-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male tiny German household kobold, humanoid not reptile, brick-red skin, flat triangular nose, ordinary human ears, wool work tunic and leather apron, carrying a wooden spoon, a normal-size bucket establishes knee-high scale.",
+    "alt": "Kobold med tegelröd hud och trekantig näsa. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "kobolder-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/kobolder-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female tiny German household kobold, humanoid not reptile, brick-red skin, flat triangular nose, ordinary human ears, wool work tunic and leather apron, carrying a wooden spoon, a normal-size bucket establishes knee-high scale.",
+    "alt": "Kobold med tegelröd hud och trekantig näsa. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "portuner-man",
+    "file": "story/bocker/scientia-stirpium/bilder/portuner-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male thumb-sized English portune, wrinkled mature human face, silvery hair, ordinary rounded ears, miniature wool tunic, standing beside a normal-sized hazelnut and sewing needle to establish very small scale.",
+    "alt": "Portun med åldrat ansikte vid en hasselnöt. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "portuner-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/portuner-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female thumb-sized English portune, wrinkled mature human face, silvery hair, ordinary rounded ears, miniature wool tunic, standing beside a normal-sized hazelnut and sewing needle to establish very small scale.",
+    "alt": "Portun med åldrat ansikte vid en hasselnöt. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "domovojer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/domovojer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male East Slavic domovoi hearth guardian, knee high humanoid, thick russet fur covering body and limbs, bare humanlike face centre and palms, HUMAN ears no animal ears, no tail, wool waistwrap and small leather belt, standing by a single hearth brick.",
+    "alt": "Domovoj med päls över kropp och lemmar. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "domovojer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/domovojer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female East Slavic domovoi hearth guardian, knee high humanoid, thick russet fur covering body and limbs, bare humanlike face centre and palms, HUMAN ears no animal ears, no tail, wool waistwrap and small leather belt, standing by a single hearth brick.",
+    "alt": "Domovoj med päls över kropp och lemmar. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "sjoran-man",
+    "file": "story/bocker/scientia-stirpium/bilder/sjoran-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Scandinavian lake guardian, human shaped with human legs and fingers, flowing silver hair, clearly visible small slit gills just behind the human ears on side of neck, blue-grey modest linen and wool clothes, bare human feet, small lake reed.",
+    "alt": "Sjörå med silverhår och gälar bakom öronen. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "sjoran-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/sjoran-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Scandinavian lake guardian, human shaped with human legs and fingers, flowing silver hair, clearly visible small slit gills just behind the human ears on side of neck, blue-grey modest linen and wool clothes, bare human feet, small lake reed.",
+    "alt": "Sjörå med silverhår och gälar bakom öronen. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "nixer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/nixer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male German river nix, human sized aquatic humanoid with blue-green skin, WEBBED fingers visibly spread, WEBBED bare feet, fine overlapping silver scales on ankles, short damp green hair, plain river-coloured tunic, small river stone.",
+    "alt": "Nix med simhud och fjäll vid anklarna. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "nixer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/nixer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female German river nix, human sized aquatic humanoid with blue-green skin, WEBBED fingers visibly spread, WEBBED bare feet, fine overlapping silver scales on ankles, short damp green hair, plain river-coloured tunic, small river stone.",
+    "alt": "Nix med simhud och fjäll vid anklarna. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vodjanojer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/vodjanojer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male East Slavic water guardian, stout frog-faced humanoid, very round belly and bulging amber frog eyes, green damp skin, broad webbed hands and feet, simple reed belt and modest knee-length linen wrap, no tail, sitting on millstone.",
+    "alt": "Vodjanoj med grodlikt ansikte, rund buk och simhud. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vodjanojer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vodjanojer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female East Slavic water guardian, stout frog-faced humanoid, very round belly and bulging amber frog eyes, green damp skin, broad webbed hands and feet, simple reed belt and modest knee-length linen wrap, no tail, sitting on millstone.",
+    "alt": "Vodjanoj med grodlikt ansikte, rund buk och simhud. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "backahastar-man",
+    "file": "story/bocker/scientia-stirpium/bilder/backahastar-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male white Scandinavian water horse, four normal horse legs, hooves, extraordinarily long dripping greenish mane and wet tail, faint green tint to white coat, horse body never human, no saddle, beside one small pool.",
+    "alt": "Bäckahästhane med våt grönskimrande man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "backahastar-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/backahastar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female white Scandinavian water horse, four normal horse legs, hooves, extraordinarily long dripping greenish mane and wet tail, faint green tint to white coat, horse body never human, no saddle, beside one small pool.",
+    "alt": "Bäckahästhona med våt grönskimrande man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "sirener-man",
+    "file": "story/bocker/scientia-stirpium/bilder/sirener-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Mediterranean siren, HUMAN head and neck merging directly into a large brown feathered BIRD torso, two full feathered wings INSTEAD OF ARMS, two bird legs and talons, feathered tail, NO human arms or hands, no fish tail, perched on small shore stone.",
+    "alt": "Siren med människohuvud, fågelkropp och vingar i armarnas ställe. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "sirener-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/sirener-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Mediterranean siren, HUMAN head and neck merging directly into a large brown feathered BIRD torso, two full feathered wings INSTEAD OF ARMS, two bird legs and talons, feathered tail, NO human arms or hands, no fish tail, perched on small shore stone.",
+    "alt": "Siren med människohuvud, fågelkropp och vingar i armarnas ställe. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "satyrer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/satyrer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Greek satyr, human torso and HUMAN LEGS AND FEET, clearly pointed horse ears on side of head and long flowing HORSE TAIL from lower back, NO horns, NO goat hooves, rustic knee-length tunic with open back for tail, carrying wooden cup.",
+    "alt": "Satyr med hästöron och hästsvans men människofötter. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "satyrer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/satyrer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Greek satyr, human torso and HUMAN LEGS AND FEET, clearly pointed horse ears on side of head and long flowing HORSE TAIL from lower back, NO horns, NO goat hooves, rustic knee-length tunic with open back for tail, carrying wooden cup.",
+    "alt": "Satyr med hästöron och hästsvans men människofötter. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "hastkinnarer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/hastkinnarer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Indian horse-headed kinnara musician, HORSE HEAD and neck atop an upright human biped torso, exactly TWO human arms and hands and TWO human legs, NO wings, NO extra horse body, modest saffron draped garments and simple jewellery, holding a small veena.",
+    "alt": "Hästkinnara med hästhuvud, människokropp och två armar. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "hastkinnarer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/hastkinnarer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Indian horse-headed kinnara musician, HORSE HEAD and neck atop an upright human biped torso, exactly TWO human arms and hands and TWO human legs, NO wings, NO extra horse body, modest saffron draped garments and simple jewellery, holding a small veena.",
+    "alt": "Hästkinnara med hästhuvud, människokropp och två armar. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vampyrer-man",
+    "file": "story/bocker/scientia-stirpium/bilder/vampyrer-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male medieval Balkan vampire, human proportions, very pale cold waxy skin, lips slightly open enough to show two elongated upper canine teeth, alert dark eyes, plain dark wool travelling clothes circa 1280, no Victorian clothing, no bat wings, no blood or gore.",
+    "alt": "Vampyr med blek hud och förlängda hörntänder. Man.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vampyrer-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/vampyrer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female medieval Balkan vampire, human proportions, very pale cold waxy skin, lips slightly open enough to show two elongated upper canine teeth, alert dark eyes, plain dark wool travelling clothes circa 1280, no Victorian clothing, no bat wings, no blood or gore.",
+    "alt": "Vampyr med blek hud och förlängda hörntänder. Kvinna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "najader-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/najader-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Greek spring naiad, human body, smooth water-green translucent fingertips, human hands without webs, webbed bare toes, no gills or tail, dark flowing hair, modest flowing linen peplos, one small spring stone.",
+    "alt": "Najad med vattengröna genomskinliga fingertoppar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "dryader-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/dryader-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Greek woodland dryad, human proportions, visible fine bark ridges over face forearms and calves, living oak leaves growing among long brown hair, back SOLID flesh and bark, no hollow back, NO horns or antlers, modest linen peplos.",
+    "alt": "Dryad med barkåsar i huden och levande löv i håret.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "oreader-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/oreader-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Greek mountain oread, human proportions, skin pale grey marble with subtle mineral veins and mica glitter, dark slate-coloured hair, simple wool peplos, barefoot upon a single broken rock, no horns or wings.",
+    "alt": "Oread med marmorlik hud och glimmer.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mujina-man",
+    "file": "story/bocker/scientia-stirpium/bilder/mujina-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Japanese mujina in animal form, an anatomically plausible BADGER with broad flat head, black-and-white facial stripes and short tail, NOT raccoon dog, standing naturally on four paws by a tiny ceramic travel flask, no clothes, no human hands.",
+    "alt": "Mujinaman i grävlingshamn.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "mujina-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/mujina-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Japanese mujina in HUMAN form, ordinary human ears and human hands, subtle DARK vertical bands from eyes down toward corners of mouth recalling a badger mask, short dark hair, modest plain medieval kosode and straw sandals, NO animal ears or tail.",
+    "alt": "Mujinakvinna i människohamn med mörka ansiktsband.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "niosvansade-ravfolk-man",
+    "file": "story/bocker/scientia-stirpium/bilder/niosvansade-ravfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in edit",
+    "prompt": "Use case: precise-object-edit. Correct only the tail fan of this nine-tailed fox portrait. It must have EXACTLY NINE clearly distinct tails and NINE white tail tips, all separately countable. Arrange the nine tails in a spacious fan behind the fox, with visible parchment gaps separating each tail from its neighbours all the way to its tip. Keep the fox's same head, body, four legs, pose, fur colours, pen and watercolor rendering, square composition and warm parchment background. There are currently too few tails; ensure precisely nine, no lettering, no numbers.",
+    "alt": "Niosvansad rävman i rävhamn.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md.",
+    "initial_prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male East Asian nine-tailed fox in animal form, beautiful rust-red fox with exactly NINE DISTINCT long flowing tails, four ordinary fox legs, each tail clearly separated, side-three-quarter view, no human hands, no extra heads or lettering.",
+    "edit_reason": "Artens nio svansar gjorda tydligt räkningsbara."
+  },
+  {
+    "id": "niosvansade-ravfolk-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/niosvansade-ravfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female East Asian nine-tailed fox spirit in HUMAN form, ordinary human ears, copper hair, amber irises each with nine tiny dark dots around pupil, simple elegant late-Song-style layered robe, holding a closed plain folding fan, no visible animal ears or tails.",
+    "alt": "Niosvansad rävkvinna i människohamn.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "anglar-gestalt",
+    "file": "story/bocker/scientia-stirpium/bilder/anglar-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult androgynous angel in a chosen corporeal form, human proportions, exactly TWO large white feathered wings attached at shoulder blades, quiet human face, bright thin ring immediately around pupil in each iris, modest undyed long wool and linen robe, leather sandals, carrying a sealed message, no weapons or crown.",
+    "alt": "Ängel i kroppslig gestalt med fjädervingar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "valkyrior-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/valkyrior-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Norse valkyrie, sturdy human warrior, iron-grey irises, silver FEATHER-SHAPED skin marking visible on upper back through an opening of practical tunic seen three-quarter rear, NO literal wings, mail shirt draped over one shoulder, wool tunic, simple round shield and spear, no horned helmet.",
+    "alt": "Valkyria med järngrå blick och silvermärke mellan skuldrorna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "demoner-gestalt",
+    "file": "story/bocker/scientia-stirpium/bilder/demoner-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult androgynous embodied SHADOW DEMON, humanlike biped, smoky grey skin with translucent smoky edges, solid black eyes, long fingers with only TWO joint bends per finger, shadow on parchment offset slightly behind posture, plain dark modest tunic, NO horns NO hooves NO wings NO tail, full body.",
+    "alt": "Skuggdemon med rökgrå kropp och svarta ögon.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "djavlar-gestalt",
+    "file": "story/bocker/scientia-stirpium/bilder/djavlar-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult androgynous corporeal lesser devil, copper-red skin, two short curved horns, two leathery bat wings, two human arms and hands, two goat-like legs ending in cloven hooves, long tapering tail, plain belted modest knee-length medieval tunic, no trident or flames, calm alert pose.",
+    "alt": "Mindre djävul med horn, klövar, svans och lädervingar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "manniskor-man",
+    "file": "story/bocker/scientia-stirpium/bilder/manniskor-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult human male Scandinavian carpenter circa 1280, warm living skin, ordinary rounded ears, brown short hair and beard, plain natural wool tunic and hose, leather shoes, carpenter's square and small woodworking axe held safely, no magical features.",
+    "alt": "Människa: man och timmerman från Norden.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "manniskor-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/manniskor-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult human female Maghrebi interpreter circa 1280, warm brown living skin, ordinary rounded ears, dark hair under modest linen head covering, layered indigo and undyed medieval North African wool and linen robe, leather shoes, holding a rolled letter and small leather book satchel, no magical features.",
+    "alt": "Människa: kvinna och tolk från Maghreb.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "maror-man",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/maror-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male Nordic mara, a thin translucent nighttime apparition of a tired human traveller, hovering a handspan above ground, ordinary human ears, grey wool tunic and hose, lower feet faint like smoke, single individual no sleeping second body, small sleep pillow on ground.",
+    "alt": "Marman i nattlig andegestalt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "spoken-kvinna",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/spoken-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female medieval ghost, clearly translucent human silhouette, ordinary ears, plain medieval wool gown, stone and parchment clearly visible through lower body and bare feet, hovering slightly above small pendant anchor on a stone, no horror or gore.",
+    "alt": "Kvinnligt spökframträdande vid ett hängsmycke.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "fria-andar-gestalt",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/fria-andar-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: A free spirit that never had a human body, a single androgynous blue-grey translucent vaguely humanoid flowing outline with gentle suggestion of a face, no legs or sexual characteristics, suspended above an old small stone bridge keystone anchor, ink lines and transparent watercolor, no complex landscape.",
+    "alt": "Fri ande med genomskinlig kontur ovanför sitt ankare.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "vattendrakar-kvinna",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/vattendrakar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female East Asian water dragon, long sinuous blue-green scaled body, exactly FOUR small clawed legs, branching antler-like horns and long whiskers, NO wings, curled gracefully beside a single reed, whole tail and all limbs visible, dignified expression.",
+    "alt": "Östlig vattendrakhona med horn, morrhår och fyra ben.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "taniwha-man",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/taniwha-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male reptilian taniwha of Aotearoa, long powerful olive-green reptile body, exactly four short sturdy legs, low dorsal crest, broad swimming tail, no wings or horns, thoughtful alert eyes, resting beside one water-rounded stone, no human tattoos or invented sacred symbols.",
+    "alt": "Reptiltaniwhahane med fyra ben och bred simsvans.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "hajtaniwha-man",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/hajtaniwha-man.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in edit",
+    "prompt": "Use case: precise-object-edit. Remove ONLY all clothing, woven blanket, decorative patterns, ropes, necklace and pendant from this shark. Restore natural bare grey-blue shark skin underneath. Preserve the exact shark's anatomy, fins, tail, pose, face, eye, water indication and ink watercolor warm parchment style. This is a shark-shaped guardian with NO clothing or adornments. No new features or lettering.",
+    "alt": "Hajtaniwhahane med gälar och fenor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md.",
+    "initial_prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult male shark-shaped taniwha guardian of Aotearoa, full anatomically plausible large grey SHARK body with fins gills and tail, alert wise eye, gently curving swimming pose, exactly ordinary shark fins, NO legs or human hands, pale watercolor suggestion of water, no landscape.",
+    "edit_reason": "Oönskad klädsel och utsmyckning borttagen."
+  },
+  {
+    "id": "hajtaniwha-kvinna",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/hajtaniwha-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female shark-shaped taniwha guardian of Aotearoa, full anatomically plausible large blue-grey SHARK body with fins gills and tail, alert wise eye, gently curving swimming pose facing left, ordinary shark fins, NO legs or human hands, pale watercolor suggestion of water, no landscape.",
+    "alt": "Hajtaniwhahona med gälar och fenor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "lerkroppar-gestalt",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/lerkroppar-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: A self-willed animated clay body, adult human-sized neutral genderless humanoid sculpted from reddish fired earthenware, clearly visible pottery joints at shoulders elbows knees, finger marks and repaired cracks, a small incised anchor plaque in chest, no clothes needed because body has no sexual anatomy, no written letters, holding a small repair bowl.",
+    "alt": "Besjälad lerkropp med fogar och lagade sprickor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "djavulen-gestalt",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/djavulen-gestalt.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Satan in a chosen royal manifestation, adult androgynous dark copper-red humanoid, two curved black horns, two vast folded leathery wings, cloven hooves and long tail, simple dark medieval mantle and restrained iron circlet, holding a sealed parchment contract without readable writing, dignified ominous presence, NO throne landscape or flames, whole body visible.",
+    "alt": "Djävulen i vald härskargestalt med förseglat avtal.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "scientia-stirpium-cover",
+    "file": "story/bocker/scientia-stirpium/scientia-stirpium.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Create a portrait 2:3 book cover for Fornvyr matching a medieval illuminated manuscript: near-black brown leather background, elaborate gold vine border with red and lapis blue leaves, central oval gilded medallion with a small diverse travelling company of a human woman, a pointed-eared elf man, a short broad dwarf woman and a bird-bodied kinnara musician conversing at a crossroads, circa 1280 clothes. Flat medieval painted illumination with delicate ink outlines, aged gold leaf and parchment textures. Beautiful readable gold blackletter. Exact text at top: 'FORNVYR'. Large main title in two lines: 'Scientia' then 'Stirpium'. Bottom subtitle exactly: 'Kunskapen om släktena'. No other text, no modern objects, no cropped border. Fill entire portrait image with the cover, not a mockup on a table.",
+    "alt": "Omslag till Scientia Stirpium — Kunskapen om släktena.",
+    "processing": "1024 × 1536 px, WebP kvalitet 90.",
+    "review": "Se scientia-stirpium.md."
+  },
+  {
+    "id": "hamadryader-kvinna",
+    "file": "story/bocker/scientia-stirpium/bilder/hamadryader-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "mode": "built-in generate",
+    "prompt": "Use case: illustration-story. Asset type: a square full-body portrait for Fornvyr, medieval fantasy around 1280. Refined naturalistic pen-and-ink and muted watercolor washes on warm golden parchment, delicate dark outlines and earthy colors matching an illustrated bestiary. Entire individual and all limbs visible, generous margins. Only minimal ground or a small habitat detail; no landscape. One adult individual, no second person, no collage, no frame, no lettering, no watermark. Historically plausible regional clothes, no modern items, no sexualized posing. Subject: Adult female Greek HAMADRYAD, human proportions, living oak-bark skin ridges, small oak leaves growing in brown hair. A prominent dark ROOT-SHAPED branching mark grows from centre of breastbone down visible forearms to fingertips, like living root grain within bark. Modest sleeveless linen peplos leaves forearms and upper chest visible. Standing with one open hand gently resting on a small oak trunk rooted in the ground, showing her bond to this one tree. SOLID back, no hollow back, no horns or antlers, no wings. Full figure and feet visible.",
+    "alt": "Hamadryad med barkhud och mörka rotlinjer, vid sitt eget träd.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86.",
+    "review": "Se scientia-stirpium.md."
+  }
+]

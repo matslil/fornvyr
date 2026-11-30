@@ -19,3 +19,5 @@ Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../.
 - Använd [verify-output](../../../skills/verify-output/SKILL.md). Dokumentera deltagarnas faktiska reaktioner när provspelning finns; egen genomläsning räcker inte för att påstå att ett äventyr fungerar vid bordet.
 
 Leverera speltext, uppdaterat underlag och relevant granskningsresultat tillsammans. [Anpassningen](../../../skills/anpassning.md) beskriver hur WoW:s berättelsespår har avgränsats för Fornvyr.
+
+Spelbara släkten inklusive människan placeras i Scientia Stirpium enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Ge varje art eget porträtt, geografiskt namnbruk, typiskt utseende, särskiljande drag och bilder enligt porträttmallen. Mötesprofilen hålls i samma porträtt; övriga mötesvarelser hör till rätt varelsebok.

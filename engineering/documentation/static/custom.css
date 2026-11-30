@@ -307,3 +307,34 @@ div.body .creature-rules > .admonition-title {
   div.body img.creature-portrait { width: 160px; }
   div.body .creature-rules { background: #f4f1eb; }
 }
+
+/* Comparable portraits, with captions that remain attached on small screens. */
+div.body .creature-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+div.body .creature-gallery figure {
+  flex: 0 1 240px;
+  width: 240px;
+  max-width: 100%;
+  margin: 0;
+}
+div.body .creature-gallery img {
+  float: none;
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+div.body .creature-gallery figcaption {
+  color: var(--muted);
+  font-size: .9em;
+  text-align: center;
+}

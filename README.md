@@ -11,6 +11,8 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 3. Läs [Börja använda magi](story/bocker/ars-magica-de-usu/magi.md) om du vill spela en magisk utövare. Välj sedan förankring och avgränsade förmågor inom rollpersonens vanliga förmågeplatser.
 4. Spela [Klockan under vadstället](story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md), en kort startsituation med flera möjliga lösningar.
 
+Vill du spela alv, älva, dvärg eller ett annat väsen? Välj bland [68 spelbara släkten i Scientia Stirpium](story/bocker/scientia-stirpium/inledning.md) och följ [Spela ett väsen](story/bocker/ars-ludendi/spela-ett-vasen.md), med tre kompletta exempelpersoner. Förteckningens historiska täckning och senare belägg redovisas i [underlaget](knowledge/scientia-stirpium.md).
+
 ## Lär känna Mundor
 
 - [Mundor år 1280](story/bocker/scientia-mundi/mundor.md): världspremiss, kartor, vardag och spelarnas inflytande.
@@ -23,13 +25,13 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 ## Utveckla Fornvyr
 
-[Fornvyrs nio böcker](story/bocker/README.md) samlar spelmaterialet i Ars- och Scientia-serierna. Varje bok har en egen katalog och innehållsingång.
+[Fornvyrs tio böcker](story/bocker/README.md) samlar spelmaterialet i Ars- och Scientia-serierna. Varje bok har en egen katalog och innehållsingång.
 
 År **1280** styr den historiska utgångspunkten. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga detaljer. Andra aspekter kräver mindre exakt årtalsöverensstämmelse. [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) beskriver hur principen används vid skapande, verifiering och validering.
 
 Bygg all dokumentation, inklusive `knowledge`, med `make docs` (Python 3.14 och GNU Make). HTML-resultatet finns i `_build/html/index.html`; `make docs-serve` startar en lokal förhandsvisning. [Bygganvisningen](engineering/documentation/README.md) beskriver installation, underhåll och Read the Docs-konfigurationen.
 
-Den gemensamma mörka bokmallen visar nio illustrerade omslag, gotiska rubriker och ett [anfangprov i snabbstarten](story/bocker/ars-ludendi/snabbstart.md). [Formunderlaget](knowledge/dokumentationsform.md) redovisar inspiration och typsnittsval.
+Den gemensamma mörka bokmallen visar tio illustrerade omslag, gotiska rubriker och ett [anfangprov i snabbstarten](story/bocker/ars-ludendi/snabbstart.md). [Formunderlaget](knowledge/dokumentationsform.md) redovisar inspiration och typsnittsval.
 
 [AGENTS.md](AGENTS.md) ger ingången och de gemensamma ramarna. [Skillindexet](skills/README.md) leder till de konkreta arbetsflödena, och [WoW-anpassningen](skills/anpassning.md) förklarar deras ursprung och lokala ändringar. [Story-skills](story/skills/README.md) hanterar spelmaterialet; [engineering-skills](engineering/skills/README.md) hanterar eventuella framtida verktyg, som ska skrivas i Topal.
 

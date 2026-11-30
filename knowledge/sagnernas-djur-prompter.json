@@ -1,6 +1,6 @@
 [
   {
-    "file": "story/bocker/ars-magica-de-creaturis/bilder/elddrake.webp",
+    "file": "story/bocker/scientia-stirpium/bilder/elddrake-man.webp",
     "tool": "image_gen.imagegen",
     "prompt": "Use case illustration-story. Small square portrait for a medieval Swedish bestiary, matching a series of naturalistic animals. Refined pen-and-ink, muted watercolor on plain warm parchment, delicate dark contours, readable at 240px, full creature visible with generous margin. No frame, lettering, people or gore. Subject: One medieval fire dragon, dark moss-green scales and rusty red wing membranes, long sinuous neck and tail, four clawed legs and two distinct bat-like wings folded upward, standing in profile, a small single flame escaping its mouth. Thoughtful intelligent eyes, not cartoonish.",
     "processing": "Nedskalad till 640 px och sparad som WebP, kvalitet 86.",

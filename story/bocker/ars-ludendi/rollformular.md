@@ -2,6 +2,14 @@
 
 Namn: __________  Hemort och språk: __________  Spelare: __________
 
+Väsensslag och vald kropp (om relevant): __________
+
+Kroppens rörelse, sinnen, behov och hinder: __________
+
+Ankare eller hamnplagg och dess brytvillkor (om relevant): __________
+
+Följ [Spela ett väsen](spela-ett-vasen.md) om du väljer ett väsensporträtt. Anteckningarna beskriver kroppen; de ger inga extra fakta eller gratis förmågor.
+
 ## Fakta
 
 - Grundidé:

@@ -21,7 +21,7 @@ Håll spelutveckling och programvaruutveckling åtskilda. Regler hör till berä
 
 Tillfälliga arbetsfiler ska ligga under `<reporoot>/tmp/`, inte under systemets `/tmp`, som kan vara RAM-baserat. Styr även hämtningar, uppackningar och verktygscacher dit när de behövs för arbetet. Katalogen är redan undantagen från Git.
 
-Spelmaterialet är indelat i nio böcker under `story/bocker/`. Använd [bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja magiska från mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
+Spelmaterialet är indelat i tio böcker under `story/bocker/`. Använd [bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja spelbara släkten från övriga magiska respektive mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
 
 **1280 är riktåret.** Håll historien så korrekt som möjligt. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga tillägg. Andra aspekter har lägre krav på exakt årtalsöverensstämmelse. Tillämpa [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) vid skapande, verifiering och validering; skilj kunskapsluckor från kända motsägelser.
 
