@@ -30,7 +30,10 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur blir De Naturas samband begripliga spelregler i De Usu? | [Pedagogisk omarbetning, regelspårning och gränsfallsgranskning](de-usu-pedagogik.md) |
 | Hur beskrivs verkliga djur, vilka belägg finns och hur fungerar porträttmallen? | [Varelseporträtt: källor, design och granskning](varelseportratt.md) |
 | Vilka sägendjur finns i De Creaturis och hur avgränsas deras gåvor? | [Sägnernas djur: belägg, Mundorval och granskning](sagnernas-djur.md) |
+| Vilka väsen kan bli rollpersoner och hur bedöms senare traditioner? | [Spelbara väsen: inventering, källstatus, regler och granskning](spelbara-vasen.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |
 | Hur har processkompletteringen granskats? | [Processgranskning](processgranskning.md) |
 
 Underlag länkar till berörd speltext och anger skillnaden mellan belägg och världsval. Följ [forskningsunderlag och speltext](../skills/referenser/forskning-och-speltext.md) när sådant innehåll ändras. WoW:s lokala anpassning och dess skäl finns i [skills/anpassning.md](../skills/anpassning.md).
+
+- [Scientia Stirpium](scientia-stirpium.md): spelbara släkten, artdelning, namn, kännetecken, könsbilder och människors hembygder.

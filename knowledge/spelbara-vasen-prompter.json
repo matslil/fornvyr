@@ -1,0 +1,455 @@
+[
+  {
+    "id": "alver",
+    "file": "story/bocker/scientia-stirpium/bilder/alver-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic elf messenger of human stature, thoughtful ageless face, modestly pointed ears, dark braided hair, moss-green wool tunic and simple weathered cloak, leather turnshoes and a small sealed leather message pouch. Standing beside an old boundary stone and a single oak sprig, one hand resting naturally on the pouch. Humanlike anatomy, no wings, no weapon, no extravagant crown.",
+    "alt": "Alvisk budbärare i grön tunika och mantel med en liten budväska.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "alvor",
+    "file": "story/bocker/scientia-stirpium/bilder/alvor-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic meadow fairy, small in stature but with clearly adult proportions and face, entirely wingless. Simple flowing pale ochre linen dress over a muted green underdress, barefoot, hair loosely tied. Poised in a gentle dancing step beside a few meadow grasses and a small ring of flowers. Grounded full figure, no insect wings, no wand, no glowing magical particles, no child.",
+    "alt": "Vinglös vuxen älva i danssteg vid ängsgräs och blommor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "dvargar",
+    "file": "story/bocker/scientia-stirpium/bilder/dvargar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult female Nordic dwarf stoneworker, short, broad and solidly built, mature attentive face and thick braided auburn hair. Practical blue-grey wool tunic, leather work apron, sturdy shoes. Holding a modest stone chisel and mallet, standing beside one neatly squared block of stone. Capable craftswoman, not a caricature. No huge fantasy weapon, no horns, no crown.",
+    "alt": "Dvärgisk stenarbetare med flätat hår, förkläde, mejsel och klubba.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "underjordiska",
+    "file": "story/bocker/scientia-stirpium/bilder/vattar-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: A small adult underground Nordic herdsman, mature lined face, humanlike body, simple earth-brown wool cap and blue wool cloak, carrying a little cattle bell and a plain staff. Standing beside a low mound with a visible narrow doorway between roots. Dignified and watchful, not a child or goblin caricature. Entire body visible, no wings or horns.",
+    "alt": "Liten underjordisk herde med bjällra vid en dörr mellan rötter.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "gardsandar",
+    "file": "story/bocker/scientia-stirpium/bilder/tomtar-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An elderly small Nordic farm guardian, mature bearded face, plain soft brown wool cap, worn grey wool tunic, leather shoes, carrying a little wooden feed bucket. One hand offers a pinch of hay, a modest stable threshold underfoot. Adult humanlike proportions, not a Christmas Santa, no bright red costume.",
+    "alt": "Liten gårdsväktare i grå yllekläder med foderhink och hö.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "jattar",
+    "file": "story/bocker/scientia-stirpium/bilder/jattar-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An exceptionally tall broad-shouldered adult female Nordic giant, thoughtful weathered face, long dark braid, simple russet wool dress and muted brown cloak, sturdy boots. One hand rests on a waist-high natural boulder and she carries a long plain walking staff. A tiny ordinary farm gate beside her feet establishes enormous scale. One person only, no horns or magical aura.",
+    "alt": "Reslig jättinna med vandringsstav intill en liten gårdsgrind.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "bergtroll",
+    "file": "story/bocker/scientia-stirpium/bilder/bergtroll-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic mountain troll farmer, stout large humanlike body, broad rough-featured but intelligent face, prominent uneven ears and a single long thin tail visible behind the legs. Wearing patched dark green wool tunic, brown trousers and a simple belt, holding a plain wooden rake. A few stones and a tiny loaves basket suggest a mountain household. No horns, no grotesque evil caricature.",
+    "alt": "Bergtroll med stora öron, synlig svans och en träkratta.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "skogsran",
+    "file": "story/bocker/scientia-stirpium/bilder/skogsran-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic forest guardian woman in a long russet and green medieval dress, shown in three-quarter back view looking calmly over her shoulder. The back of her cloak parts to reveal a dark hollow tree-like wooden back, clearly bark and wood, not a wound or nudity. A slender animal tail peeks below the cloak. A fern and tree root underfoot. No wings, no antlers.",
+    "alt": "Skogsrå med barklik hålrygg och svans, sett snett bakifrån.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "vattenran",
+    "file": "story/bocker/scientia-stirpium/bilder/nackar-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic water guardian man, long wet grey hair and short beard, clothed in a simple blue-green medieval linen tunic and trousers, barefoot on a small river stone at the water edge, holding a simple wooden flute. Humanlike hands and two legs, damp clothing, no fish tail, no wings, no modern violin.",
+    "alt": "Vattenrå med träflöjt, barfotastående på en sten vid vattnet.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "havsfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/havsfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult female merperson negotiator, humanlike head, arms and upper torso fully covered by a plain ochre woven tunic, one single long green-grey fish tail curled naturally on a low wet rock, hands holding a small strand of shells. Entire tail and fin visible with a narrow strip of blue water below. Calm intelligent face, no human legs, no wings, no trident, no crown.",
+    "alt": "Havsväsen med klädd människolik överkropp och en grön fiskstjärt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "salfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/salfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult North Atlantic seal-person in human form, mature woman wearing a simple grey wool tunic, blue skirt and leather shoes, carefully holding her own mottled grey sealskin over both forearms. The sealskin is an empty magical garment with flippers, not a living second animal, not a bloody trophy. A smooth shore pebble and a little seaweed underfoot. No wings or fins on the person.",
+    "alt": "Sälfolk i människogestalt med den egna sälhamnen över armarna.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "svanfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/svanfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: An adult Nordic swan-person in human form, mature dark-haired man in pale grey linen tunic, muted blue cloak and leather shoes, carefully carrying a folded white swan-feather mantle with a coherent pair of wing-shaped edges. The mantle is a garment, not wings attached to his body. A few reeds at the feet. No second animal, no crown.",
+    "alt": "Svanfolk i människogestalt bär en vit fjäderhamn.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "varulvar",
+    "file": "story/bocker/scientia-stirpium/bilder/varulvar-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One intelligent grey wolf in full animal form, realistic quadruped anatomy, thick grey-brown fur and attentive eyes, standing beside a small neatly folded medieval wool cloak and a pair of leather shoes at the edge of a sparse woodland path. This is a person in wolf shape; no anthropomorphic upright wolf, no torn clothes, no blood, no moon or transformation montage.",
+    "alt": "Varg i fyrfotad hamn bredvid hopvikta kläder och skor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "maror",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/maror.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Nordic woman sleeping fully clothed in a simple brown wool dress on a low pallet, with a pale translucent version of the very same woman rising just above and connected to the sleeping body by a faint single thread. One person shown with her departing spirit, no unrelated second character. Restrained ghostly effect, no demonic horns, no victim, no sexualization. Minimal pallet only.",
+    "alt": "Sovande mara med sin genomskinliga utgående gestalt ovanför kroppen.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "gengangare",
+    "file": "story/bocker/scientia-stirpium/bilder/gengangare-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One corporeal Norse revenant, a dead but thoughtful adult man with cold grey skin, closed healed old scars, faded dark wool tunic and cloak, worn belt and boots. Standing firmly with footprints, holding a small old bronze ring in one hand. No exposed wounds, no skeleton, no gore, no glowing eyes, no transparent body. A little grave earth clings to the hem.",
+    "alt": "Kroppslig gengångare med grå hud, slitna kläder och en gammal ring.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "spoken",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/spoken.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One translucent ghost of an elderly medieval scholar, humanlike full figure in a modest pale robe, hands open in conversation, parchment visibly showing through his entire body. A small solid worn bronze pendant lies on a simple stone at his feet as a physical anchor. No objects held by the ghost, no horror face, no wings.",
+    "alt": "Genomskinligt spöke framför ett litet hängsmycke på en sten.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "sidfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/sidfolk-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Irish síd envoy, humanlike full body, auburn braided hair, long muted green wool cloak over a fine ochre medieval tunic, simple bronze brooch and leather shoes. Holding a small unlettered gift casket with a thoughtful expression. One low grass-covered mound and a sprig of hawthorn suggested near the feet. No wings, no shamrock costume, no leprechaun hat or crown.",
+    "alt": "Síd-sändebud i grön mantel med gåvoskrin och enkel brosch.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "annwnfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/annwnfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Welsh otherworld envoy standing on foot, humanlike man with dark hair, dignified face, grey-blue wool surcoat over modest chainmail, plain belt and leather boots, one hand holding a simple horse bridle with no horse shown. A small pale boundary stone at his feet. Medieval 1280 equipment, no plate armor, no wings, no ghost transparency.",
+    "alt": "Sändebud från Annwn med ringbrynja, blågrå överklädnad och träns.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "feer",
+    "file": "story/bocker/scientia-stirpium/bilder/feer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult French-Breton fairy healer of human size and humanlike appearance, mature woman with dark braided hair, full-length muted plum gown with linen sleeves, simple cloak and a small pouch of herbs held in one hand. Quiet confident stance beside a spring stone. Entirely wingless, no pointed hat, wand, insect elements or crown.",
+    "alt": "Vinglös fé i lång klänning med en liten örtbörs vid en källa.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "vila",
+    "file": "story/bocker/scientia-stirpium/bilder/vila-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Balkan spring guardian vila, humanlike woman with long dark hair, full-length plain off-white linen dress with restrained muted red woven trim, a green cloak over both shoulders, standing by a small spring rock with a clay water jug. Calm alert posture, feet and clothing fully visible, no wings, no crown, no magical fog.",
+    "alt": "Vila i ljus dräkt och grön mantel med ett vattenkrus.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "kentaurer",
+    "file": "story/bocker/scientia-stirpium/bilder/kentaurer-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One centaur healer, humanlike adult male upper body in a simple muted blue belted tunic, seamlessly joined at the waist to a chestnut horse body with exactly four horse legs, four hooves and one tail. Two human arms, one holding a small linen medicine satchel. Standing in three-quarter profile so all body parts are legible. No wings, no rider, no extra torso or legs.",
+    "alt": "Kentaur med människolik överkropp, fyra hästben och en läkebörs.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "satyrer",
+    "file": "story/bocker/scientia-stirpium/bilder/fauner-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult faun musician, humanlike mature face with two small curved horns, human torso covered in an ochre tunic, two shaggy goat legs ending in cloven hooves and one short tail. Holding a small simple wooden flute in two human hands. Dignified relaxed stance, not drunk, no nudity, no wings, no panpipes covering the face.",
+    "alt": "Faun med små horn, lurviga getben och träflöjt.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "jinner",
+    "file": "story/bocker/scientia-stirpium/bilder/jinner-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One corporeal wingless jinn scholar from a Persian-Arabian scholarly court, humanlike adult man with a thoughtful face, dark hair and beard, modest layered teal and brown medieval robes, small wrapped headcloth, leather shoes. Holding a closed unlettered bound book and a narrow reed-pen case. Slight warm amber cast to skin, not a burning body. Two legs visible; no smoke-tail, lamp, flames or giant turban.",
+    "alt": "Kroppslig jinnskrivare med bok, pennfodral och blågröna kläder.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "perier",
+    "file": "story/bocker/scientia-stirpium/bilder/perier-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One wingless Persian peri diplomat, adult humanlike woman with long dark hair partly covered by a light veil, elegant but restrained plum and ochre medieval robes, practical slippers, carrying a small wrapped gift. Alert intelligent face and natural stance. No wings, no floating, no jewel-covered fantasy crown, no sexualized attire.",
+    "alt": "Vinglös peri med lätt slöja, långa dräkter och en inslagen gåva.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "diver",
+    "file": "story/bocker/scientia-stirpium/bilder/diver-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Persian mountain div, large broad humanoid with tawny coarse body hair, two small lower tusks and strong hands, wearing a practical dark red long tunic, brown trousers and a plain leather belt, full body visible. Resting one hand on a simple stone gatepost, thoughtful guarded expression. No extra arms, no wings, no evil caricature or huge weapon.",
+    "alt": "Stor hårbeklädd div med betar och handen på en stenstolpe.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "shedim",
+    "file": "story/bocker/scientia-stirpium/bilder/shedim-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One corporeal wingless shed, adult humanlike man in a plain grey-brown medieval Levantine robe, modest head wrap, visibly birdlike scaled feet with three toes emerging below the hem. One hand holds an unlettered rolled parchment, the other gestures in conversation. No horns, no wings, no generic devil costume, no religious symbols used as decoration.",
+    "alt": "Kroppslig shed i lång dräkt med fågellika fötter och pergamentrulle.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "mandebele",
+    "file": "story/bocker/scientia-stirpium/bilder/mandebele-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One small adult corporeal West African woodland guardian, mature dark-skinned humanlike figure in a simple undyed woven wrap and short ochre mantle, no modern clothing, carrying a plain small wooden offering bowl. Standing near a modest boundary stone and a few savanna grasses. Restrained naturalistic anatomy and intelligent face, not a caricature or a copied sacred statue, no horns or wings.",
+    "alt": "Liten mandebele med vävd mantel och träskål vid åkerkanten.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "naga",
+    "file": "story/bocker/scientia-stirpium/bilder/naga-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult female naga guardian, humanlike head, torso and two arms fully clothed in an ochre draped garment, lower body one continuous green-grey snake coil with a single tapering tail, no human legs. A restrained five-hood cobra canopy rises behind the head as part of her serpentine form, no additional human heads or arms. One hand open beside a small spring stone. Medieval South Asian jewelry kept simple, no weapons.",
+    "alt": "Nāgaväktare med klädd överkropp, ormsvans och uppresta kobrahättor.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "yaksha",
+    "file": "story/bocker/scientia-stirpium/bilder/yaksha-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One yakshi guardian of a South Asian grove, adult woman with a sturdy powerful humanlike body, fully clothed in muted terracotta and green draped garments, simple bangles and earrings, dark hair tied back. Holding a small sapling with its roots wrapped in cloth, standing beside one tree root. Calm watchful expression, no wings, no extra arms, no exaggerated sexual features or large crown.",
+    "alt": "Yakshi i terrakottafärgad dräkt bär en liten planta.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "rakshasa",
+    "file": "story/bocker/scientia-stirpium/bilder/rakshasa-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One rakshasa gate guardian inspired by medieval Java, sturdy adult humanoid with broad expressive face, two visible lower tusks and strong claw-nailed hands. Fully clothed in a restrained ochre wrapped lower garment, dark red upper cloth and simple belt, modest jewelry. One hand rests on a plain wooden club planted on the ground. No tiger head, no reversed hands, no multiple arms, no threatening gore.",
+    "alt": "Rākshasaväktare med betar, kraftiga händer och en enkel klubba.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "gandharver",
+    "file": "story/bocker/scientia-stirpium/bilder/gandharver-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult South Asian gandharva messenger-musician, humanlike man with dark hair, modest ochre and green draped medieval clothing, seated with his whole body visible on a low plain stone, holding an early long-necked wooden lute with a rounded resonator. Concentrated listening expression, no wings, no halo, no modern guitar, no ornate palace backdrop.",
+    "alt": "Gandharv i draperade kläder med ett långhalsat stränginstrument.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "apsaror",
+    "file": "story/bocker/scientia-stirpium/bilder/apsaror-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult apsara dance teacher, humanlike South Asian woman, full figure in a poised balanced dance stance, fully clothed torso in muted red fabric and a long flowing ochre wrapped skirt, simple bangles and restrained hair ornament. One hand demonstrates a teaching gesture. No wings, no nudity, no erotic pose, no glowing aura, not a depiction of a named deity.",
+    "alt": "Apsara i röd och ockrafärgad dräkt visar en dansrörelse.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "kinnarer",
+    "file": "story/bocker/scientia-stirpium/bilder/kinnarer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult bird kinnara messenger, humanlike head and clothed torso with two human arms, two feathered bird wings emerging from the back, bird lower body with exactly two bird legs and taloned feet, one feathered tail. Modest teal and ochre wrapped garments, black hair, carrying a little cloth message pouch. Wings partly folded and fully in frame. No horse head, no extra legs, no halo.",
+    "alt": "Kinnara med människolika armar, fågelben, fjäderstjärt och vingar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "garudafolk",
+    "file": "story/bocker/scientia-stirpium/bilder/garudafolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One lesser garuda folk courier, eagle head with a clear hooked beak, strong humanoid torso in a muted red cloth chest wrap and short ochre waist garment, two humanlike arms, two clawed bird feet, two broad feathered wings and a tail. Holding a small unlettered message case. Full coherent body, attentive eyes, no crown or deity halo, no prey or battle scene.",
+    "alt": "Garuḍabudbärare med örnhuvud, armar, klor och fjädervingar.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "asuror",
+    "file": "story/bocker/scientia-stirpium/bilder/asuror-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One lesser asura oath guardian, adult humanoid body with exactly three calmly expressive faces sharing one head structure and exactly six distinct arms, three on each side. All arms relaxed and anatomically clear, two hands hold a modest closed wooden chest, other hands empty. Two ordinary legs. Medieval South Asian ochre draped garments and a blue shoulder cloth, restrained simple jewelry, no halo or weapons.",
+    "alt": "Asuraväktare med tre ansikten, sex armar och ett träskrin.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "mahoraga",
+    "file": "story/bocker/scientia-stirpium/bilder/mahoraga-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One mahoraga musician guardian, a single cobra-like snake head on a humanlike neck, upright clothed human torso, exactly two human arms and two human legs. Muted green and ochre medieval South Asian robes, bare ordinary human feet. Holding a simple small hand drum, calm attentive posture. No snake tail, no multiple heads, no fangs bared, no halo.",
+    "alt": "Mahoraga med ormhuvud, människolik kropp och en liten trumma.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "vidyadhara",
+    "file": "story/bocker/scientia-stirpium/bilder/vidyadhara-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult South Asian vidyadhara scholar, humanlike man with dark hair, modest blue and ochre draped garments, holding a closed palm-leaf manuscript bundle with no visible text. Floating a short distance above a small rock, both feet clearly separated from the ground, cloth hangs naturally. No wings, no halo, no large magical effects, quiet thoughtful expression.",
+    "alt": "Vidyādhara med ett manuskriptknippe svävar strax ovan en sten.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "ravfolk",
+    "file": "story/bocker/scientia-stirpium/bilder/ravfolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One intelligent red fox in its natural four-legged ground form, rich russet fur, white throat, black lower legs, one long bushy tail with pale tip, attentive composed eyes. Wearing only a modest soft woven message pouch loosely secured to a collar, no full human outfit. Small shrine-path stone and grass at the feet. No nine tails, no fox-human hybrid, no magic flames.",
+    "alt": "Rävfolk i rävgestalt med en liten budbörs och en enda svans.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "tanukifolk",
+    "file": "story/bocker/scientia-stirpium/bilder/tanukifolk-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One intelligent Japanese tanuki in natural quadruped raccoon-dog form, compact grey-brown body, dark facial mask, small rounded ears and a short bushy tail. Beside its forepaws lies a neatly folded plain cloth bundle and a simple wooden bowl. Alert mature animal expression. No exaggerated genitals, no modern straw-hat mascot, no human body or extra tails.",
+    "alt": "Tanuki i fyrfotad djurgestalt vid ett tygknyte och en träskål.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "tengu",
+    "file": "story/bocker/scientia-stirpium/bilder/tengu-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One bird-faced medieval Japanese tengu guardian, ravenlike head with dark curved beak and intelligent eyes, humanlike torso in simple russet and grey medieval clothing, two human hands, two sturdy bird feet, and two real black feathered wings partly folded. Carrying a plain wooden walking staff. Entire body visible. No long human nose, no red mask, no modern costume or extra limbs.",
+    "alt": "Tengu med fågelansikte, svarta fjädervingar och vandringsstav.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "oni",
+    "file": "story/bocker/scientia-stirpium/bilder/oni-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult Japanese oni guardian, sturdy humanoid body, muted earthy red skin, two short horns, two visible lower tusks, black hair tied loosely back, mature thoughtful face. Plain blue-grey medieval tunic, brown wrapped trousers and a simple rope belt, barefoot with two ordinary feet. Holding a small plain wooden gate key. No tiger-skin bikini, no giant spiked club, no extra arms or wings.",
+    "alt": "Hornbärande oni i blågrå kläder med en enkel portnyckel.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "vattendrakar",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/vattendrakar.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One small East Asian water dragon, long serpentine green-blue scaled body, one pair of modest deerlike horns, whiskers, a short mane, exactly four short clawed legs, and one continuous tapering tail. Coiled beside a narrow ribbon of stream water, full coherent anatomy visible. No wings, no flame, no orb, no crown, thoughtful expressive eyes.",
+    "alt": "Långsträckt vattendrake med horn, morrhår och fyra korta kloben.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "yunwi-tsunsdi",
+    "file": "story/bocker/scientia-stirpium/bilder/yunwi-tsunsdi-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One small adult Cherokee mountain spirit person, mature humanlike face and long dark hair, modest plain pre-contact woven-fiber tunic and soft hide leggings and shoes, carrying a small wooden flute. Standing near a real narrow rock opening with a few woodland leaves. Dignified adult proportions and calm expression. No Plains feather headdress, no modern regalia, no European pointed hat, no wings.",
+    "alt": "Liten bergsbo med långt hår och träflöjt vid en klippöppning.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "aluxer",
+    "file": "story/bocker/scientia-stirpium/bilder/aluxer-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One tiny adult Maya field guardian with mature humanlike face, simple undyed woven cotton tunic and short wrap, bare feet and dark hair, holding a little unglazed clay bowl. An ordinary maize seedling at shoulder height establishes small scale. Few stones at feet. No rifle, machete, modern hat, European elf ears or wings, not a caricature of a human medical condition.",
+    "alt": "Liten alux med lerskål intill en majsplanta som visar skalan.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md.",
+    "status": "Ersatt i Scientia Stirpium; denna post bevarar den tidigare prompten. Filsökvägen visar nu den korrigerade bilden.",
+    "superseded_by": "knowledge/scientia-stirpium-prompter.json"
+  },
+  {
+    "id": "mimih",
+    "file": "story/bocker/scientia-stirpium/bilder/mimih-man.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One extremely slender adult mimih rock-country spirit, very long narrow arms and legs but coherent bodily anatomy, dark earthy skin, mature thoughtful face, plain undecorated fiber waist wrap. Standing sheltered beside a small rock cleft, holding a simple wooden walking staff. Naturalistic pen-and-ink creature portrayal, no copied Aboriginal dot paintings, no clan patterns or sacred designs, no skeletal gore, no wings.",
+    "alt": "Mycket smal mimih med långa lemmar vid en skyddande klippspricka.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "patupaiarehe",
+    "file": "story/bocker/scientia-stirpium/bilder/patupaiarehe-kvinna.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One adult patupaiarehe mist-hill person, humanlike mature face, light warm skin, dark auburn hair, wearing a fully covering simple reddish woven plant-fiber cloak over a plain wrap. Holding a small wooden flute and standing amid a few softly indicated wisps of mist at the feet. Distinct South Pacific material culture, no European elf costume, no Celtic ornament, no wings, no modern Maori facial tattoos or headdress.",
+    "alt": "Patupaiarehe i rödaktig växtfibermantel med flöjt och lätt dimma.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "taniwha",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/taniwha.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One lesser taniwha water guardian in a chosen modest reptilian body, long dark olive body, broad intelligent reptilian head, low dorsal spines, exactly four short strong legs, and a long swimming tail. Resting at a small water edge, all feet and the entire tail visible. No wings, no European dragon horns, no fire, no crown, no human rider.",
+    "alt": "Reptillik taniwha med fyra ben, låg ryggkam och lång simsvans.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "budbarare",
+    "file": "story/bocker/scientia-stirpium/bilder/anglar-manniskogestalt.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One lesser holy envoy in a plain corporeal wingless humanlike form, adult woman in a simple ivory medieval robe and muted blue cloak, brown leather shoes, holding an unlettered rolled message sealed with plain wax. Calm purposeful stance, ordinary two arms and two legs. No wings, halo, crown, sword or glowing effects; the task is a messenger, not a deity.",
+    "alt": "Vinglöst sändebud i ljus dräkt och blå mantel med ett förseglat bud.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  },
+  {
+    "id": "besjalade-kroppar",
+    "file": "story/bocker/ars-magica-de-creaturis/bilder/besjalade-kroppar.webp",
+    "tool": "image_gen.imagegen",
+    "prompt": "Use case: illustration-story. Asset type: one square full-body portrait for Fornvyr, a medieval Swedish bestiary set around 1280. Style: refined naturalistic pen-and-ink with muted watercolor washes on plain warm golden parchment, delicate dark contours, restrained earthy colors, matching a coherent book series. Show the entire subject with generous margins, clearly readable when reduced to 240 pixels. Minimal ground and a few habitat details only; no scenic background. No border, captions, letters, symbols as writing, watermark, modern objects, cartoon styling, gore or sexualized posing. Clothing and equipment should suit the described medieval region. One individual, not a collage or character sheet. Subject: One self-willed constructed wooden person, human-sized articulated wooden body with clearly joined elbows, knees, hands and feet, simple carved expressive face, no living skin. Wearing a modest plain ochre cloth apron, one hand resting protectively over a small unlettered bronze disk set in the chest as an anchor. Gentle attentive posture. Not a robot, no gears, electricity, writing or modern machinery.",
+    "alt": "Besjälad träkropp med synliga fogar och en liten bronsplatta i bröstet.",
+    "processing": "Nedskalning till 640 × 640 px, WebP kvalitet 86; visningsbredd 240 px.",
+    "review": "Se bildgranskningen i spelbara-vasen.md."
+  }
+]

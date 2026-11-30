@@ -15,6 +15,7 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/ars-ludendi/fakta
    story/bocker/ars-ludendi/snabbstart
    story/bocker/ars-ludendi/grundregler
+   story/bocker/ars-ludendi/spela-ett-vasen
    story/bocker/ars-ludendi/gemensam-bakgrund
    story/bocker/ars-ludendi/historiekort
    story/bocker/ars-ludendi/rollformular
@@ -33,6 +34,7 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
 
    story/bocker/ars-magica-de-usu/magi
    story/bocker/ars-magica-de-usu/formagor
+   story/bocker/ars-magica-de-usu/vasensformagor
    story/bocker/ars-magica-de-usu/magi-i-spel
    story/bocker/ars-magica-de-usu/ritualer-och-bindningar
    story/bocker/ars-magica-de-usu/fenomen
@@ -42,7 +44,6 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :maxdepth: 1
 
    story/bocker/ars-magica-de-creaturis/inledning
-   story/bocker/ars-magica-de-creaturis/elddrake
    story/bocker/ars-magica-de-creaturis/basilisk
    story/bocker/ars-magica-de-creaturis/enhorning
    story/bocker/ars-magica-de-creaturis/grip
@@ -52,6 +53,15 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/ars-magica-de-creaturis/caladrius
    story/bocker/ars-magica-de-creaturis/aspidokelon
    story/bocker/ars-magica-de-creaturis/rokfagel
+   story/bocker/ars-magica-de-creaturis/maror
+   story/bocker/ars-magica-de-creaturis/spoken
+   story/bocker/ars-magica-de-creaturis/fria-andar
+   story/bocker/ars-magica-de-creaturis/vattendrakar
+   story/bocker/ars-magica-de-creaturis/taniwha
+   story/bocker/ars-magica-de-creaturis/hajtaniwha
+   story/bocker/ars-magica-de-creaturis/besjalade-kroppar
+   story/bocker/ars-magica-de-creaturis/lerkroppar
+   story/bocker/ars-magica-de-creaturis/djavulen
 
 .. toctree::
    :caption: Ars Narrandi
@@ -87,6 +97,81 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/scientia-gentium/lander-och-kulturkretsar
    story/bocker/scientia-gentium/landsbocker
    story/bocker/scientia-gentium/vasendenas-sprak
+
+.. toctree::
+   :caption: Scientia Stirpium
+   :maxdepth: 1
+
+   story/bocker/scientia-stirpium/inledning
+   story/bocker/scientia-stirpium/manniskornas-hembygder
+   story/bocker/scientia-stirpium/manniskor
+   story/bocker/scientia-stirpium/alver
+   story/bocker/scientia-stirpium/alvor
+   story/bocker/scientia-stirpium/dvargar
+   story/bocker/scientia-stirpium/vattar
+   story/bocker/scientia-stirpium/vittror
+   story/bocker/scientia-stirpium/ulddat
+   story/bocker/scientia-stirpium/tomtar
+   story/bocker/scientia-stirpium/jattar
+   story/bocker/scientia-stirpium/bergtroll
+   story/bocker/scientia-stirpium/skogsran
+   story/bocker/scientia-stirpium/nackar
+   story/bocker/scientia-stirpium/sjoran
+   story/bocker/scientia-stirpium/backahastar
+   story/bocker/scientia-stirpium/havsfolk
+   story/bocker/scientia-stirpium/salfolk
+   story/bocker/scientia-stirpium/svanfolk
+   story/bocker/scientia-stirpium/varulvar
+   story/bocker/scientia-stirpium/gengangare
+   story/bocker/scientia-stirpium/sidfolk
+   story/bocker/scientia-stirpium/annwnfolk
+   story/bocker/scientia-stirpium/feer
+   story/bocker/scientia-stirpium/kobolder
+   story/bocker/scientia-stirpium/portuner
+   story/bocker/scientia-stirpium/domovojer
+   story/bocker/scientia-stirpium/nixer
+   story/bocker/scientia-stirpium/vodjanojer
+   story/bocker/scientia-stirpium/vila
+   story/bocker/scientia-stirpium/najader
+   story/bocker/scientia-stirpium/dryader
+   story/bocker/scientia-stirpium/hamadryader
+   story/bocker/scientia-stirpium/oreader
+   story/bocker/scientia-stirpium/kentaurer
+   story/bocker/scientia-stirpium/fauner
+   story/bocker/scientia-stirpium/satyrer
+   story/bocker/scientia-stirpium/sirener
+   story/bocker/scientia-stirpium/vampyrer
+   story/bocker/scientia-stirpium/elddrake
+   story/bocker/scientia-stirpium/jinner
+   story/bocker/scientia-stirpium/perier
+   story/bocker/scientia-stirpium/diver
+   story/bocker/scientia-stirpium/shedim
+   story/bocker/scientia-stirpium/mandebele
+   story/bocker/scientia-stirpium/naga
+   story/bocker/scientia-stirpium/yaksha
+   story/bocker/scientia-stirpium/rakshasa
+   story/bocker/scientia-stirpium/gandharver
+   story/bocker/scientia-stirpium/apsaror
+   story/bocker/scientia-stirpium/kinnarer
+   story/bocker/scientia-stirpium/hastkinnarer
+   story/bocker/scientia-stirpium/garudafolk
+   story/bocker/scientia-stirpium/asuror
+   story/bocker/scientia-stirpium/mahoraga
+   story/bocker/scientia-stirpium/vidyadhara
+   story/bocker/scientia-stirpium/ravfolk
+   story/bocker/scientia-stirpium/niosvansade-ravfolk
+   story/bocker/scientia-stirpium/tanukifolk
+   story/bocker/scientia-stirpium/mujina
+   story/bocker/scientia-stirpium/tengu
+   story/bocker/scientia-stirpium/oni
+   story/bocker/scientia-stirpium/yunwi-tsunsdi
+   story/bocker/scientia-stirpium/aluxer
+   story/bocker/scientia-stirpium/mimih
+   story/bocker/scientia-stirpium/patupaiarehe
+   story/bocker/scientia-stirpium/anglar
+   story/bocker/scientia-stirpium/valkyrior
+   story/bocker/scientia-stirpium/demoner
+   story/bocker/scientia-stirpium/djavlar
 
 .. toctree::
    :caption: Scientia Religionum

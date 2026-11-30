@@ -20,6 +20,8 @@ Ett faktum är en kort, sann och betydelsefull beskrivning. Gruppfakta fungerar 
 
 ## Skapa en rollperson
 
+Om du vill spela alv, älva, dvärg eller något annat väsen, följ också [Spela ett väsen](spela-ett-vasen.md). Kropp och gåvor beskrivs där inom samma grundbudget som här.
+
 ### Beskriv vem du är
 
 Skriv namn, hemort och språk. Du har plats för fem personliga fakta:

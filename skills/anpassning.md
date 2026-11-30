@@ -76,3 +76,7 @@ Vid nästa processändring: ange berörd instruktion, problem, ändring, underla
 Kontroller och begränsningar för kompletteringen finns i [granskningsunderlaget](../knowledge/processgranskning.md).
 
 Genomgången vid införandet av årtalsprincipen finns i [granskningen 2026-11-28](../knowledge/1280-genomgang.md).
+
+**Spelbara släkten 2026-11-30:** användaren beställer en egen Scientia-bok, människors regionala skillnader, särskiljande artdrag, geografiskt namnbruk, separata artvarianter och könsbilder. Scientia Stirpium är agentens latinska titelförslag; serien får tio böcker. De uttryckligen bortvalda väsendena stannar som mötesvarelser i De Creaturis. Bokindelning och porträttmall har anpassats för detta uppdrag. Processformuleringarna är genomförandeförslag för mänsklig granskning, inte mänskligt godkända av agenten.
+
+**Utseende i porträtten 2026-11-30:** på användarens uttryckliga korrigering ersätts Kön och gestalt med Typiskt utseende. Bildurvalet kan fortfarande ge ett par, men det motiveras inte med köns- eller fortplantningsförklaringar i speltexten. Porträttmall och bokindelning har anpassats; deras formuleringar är agentens genomförande av användarens instruktion.

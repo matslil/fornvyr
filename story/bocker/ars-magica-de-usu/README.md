@@ -12,4 +12,6 @@ De Usu förklarar magin med direkt språk till spelarna, stegvisa instruktioner 
 4. [Ritualer och bestående magi](ritualer-och-bindningar.md): samarbete, priser, ankare, föremål och motmagi.
 5. [Andar, gudar och andra magiska fenomen](fenomen.md): kontakt, bistånd, mirakel, sinnen, förvandling, läkande och världsfärder.
 
+[Väsensförmågor](vasensformagor.md) kompletterar förmågekapitlet med femton avgränsade gåvor för bland annat sken, hamnskifte, platsband, andar och byggda kroppar. De väljs inom rollpersonens vanliga förmågeplatser.
+
 Magins grundfundament finns i [De Natura](../ars-magica-de-natura/README.md). För traditionernas heliga platser och förpliktelser, se [Scientia Religionum](../scientia-religionum/README.md).

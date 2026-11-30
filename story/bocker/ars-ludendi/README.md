@@ -10,6 +10,7 @@ Skapa rollpersoner och en gemensam historia, avgör handlingar och låt gruppens
 - [Fakta — det som är sant och spelar roll](fakta.md)
 - [Snabbstart](snabbstart.md)
 - [Grundregler](grundregler.md)
+- [Spela ett väsen](spela-ett-vasen.md): skapande, gruppens behov och tre färdiga exempel
 - [Skapa er gemensamma bakgrund](gemensam-bakgrund.md)
 - [Historiekort](historiekort.md)
 - [Rollformulär](rollformular.md)

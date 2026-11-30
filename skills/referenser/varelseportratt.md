@@ -1,6 +1,6 @@
 # Mall för varelseporträtt
 
-Använd samma ordning i Scientia Creaturarum och Ars Magica — De Creaturis.
+Använd samma grundordning i Scientia Creaturarum, Ars Magica — De Creaturis och Scientia Stirpium.
 Varje varelsetyp får en egen sida. Äventyrsspecifika individer hör till äventyret.
 
 ```markdown
@@ -81,3 +81,9 @@ Här står reglerna på enkel nutida svenska.
 - Kontrollera läsbarhet och bilder i både smal och bred dokumentationsvy.
 
 Mallen är ett redaktionellt förslag som granskas tillsammans med sin tillämpning i PR.
+
+## Spelbara släkten
+
+Scientia Stirpium kompletterar mallen med **Namn och bygder**, **Typiskt utseende**, **Så känner den lärde igen släktet**, **Samhälle, språk och färder** samt **Som rollperson**. Beskriv kort kroppens form, storlek, yta och synliga drag under Typiskt utseende. Ange geografiskt namnbruk och håll verkliga artvarianter i egna porträtt. Kännetecknet skall skilja också människolika arter åt; skapade drag redovisas i knowledge.
+
+Använd två MyST-figure med bildtexterna Man och Kvinna när båda kön finns, i en container med klassen `creature-gallery`; annars används den bild eller gestalt som passar varelsen. Detta styr bildurvalet och behöver ingen förklarande könstext i porträtt, inledning eller bildtexter. Övriga bildtexter beskriver det avbildade, exempelvis träkroppens fogar eller ängelns vingar. Bildernas dräkt och värv är exempel på individer. Mötesvärden och rollpersonsskapande hålls isär; tre förmågeplatser och vanlig färdighetspyramid gäller. Övriga mötesvarelser får inget stycke Som rollperson.

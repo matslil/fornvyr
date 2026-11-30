@@ -1,6 +1,6 @@
 # Skills för Fornvyr
 
-Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de nio böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
+Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de tio böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
 
 Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs bara berörda delar. Dessa repositorylokala skills läses via länkarna här; de förutsätter ingen global installation eller automatisk registrering i en agents verktygslista.
 

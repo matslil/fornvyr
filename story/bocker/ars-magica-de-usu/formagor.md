@@ -1,5 +1,7 @@
 # Välj och beskriv dina förmågor
 
+För alver, dvärgar, hamnskiftare, andar och andra spelbara väsen finns också [väsensförmågor](vasensformagor.md). De använder samma budget och gränser som förmågorna här; ett väsensnamn ger inga gratis tillägg.
+
 En förmåga ska gå att läsa upp när du vill använda den. Börja med **vad den gör**, följt av handling, färdighet, medel och gräns. Bestäm dess samband med världen tillsammans med spelledaren innan spel.
 
 Du har normalt tre specialförmågor totalt enligt [rollpersonsskapandet](../ars-ludendi/grundregler.md#välj-tre-specialförmågor). Du kan blanda magiska och andra förmågor. Det krävs inte två magiska förmågor för att börja: en räcker för sitt avgränsade verk. Du får inga extra platser genom att välja flera traditioner eller yrken.
