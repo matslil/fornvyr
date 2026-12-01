@@ -10,7 +10,7 @@
 
 **Hemvist:** Indiens skogar och höga gräs, vidare genom östra Asiens skogsland och de kallare skogarna i nordost.
 
-**Förekomst:** Spridd där täckning, vatten och stora byten finns; varje vuxet djur behöver mycket mark.
+**Förekomst:** Spridd där skydd, vatten och stora byten finns; varje vuxet djur behöver mycket mark.
 
 **Levnadssätt:** Ensam; honan går med sina ungar.
 

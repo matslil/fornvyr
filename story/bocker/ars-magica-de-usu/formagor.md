@@ -34,13 +34,13 @@ Här finns förmågor för flera traditioner. Välj dem som hör till din rollpe
 | --- | --- | --- |
 | Eldvaktens hand | Övervinna med Vävkunskap för att tända/släcka brännbart material, eller skapa övertag med rök och fladdrande lågor | Synlig eld eller glöd som utgångspunkt. Skapar varken bränsle, självständiga eldväsen eller eldattacker. |
 | Glödens bett | Attackera med Vävkunskap genom att föra en befintlig låga mot ett mål | Samma zon, fri väg från lågan. Ger ingen kontroll över annan eld och inget automatiskt skydd mot den. |
-| Vadställets samtal | Övervinna med Vävkunskap för att kontakta en ande knuten till det vatten du berör | En skål från platsen eller fysisk kontakt. Ger begriplig kontakt, inte sanningsplikt eller lydnad; förhandla sedan med Vältalighet. |
+| Vadställets samtal | Övervinna med Vävkunskap för att kontakta en ande knuten till det vatten du berör | En skål vatten från platsen eller fysisk kontakt. Ger begriplig kontakt, inte sanningsplikt eller lydnad; förhandla sedan med Vältalighet. |
 | Väktarens gräns | Skapa övertag eller försvara med Vävkunskap mot ett namngivet slags andeväsen som försöker passera en markerad gräns | Obruten markering och känt väsen/mönster. Blockerar inte människor eller alla sorters magi. |
-| Den ristade spärren | Skapa övertag med Vävkunskap: en dörr eller kista hålls sluten mot en angiven inkräktare | Runan måste ristas i föremålet. Ger inte språket runor en universell automatisk magi. Ristningen går att skada. |
+| Den ristade spärren | Skapa övertag med Vävkunskap: en dörr eller kista hålls sluten mot en angiven inkräktare | Runan måste ristas i föremålet. Ger inte runskriften en universell automatisk magi. Ristningen går att skada. |
 | Barmhärtighetens bön | Behandla en fysisk konsekvens med Vävkunskap i stället för Läkekonst och kunna inleda läkning när vanliga medel inte räcker | Kontakt, uttalad bön och faktum om traditionen. Samma behandlingsmotstånd och återhämtningstider som vanligt, ingen återuppväckning. |
 | Alkemistens beredning | Skapa ett övertag med Vävkunskap genom ett preparat som ändrar **en vald egenskap** hos ett material | Välj egenskap vid inlärning, exempelvis hårdhet. Kräver råmaterial, laboratorium och minst en scen. Kan inte skapa liv eller godtyckliga nya ämnen. |
 | Bindningens upplösare | Övervinna med Vävkunskap för att lösa ett identifierat övernaturligt band | Kräver tillgång till ankaret och kunskap om bandets funktion. Oidentifierade band behöver först undersökas. |
-| Drömmens vittne | Övervinna med Vävkunskap för att se ett spår av en namngiven händelse genom ett föremål som varit där | En sovande, ostörd stund. Ger spår och perspektiv, inte fullständig objektiv film eller säker kunskap om framtiden. |
+| Drömmens vittne | Övervinna med Vävkunskap för att se ett spår av en namngiven händelse genom ett föremål som varit där | En ostörd stund i sömn. Ger spår och perspektiv, inte fullständig objektiv film eller säker kunskap om framtiden. |
 
 De vanliga behandlingssvårigheterna gäller Barmhärtighetens bön som ett uttryckligt undantag från omfattningstabellen: en svår skada kräver +6, men inte automatiskt ett separat projekt. Förmågan avlägsnar inte konsekvensen omedelbart. Andra utövare kan hjälpa till med vård och förståelse utan egen magi.
 

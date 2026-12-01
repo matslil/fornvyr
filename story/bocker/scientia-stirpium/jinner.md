@@ -40,7 +40,7 @@ De kan lyssna till predikan, avvisa den, bilda hushåll och söka lärdom. En re
 
 ## Så känner den lärde igen släktet
 
-Den kroppslige jinnens iris glöder som kol i svagt ljus, och nära hans hud darrar luften som över en varm härd även när han fryser. Darrningen är svag och bränner ingen. Hon saknar perins doftande andedräkt och pärlglans i håret.
+Den kroppslige jinnens iris glöder som kol i svagt ljus, och nära hans hud darrar luften som över en varm härd även när han fryser. Darrningen är svag och bränner ingen. Han saknar perins doftande andedräkt och pärlglans i håret.
 
 ## Det förunderliga
 

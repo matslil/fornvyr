@@ -28,9 +28,9 @@ Det mest dyrbara godset kan vara litet nog att bäras av en man, medan dess väg
 
 ## Historia och trons vägar
 
-Fångstfolk har levt i Grönland långt före nordbornas gårdar. Erik den röde förde nordiska bosättare hit omkring 985, och fjordarnas bebyggelse växte genom deras efterkommande. Den kristna tron nådde gårdarna kring det följande sekelskiftet. Kyrkor, kyrkogårdar och sedermera biskopssäte knöt de avlägsna hushållen till den latinska kyrkan.
+Fångstfolk har levt på Grönland långt före nordbornas gårdar. Erik den röde förde nordiska bosättare hit omkring 985, och fjordarnas bebyggelse växte genom deras efterkommande. Den kristna tron nådde gårdarna kring det följande sekelskiftet. Kyrkor, kyrkogårdar och sedermera biskopssäte knöt de avlägsna hushållen till den latinska kyrkan.
 
-Under 1100- och 1200-talen blev fångst och handel delar av denna ordning. Anslutningen till den norska kronan 1261 gav gårdsbygderna en gemensam yttre herre, men upphävde inte de stora gårdarnas lokala makt. Inuitiska samhällen har samtidigt spritt sina fångstförbindelser in i Grönland från väster och norr. Ingen av dessa historier kan ersätta den andra.
+Under 1100- och 1200-talen blev fångst och handel delar av denna ordning. Anslutningen till den norska kronan 1261 gav gårdsbygderna en gemensam yttre herre, men upphävde inte de stora gårdarnas lokala makt. Inuitiska samhällen har samtidigt spritt sina fångstförbindelser in på Grönland från väster och norr. Ingen av dessa historier kan ersätta den andra.
 
 ## Sed, tal och osynliga grannar
 

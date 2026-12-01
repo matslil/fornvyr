@@ -4,7 +4,7 @@ Alla levande varelser bär sin natur, men hos somliga visar den sig så främman
 
 Fråga därför vad varelsen söker, hur den lever och genom vad dess gåva verkar. En vinge är icke en bön. En giftgadd är icke en förbannelse. Den som sammanblandar dem kan bära rätt skydd mot fel fara.
 
-Här beskrives varelser som den färdande kan möta: märkliga djur, nattfarande, kroppslösa närvaron och skapade kroppar. Somliga kan hjälpa eller förhandla utan att dela människans sätt att resa. De släkten som kan bli färdkamrater, däribland elddraken, har sina egna porträtt i [Scientia Stirpium](../scientia-stirpium/inledning.md). Om verkens ursprung berättar [De Natura](../ars-magica-de-natura/verkningssatt.md).
+Här beskrives varelser som den färdande kan möta: märkliga djur, nattfarande, kroppslösa gestalter och skapade kroppar. Somliga kan hjälpa eller förhandla utan att dela människans sätt att resa. De släkten som kan bli färdkamrater, däribland elddraken, har sina egna porträtt i [Scientia Stirpium](../scientia-stirpium/inledning.md). Om verkens ursprung berättar [De Natura](../ars-magica-de-natura/verkningssatt.md).
 
 ## Varelsernas förteckning
 

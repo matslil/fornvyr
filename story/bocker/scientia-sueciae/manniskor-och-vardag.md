@@ -4,7 +4,7 @@
 
 Vid Mälaren står många gårdar på gammal odlingsjord, förbundna av sjövikar, åsar och kyrkvägar. På Västergötlands och Östergötlands slätter möter ryttaren öppnare land, stora gårdar och fler vägskäl. Smålands land växlar mellan odlingsbygder, sjöar och skogsstråk; människan räknar sin närmaste rätt och gemenskap efter den bygd hon tillhör. Hälsingarnas kustbygder förenar åker och boskap med älvarnas fiske och färder inåt land.
 
-I hamnarna hörs lågtyska jämte bygdens tal. Tyska köpmän kan ha egna kontakter, släkter och gudstjänstgemenskaper; de är inte alla rika och inte alla resande. Finska tal följer östliga förbindelser och nordliga färdleder. Samiska språk hör till fångst- och färdland med andra lokala namn än de kustbonde eller fogde först lär sig. Latin används i brev, lärdom och kyrklig tjänst; det är ingen allmän samtalstunga på torget.
+I hamnarna hörs lågtyska jämte bygdens tal. Tyska köpmän kan ha egna kontakter, släkter och gudstjänstgemenskaper; de är inte alla rika och inte alla resande. Finska tal följer östliga förbindelser och nordliga färdleder. Samiska språk hör till fångst- och färdland med andra lokala namn än dem som en kustbonde eller fogde först lär sig. Latin används i brev, lärdom och kyrklig tjänst; det är ingen allmän samtalstunga på torget.
 
 Den som behöver tolk bör fråga efter en som känner själva saken. Vid köp behövs mått och varunamn, vid ting rättens ord, vid en helig plats den rätta formen för en fråga. Runor, latinska bokstäver och förmågan att tala ett främmande språk är skilda kunskaper.
 
@@ -14,7 +14,7 @@ En fri bonde kan bruka egen jord och svara för skatt och andra skyldigheter. En
 
 Legohjon arbetar i annans hushåll mot kost, kläder, lön eller annan överenskommelse. Trälen står under en herres ägande och har mycket mindre handlingsutrymme än den frie. Dopet gör inte automatiskt trälen fri. Frigivning kan öppna ett annat liv men lämnar människan beroende av arbete, jord och beskydd. Fråga därför vem som får sluta avtalet innan du hyr någons tjänst.
 
-Husfrun förestår ofta förråd, mat, textilarbete och fördelning av sysslor. En änka kan hålla ihop egendom och hushåll med stor praktisk myndighet. Äktenskap, arv och fränders rätt begränsar ändå vad en enskild får sälja eller lova bort. En kvinna som handlar är inte därmed utan myndighet; en man med vapen är inte därmed jordägare. Ålder, ställning, lokal lag och förbindelser måste kännas.
+Husfrun förestår ofta förråd, mat, textilarbete och fördelning av sysslor. En änka kan hålla ihop egendom och hushåll med stor praktisk myndighet. Äktenskap, arv och fränders rätt begränsar ändå vad en enskild får sälja eller lova bort. En kvinna som handlar är inte därmed utan myndighet; en man med vapen är inte därmed jordägare. Ålder, ställning, lokal lag och förbindelser måste vara kända.
 
 Barn bär ved, vaktar djur och lär sig arbete efter förmåga. Äldre kan vara de som minns gränser och avtal. Sjukdom drabbar därför hela arbetslaget. En förlorad skördevecka blir inte bara den sjukes olycka.
 
@@ -22,7 +22,7 @@ Barn bär ved, vaktar djur och lär sig arbete efter förmåga. Äldre kan vara 
 
 Gröt, bröd, ärter, kål, fisk och mjölkmat bär många vardagar. Öl hör till hushåll och gästning; styrka och kvalitet skiftar. Kött finns efter slakt och hos den som har råd eller jaktens lycka. Salt sparar mat men måste köpas eller bytas till gården. Den välbärgades vin, kryddor och fina bröd visar förbindelser lika mycket som smak.
 
-Ylle håller värmen, linne ligger nära kroppen där man har råd, och skinn tjänar kölden. Våta kläder behöver torkas innan nattens kyla. Husets rök, djurens lukt, halm, ved och förråd hör nära samman. Stenhus och stora glaserade fönster är inget man skall vänta i varje by.
+Ylle håller värmen, linne ligger nära kroppen där man har råd, och skinn skyddar mot kölden. Våta kläder behöver torkas innan nattens kyla. Husets rök, djurens lukt, halm, ved och förråd hör nära samman. Stenhus och stora glaserade fönster är inget man skall vänta i varje by.
 
 Tvagning, kamning och rena linneplagg värderas, men vatten, ved och tid måste ordnas. Läkekunniga kvinnor och män, präster och klostermiljöer kan ge hjälp. Vid svår sjukdom söker hushållet både vård och heligt bistånd. Den som kräver ett under av en präst som om det vore en köpt sko visar att han varken känner guden eller prästen.
 

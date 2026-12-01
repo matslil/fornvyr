@@ -16038,7 +16038,7 @@ text{font-family:"Liberation Serif","Noto Serif",Georgia,"Times New Roman",serif
 			<circle cx="9570" cy="20270" r="3.5" fill="#476b60" stroke="#f2e3bc" stroke-width="1" />
 		</g>
 		<g id="persien-dasht-e-lut" data-region="persien" data-longitude="58.7" data-latitude="30.6">
-			<title>Dasht-e Lūt (Lutöknen) — Sand, sten och extrema dagshettor.</title>
+			<title>Dasht-e Lūt (Lutöknen) — Sand, sten och extrem dagshetta.</title>
 			<use href="#sand-dunes" transform="translate(10116 19675) scale(.65)" />
 			<circle cx="10116" cy="19682" r="3.5" fill="#476b60" stroke="#f2e3bc" stroke-width="1" />
 		</g>
@@ -17502,7 +17502,7 @@ text{font-family:"Liberation Serif","Noto Serif",Georgia,"Times New Roman",serif
 			<circle cx="6518.0" cy="25591.399999999998" r="2.5" fill="#833f32" />
 		</g>
 		<g id="danmark-helsingborg" data-region="danmark" data-longitude="12.7" data-latitude="56.05">
-			<title>Helsingborg — Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver kännas var för sig.</title>
+			<title>Helsingborg — Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver vara kända var för sig.</title>
 			<use href="#fort" transform="translate(6553.0 26117.0) scale(.4)" />
 			<circle cx="6553.0" cy="26122.0" r="2.5" fill="#833f32" />
 		</g>

@@ -2,7 +2,7 @@
 
 ## Hur man finner en kunnig hand
 
-Fråga inte endast vad en människa kallas, utan vilket arbete hon kan visa. En bonde kan smida sina enklaste redskap, en fiskare odla jord och en husfru brygga öl åt både hushåll och gäster. Följande förteckning skiljer arbetena åt så att den resande kan finna hjälp; den delar inte varje människa i ett enda livslångt fack.
+Fråga inte endast vad en människa kallas, utan vilket arbete hon kan visa. En bonde kan smida sina enklaste redskap, en fiskare odla jord och en husfru brygga öl åt både hushåll och gäster. Följande förteckning skiljer arbetena åt så att den resande kan finna hjälp; den placerar inte varje människa i ett enda livslångt fack.
 
 Kunskap går ofta från föräldrar till barn, mellan tjänare i ett hushåll och från en kunnig hantverkare till den som lär hos honom. Kvinnor och män arbetar i gård, bod och verkstad, men tillträde, egendom och rätt att företräda hushållet följer också kön, civilstånd, frihet och lokalt bruk. Den som endast talar med mannen vid dörren kan missa den som faktiskt kan väva, brygga eller föra räkningen.
 
@@ -20,7 +20,7 @@ Ett **arbetslag** förenar händer kring ett arbete eller en färd. Ett **mästa
 | **Kolare** | Bränner trä till kol med noggrann tillsyn över eld och luft. | Arbetar med skogsbrukare, hyttfolk och smeder; betalning och tillgång till ved måste ordnas före bränningen. |
 | **Tjärbrännare** | Bereder tjära av kådrik ved till båtar, rep och annat skyddat trä. | Hushåll eller mindre lag i skogsbygden; köpare och båtförare förmedlar varan till hamnen. |
 | **Vedhuggare** | Fäller och hugger ved och virke efter beställning och rätt till skogen. | Hushåll, tillfälliga lag och tjänst hos godsägare eller byggfolk. Avverkning och bortforsling är skilda arbeten. |
-| **Mjölnare** | Mal säd, sköter kvarnstenar och vakar över kvarnens gång. | Driver egen kvarn eller tjänar dess innehavare; malningsavgift, köordning och vattenrätt behöver kännas. |
+| **Mjölnare** | Mal säd, sköter kvarnstenar och vakar över kvarnens gång. | Driver egen kvarn eller tjänar dess innehavare; malningsavgift, köordning och vattenrätt behöver vara kända. |
 
 I de samiska färdlanden får främlingen lära arbetets namn och ordning av dem som bor där. Fiske, jakt, skinnberedning och färd med tama dragrenar kan förenas inom samma gemenskap. Den som söker en vägvisare köper kunnande för en bestämd färd, inte rätt att befalla över människans land.
 
@@ -35,17 +35,17 @@ I de samiska färdlanden får främlingen lära arbetets namn och ordning av dem
 | **Knivsmed** | Smider och härdar knivblad. | En smeds särskilda konst; skaft och slida kan beställas hos andra hantverkare. |
 | **Låssmed** | Tillverkar lås, nycklar och finare beslag. | Specialiserad smed i stad eller större hushåll; den som beställer skall kunna visa sin rätt till dörren. |
 | **Vapensmed** | Tillverkar och lagar vapen och delar av rustning. | Söks hos kunniga smeder och genom krigarhushållens förbindelser. Ett svärds blad, fäste och slida kan komma från olika händer och land. |
-| **Guldsmed** | Arbetar ädel metall till smycken, beslag och kyrkokärl. | Verkstad med förtroende hos beställare och leverantörer; metallen vägs och överlämnandet bevittnas. |
+| **Guldsmed** | Bearbetar ädelmetall till smycken, beslag och kyrkokärl. | Verkstad med förtroende hos beställare och leverantörer; metallen vägs och överlämnandet bevittnas. |
 | **Kopparslagare** | Slår och lagar kärl och andra arbeten i koppar. | Stadsverkstad eller arbete på beställning; råmaterial och återanvänd metall kan lämnas av kunden. |
 | **Gjutare** | Gjuter metall i formar, från små beslag till större kärl. | Verkstad eller tillfälligt lag kring en större beställning; olika metaller och föremål kräver olika kunnande. |
 | **Klockgjutare** | Beräknar form, legering och gjutning för en kyrkklocka. | En särskild gjutarkonst; mästaren kan resa med medhjälpare och göra arbetet nära kyrkan. |
-| **Myntare** | Bereder tunna ämnen och slår dem med myntstampar under tillåten myntherre. | Myntverkstad under tillsyn; vikt, halt och antal skall svara mot uppdraget. Att kunna slå ett märke ger ingen egen mynträtt. |
+| **Myntare** | Bereder tunna ämnen och slår dem med myntstampar under en herre med mynträtt. | Myntverkstad under tillsyn; vikt, halt och antal skall svara mot uppdraget. Att kunna slå ett märke ger ingen egen mynträtt. |
 
 ## Trä, sten och lera
 
 | Benämning | Vad den kunnige gör | Hur arbetet hålls samman och var hjälp söks |
 | --- | --- | --- |
-| **Timmerman** | Fäller ut och sammanfogar byggnadsvirke, reser hus och lagar takverk. | Arbetslag kring en kunnig ledare; byggherre och hushåll ordnar timmer, kost och betalning. |
+| **Timmerman** | Hugger till och sammanfogar byggnadsvirke, reser hus och lagar takverk. | Arbetslag kring en kunnig ledare; byggherre och hushåll ordnar timmer, kost och betalning. |
 | **Båtbyggare** | Bygger och lagar skrov, åror och skeppets trädelar. | Strandverkstad och arbetslag med skeppare och ägare som beställare; lämpligt virke måste anskaffas i tid. |
 | **Laggare** | Gör kärl av sammanfogade stavar med botten och band. | Hushållshantverk eller verkstad; bryggare, fiskare och köpmän behöver olika täthet och storlek. |
 | **Tunnbindare** | Binder och lagar tunnor för transport och förvaring. | Specialisering inom stavkärlens arbete, särskilt vid hamnar och handel. En tunna för saltad fisk måste hålla bättre än ett enkelt torrkärl. |

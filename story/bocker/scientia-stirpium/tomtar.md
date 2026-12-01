@@ -44,7 +44,7 @@ Den låga, breda kroppen har armar som når nedanför knäna och täta grå fjun
 
 ## Det förunderliga
 
-Tomten har en fast kropp. Den lilla gestalten kan genom en särskild gåva bära mer än den tycks lova, men kan inte skörda ett helt härad på en natt. Ett stycke från den gamla härden kan följa väktaren på färd som tecken för ett förbund; det gör inte varje främmande hus till hennes eget. En kroppslös husande hör till varelsebokens andar, inte till tomtarnas släkte.
+Tomten har en fast kropp. Den lilla gestalten kan genom en särskild gåva bära mer än den tycks lova, men kan inte skörda ett helt härad på en natt. Ett stycke från den gamla härden kan följa väktaren på färd som tecken för ett förbund; det gör inte varje främmande hus till väktarens eget. En kroppslös husande hör till varelsebokens andar, inte till tomtarnas släkte.
 
 ## Samhälle, språk och färder
 

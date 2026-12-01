@@ -38,7 +38,7 @@ Jag räknar därför hellre i dagsfärder mellan kända platser än i ett mått 
 | Skara–Varnhem–Vänerbygden–Lödöse | Landfärd, insjötransport där den passar och landsträckor förbi älvens fall; räkna minst en till två veckor för en tung last med omlastning. | Avtala om varje vagn, båt och förråd. Ingen sammanhängande segelbar led går genom fallen. |
 | Skänninge–södra Vätternbygden–Nydala–Växjö–Kalmar | Lång landfärd med sjö- och skogsbygder, omkring två till tre veckor till fots under goda villkor. | Flera lokala vägvisare kan behövas. Lasta lätt, planera nattlägen och känn rätt gränsövergång om du avviker söderut. |
 | Kalmar–Öland | Båt över sundet, ofta en del av en god väderdag; väntan kan bli flera dagar. | Fråga om landstigningsplats och vind före avfärd. Ön kräver egen färd och proviant efter överfarten. |
-| Uppland–Åland–Finlands västra skärgård | Flera båtsetapper; från några goda segeldagar till veckor med väntan. | Lotskunskap, skyddade lägen och avtal om nästa etapp. Gå inte ut på öppet vatten bara för att förra sundet var lugnt. |
+| Uppland–Åland–Finlands västra skärgård | Flera båtetapper; från några goda segeldagar till veckor med väntan. | Lotskunskap, skyddade lägen och avtal om nästa etapp. Gå inte ut på öppet vatten bara för att förra sundet var lugnt. |
 | Hälsinglands kust–Jämtland–Nidaros | Land-, älv- och fjällfärd; flera veckor, med stor skillnad mellan vinter och barmark. | Köp lokal kunskap och proviant före passet. Norska myndigheter och kyrkans folk möter resanden på andra sidan. |
 
 ## Vägens hushåll och kostnader

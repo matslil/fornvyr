@@ -157,7 +157,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Fredlöshet | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Frigivning | [Ställning, försörjning, egendom och beroende](../scientia-sueciae/manniskor-och-vardag.md#gården-som-arbete-och-skydd) |
 | Fritt användande | [Bonus, förbrukning och varaktighet](../ars-ludendi/grundregler.md#tillfälliga-fördelar-och-fria-användanden); [Förberedelse, kryss och kvarvarande faktum](../ars-ludendi/fakta.md#förbered-något-som-hjälper-en-annan) |
-| Fritt faktum | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är); [Hur andra gästspelet ger det fria faktumet](../ars-ludendi/gemensam-bakgrund.md#omgång-3-andra-gästspelet) |
+| Fritt faktum | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är); [Hur det andra gästspelet ger det fria faktumet](../ars-ludendi/gemensam-bakgrund.md#omgång-3-andra-gästspelet) |
 | Fru | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Frälse | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd); [Frälsemannens tillträde, rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar); [Status, börd och villkor för befrielse och rådighet](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
 | Frälsekvinna | [Börd, hushåll, egendom och gränser för rådighet](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |

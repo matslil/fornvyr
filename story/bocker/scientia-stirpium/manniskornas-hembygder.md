@@ -198,7 +198,7 @@ En kunnig paddlare kan vara tolk och förhandlare; en familj kan behöva söka n
 
 ## 33. Söderns gräsland och kanotkuster
 
-Skogsjordbrukare, gräslandsjägare och kusternas kanotfolk har skilda språk och färdvägar. Årstid, släktförbund och rätt till fångstplatser styr mycket. Skinn och andra lokala material skyddar efter klimat och arbete. En kustvana ger inte av sig själv kunskap om inlandets torra leder.
+Skogsjordbrukare, gräslandsjägare och kusternas kanotfolk har skilda språk och färdvägar. Årstid, släktförbund och rätt till fångstplatser styr mycket. Skinn och andra lokala material skyddar efter klimat och arbete. Vana vid kusten ger inte av sig själv kunskap om inlandets torra leder.
 
 En resande kan söka en förlorad kanotbesättning eller föra bud mellan två säsongsläger. Se [land och färdvägar](../scientia-mundi/landatlas.md).
 
@@ -216,7 +216,7 @@ En navigatör kan söka nytt land eller föra en släkting hem; en odlare kan be
 
 ## 36. Söderlandets många folk
 
-Öken, kust, skog och flodland rymmer skilda språk och förbund. Släktskap, vårdansvar och förfädernas ordningar ger människor rättigheter och skyldigheter till bestämda platser. Ingen enskild resenär företräder hela landet. Skinnmantlar i kallare bygder, växtfiber, prydnader och kroppens utsmyckning följer lokala bruk och tillträdesregler.
+Öken, kust, skog och flodland rymmer skilda språk och förbund. Släktskap, vårdansvar och förfädernas ordningar ger människor rättigheter till och skyldigheter gentemot bestämda platser. Ingen enskild resenär företräder hela landet. Skinnmantlar i kallare bygder, växtfiber, prydnader och kroppens utsmyckning följer lokala bruk och tillträdesregler.
 
 En person kan färdas som inbjuden gäst eller budbärare; kunskap om en väg ger inte fri rätt till alla andras heliga platser. Se [land och färdvägar](../scientia-mundi/landatlas.md).
 

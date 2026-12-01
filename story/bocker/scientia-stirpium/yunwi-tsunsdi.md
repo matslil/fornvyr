@@ -40,7 +40,7 @@ De är inga barn och behöver inga mänskliga förmyndare. En äldre förhandlar
 
 ## Så känner den lärde igen släktet
 
-Den lilla vuxnas hår växer tätt och når lätt till marken. Fingrarna är korta och starka, öronen små och tätt intill huvudet. Kombinationen av längd, hår och kroppsform skiljer dem från vättarnas stora öron och aluxernas släta huvud.
+Den lilla vuxnes hår växer tätt och når lätt till marken. Fingrarna är korta och starka, öronen små och tätt intill huvudet. Kombinationen av längd, hår och kroppsform skiljer dem från vättarnas stora öron och aluxernas släta huvud.
 
 ## Det förunderliga
 
@@ -48,7 +48,7 @@ Det som döljer en ingång är inte nödvändigtvis samma gåva som döljer den 
 
 ## Samhälle, språk och färder
 
-De talar sitt hems och sina grannars språk. De som kallas Nunnehi är andra osynliga grannar och bör inte utan vidare föras till samma släkt. En liten budbärare kan följa ett mänskligt sällskap för att lösa en gemensam skuld eller föra hem någon som gått vilse.
+De talar sitt hems och sina grannars språk. De som kallas Nunnehi är andra osynliga grannar och bör inte utan vidare föras till samma släkte. En liten budbärare kan följa ett mänskligt sällskap för att lösa en gemensam skuld eller föra hem någon som gått vilse.
 
 ```{admonition} Regelruta
 :class: creature-rules

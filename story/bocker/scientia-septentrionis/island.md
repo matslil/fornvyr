@@ -12,7 +12,7 @@ Björkskog och vide finns ännu på lämplig mark, men stora områden är öppna
 
 Fjällräven är öns vanliga vilda landrovdjur. Havsfågel, ägg, säl och fisk ger viktiga tillskott; val som strandar kan ge både föda och tvist. Här finns inga vilda älg- eller renhjordar som på fastlandet. Bäckar och sjöar ger lax och öring där vattnen tillåter. Hästen bär färd över marker där vagn är föga till nytta.
 
-Vintern är blåsig med stora skillnader mellan kust, dal och högland. Tö kan följas av hård frost som låser betet. Våren sätter höförrådet på prov innan nytt gräs växer. Sommaren kräver slåtter och torkning under korta gynnsamma väder; hösten slakt, indrivning och reparation. Eldberg och glaciärvatten kan plötsligt bryta sönder en välkänd led. En varm källa gör inte den omgivande marken trygg.
+Vintern är blåsig med stora skillnader mellan kust, dal och högland. Tö kan följas av hård frost som låser betet. Våren sätter höförrådet på prov innan nytt gräs växer. Sommaren kräver slåtter och torkning under korta perioder av gynnsamt väder; hösten slakt, indrivning och reparation. Eldberg och glaciärvatten kan plötsligt bryta sönder en välkänd led. En varm källa gör inte den omgivande marken trygg.
 
 ## Sjöfart och utbyte
 

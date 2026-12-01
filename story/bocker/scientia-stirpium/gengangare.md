@@ -40,7 +40,7 @@ I Norden kallas somliga draugar. Andra bygder har egna namn för de döda som g�
 
 ## Så känner den lärde igen släktet
 
-Kroppen förblir kall, har ingen andedräkt och ingen puls; gamla sår får vaxgrå kanter. Den kastar skugga och spegelbild. Därför bör den skiljas från både spöket och den blodberoende vampyren.
+Kroppen förblir kall, har ingen andedräkt och ingen puls; gamla sår får vaxgrå kanter. Den kastar skugga och syns i speglar. Därför bör den skiljas från både spöket och den blodberoende vampyren.
 
 ## Det förunderliga
 

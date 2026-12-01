@@ -44,11 +44,11 @@ Fågellika fötter med tre framåtriktade tår och en baktå bär den människol
 
 ## Det förunderliga
 
-Här beskrives en kroppslig shed som kan dölja sig för synen. Spåren kan finnas kvar och beröringen är verklig. Vetskap som han hört från andra är inte allvetande. Vingar hos en bestämd individ kan bära dess kropp om de har rum, men namnet ger inte varje släkting flykt, osynlighet och tillträde till alla hemligheter.
+Här beskrives en kroppslig shed som kan dölja sig för synen. Spåren kan finnas kvar och beröringen är verklig. Vetskap som hon hört från andra är inte allvetande. Vingar hos en bestämd individ kan bära dess kropp om de har rum, men namnet ger inte varje släkting flykt, osynlighet och tillträde till alla hemligheter.
 
 ## Samhälle, språk och färder
 
-Samtal kräver ett lärt språk; arameiska, hebreiska, arabiska och andra lokala tal förekommer efter uppväxt och umgänge. En shed kan söka rättelse i ett avtal eller lämna en övergiven plats där ingen längre kan förhandla med honom. Den resande behöver ett eget skäl att värna sin grupp.
+Samtal kräver ett lärt språk; arameiska, hebreiska, arabiska och andra lokala tal förekommer efter uppväxt och umgänge. En shed kan söka rättelse i ett avtal eller lämna en övergiven plats där ingen längre kan förhandla med henne. Den resande behöver ett eget skäl att värna sin grupp.
 
 ```{admonition} Regelruta
 :class: creature-rules

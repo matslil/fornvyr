@@ -33,9 +33,9 @@ Blicken når den vars ögon möter dess egna; genom detta band angrips den levan
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor. Konsekvenser: lindrig (2).
 
-**Handlingar och förmågor:** **Dödande blick — egen natur, aktiv:** En handling mot en person i samma zon som möter ögonen. Attackera med Vävkunskap mot det högsta av +2 och målets Vilja; Vilja håller emot intrånget genom blicken. Marginalen ger kroppslig skada. Död kan bara följa av utslagning med sådana avtalade insatser. Ett täckt öga, ogenomskinlig skärm eller bruten sikt stoppar just blickförbindelsen utan slag. Att kämpa utan att se kan däremot ge ett relevant situationsfaktum.
+**Handlingar och förmågor:** **Dödande blick — egen natur, aktiv:** En handling mot en person i samma zon som möter dess blick. Attackera med Vävkunskap mot det högsta av +2 och målets Vilja; Vilja håller emot intrånget genom blicken. Marginalen ger kroppslig skada. Död kan bara följa av utslagning med sådana avtalade insatser. Ett täckt öga, ogenomskinlig skärm eller bruten sikt stoppar just blickförbindelsen utan slag. Att kämpa utan att se kan däremot ge ett relevant situationsfaktum.
 
-**Giftandedräkt — kroppsligt gift:** Alternativ attack med Närstrid mot Styrka på en person inom armlängd som andas in den. Giftet ingår i skadan, utan extra tickande skada. Helt avskärmad luftväg eller avstånd stoppar metoden. Vanligt kroppsligt försvar för basilisken är Smidighet. Blick, andedräkt och bett är aldrig tre attacker på samma tur.
+**Giftandedräkt — kroppsligt gift:** Alternativ attack med Närstrid mot Styrka på en person inom armlängd som andas in den. Giftet ingår i skadan, utan extra återkommande skada. Helt avskärmad luftväg eller avstånd stoppar metoden. Vanligt kroppsligt försvar för basilisken är Smidighet. Blick, andedräkt och bett är aldrig tre attacker på samma tur.
 
 **Att möta väsendet:** Döda smådjur kring hålet ger en varning före blickmötet. En täckt bur, långskaftat redskap eller en väg runt lyan kan hjälpa. En spegel är inte automatiskt dödande för varelsen.
 

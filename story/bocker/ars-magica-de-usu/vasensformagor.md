@@ -12,7 +12,7 @@ Ett övertag ger fakta och fria användanden enligt grundreglerna. Det tar inte 
 
 ## Skenverk
 
-**Egen natur eller övad konst, aktiv.** Skapa övertag med Vävkunskap genom att ändra **synintrycket av ett befintligt föremål, en dörröppning eller din egen gestalt** inom samma zon. Du kan se ut som en annan klädsel eller ett annat ansikte av ungefär samma storlek, men inte kopiera en bestämd persons minnen, språk och alla kännetecken. Du kan också dölja en liten öppning bakom ett sken av obruten yta. Mot en uppmärksam betraktare försvarar Undersöka.
+**Egen natur eller övad konst, aktiv.** Skapa övertag med Vävkunskap genom att ändra **synintrycket av ett befintligt föremål, en dörröppning eller din egen gestalt** inom samma zon. Du kan se ut att bära andra kläder eller ha ett annat ansikte av ungefär samma storlek, men inte kopiera en bestämd persons minnen, språk och alla kännetecken. Du kan också dölja en liten öppning bakom ett sken av obruten yta. Mot en uppmärksam betraktare försvarar Undersöka.
 
 Faktumet gäller så länge skenet upprätthålls, högst scenen. Det ändrar inte ljud, lukt, tyngd eller beröring. När skenet utsätts för verklig prövning kan Undersöka övervinna det mot skaparens Vävkunskap; ett direkt kroppsligt motbevis avslöjar det utan slag. Förmågan skapar inte osynlighet, materia, mörker över en hel zon eller självständiga personer.
 
@@ -46,13 +46,13 @@ Detta är en avgränsad scenförvandling. Längre resor i den andra hamnen följ
 
 **Egen natur, aktiv.** Välj en bestämd hemplats: en lund, gård, källa, gravhög eller klippvägg. Genom att beröra platsens jord, vatten eller byggnad kan du Övervinna med Vävkunskap för att urskilja **ett spår efter en kroppslig händelse inom samma zon sedan föregående soluppgång**. Ställ frågan före slaget. Framgång ger en sann användbar ledtråd, exempelvis att flera tunga fötter passerat eller att vattnet förgiftats från en viss sida.
 
-Du får inte namn du saknar, tankar, framtid eller kunskap om hela landskapet. Ett burit stycke från platsen är ett minne och möjligt ritualankare, ingen fjärrkamera. På en främmande plats behöver du andra förmågor eller vanlig undersökning. Spår som medvetet dolts kan ge högre motstånd enligt metoden. Ingen fortsatt effekt behöver upprätthållas efter svaret.
+Du får inte namn du saknar, tankar, framtid eller kunskap om hela landskapet. Ett buret stycke från platsen är ett minne och möjligt ritualankare, ingen fjärrkamera. På en främmande plats behöver du andra förmågor eller vanlig undersökning. Spår som medvetet dolts kan ge högre motstånd enligt metoden. Ingen fortsatt effekt behöver upprätthållas efter svaret.
 
 ## Vattnets hand
 
 **Egen natur eller övad konst, aktiv.** Skapa övertag eller Övervinn med Vävkunskap genom att leda befintligt vatten inom samma zon: störa en persons fotfäste, föra en lös nyckel mot stranden eller hålla vatten undan från ett litet föremål. Den som försöker behålla fotfästet försvarar med Smidighet; den som håller fast föremålet med Styrka. Ett fortsatt flöde tar en plats för upprätthållen magi.
 
-Vattnet måste finnas, vara åtkomligt och ha en verklig väg. Förmågan skapar inte vatten, dränker inte någon som ett gratis övertag och ändrar inte blod inne i en kropp. Den tillåter ingen Attackera. Bred översvämning eller makt över ett helt vattendrag ingår inte. En kamrat kan hjälpa med skopa, ränna, båt eller rep.
+Vattnet måste finnas, vara åtkomligt och ha en verklig väg. Förmågan skapar inte vatten, dränker inte någon som ett gratis övertag och ändrar inte blod inne i en kropp. Den tillåter inte handlingen Attackera. Bred översvämning eller makt över ett helt vattendrag ingår inte. En kamrat kan hjälpa med skopa, ränna, båt eller rep.
 
 ## Natttryck
 

@@ -26,7 +26,7 @@ Kvinna.
 
 ## Kännetecken och lynne
 
-Oreaden finner trygga läger där vandraren bara ser en karg sluttning. Hon kan varna för ett ras eller vägra visa den stig som leder till en annan familjs hem. Ingen människa bör ta bergens stillhet för att de saknar invånare.
+Oreaden finner trygga läger där vandraren bara ser en karg sluttning. Hon kan varna för ett ras eller vägra visa den stig som leder till en annan familjs hem. Ingen människa bör tolka bergens stillhet som ett tecken på att de saknar invånare.
 
 Vatten, ved och betesrätt kan vara lika viktiga som en hemlig grotta. En oread som färdas ned till staden kan behöva både tolk och hjälp att förstå dess skyldigheter.
 

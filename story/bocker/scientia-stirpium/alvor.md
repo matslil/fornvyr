@@ -48,7 +48,7 @@ Sång och sken kan binda uppmärksamheten till en rörelse eller få ett välkä
 
 ## Samhälle, språk och färder
 
-De talar med grannarna och bär dessutom sånger där namn och släktskap minns genom svar och omtag. Yrket bestäms inte av deras namn. En älva kan resa för att finna en ny boplats, återföra en gäst eller bryta ett avtal som hennes krets har missbrukat. Hon behöver då ordna mat, vila och ett sällskap som hör hennes röst även utanför dansen.
+De talar med grannarna och bär dessutom sånger där namn och släktskap hålls i minnet genom svar och omtag. Yrket bestäms inte av deras namn. En älva kan resa för att finna en ny boplats, återföra en gäst eller bryta ett avtal som hennes krets har missbrukat. Hon behöver då ordna mat, vila och ett sällskap som hör hennes röst även utanför dansen.
 
 ```{admonition} Regelruta
 :class: creature-rules

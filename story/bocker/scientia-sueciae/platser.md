@@ -259,7 +259,7 @@ Skåne, Halland och Blekinge lyder under Danmark; Älvsyssel vid älvens västra
 (danmark-helsingborg)=
 ### Helsingborg
 
-*Borgstad.* Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver kännas var för sig.
+*Borgstad.* Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver vara kända var för sig.
 
 ```{figure} bilder/helsingborg-1280.webp
 :alt: Den danske kungens borg vakar ovanför köpstaden och sundets överfart.
@@ -319,7 +319,7 @@ Norska borgmän vakar över den öppna älvfåran vid Kungahälla.
 
 ## Skogar, vatten och utmarker
 
-**Vänern** bär fiske och tung last, men en insjöstorm kan hålla båtar vid stranden. **Vättern** är djupt och öppet mellan branta stränder; seglaren söker kända landningsplatser. **Mälaren** förenar vikar, öar och odlingsbygder; den som känner ett sund känner inte alla grund. **Göta älv** förbinder insjön med havet genom ett lopp där fallen kräver omlastning. **Dalälven** är färdstråk och fiskevatten med forsar som måste kringgås.
+**Vänern** bär fiske och tung last, men en insjöstorm kan hålla båtar vid stranden. **Vättern** är djup och öppen mellan branta stränder; seglaren söker kända landningsplatser. **Mälaren** förenar vikar, öar och odlingsbygder; den som känner ett sund känner inte alla grund. **Göta älv** förbinder insjön med havet genom ett lopp där fallen kräver omlastning. **Dalälven** är färdstråk och fiskevatten med forsar som måste kringgås.
 
 I **Tiveden** och **Kolmården** möter resanden skog, höjder, små bygder och passager där lokalkännedom väger tungt. **Store Mosse** är sankmark, inte öppen körväg; gå runt eller följ den som känner fast mark. Sädens åkrar ligger vid gårdar och slätter, inte jämnt över hela den gröna kartytan.
 

@@ -30,7 +30,7 @@ Kvinna.
 
 **Namn och bygder:** Domovoj i östslaviskt tal; domovicha om kvinnan i vissa hushåll. Det är här samma art. Tomte och kobold är andra husfolk, inte översättningar som ändrar kroppen.
 
-**Typiskt utseende:** Liten, pälsrik kropp med bart ansiktsmittparti, handflator och fotsulor. Öronen är människolika och svans saknas.
+**Typiskt utseende:** Liten, pälsrik kropp med bart ansiktsmittparti samt bara handflator och fotsulor. Öronen är människolika och svans saknas.
 
 ## Kännetecken och lynne
 

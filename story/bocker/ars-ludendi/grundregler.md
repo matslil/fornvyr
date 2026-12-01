@@ -90,7 +90,7 @@ Du har också tre gemensamma platser för **konsekvenser**: lindrig (2), måttli
 
 Påfyllningen är normalt 3. Börja varje spelmöte med det högsta av din påfyllning och de ödespoäng som blev kvar förra gången.
 
-Skriv normal utrustning som passar din bakgrund. Vapen avgör vad du kan hota och på vilket avstånd; de ger ingen generell skadebonus. Rustning kan motivera ett faktum eller specialförmåga men ger inget automatiskt avdrag. Betydande resursbrist blir ett konkret problem i berättelsen. Vanliga vardagsinköp behöver ingen ekonomisk bokföring.
+Skriv normal utrustning som passar din bakgrund. Vapen avgör vad du kan hota och på vilket avstånd; de ger ingen generell skadebonus. Rustning kan motivera ett faktum eller en specialförmåga men ger inget automatiskt avdrag. Betydande resursbrist blir ett konkret problem i berättelsen. Vanliga vardagsinköp behöver ingen ekonomisk bokföring.
 
 ## Avgör en handling
 
@@ -187,7 +187,7 @@ En **scen** är ett sammanhängande läge med en fråga som kan avgöras. Ett **
 
 **Konflikt:** när deltagarna försöker slå ut varandra. Bestäm mål, insatser och möjlig reträtt. Dela platsen i **zoner**, som strand, bro och båt. Inom en zon kan man normalt nå varandra; närstrid kräver närhet, skytte fri sikt. En förflyttning till en angränsande zon är fri under egen tur om inget hindrar den. Längre eller hindrad rörelse använder handlingen, och kan kräva Övervinna.
 
-Varje runda får varje deltagare en handling. Den som rimligen börjar gör det och väljer sedan någon som ännu inte agerat. Sist i rundan väljer vem som börjar nästa, även sig själv. Försvar är reaktioner. Spelledaren kan samla likartade statister till en deltagare för att hålla tempot.
+Varje runda får varje deltagare en handling. Den som rimligen börjar gör det och väljer sedan någon som ännu inte agerat. Den som agerar sist i rundan väljer vem som börjar nästa och får även välja sig själv. Försvar är reaktioner. Spelledaren kan samla likartade statister till en deltagare för att hålla tempot.
 
 Ett övertag eller en hjälphandling är lika mycket en tur som en attack. Det ska löna sig att ordna läget för en vän, inte bara slå oftare.
 
@@ -197,7 +197,7 @@ En **miljöfara**, som eld eller rasande vatten, kan antingen vara ett hinder at
 
 En träff gör skada lika med attackens positiva marginal. Markera valfritt antal lediga stressrutor i rätt spår och/eller ta lediga konsekvenser så att summan täcker hela skadan. Överbliven absorption sparas inte. Kan eller vill du inte täcka allt blir du **utslagen**.
 
-Stress visar ansträngning och nära ögat, inte köttsår. En konsekvens är ett verkligt faktum: **Stukad handled** (2), **Brutna revben** (4), **Förlorad tillit till min beskyddare** (6). Den som orsakar konsekvensen får ett fritt användande. Samma plats kan inte ta en ny skada förrän den gamla läkt.
+Stress visar ansträngning och tillbud, inte köttsår. En konsekvens är ett verkligt faktum: **Stukad handled** (2), **Brutna revben** (4), **Förlorad tillit till min beskyddare** (6). Den som orsakar konsekvensen får ett fritt användande. Samma plats kan inte ta en ny skada förrän den gamla läkt.
 
 **Exempel:** attack 6 mot försvar 1 ger 5 skada. En ledig måttlig konsekvens tar 4 och en kroppslig stressruta tar 1. Rollpersonen är kvar i konflikten med en verklig skada.
 
