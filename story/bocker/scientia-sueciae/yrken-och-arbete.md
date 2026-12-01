@@ -78,6 +78,8 @@ I de samiska färdlanden får främlingen lära arbetets namn och ordning av dem
 
 ## Mat, handel och färd
 
+Den som tar tjänst till sjöss bör också känna [skeppets befäl och tjänster](titlar-och-ambeten.md#befäl-och-tjänster-ombord). Arbete vid rodret, ledning av färden och ägande av skeppet kan ligga i samma hand eller vara delade mellan flera.
+
 | Benämning | Vad den kunnige gör | Hur arbetet hålls samman och var hjälp söks |
 | --- | --- | --- |
 | **Bagare** | Bakar bröd åt ett hushåll eller till försäljning. | Hushåll, kloster eller stadsugn; ved, mjöl och tillgång till ugn bestämmer mängden. |

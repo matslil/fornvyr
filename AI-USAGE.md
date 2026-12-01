@@ -64,4 +64,6 @@ AI har efter användarens korrigering ersatt könsbeskrivningar i 77 porträtt m
 
 ## Sveriges bilder, titlar och yrken 2026-12-01
 
+Efter användarens precisering har AI också undersökt skeppsbefäl och frälse, skrivit en separat ombordtabell och fördjupat svenska och utländska värdigheter samt uppdaterat ordregistret. [Kompletteringsunderlaget](knowledge/sjofart-och-fralse-1280.md) redovisar källor, regional extrapolering och faktisk granskning.
+
 AI-agenten har skrivit de tre kompletterande kapitlen, uppdaterat ordregister och kartvisning samt genererat tolv miljöbilder med den inbyggda bildgeneratorn. Myntfotografierna är i stället museets material med egen fotograf och licens, redovisade i [erkännanden](ERKANNANDEN.md) och [bildmanifest](knowledge/sverige-myntbilder.json). Agentens faktiska källkontroll, extrapoleringar och tekniska granskning redovisas i [underlaget](knowledge/sverige-bilder-titlar-yrken.md); ingen mänsklig historisk expertgranskning eller provspelning påstås.

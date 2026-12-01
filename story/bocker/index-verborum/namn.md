@@ -495,7 +495,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Erik Knutsson (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Erik Kristoffersson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#danmarks-kungar) |
 | Erik Lam (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#danmarks-kungar) |
-| Erik Magnusson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
+| Erik Magnusson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar); [Den unge kungens norska rådande män](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Erik Plogpenning (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#danmarks-kungar) |
 | Erik Segersäll (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#från-erik-och-olof-till-biskoparnas-land) |
 | Eriksfjorden (plats) | [Fjord i Grönlands bygder: Segelled till österbygdens gårdar](../scientia-mundi/landatlas.md#grönlands-bygder) |
@@ -624,6 +624,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Genua (plats) | [Hamn i Italiens städer och kyrkoland: Köpmanshus och trång hamn](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
 | Georgien (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#armenien-och-georgien) |
 | Georgiska (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#13-kaukasus-och-kilikien) |
+| Gerhard av Holstein (historisk person) | [Greve över sin del av Holstein](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Get (djur) | [Förekomst och försörjning i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Förekomst och försörjning i landskapitlet — Grönlands bygder och nordliga grannar — Naturen och året](../scientia-septentrionis/gronland.md#naturen-och-året) |
 | Ge’ez (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#22-nilens-och-etiopiens-kristna-bygder) |
 | Gharnāṭa (plats) | [Stad i Granada: Palats, verkstäder och bevattningskanaler](../scientia-mundi/landatlas.md#granada) |
@@ -690,6 +691,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Hakata (plats) | [Hamn i Japans öar: Handel och en utsatt bukt](../scientia-mundi/landatlas.md#japans-öar) |
 | Ḥalab (plats) | [Stad i Levanten och Heliga landet: Citadell och karavanhandel](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Halland (landskap) | [Tillhörighet och lokal ordning](../scientia-septentrionis/danmark.md#de-danska-landen); [Tillhörighet och grannskap år 1280](../scientia-sueciae/inledning.md#bokens-land) |
+| Hallkjell Krøkedans (historisk person) | [Norsk baron och deltagare i rådsstyret 1280](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Halsten (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Haltija (varelse) | [Gårdsbundna väsen](../scientia-septentrionis/finland.md#bruk-språk-och-väsen) |
 | Hamadryad (varelse) | [Namnbruk och avgränsning: hamadryader](../scientia-stirpium/hamadryader.md#hamadryader) |
@@ -740,6 +742,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Hjortron (växt) | [Växtmiljö eller odling i landskapitlet](../scientia-septentrionis/sapmi.md#natur-och-årets-gång) |
 | Hoburgen (plats) | [Landmärke i Gotland: Kalkklint och sjömärke vid öns sydspets](../scientia-mundi/landatlas.md#gotland) |
 | Hólar (plats) | [By i Island: Biskopssäte mellan höga berg](../scientia-mundi/landatlas.md#island) |
+| Holstein (region) | [Delat grevligt herravälde söder om Danmark](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Homines (varelse) | [Lärd benämning på människor](../scientia-stirpium/manniskor.md#människor) |
 | Homines lupini (varelse) | [Lärd benämning på varulvar](../scientia-stirpium/varulvar.md#varulvar) |
 | Homo (varelse) | [Namnbruk och avgränsning: människor](../scientia-stirpium/manniskor.md#människor) |
@@ -1255,7 +1258,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Norden (land eller kartregion) | [Land, gemenskaper och skilda överhögheter](../scientia-septentrionis/inledning.md#till-den-som-färdas-norrut); [Förbindelser med övriga världen](../scientia-mundi/varldens-land.md#norden-i-världens-handel) |
 | Nordens ting och kyrkor (kulturkrets) | [Regionalt liv, språk och spelarens utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#1-nordens-ting-och-kyrkor); [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
 | Nordsjön (plats) | [Naturstråk och förbindelser mellan samhällen](../scientia-mundi/varldens-land.md#norden-i-världens-handel) |
-| Norge (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#norge); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena); [Land, historia, årstider, handel och seder](../scientia-septentrionis/norge.md#norge); [Jämförelse av makt, rätt och gästens ingång](../scientia-septentrionis/riken-och-grannar.md#landens-skilda-ordningar) |
+| Norge (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#norge); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena); [Land, historia, årstider, handel och seder](../scientia-septentrionis/norge.md#norge); [Jämförelse av makt, rätt och gästens ingång](../scientia-septentrionis/riken-och-grannar.md#landens-skilda-ordningar); [Baronernas ställning och kungliga tjänst](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Norrmän (folk) | [Bygder, tillhörighet och styrelse](../scientia-septentrionis/norge.md#kustvägen-och-kungens-land) |
 | Norröna (språk eller skrift) | [Var och av vilka språket brukas](../scientia-septentrionis/tro-och-sed.md#människors-tal-och-skrift) |
 | Norska (språk eller skrift) | [Var och av vilka språket brukas](../scientia-septentrionis/tro-och-sed.md#människors-tal-och-skrift) |

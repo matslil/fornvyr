@@ -22,14 +22,53 @@ Här förtecknas de benämningar som den resande oftast behöver i svearnas och 
 
 ## Frälse, vapen och befäl
 
+### Frälse och ädel börd
+
+**Världsligt frälse** är den frihet från kungliga pålagor som följer av erkänd tjänst, framför allt med häst och vapen. **Ädel börd** är härkomst ur en förnäm släkt. Börd ger fränder, förbindelser och anseende; frälse ger en bestämd befrielse och fordrar sin motprestation. Den som inte längre förmår hålla tjänsten kan mista befrielsen, även om hans förfäder var ansedda. Kyrkans **andliga frälse** vilar på kyrkans särskilda rätt och skall inte förväxlas med den världslige mannens rustning.
+
+Jord och förbindelser går mellan generationerna, och därför möter man ofta samma släkter kring kung och biskop. Men sonen ärver inte faderns riddarslag eller varje anförtrott ämbete. En välbeställd man kan vinna frälse genom tjänst utan att först vara riddare. En **frälsekvinna** hör till ett sådant hushåll genom börd eller gifte; hennes egen rådighet följer också av jord, arv och ställning som hustru eller änka. Börd ensam ger varken henne eller hennes bröder rätt att döma grannar, ta deras gods eller kräva plats i kungens råd.
+
+### Vapenfolkets ställningar
+
 | Benämning och innehavare | Hur ställningen vinns | Rätt och rådighet | Skyldighet och gräns |
 | --- | --- | --- | --- |
 | **Frälseman** — den som håller föreskriven rustad tjänst. | Förmåga och åtagande att tjäna med häst och vapen enligt kungens ordning. | Frihet från de pålagor som tjänsten befriar från; starkare förbindelser med kung och stormän. | Måste hålla sin rustning och fullgöra tjänsten. Frälse är inte samma sak som riddarslag eller frihet från alla skyldigheter. |
 | **Riddare** — en man som upptagits i riddarvärdigheten. | Riddarslag av den som får meddela värdigheten, vanligen efter fostran i ett förnämt hushåll och med medel till rustning. | Hedersställning, tilltalet herre och en framträdande plats bland vapenbärande män. | Förväntas hålla trohet och fullgöra avtalad vapentjänst. Han får inte döma en by bara därför att han är riddare. |
 | **Sven i vapentjänst** — rustad tjänare utan riddarvärdighet. | Fostran och antagning i en herres följe. | Underhåll och den ställning som tjänsten ger; kan föra vapen och fullgöra bud. | Lyder sin herre och svarar för häst, vapen och anförtrodda ärenden. Ordet sven kan också avse en annan ung tjänare; fråga vilken tjänst som menas. |
 | **Borgens hövitsman** — den som för befäl över borgfolket. | Utses av borgens herre. | Fördelar vakter, ordnar port och försvar och leder sitt manskap. | Skall hålla borgen, sörja för förråd och följa herrens bud; kan samtidigt vara fogde men är det inte nödvändigtvis. |
-| **Styrman** — den som leder skeppets färd, även på ett ledungsskepp. | Sjökunnighet och erkännande eller tillsättning bland dem som rustar skeppet. | Leder styrning och arbete ombord under färden. | Svarar för kurs, ordning och det som anförtrotts honom. Ägande av skeppet och befäl ombord kan tillhöra olika personer. |
 | **Herre och fru** — vördnadsord för människor av hög ställning. | Bruket följer värdighet, kyrklig ställning och hushållets anseende. | Visar hur den talande erkänner mottagarens rang. | Orden ger i sig ingen ny jord, domsrätt eller skattefrihet. Kyrkans herrar och världsliga herrar råder över skilda saker. |
+
+### Grevar och baroner bland grannarna
+
+En främmande herres titel måste förstås efter hans hemlands ordning. Här finns ingen gemensam trappa där varje riddare står under en baron och varje baron under en greve. Den norske baronen och den holsteinske greven bär verkliga värdigheter, men deras rätt följer dem inte oförändrad över rikets gräns.
+
+| Benämning och innehavare | Hur ställningen vinns | Rätt och rådighet | Skyldighet och gräns |
+| --- | --- | --- | --- |
+| **Greve** — Gerhard av Holstein råder över sin del av landet söder om Danmark. | Arv och erkända uppgörelser inom grevehuset; förläningar och överordnade herrars rätt måste också beaktas. | Herravälde med de gods, inkomster och rättigheter som hör hans besittningar till. | Skall hålla sina förbindelser och fullgöra den tjänst som hör till dem. Titeln ger honom inte rätt att befalla i Magnus rike. |
+| **Baron** — i Norge den värdighet som sedan 1277 bärs av kungens främsta män, tidigare kallade **lendmän**. Hallkjell Krøkedans sitter bland den unge kung Eriks rådande män. | Kunglig utnämning bland mäktiga män; släktens ställning hjälper, men sonen får inte värdigheten enbart genom arv. | Hög plats i kungens följe och råd samt tilldelade inkomster för tjänsten. | Stöder kungamakten med råd och folk. Värdigheten gör inte hans jord till ett sammanhängande land med all domsrätt; andra kungliga ämbeten består. |
+
+Tilltala den främmande mannen efter hans erkända värdighet, men fråga vem som gett honom ett uppdrag här. En greve kan vara en betydande förmedlare utan att få avgöra en svensk jordtvist.
+
+## Befäl och tjänster ombord
+
+På skeppet skiljer man mellan den som äger, den som leder färden och den som utför ett bestämt arbete. Samme man kan bära flera av dessa ansvar. Ett litet handelsskepp håller inte en särskild man för varje göromål; där får händerna växla mellan roder, segel, ösning och mat. På ett större skepp måste uppgifterna fördelas tydligare.
+
+| Benämning och innehavare | Hur ställningen vinns | Rätt och rådighet | Skyldighet och gräns |
+| --- | --- | --- | --- |
+| **Styrman** — skeppets ledare; norrmännen säger **stýrimaðr**. | Utses eller erkänns av dem som rustar skeppet; på kungens skepp kan uppdraget komma från kungen. | Leder färd och manskap och fördelar tjänster. Kan själv äga skeppet. | Svarar för beredskap, ordning och sjökunnig ledning. Namnet betecknar inte bara handen vid rodret. |
+| **Skeppare** — den som för ett handelsskepp för egen eller annans räkning. | Ägande eller uppdrag från ägarna, förenat med sjökunnighet. | Företräder skeppets intresse och leder den avtalade färden. | Svarar inför ägare och dem vars gods han tagit ombord. Skeppare och styrman kan här beteckna samme ledare, inte två skilda grader. |
+| **Skeppsägare och skeppspartägare** — den som äger hela skeppet eller en andel. | Köp, arv eller tillskott vid utrustningen. | Förfogar över sin egendom och deltar enligt överenskommelse i val av färd och befäl. | Bär avtalad kostnad och risk; kan stanna i land och överlåta ledningen. Ägarandel ger inte varje delägare rätt att ropa motstridiga order. |
+| **Lots** — en ledsagare som känner ett bestämt farvatten. | Tas ombord för sin lokalkännedom efter överenskommelse om färd och ersättning. | Visar säker led genom skär, grund och inlopp. | Skall lämna sannfärdiga råd inom sin kunskap. Leder passagen men blir inte därmed herre över skepp och last. |
+| **Rorsman** — den som för stunden håller rodret. | Sätts till uppgiften för sin hand med skeppet. | Styr efter färdens ledning och möter vågornas tryck. | Håller kurs och meddelar när skeppet inte lyder. Uppgiften är inte i sig högsta befäl. |
+| **Utkik** — den som vakar efter landmärken, grund och andra skepp. | Utses till vakt, ofta framme i skeppet. | Ropar varning och vägleder dem som inte ser lika väl från sin plats. | Skall vaka och göra sig hörd; ger inte på egen hand hela besättningen en ny färdorder. |
+| **Båtsman och roddare** — skeppsfolkets arbetande händer. | Avtalad tjänst eller uttagning till skyldig skeppstjänst. | Kost och den lön eller andel som följer tjänstens villkor. | Ror, sköter segel, öser och håller vakt efter fördelningen. Roddare anger arbetet vid åran, inte en rang under allt annat skeppsfolk. |
+| **Matsven** — den som sköter skeppslagets mat. | Anställs för sysslan eller får den tilldelad bland de ombordvarande. | Handhar anförtrodd proviant och beredning av måltider. | Vårdar maten och hämtar vatten. Där eldstad saknas lagas den varma maten i land när färden medger det. |
+
+### Avtal, råd och lydnad på skeppet
+
+Före avfärden skall den resande veta vem som för befäl, vem som tar emot frakten och vilken hjälp han själv lovat att ge. En köpman kan både föra eget gods och arbeta i besättningen. På andra skepp har ägarna satt en skeppare över avlönat folk. Samma ord om tjänst behöver därför inte betyda samma avtal.
+
+Befälet får arbetet att ske i rätt ögonblick, men alla större beslut är inte hans ensak. Vid ändrad färd eller fara för lasten kan skeppets bruk kräva råd med dem som delar risken. På norska skepp kan sådant råd kallas **mót**. När ett grund hotar lyder händerna genast; när skulden sedan prövas skall också avtalet och vittnena höras.
 
 ## Kyrkans värdigheter och tjänster
 

@@ -30,6 +30,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Andekropp | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica-de-usu/vasensformagor.md#andekropp) |
 | Andemagi | [Livsvilja utan kropp, förnimmelse och svagt kroppsligt band](../ars-magica-de-natura/tregrunden.md#om-andar-och-deras-förnimmande); [Vad världens samband betyder vid spelbordet](../ars-magica-de-usu/magi.md#hur-de-naturas-samband-blir-regler); [Skilda mål för kontakt, hjälp, tvång och fördrivning](../ars-magica-de-usu/fenomen.md#kontakt-förhandling-och-tvång) |
 | Andetalare | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#andetalare-och-förfädernas-samtalspartner) |
+| Andligt frälse | [Kyrkans särskilda rätt skild från världslig rusttjänst](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
 | Ankare | [De tre förutsättningarna för stor magi](../ars-magica-de-usu/ritualer-och-bindningar.md#villkor-och-priser); [Varaktighet, två effekter och hur verkan upphör](../ars-magica-de-usu/ritualer-och-bindningar.md#det-som-blir-kvar) |
 | Anlag | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#om-lärjungar-anlag-och-samverkan) |
 | Arbetslag | [Samverkan kring arbete eller färd](../scientia-sueciae/yrken-och-arbete.md#hur-man-finner-en-kunnig-hand) |
@@ -47,6 +48,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
 | Bannlysning | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Barmhärtighetens bön | [Förmågans handling, medel och gräns](../ars-magica-de-usu/formagor.md#förmågor-att-börja-med) |
+| Baron | [Norsk värdighet, innehavare och kunglig tjänst](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Bastu | [Tvagning och hushållets omsorg](../scientia-septentrionis/finland.md#bruk-språk-och-väsen) |
 | Behandling | [Behandlingsmotstånd och läkningstid](../ars-ludendi/grundregler.md#återhämtning) |
 | Bekymmer | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är) |
@@ -75,7 +77,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bonde | [Ställning, försörjning, egendom och beroende](../scientia-sueciae/manniskor-och-vardag.md#gården-som-arbete-och-skydd); [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
 | Borgare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Borgen | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
-| Borgens hövitsman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Borgens hövitsman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Bot | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Botgöring | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Bryggare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
@@ -88,7 +90,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bunden verkan | [Verkningssätt och gränser i världen](../ars-magica-de-natura/verkningssatt.md#om-det-som-binds-och-blir-kvar) |
 | Byggmästare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Båtbyggare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
-| Båtsman | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
+| Båtsman | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd); [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Bära bort sjukdom | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/caladrius.md#det-förunderliga) |
 | Bärande ankare | [Verkningssätt och gränser i världen](../ars-magica-de-natura/verkningssatt.md#om-det-som-binds-och-blir-kvar) |
 | Bärare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
@@ -156,9 +158,10 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Frigivning | [Ställning, försörjning, egendom och beroende](../scientia-sueciae/manniskor-och-vardag.md#gården-som-arbete-och-skydd) |
 | Fritt användande | [Bonus, förbrukning och varaktighet](../ars-ludendi/grundregler.md#tillfälliga-fördelar-och-fria-användanden); [Förberedelse, kryss och kvarvarande faktum](../ars-ludendi/fakta.md#förbered-något-som-hjälper-en-annan) |
 | Fritt faktum | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är); [Hur andra gästspelet ger det fria faktumet](../ars-ludendi/gemensam-bakgrund.md#omgång-3-andra-gästspelet) |
-| Fru | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
-| Frälse | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd); [Frälsemannens tillträde, rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
-| Frälseman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Fru | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
+| Frälse | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd); [Frälsemannens tillträde, rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar); [Status, börd och villkor för befrielse och rådighet](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
+| Frälsekvinna | [Börd, hushåll, egendom och gränser för rådighet](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
+| Frälseman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Fysisk form | [Metafysisk grundbetydelse och inbördes skillnad](../ars-magica-de-natura/tregrunden.md#om-form-livsvilja-och-väv); [Vad världens samband betyder vid spelbordet](../ars-magica-de-usu/magi.md#hur-de-naturas-samband-blir-regler) |
 | Fågelfångare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
 | Färdas | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
@@ -202,6 +205,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Gjutare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
 | Glasmästare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Glödens bett | [Förmågans handling, medel och gräns](../ars-magica-de-usu/formagor.md#förmågor-att-börja-med) |
+| Greve | [Holsteinsk värdighet, innehavare och befogenheter](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Grundidé | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är) |
 | Grundmotstånd | [Mål, nivåer, motstånd och förberedelser](../ars-magica-de-usu/magi-i-spel.md#omfattning-utan-formelräkning); [Förhållandet mellan grundsvårighet och försvar](../ars-magica-de-usu/magi-i-spel.md#bestäm-motståndet) |
 | Gruppattack | [Ett resultat och fördelning av skadan](../ars-magica-de-usu/magi-i-spel.md#attackera-med-magi) |
@@ -238,7 +242,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Helig lund | [Platsens förbund och vård](../scientia-religionum/traditioner.md#8-baltiska-områden) |
 | Hembygd | [Språk, lärande och regional utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#människornas-hembygder) |
 | Herde | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
-| Herre | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Herre | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Hertig | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Himlavalv | [Världarnas läge och öppningarnas natur](../ars-magica-de-natura/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
 | Historiekort | [Vad som skickas runt och vad varje spelare behåller](../ars-ludendi/gemensam-bakgrund.md#förbered-ett-historiekort-var); [Kopierbar mall och fältens betydelse](../ars-ludendi/historiekort.md#historiekort) |
@@ -331,6 +335,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Lekare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
 | Lekbroder | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Leksyster | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
+| Lendman | [Norsk benämning före barontitelns införande 1277](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Levande ö | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/aspidokelon.md#det-förunderliga) |
 | Lika | [Beräkning och utfallens gränser](../ars-ludendi/grundregler.md#slå-och-jämför) |
 | Lindrig konsekvens | [Skadevärden och delade konsekvensplatser](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning); [Behandlingsmotstånd och läkningstid](../ars-ludendi/grundregler.md#återhämtning) |
@@ -339,7 +344,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Livsvilja | [Metafysisk grundbetydelse och inbördes skillnad](../ars-magica-de-natura/tregrunden.md#om-form-livsvilja-och-väv); [Vad världens samband betyder vid spelbordet](../ars-magica-de-usu/magi.md#hur-de-naturas-samband-blir-regler) |
 | Lockton | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica-de-usu/vasensformagor.md#lockton) |
 | Lokal magi | [Mål, nivåer, motstånd och förberedelser](../ars-magica-de-usu/magi-i-spel.md#omfattning-utan-formelräkning) |
-| Lots | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
+| Lots | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd); [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Luftsteg | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica-de-usu/vasensformagor.md#luftsteg) |
 | Låssmed | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
 | Lägga till en detalj | [Kostnad, användning, komplikation och poängöverföring](../ars-ludendi/grundregler.md#fakta-och-ödespoäng); [Förslag, samtycke och betalning](../ars-ludendi/fakta.md#föreslå-en-ny-detalj-som-passar) |
@@ -368,6 +373,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Mark | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
 | Mark penningar | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
 | Mark silver | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
+| Matsven | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Mattad glöd | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/eldsalamander.md#det-förunderliga) |
 | Medfödd gåva | [Vad kroppen medger och vad som kräver förmågeplats](../ars-ludendi/spela-ett-vasen.md#kropp-gåva-och-kunnande) |
 | Mikaelstid | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
@@ -375,6 +381,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Mirakel | [Metod, gudomlig vilja och regelmässig tillgång](../ars-magica-de-usu/fenomen.md#gudagåvor-och-mirakel) |
 | Misslyckande | [Beräkning och utfallens gränser](../ars-ludendi/grundregler.md#slå-och-jämför) |
 | Mjölnare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
+| Mót | [Norskt rådslag och gränser för skeppsbefälets beslut](../scientia-sueciae/titlar-och-ambeten.md#avtal-råd-och-lydnad-på-skeppet) |
 | Motmagi | [Bärande samband, löften och upplösning](../ars-magica-de-usu/ritualer-och-bindningar.md#föremål-löften-och-motmagi) |
 | Motstånd | [När och mot vad man slår](../ars-ludendi/grundregler.md#bestäm-vad-slaget-handlar-om); [Förhållandet mellan grundsvårighet och försvar](../ars-magica-de-usu/magi-i-spel.md#bestäm-motståndet) |
 | Munk | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#mystiker-och-utövare-av-inre-konst); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
@@ -448,13 +455,15 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Remsnidare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
 | Repslagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
 | Resultat | [Beräkning och utfallens gränser](../ars-ludendi/grundregler.md#slå-och-jämför) |
-| Riddare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Riddare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Ristare | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#ristare-och-sångkunniga) |
 | Ristning | [Verkningssätt och gränser i världen](../ars-magica-de-natura/verkningssatt.md#beredning-ristning-och-smide) |
 | Ritförrättare | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#präster-ritförrättare-och-gåvornas-bärare) |
 | Ritual | [Förberett arbete och tillgång till förmågor](../ars-magica-de-usu/ritualer-och-bindningar.md#ritualer-och-bestående-magi); [Metod, gudomlig vilja och regelmässig tillgång](../ars-magica-de-usu/fenomen.md#gudagåvor-och-mirakel) |
+| Roddare | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Rollformulär | [Vad som skickas runt och vad varje spelare behåller](../ars-ludendi/gemensam-bakgrund.md#förbered-ett-historiekort-var); [Fält för fakta, färdigheter och resurser](../ars-ludendi/rollformular.md#rollformulär) |
 | Rollperson | [Deltagarnas roller och ansvar](../ars-ludendi/borja-har.md#att-spela-fornvyr) |
+| Rorsman | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Runda | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Runor | [Skrift och villkor för verksam ristning](../scientia-religionum/traditioner.md#2-nordiska-samhällen-och-isländska-berättare) |
 | Runristare | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#ristare-och-sångkunniga) |
@@ -484,7 +493,9 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Skapad tjänare | [Egen vilja, personblad och handlingsekonomi](../ars-magica-de-usu/fenomen.md#hjälpare-och-skapade-tjänare) |
 | Sken | [Verkningssätt och gränser i världen](../ars-magica-de-natura/verkningssatt.md#skepnad-sken-och-fördold-närvaro); [Sinnen, avslöjande och handlingsekonomi](../ars-magica-de-usu/fenomen.md#illusion-och-osynlighet) |
 | Skenverk | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica-de-usu/vasensformagor.md#skenverk) |
-| Skeppare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
+| Skeppare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd); [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
+| Skeppspartägare | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
+| Skeppsägare | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Skinnare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
 | Skolmästare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
 | Skomakare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
@@ -522,13 +533,14 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Stressruta | [Spår, antal rutor, konsekvensplatser och spelmötets poäng](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning) |
 | Strålring | [Präglingens kännetecken med bilder](../scientia-sueciae/myntens-gestalt.md#magnus-penningar-i-svearnas-land) |
 | Styrd hjälpare | [Egen vilja, personblad och handlingsekonomi](../ars-magica-de-usu/fenomen.md#hjälpare-och-skapade-tjänare) |
+| Stýrimaðr | [Norsk benämning på skeppets ledare](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Styrka | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
-| Styrman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Styrman | [Ledning av skeppet, tillsättning och ansvar](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Stämning | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Ständig egenskap | [Aktivering, förmågeplats och upprätthållande](../ars-magica-de-usu/formagor.md#egen-natur-och-ständiga-egenskaper) |
 | Stöld | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Svarvare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
-| Sven i vapentjänst | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#frälse-vapen-och-befäl) |
+| Sven i vapentjänst | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Svår konsekvens | [Skadevärden och delade konsekvensplatser](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning); [Behandlingsmotstånd och läkningstid](../ars-ludendi/grundregler.md#återhämtning) |
 | Svårighet | [När och mot vad man slår](../ars-ludendi/grundregler.md#bestäm-vad-slaget-handlar-om) |
 | Sångkunnig | [Värv, lärande och skillnad mot andra konster](../ars-magica-de-natura/manskliga-utovare.md#ristare-och-sångkunniga) |
@@ -575,6 +587,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Undersöka | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Uppbörd | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd) |
 | Upprätthållen effekt | [Varaktighet, två effekter och hur verkan upphör](../ars-magica-de-usu/ritualer-och-bindningar.md#det-som-blir-kvar) |
+| Utkik | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Utmaning | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Utslagen | [Absorption, förlust och förhandlad reträtt](../ars-ludendi/grundregler.md#ta-skada-eller-lämna-konflikten) |
 | Utveckling | [Justeringar efter spelmöte och större framsteg](../ars-ludendi/grundregler.md#utveckling) |
@@ -605,6 +618,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Värd | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
 | Värdighet | [Skillnad mellan värdighet, ämbete och jordmakt](../scientia-sueciae/titlar-och-ambeten.md#vad-en-titel-säger) |
 | Värdinna | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
+| Världsligt frälse | [Skattebefrielse förenad med tjänst](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
 | Väsen | [Porträttval och samma grundbudget som andra rollpersoner](../ars-ludendi/spela-ett-vasen.md#börja-här) |
 | Väv | [Metafysisk grundbetydelse och inbördes skillnad](../ars-magica-de-natura/tregrunden.md#om-form-livsvilja-och-väv) |
 | Vävare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
@@ -650,6 +664,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
+| Ädel börd | [Släktens anseende och gränsen mot tjänst och ämbete](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
 | Ämbete | [Skillnad mellan värdighet, ämbete och jordmakt](../scientia-sueciae/titlar-och-ambeten.md#vad-en-titel-säger) |
 | Ärkebiskop | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Ärkedjäkne | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |

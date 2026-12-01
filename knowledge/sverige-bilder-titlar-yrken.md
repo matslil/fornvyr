@@ -30,6 +30,8 @@ Magnusmyntens datering omfattar femton regeringsår; den bevisar inte att varje 
 
 ## Titlar och ämbeten
 
+Den efterföljande [fördjupningen om sjöfart och frälse](sjofart-och-fralse-1280.md) flyttar styrmannen till skeppets tabell och kompletterar med statusförklaringar och grannrikenas grevar och baroner. Registerinventeringen nedan avser leveransen före denna komplettering.
+
 | Underlag, läst omfattning | Stöd | Avgränsning i speltexten |
 | --- | --- | --- |
 | [Historiska museet, riddare](https://samlingar.shm.se/term/89908266-74e4-491a-afd9-b1dfc0528532), uppslagsordets beskrivning. | Riddarterminologi i Alsnö stadga, riddarslag och rang. | Riddare skiljs från frälseman och rustad sven. Senare enhetliga adelssystem, friherre- och grevetitlar införs inte som svenska grader 1280. |
