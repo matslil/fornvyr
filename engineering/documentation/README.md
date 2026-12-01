@@ -14,7 +14,7 @@ make docs
 
 Första gången skapas `.venv-docs` och de låsta beroendena installeras från `engineering/documentation/requirements.txt`. Installationen behöver tillgång till Python-paketregistret. Senare byggen använder miljön igen; en ändrad kravfil utlöser ny installation. Annan Python-binär kan väljas med exempelvis `make docs PYTHON=python3.14`.
 
-Resultatet finns i `_build/html/index.html`. Varje `make docs` börjar med att rensa **den genererade katalogen `_build`** via Sphinx, så borttagna dokument inte ligger kvar i resultatet. Lägg inget handskrivet material där. `.venv-docs` och `_build` ignoreras av Git.
+Resultatet finns i `_build/html/index.html`. Varje `make docs` börjar med att rensa **den genererade katalogen `_build/html`** via Sphinx, så borttagna dokument inte ligger kvar i resultatet. PDF-utgåvor i `_build/pdf` bevaras. Lägg inget handskrivet material i `_build`. `.venv-docs` och `_build` ignoreras av Git.
 
 För att bygga och läsa webbplatsen lokalt:
 
@@ -28,7 +28,7 @@ make docs-serve
 
 ```sh
 python -m pip install -r engineering/documentation/requirements.txt
-python -m sphinx -M clean . _build
+python -m sphinx -M clean . _build/html
 python -m sphinx -b html --fail-on-warning --keep-going -d _build/doctrees . _build/html
 ```
 
@@ -43,13 +43,19 @@ Repositoryts `.readthedocs.yaml` använder tjänstens inbyggda Sphinx-byggning, 
 3. Starta ett bygge. För automatisk byggning vid framtida pushar behöver projektets GitHub-integration/webhook vara ansluten.
 4. Kontrollera byggloggen, startsidan, en sida under `knowledge` och länkarna till SVG/TSV-filerna.
 
-Ingen projektslug eller publik adress är hårdkodad; relativa länkar fungerar även under tjänstens språk- och versionsprefix. Konfigurationen bygger HTML. PDF och EPUB ingår inte i denna leverans. Att filerna fungerar lokalt innebär inte att ett Read the Docs-projekt redan har importerats eller publicerats.
+Ingen projektslug eller publik adress är hårdkodad i HTML-konfigurationen; relativa länkar fungerar även under tjänstens språk- och versionsprefix. Read the Docs-konfigurationen bygger HTML. Det separata PDF-bygget beskrivs nedan; EPUB ingår inte. Att filerna fungerar lokalt innebär inte att ett Read the Docs-projekt redan har importerats eller publicerats.
+
+## PDF-utgåvor av böckerna
+
+`make docs-pdf` bygger en PDF per spelbok till `_build/pdf/`. Knowledge, skills och engineering ingår inte i PDF-innehållet. Varje bok får omslag, titelblad, egen innehållsförteckning, sidnummer och bokmärken. `make pdf-scientia-sueciae` bygger enbart Sverigeboken.
+
+PDF har en ljus A4-mall och en separat kravfil för WeasyPrint. Kartorna exporteras med Chromium ur SVG-originalets namngivna vyer. Installation, mallens upplägg, underhåll och begränsningar finns i [PDF-anvisningen](https://github.com/matslil/fornvyr/blob/main/engineering/documentation/pdf/README.md); jämförelse och kontrollresultat finns i [PDF-underlaget](pdf-underlag.md). Webbplatsens publicering på Read the Docs ändras inte till en enda PDF av hela projektet.
 
 ## Mörk bokmall
 
 CLI och Read the Docs använder samma mörka Fornvyr-mall ovanpå det redan låsta Alabaster-temat. Ingen extra temainstallation eller inställning i Read the Docs behövs. `conf.py` anger katalogerna `engineering/documentation/templates` och `engineering/documentation/static`. Jinja-mallarna ger sidhuvud, sökning, boköversikt och sidnavigering; `static/custom.css` styr färger, typsnitt, mobilvisning och utskrift.
 
-Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler, licenser och [filmanifest](static/fonts/manifest.json) ligger lokalt under `static/fonts`; läsarens webbläsare hämtar inga Google Fonts-resurser. Georgia och systemets serif är reservtypsnitt. Utskrift växlar till ljus bakgrund. Det är en stilmall för webbläsarutskrift, inte ett separat PDF-bygge.
+Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler, licenser och [filmanifest](static/fonts/manifest.json) ligger lokalt under `static/fonts`; läsarens webbläsare hämtar inga Google Fonts-resurser. Georgia och systemets serif är reservtypsnitt. Utskrift av webbsidan växlar till ljus bakgrund; bok-PDF:erna använder sin egen sidmall.
 
 Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen. Relativa symboliska länkar under `assets/_images` låter Sphinx kopiera omslagen till `_images` utan att läsa böckernas README. Bokhyllan och boksidorna använder samma bildfiler. Titlar, bokordning och varje boks första kapitel finns i `templates/books.html`; hela kapitelordningen anges i rotens `index.rst`.
 
@@ -79,7 +85,7 @@ SVG-länkar med namngivna vyer, exempelvis `#sverige`, behöver behålla fragmen
 
 Rotens `index.rst` grupperar spelmaterialet efter de tretton böckerna och behåller separata grupper för kunskapsunderlag, utveckling/processer och projekt/villkor. Bokkapitlen listas uttryckligen i läsordning; lägg nya kapitel på rätt plats där. Övriga grupper använder globmönster. Byggets varning för föräldralösa dokument hjälper att upptäcka saknade poster. Dolda kataloger, `tmp`, `_build` och alla `README.md` är undantagna.
 
-`conf.py` innehåller enbart deklarativa inställningar för Sphinx. Ingen egen Python-generator, plugin eller dokumentkopierare har implementerats. Kravet på Topal gäller fortfarande för egna programverktyg; här används befintliga byggverktyg och deras standardkonfiguration.
+`conf.py` innehåller enbart deklarativa inställningar för Sphinx. Ingen egen Python-generator, plugin eller dokumentkopierare har implementerats. Kravet på Topal gäller fortfarande för egna programverktyg; här används befintliga byggverktyg, Jinja/CSS-mallar och deras standardkonfiguration.
 
 Ändra Sphinx/MyST och deras transitiva beroenden tillsammans. Skapa en ren virtuell miljö för den nya upplösningen, lås de verifierade versionerna i kravfilen och kontrollera sedan både ett rent CLI-bygge och ett bygge med separat HTML-utkatalog. Ändra inte kravfilen till ett `pip freeze` från en miljö med andra projektverktyg installerade.
 

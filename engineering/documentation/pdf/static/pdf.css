@@ -1,0 +1,62 @@
+@font-face { font-family: Gentium; src: url("fonts/GentiumPlus-Regular.ttf"); }
+@font-face { font-family: Gentium; src: url("fonts/GentiumPlus-Bold.ttf"); font-weight: bold; }
+@font-face { font-family: Gentium; src: url("fonts/GentiumPlus-Italic.ttf"); font-style: italic; }
+@font-face { font-family: Gentium; src: url("fonts/GentiumPlus-BoldItalic.ttf"); font-weight: bold; font-style: italic; }
+@font-face { font-family: Grenze; src: url("fonts/GrenzeGotisch.ttf"); }
+@page {
+  size: A4;
+  margin: 18mm 17mm 19mm;
+  @top-left { content: string(book-title); font: 9pt Gentium; color: #66503a; }
+  @bottom-center { content: counter(page); font: 9pt Gentium; color: #66503a; }
+}
+@page cover { margin: 0; @top-left { content: none; } @bottom-center { content: none; } }
+@page title { @top-left { content: none; } @bottom-center { content: none; } }
+html { color: #251e17; background: white; font: 11pt/1.35 Gentium, serif; hyphens: auto; }
+body { margin: 0; }
+.cover { page: cover; break-after: page; height: 297mm; text-align: center; background: #171512; }
+.cover img { width: 210mm; height: 297mm; object-fit: contain; }
+.title-page { page: title; break-after: page; text-align: center; padding-top: 40mm; }
+.title-page h1 { font: 34pt/1.2 Grenze, serif; string-set: book-title content(); bookmark-level: none; }
+.series { text-transform: uppercase; letter-spacing: 1pt; font-size: 11pt; }
+.subtitle { font-size: 19pt; }
+.edition { margin-top: 25mm; }
+.publication { font-size: 9pt; margin-top: 10mm; }
+.book-toc { break-after: page; }
+.book-toc h1 { font: 26pt Grenze, serif; bookmark-level: 1; }
+.book-toc ol { list-style: none; padding: 0; }
+.book-toc li { margin-bottom: 5pt; }
+.book-toc .toc-sections { padding-left: 5mm; font-size: 9.5pt; margin-top: 2mm; }
+.book-toc .toc-sections li { break-inside: avoid; }
+.book-toc a { display: block; }
+.book-toc a::after { content: leader('.') target-counter(attr(href), page); }
+.chapter { break-before: page; }
+.chapter h2 { font: 26pt/1.15 Grenze, serif; margin: 0 0 7mm; bookmark-level: 1; }
+.chapter h3 { font: bold 15pt/1.2 Gentium, serif; margin: 7mm 0 3mm; bookmark-level: 2; }
+.chapter h4 { font: bold 12pt/1.2 Gentium, serif; bookmark-level: 3; }
+.chapter h5, .chapter h6 { font-size: 11pt; bookmark-level: none; }
+h1, h2, h3, h4, h5, h6 { break-after: avoid; hyphens: none; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+a { color: #6b3525; text-decoration: none; }
+.headerlink { display: none; }
+ul, ol { padding-left: 6mm; }
+li { margin-bottom: 1.5mm; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 9pt; line-height: 1.22; margin: 4mm 0; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th, td { padding: 2mm; border: .3pt solid #b6aa95; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #f0eadf; text-align: left; font-weight: bold; }
+td p:last-child { margin-bottom: 0; }
+figure { margin: 5mm 0; break-inside: avoid; text-align: center; }
+img { max-width: 100%; max-height: 205mm; object-fit: contain; }
+figure img { width: auto; height: auto; }
+.creature-gallery { display: flex; gap: 5mm; justify-content: center; break-inside: avoid; }
+.creature-gallery figure { width: 75mm; margin: 3mm 0; }
+.creature-gallery img { max-height: 100mm; max-width: 75mm; }
+.creature-portrait img { max-height: 120mm; }
+figcaption { font-size: 9pt; font-style: italic; margin-top: 2mm; }
+.pdf-map { max-width: 100%; max-height: 220mm; width: 100%; height: auto; }
+.kartblad { break-before: page; break-after: page; }
+.myntbild img { max-height: 90mm; }
+.admonition, blockquote { border-left: 2pt solid #906044; padding: 3mm 5mm; margin: 4mm 0; background: #f6f2e9; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 8pt; }
+code { font-size: .9em; }

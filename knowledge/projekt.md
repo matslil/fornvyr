@@ -86,3 +86,7 @@ Användarens presentationsbeslut ovan gäller fortsatt och tillämpas genom [den
 Användaren beställer bilder vid Sveriges mynt- och platsbeskrivningar, förteckningar över titlar med innehavare, tillträde, rättigheter och skyldigheter samt över yrken, arbete och organisation. Lokala kartor skall visas som egna bilder; samma fil och lager får återanvändas för enklare synkronisering. [Underlaget](sverige-bilder-titlar-yrken.md) redovisar utförande, bildursprung och kontroller.
 
 Användaren preciserar att skeppets titlar skall ha en egen tabell med styrman och andra samtida befattningar, grundad i forskning. Frälsets ställning och titlar som greve och baron skall förklaras med rättigheter och förpliktelser. [Sjöfarts- och frälseunderlaget](sjofart-och-fralse-1280.md) skiljer svenska förhållanden från grannländernas och senare tiders benämningar.
+
+## PDF-utgåvor efter merge av PR 28
+
+Användaren beställer stöd för en PDF per spelbok och ber om undersökning av lämplig mall och upplägg, exempelvis egen innehållsförteckning. Endast böckerna skall ingå; knowledge exkluderas. [PDF-underlaget](../engineering/documentation/pdf-underlag.md) redovisar val, avgränsningar och faktisk kontroll. Detta ändrar inte HTML-byggets befintliga omfattning.

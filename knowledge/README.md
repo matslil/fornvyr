@@ -12,6 +12,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |
 | Hur används år 1280 när exakt kunskap saknas, och vad har justerats? | [Årtalsprincip](../skills/referenser/1280-och-rimlighet.md) och [genomgång 2026-11-28](1280-genomgang.md) |
 | Hur byggs hela dokumentationen lokalt och i Read the Docs? | [Bygganvisning](../engineering/documentation/README.md) och [tekniskt underlag](../engineering/documentation/knowledge.md) |
+| Hur byggs en separat PDF per spelbok, utan knowledge? | [PDF-anvisning](../engineering/documentation/pdf/README.md) och [mallval och verifiering](../engineering/documentation/pdf-underlag.md) |
 | Vad bygger den mörka bokmallen, typsnitten och omslagen på? | [Bokform, omslag och anfangprov](dokumentationsform.md) |
 | Vad vet vi om olika kulturers föreställningar, och vad är tillagt? | [Kulturunderlag](kulturunderlag.md) |
 | Hur grupperas atlasens länder, och vad bygger den första landsboken om Norden på? | [Landsböcker och Norden: källor, avgränsning och granskning](landsbocker-och-norden.md) |
