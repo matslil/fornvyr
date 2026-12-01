@@ -42,4 +42,4 @@ Vid gille och bröllop visar sittplats, gåvor och vittnen vem som erkänns som 
 
 Äldre gudars namn lever i minne och enskilda bruk. Alver finns vid höjder och lundar; troll vid kullar och stenland; gårdsandar vid vissa hushåll. Vattenväsen möter såväl kvarnfolk som sjöfarare. En kyrkklocka ger inte människan äganderätt till deras boningar. Draugar och spöken håller ibland kvar oförrätt och löfte vid gravarna. De stora skogarnas dvärgboningar är färre här än i bergigare land, men dvärgars arbeten når marknaderna.
 
-[Regentlängden](regentlangder.md#danmarks-kungar) för berättelsen till kung Erik. <a href="../kartor/mundor-atlas-1280.svg#danmark">Här visas Danmarks landsblad.</a>
+[Regentlängden](regentlangder.md#danmarks-kungar) för berättelsen till kung Erik. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#danmark">Här visas Danmarks landsblad.</a>

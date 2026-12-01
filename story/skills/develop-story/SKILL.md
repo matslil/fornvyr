@@ -5,6 +5,8 @@ description: Skapa eller revidera Mundors värld, kulturer och äventyr med spel
 
 # Utveckla värld och äventyr
 
+För världsbok, regionbok och landsbok, börja med [landsmallen](../../../skills/referenser/landsbeskrivning.md). Tillämpa [kartunderhåll](../../../skills/referenser/kartunderhall.md) även när en geografisk ändring börjar i löptext; samordna världskarta, region, land, detaljutsnitt, platsregister och Index Verborum i samma ändring.
+
 Placera innehållet enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Etablerade varelsetyper i världen får ett huvudsakligt hem, regional förekomst och lokala varianter; kultur, dyrkan och spelvärden hålls samman genom hänvisningar mellan berörda böcker. Väsen som bara hör till ett visst äventyr beskrivs lokalt där, inte i världens varelseböcker. Använd [mallen för varelseporträtt](../../../skills/referenser/varelseportratt.md) för djur och väsen i varelseböckerna.
 
 Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md), berörda spelkapitel och [forskningsunderlag och speltext](../../../skills/referenser/forskning-och-speltext.md). Använd [develop-rules](../develop-rules/SKILL.md) om uppgiften ändrar spelmekanik.
@@ -19,5 +21,7 @@ Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../.
 - Använd [verify-output](../../../skills/verify-output/SKILL.md). Dokumentera deltagarnas faktiska reaktioner när provspelning finns; egen genomläsning räcker inte för att påstå att ett äventyr fungerar vid bordet.
 
 Leverera speltext, uppdaterat underlag och relevant granskningsresultat tillsammans. [Anpassningen](../../../skills/anpassning.md) beskriver hur WoW:s berättelsespår har avgränsats för Fornvyr.
+
+När texten inför, ändrar, döper om, flyttar eller tar bort en term eller ett beskrivet namn, uppdatera och validera Index Verborum genom [maintain-index](../../../skills/maintain-index/SKILL.md) i samma ändring. Detta omfattar även namn i löptext, porträtt och tabeller, inte bara rubriker.
 
 Spelbara släkten inklusive människan placeras i Scientia Stirpium enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Ge varje art eget porträtt, geografiskt namnbruk, typiskt utseende, särskiljande drag och bilder enligt porträttmallen. Mötesprofilen hålls i samma porträtt; övriga mötesvarelser hör till rätt varelsebok.

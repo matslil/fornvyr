@@ -50,4 +50,4 @@ Människorna är flest i den odlade bygden. Alver har gårdar och samlingsplatse
 
 Skogsrån, sjörån och näckar hör till sina platser. Gårdsandar kan hålla en gårds djur i ordning, men ingen sed gäller varje sådan granne: fråga den som känner just gården. Draugar vaktar stundom en grav eller återvänder till ett hushåll de vägrar släppa; spöken kan ha svagare band och andra ärenden. I djupare berg vilar enstaka drakar, vilkas tal är Dovahzul. Att kalla allt detta troll gör främlingen mindre kunnig, inte världen enklare.
 
-[Kungarnas följd](regentlangder.md#svearnas-och-götarnas-kungar) anger härskarna fram till Magnus. <a href="../kartor/mundor-atlas-1280.svg#sverige">Landsbladet visar färdernas lägen.</a>
+[Kungarnas följd](regenter.md#svearnas-och-götarnas-kungar) anger härskarna fram till Magnus. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige">Landsbladet visar färdernas lägen.</a>

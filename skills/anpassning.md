@@ -1,5 +1,11 @@
 # WoW-anpassningen för Fornvyr
 
+## Ordregister, beställning efter PR #26
+
+Användaren beställer ett register över termer och beskrivna namn samt varaktiga agentinstruktioner för tillägg, namnbyte och borttagning. Den lokala skillen [maintain-index](maintain-index/SKILL.md) gör underhåll och validering till en del av samma ändring som saktexten. Den nås från AGENTS, skillindexet, handle-request, develop-story, develop-rules och verify-output. Det är en lokal utvidgning, inte ett påstående om att motsvarande skill finns i WoW.
+
+Valideringen går från ändrad saktext till register och från register tillbaka till faktiskt definitionsinnehåll. Sphinx-bygget kontrollerar länkar, men kan inte avgöra om en förklaring saknas eller om ett namn endast tillhör ett exempel. [Registerunderlaget](../knowledge/index-verborum.md) redovisar första inventeringen och processprövningen. Registrets Markdown är original; inget nytt programverktyg eller parallellt generatororiginal införs. Instruktionerna är ett kontrollerat processförslag för mänsklig granskning i PR och ger ingen ny publiceringsbefogenhet.
+
 ## Ursprung och rättelse
 
 Metodkälla: [matslil/wow](https://github.com/matslil/wow/tree/fc5408cb617114cd8ec8ae030bd94f25c2e7e88a), revision `fc5408cb617114cd8ec8ae030bd94f25c2e7e88a`. Den revisionen användes i grundutkastet och kontrollerades igen 2026-11-16. WoW:s LICENSE är Unlicense. Lokala skills är egna svenska bearbetningar; inget fullständigt mallträd eller externa kunskapsbibliotek har importerats.
@@ -80,3 +86,5 @@ Genomgången vid införandet av årtalsprincipen finns i [granskningen 2026-11-2
 **Spelbara släkten 2026-11-30:** användaren beställer en egen Scientia-bok, människors regionala skillnader, särskiljande artdrag, geografiskt namnbruk, separata artvarianter och könsbilder. Scientia Stirpium är agentens latinska titelförslag; serien får tio böcker. De uttryckligen bortvalda väsendena stannar som mötesvarelser i De Creaturis. Bokindelning och porträttmall har anpassats för detta uppdrag. Processformuleringarna är genomförandeförslag för mänsklig granskning, inte mänskligt godkända av agenten.
 
 **Utseende i porträtten 2026-11-30:** på användarens uttryckliga korrigering ersätts Kön och gestalt med Typiskt utseende. Bildurvalet kan fortfarande ge ett par, men det motiveras inte med köns- eller fortplantningsförklaringar i speltexten. Porträttmall och bokindelning har anpassats; deras formuleringar är agentens genomförande av användarens instruktion.
+
+**Landsböcker efter Index Verborum:** användaren beställer separata värld-, region- och landsböcker, skarpa gränser samt synkroniserade kartor. [Landsmallen](referenser/landsbeskrivning.md) och [kartunderhåll](referenser/kartunderhall.md) införs som gemensamma referenser från AGENTS, handle-request, develop-story och verify-output. Inget nytt programverktyg införs. GeoJSON, TSV, JSON och SVG är underhållna original/underlag som ändras tillsammans; tillfälliga bearbetningar i tmp är inte en installerad generator. Instruktionernas formulering är ett granskningsförslag och inte ett av agenten givet mänskligt godkännande.

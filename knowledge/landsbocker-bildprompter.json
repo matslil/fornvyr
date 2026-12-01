@@ -1,0 +1,18 @@
+[
+	{
+		"slug": "scientia-septentrionis",
+		"prompt": "Create a finished portrait 1024x1536 illustrated book cover matching the supplied Fornvyr series cover as a style reference only. Medieval illuminated manuscript, dark brown parchment, worn gold leaf lettering, ornate blue and red floral border, central arched miniature. New subject: Nordic coastal trading vessel of AD 1280 approaching a timber town with a stone church, forest and mountains, a scholar holding a small chart on the quay. Calm northern light. No horned helmets or modern national flags. Replace all old words with exactly: top FORNVYR; title Scientia Septentrionis; subtitle Kunskapen om Norden. Keep the long title legible, split over two lines. No additional text or watermark. Reference is style only, not an edit of its subject.",
+		"tool": "image_gen.imagegen",
+		"reference": "story/bocker/scientia-mundi/scientia-mundi.webp",
+		"file": "story/bocker/scientia-septentrionis/scientia-septentrionis.webp",
+		"format": "WebP, kvalitet 90"
+	},
+	{
+		"slug": "scientia-sueciae",
+		"prompt": "Create a finished portrait 1024x1536 illustrated book cover matching the supplied Fornvyr series cover as a style reference only. Medieval illuminated manuscript, dark brown parchment, worn gold leaf lettering, ornate blue and red floral border, central arched miniature. New subject: Sweden AD 1280, a learned traveller with a manuscript at a lakeside landing, a small trading boat, timber farmhouses, cultivated strips, pine and birch forest, distant medieval stone church and fortified tower. Rich atmospheric thirteenth-century hand-painted miniature. No modern national flag, no Renaissance castle. Replace all old words with exactly: top FORNVYR; title Scientia Sueciae; subtitle Kunskapen om Sverige. No additional text or watermark. Reference is style only, not an edit of its subject.",
+		"tool": "image_gen.imagegen",
+		"reference": "story/bocker/scientia-mundi/scientia-mundi.webp",
+		"file": "story/bocker/scientia-sueciae/scientia-sueciae.webp",
+		"format": "WebP, kvalitet 90"
+	}
+]

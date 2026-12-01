@@ -40,4 +40,4 @@ Gästfriheten är viktig där gårdarna ligger glest. Den som tar emot mat bör 
 
 Landvättar vakar över bestämda trakter; alver och dolda gårdsgrannar bor vid vissa höjder. Troll och jättar håller till i avlägsnare land, dvärgar i stenens inre. Draugar kan vara farligt kroppsliga och skall inte tas för bara dåliga drömmar. Människor och väsen kan dela ett lokalt tal, medan bergtrollens Dothraki och drakarnas Dovahzul visar andra förbindelser. En sägen som lär en resande att visa hänsyn kan vara nyttig även innan han mött dess huvudperson.
 
-Öns kungaföljd börjar med den norska anslutningen: Håkon, Magnus och nu Erik. Hövdingar och lagsagomän före dem var inte kungar över hela Island. <a href="../kartor/mundor-atlas-1280.svg#island">Här visas öns landsblad.</a>
+Öns kungaföljd börjar med den norska anslutningen: Håkon, Magnus och nu Erik. Hövdingar och lagsagomän före dem var inte kungar över hela Island. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#island">Här visas öns landsblad.</a>

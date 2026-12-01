@@ -10,7 +10,7 @@ Leveransen består av:
 
 - [Landsförteckningen](../story/bocker/scientia-gentium/lander-och-kulturkretsar.md): en rad per atlaspost, inklusive namn på flera politiska enheter inom samlingsposter.
 - [Bokförslaget](../story/bocker/scientia-gentium/landsbocker.md): 36 kulturkretsar med föreslagen titel, omfattning, gemensamma drag och nödvändiga inre skillnader.
-- [Nordens ting och kyrkor](../story/bocker/scientia-mundi/norden/inledning.md): elva kapitel, varav åtta landskapitel, ett gemensamt kultur- och religionskapitel och en samlad regentlängd.
+- [Nordens ting och kyrkor](../story/bocker/scientia-septentrionis/inledning.md): elva kapitel, varav åtta landskapitel, ett gemensamt kultur- och religionskapitel och en samlad regentlängd.
 
 ## Avgränsning och egna redaktionella val
 

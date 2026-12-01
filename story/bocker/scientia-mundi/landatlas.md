@@ -8,7 +8,7 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 
 ## Välj landsblad
 
-[Ländernas kulturer, religioner och seder](../scientia-gentium/lander-och-kulturkretsar.md) följer samma landsblad. [Nordens ting och kyrkor](norden/inledning.md) beskriver de nordliga landens liv och historia utförligare.
+[Ländernas kulturer, religioner och seder](../scientia-gentium/lander-och-kulturkretsar.md) följer samma landsblad. [Nordens ting och kyrkor](../scientia-septentrionis/inledning.md) beskriver de nordliga landens liv och historia utförligare.
 
 | Land eller kartregion | Öppna karta |
 | --- | --- |
@@ -108,6 +108,38 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 **Färdleder:** Stockholm–Sigtuna; Sigtuna–Uppsala; Stockholm–Skänninge; Skänninge–Varnhem; Varnhem–Skara; Skänninge–Kalmar.
 
 (gotland)=
+### Fler platser längs färden
+
+| Plats eller landskap | Slag | Vad som möter den resande |
+| --- | --- | --- |
+| Strängnäs | Stad | Biskopsstad vid Mälarens vatten. Sök kyrkans folk för brev och en lokal köpman för last; samma brygga för samman pilgrimsärenden och spannmål. |
+| Västerås | Stad | Biskopsstad och möte mellan Mälarfärd och inlandets järn. Köpmannen behöver bod och bärare; järnets kvalitet och vikten vid överlämnandet kan ge tvist. |
+| Örebro | Stad | Köpplats vid Svartåns övergång och färden mot Hjälmaren. Fråga bygdens vägkunniga om bro, vatten och nästa nattläger innan tung last förs vidare. |
+| Alsnö | Kungsgård | Kungsgård och hus på Adelsö vid Mälarleden. Hushållets tjänare avgör tillträdet; bud, proviant och båtfärd kan öppna en väg till kungens män. |
+| Birka | Ruin | Den gamla handelsstadens jordvallar, gravar och husspår ligger på Björkö. Marken har brukare trots stadens tystnad; fråga före grävning och minns de dödas anspråk. |
+| Gamla Uppsala | By | Gammal kyrkplats vid stora högar och kungliga minnen. Den nya ärkebiskopsstolen finns längre ned vid ån; prästen och gårdarna här bevarar egna band till platsen. |
+| Helgö | Ruin | På höjderna finns spår efter äldre gårdar och verkstäder. De övergivna husplatserna är inte en bebodd stad; fiske, bete och ägarnas anspråk omger dem. |
+| Torsång | By | Kyrkby vid vattenvägarnas möte i Dalbygden. Här söker man båt, föda och den som känner färden mot kopparberget; en försenad last binder flera hushålls arbete. |
+| Kopparberget | Gruva | Malm bryts och förädlas nära Tiskasjöberget. Rök, kol, ved och matlass präglar arbetet; avtala med dem som driver brytning och hytta, inte med en tänkt ensam herre över hela berget. |
+| Norberg | Gruvbygd | Järnets bergsbygd med gårdar, brytning och vägar till hyttorna. Malm ensam ger ingen färdig handelsvara; kol, vatten, arbetsfolk och transporter måste förenas. |
+| Lapphyttan | Hytta | En verksam utmarkshytta där vatten och kol hjälper järnets arbete. De ansvariga behöver bränsle och proviant. En störd vattenföring kan stanna arbetet och väcka osämja med grannarna. |
+| Njurunda | By | Kyrkbygd nära Ljungans nedre lopp och kustfärden. Fiske, jordbruk och resande möts; anlita en lokalkunnig innan älven följs inåt land. |
+| Söderköping | Hamn | Stad och hamn där sjöhandeln möter den östgötska jordbruksbygden. Köpmannens värd ordnar bod och kontakter; tung last måste planeras för den fortsatta landfärden. |
+| Linköping | Stad | Biskopens stad på slätten, med kyrkbygge, gårdar och marknad. Lärda, hantverkare och proviantleverantörer söker olika dörrar till samma stora hushåll. |
+| Vreta | Kloster | Kloster och kyrka i odlingsbygd. Föreståndarens folk råder över gästens tillträde; gåvor och jordförbindelser ger ärenden som når långt utanför klostermuren. |
+| Alvastra | Kloster | Kloster vid Omberg och Vättern. Böner, jordbruk och förvaltning håller huset; sök gästmästaren, och lova inte bort arbete som redan tillhör din jordherre. |
+| Omberg | Berg | Skogsklädd höjd vid Vättern med branta partier, bete och gamla färdspår. Vatten, ved och skydd finns inte alltid där den främmande först söker dem. |
+| Näs | Borg | Kunglig borg på Visingsös sydände, vänd mot Vätterns färder. Båtförare och borgfolk behövs för last och bud; överfarten kan fördröjas även när stränderna syns väl. |
+| Jönköping | Köpbygd | Köp- och vägbygd vid Vätterns södra ände. Resanden byter mellan sjöfärd och leder mot skogslanden; här behövs dragdjur, mat och nya lokala besked. |
+| Lödöse | Hamn | Svensk handelsstad vid Göta älv med hantverk, mynt och skepp. Köpmän och kungens folk delar intresset för godset; uppströms väntar fall och omlastning. |
+| Nydala | Kloster | Kloster vid sjö- och skogsbygd. Vägen söderut kräver proviant och besked om sank mark; gästen söker gästmästaren och följer husets tider. |
+| Växjö | Stad | Biskopsbygd i Värend där vägar, handel och kyrkliga ärenden möts. Den som kommer med brev kan söka skrivkunnig hjälp, men färden till kusten kräver annan kunskap. |
+| Kalmar borg | Borg | Borgen håller vakt över hamn och sund nära danskt land. Kungens folk behöver proviant, skeppare och trovärdiga bud; en främmande last kan bli föremål för noggranna frågor. |
+| Borgholm | Borg | Borg på Ölands västra höjd, synlig från färden genom sundet. Gårdarna omkring försörjer människor och djur; borgens port är inte samma sak som en öppen hamnbod. |
+| Köpingsvik | Köpbygd | Kyrka, gårdar och äldre handelsläge vid Ölands strand. Fiskare och bofasta känner landstigningen; säkra deras hjälp innan lasten läggs på stranden. |
+| Ismantorp | Ruin | Gammal ringmur och övergivna husgrunder inne på Öland. Portarna står utan borgvakt, men betet och marken omkring har brukare. Här kan äldre löften vara farligare än nya tullkrav. |
+| Eketorp | Ruin | Övergiven ringborg på södra Öland med mur och husspår. Den resande finner skydd bakom sten men inget säkert förråd; fråga närmaste gård om vatten och vem som använder platsen. |
+
 ## Gotland
 
 **Vegetation:** Kalkhed, gles tallskog, ängar och åkrar.
@@ -144,6 +176,14 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 **Färdleder:** Bergen–Borgund; Borgund–Oslo; Borgund–Nidaros.
 
 (danmark)=
+### Fler platser längs färden
+
+| Plats eller landskap | Slag | Vad som möter den resande |
+| --- | --- | --- |
+| Frösön | By | Jämtländsk mötes- och kyrkbygd vid Storsjön under Norges kung. Hit söker resanden hjälp inför fjällfärd; kyrkans band går samtidigt mot Uppsala. |
+| Kungahälla | Hamn | Norsk stad vid älvens västra gren. Handelsfolk och kungens män möter sjöleden; räkna med frågor om varifrån lasten kommer och vem som svarar för den. |
+| Ragnhildsholmen | Borg | Verksam norsk borg vid Kungahällas farled, med stenmur, träbyggnader och vakter. Börja hos portens män och ange ditt ärende; hovets band till grannrikena kan göra en gäst intressant eller misstänkt. |
+
 ## Danmark och Skåne
 
 **Vegetation:** Bok- och ekskog, åkrar, strandängar och sanddyner.
@@ -162,6 +202,17 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 **Färdleder:** Roskilde–København; København–Lund; Roskilde–Jelling; Jelling–Ribe.
 
 (finland)=
+### Fler platser längs färden
+
+| Plats eller landskap | Slag | Vad som möter den resande |
+| --- | --- | --- |
+| Helsingborg | Borgstad | Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver kännas var för sig. |
+| Åhus | Hamn | Skånsk hamn med starka band till Lunds ärkebiskop. Varor från inlandet möter skepp, men kung och biskop är inte samma mottagare av alla skyldigheter. |
+| Laholm | Köpbygd | Dansk köpbygd vid Lagan. Vatten, väg och laxfiske ger försörjning; den som vill använda fiske eller färja frågar vem som håller rätten. |
+| Falsterbo | Hamn | Sillhandelns strand med bodar, tunnor, salt och många främmande tungor. Under säsongen kan nattläger och arbete vinnas, men trängsel och oklara leveransavtal väcker gräl. |
+| Ronneby | Köpbygd | Blekingesk köp- och färdbygd vid ån i den danske kungens land. Kustens handel möter skogens varor; lokala värdar behövs för färden mellan strand och inland. |
+| Bjäresjö | By | Skånsk kyrkby bland åkrar, gårdar och beten. Husfolk, präst och jordägare har skilda uppgifter; gästning kräver överenskommelse också när ladorna ser välfyllda ut. |
+
 ## Finlands kust och sjöland
 
 **Vegetation:** Tall, gran och björk; svedjor, myrar och otaliga sjöstråk.

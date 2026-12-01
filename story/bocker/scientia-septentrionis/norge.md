@@ -44,4 +44,4 @@ På fjordgården är båtlag, slåtterhjälp och vinterfoder viktiga löften. G�
 
 Jättar och bergtroll lever vid höga pass och stenland; dvärgar har verkstäder i vissa berg. Alver, gårdsandar och dolda skogsgrannar möter den bofaste oftare än drakar gör. I fjordar och vid forsar finns vattenväsen; döda sjöfarare kan bäras tillbaka av andra band än strömmen. Samiska platser har sina egna väsen och namn, som inte blir norska därför att en fogde kallar landet sitt.
 
-[Kungarnas följd](regentlangder.md#norges-kungar-och-jarlar) visar också samregerande och stridande herrar. <a href="../kartor/mundor-atlas-1280.svg#norge">Här visas Norges landsblad.</a>
+[Kungarnas följd](regentlangder.md#norges-kungar-och-jarlar) visar också samregerande och stridande herrar. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#norge">Här visas Norges landsblad.</a>

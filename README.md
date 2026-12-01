@@ -13,25 +13,29 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 Vill du spela alv, älva, dvärg eller ett annat väsen? Välj bland [68 spelbara släkten i Scientia Stirpium](story/bocker/scientia-stirpium/inledning.md) och följ [Spela ett väsen](story/bocker/ars-ludendi/spela-ett-vasen.md), med tre kompletta exempelpersoner. Förteckningens historiska täckning och senare belägg redovisas i [underlaget](knowledge/scientia-stirpium.md).
 
+Söker du ett ord eller namn? [Index Verborum — Ordregistret](story/bocker/index-verborum/inledning.md) leder till definitioner och beskrivningar i alla spelböcker.
+
 ## Lär känna Mundor
 
-- [Mundor år 1280](story/bocker/scientia-mundi/mundor.md): världspremiss, kartor, vardag och spelarnas inflytande.
+- [Mundor år 1280](story/bocker/scientia-mundi/mundor.md): världens förutsättningar, geografi, historia och resandens villkor.
 - [Mundors gällande världskarta i SVG](story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg): länder, vatten, terräng, platser och färdleder, med öster uppåt.
 - [Landsförteckning och landsutsnitt](story/bocker/scientia-mundi/landatlas.md): 67 länder och kartregioner med platser, vegetation och färdleder. Alla landsutsnitt använder världskartans gemensamma SVG-original.
 - [Karttecken i SVG](story/bocker/scientia-mundi/kartor/karttecken.svg): berg, markslag, skogar och landmärken i större skala.
 - [Kulturer och traditioner](story/bocker/scientia-religionum/traditioner.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
-- [Länder och kulturkretsar](story/bocker/scientia-gentium/lander-och-kulturkretsar.md): atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer, följda av ett [förslag till 36 landsböcker](story/bocker/scientia-gentium/landsbocker.md).
-- [Nordens ting och kyrkor](story/bocker/scientia-mundi/norden/inledning.md): den första landsboken, med åtta landskapitel, gemensam tros- och sedeskildring samt regentlängder fram till 1280.
+- [Länder och kulturkretsar](story/bocker/scientia-gentium/lander-och-kulturkretsar.md): atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer, följda av ett [förslag till 36 regionala fördjupningar](story/bocker/scientia-gentium/landsbocker.md).
+- [Scientia Septentrionis — Norden](story/bocker/scientia-septentrionis/inledning.md): jämförelse mellan grannländerna, gemensamma färder, historia, tro och vardag.
+- [Scientia Sueciae — Sverige](story/bocker/scientia-sueciae/inledning.md): atmosfär, hushåll, makt, lag, betalning, seder, detaljerade platser, resor och kungaföljd.
+- [Mallen för värld, region och land](skills/referenser/landsbeskrivning.md): innehållslista, kapitelordning och ansvar mellan böckerna.
 
 ## Utveckla Fornvyr
 
-[Fornvyrs tio böcker](story/bocker/README.md) samlar spelmaterialet i Ars- och Scientia-serierna. Varje bok har en egen katalog och innehållsingång.
+[Fornvyrs tretton böcker](story/bocker/README.md) samlar spelmaterialet i Ars- och Scientia-serierna. Varje bok har en egen katalog och innehållsingång.
 
 År **1280** styr den historiska utgångspunkten. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga detaljer. Andra aspekter kräver mindre exakt årtalsöverensstämmelse. [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) beskriver hur principen används vid skapande, verifiering och validering.
 
 Bygg all dokumentation, inklusive `knowledge`, med `make docs` (Python 3.14 och GNU Make). HTML-resultatet finns i `_build/html/index.html`; `make docs-serve` startar en lokal förhandsvisning. [Bygganvisningen](engineering/documentation/README.md) beskriver installation, underhåll och Read the Docs-konfigurationen.
 
-Den gemensamma mörka bokmallen visar tio illustrerade omslag, gotiska rubriker och ett [anfangprov i snabbstarten](story/bocker/ars-ludendi/snabbstart.md). [Formunderlaget](knowledge/dokumentationsform.md) redovisar inspiration och typsnittsval.
+Den gemensamma mörka bokmallen visar tretton illustrerade omslag, gotiska rubriker och ett [anfangprov i snabbstarten](story/bocker/ars-ludendi/snabbstart.md). [Formunderlaget](knowledge/dokumentationsform.md) redovisar inspiration och typsnittsval.
 
 [AGENTS.md](AGENTS.md) ger ingången och de gemensamma ramarna. [Skillindexet](skills/README.md) leder till de konkreta arbetsflödena, och [WoW-anpassningen](skills/anpassning.md) förklarar deras ursprung och lokala ändringar. [Story-skills](story/skills/README.md) hanterar spelmaterialet; [engineering-skills](engineering/skills/README.md) hanterar eventuella framtida verktyg, som ska skrivas i Topal.
 

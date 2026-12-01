@@ -1,0 +1,12 @@
+{
+  "tool": "image_gen.imagegen",
+  "mode": "inbyggt bildverktyg, referens för seriens stil",
+  "prompt": "Create a finished illustrated book cover for the Swedish medieval fantasy roleplaying series Fornvyr. Portrait 2:3 aspect ratio, 1024x1536. Match the reference cover's medieval illuminated manuscript appearance: deep dark brown parchment, worn gold leaf, ornate border of blue and red leaves and small gilded flowers, crisp hand-painted medieval miniature in a central arched panel. The central miniature depicts a learned medieval scribe at a lectern consulting an open alphabetical register, surrounded by several closed books, parchment tabs and a quill; a small round world diagram and subtle animal and tree marginal ornaments connect the register to a whole library. Thirteenth-century clothing and furnishings. This is the reference book for terms and names. Text in ornate but clearly legible gold lettering exactly: top 'FORNVYR', large lower title on two lines 'Index' and 'Verborum', subtitle at bottom 'Ordregistret'. No other prominent text. Reference is for series style and layout only; replace the characters and old title entirely. No modern objects, no watermark.",
+  "reference": "story/bocker/scientia-stirpium/scientia-stirpium.webp",
+  "file": "story/bocker/index-verborum/index-verborum.webp",
+  "size": [
+    1024,
+    1536
+  ],
+  "format": "WebP, kvalitet 90"
+}

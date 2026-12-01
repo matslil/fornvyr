@@ -1,52 +1,362 @@
 [
 	{
-		"id": "led-sverige-stockholm--sverige-sigtuna",
+		"id": "led-lb-gotland-visby--riket-lubeck",
+		"region": "norden",
+		"from": "gotland-visby",
+		"to": "riket-lubeck",
+		"namn": "Visby–Lübeck",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				18.29,
+				57.64
+			],
+			[
+				17.9,
+				57.5
+			],
+			[
+				17.0,
+				56.0
+			],
+			[
+				15.0,
+				54.8
+			],
+			[
+				12.6,
+				54.7
+			],
+			[
+				11.8,
+				54.5
+			],
+			[
+				11.4,
+				54.25
+			],
+			[
+				11.0,
+				54.1
+			],
+			[
+				10.88,
+				53.97
+			],
+			[
+				10.74,
+				53.9
+			],
+			[
+				10.69,
+				53.87
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-norge-bergen--england-london",
+		"region": "norden",
+		"from": "norge-bergen",
+		"to": "england-london",
+		"namn": "Bergen–London",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				5.32,
+				60.4
+			],
+			[
+				4.8,
+				60.42
+			],
+			[
+				4.0,
+				60.3
+			],
+			[
+				3.5,
+				59.5
+			],
+			[
+				1.5,
+				57.5
+			],
+			[
+				2.5,
+				54.0
+			],
+			[
+				2.5,
+				52.0
+			],
+			[
+				1.8,
+				51.8
+			],
+			[
+				1.25,
+				51.6
+			],
+			[
+				0.8,
+				51.5
+			],
+			[
+				0.4,
+				51.46
+			],
+			[
+				0.1,
+				51.5
+			],
+			[
+				-0.09,
+				51.51
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-norge-bergen--gronland-brattahli",
+		"region": "norden",
+		"from": "norge-bergen",
+		"to": "gronland-brattahli",
+		"namn": "Bergen–Brattahlíð",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				5.32,
+				60.4
+			],
+			[
+				4.8,
+				60.42
+			],
+			[
+				4.0,
+				60.55
+			],
+			[
+				-2,
+				62.5
+			],
+			[
+				-6,
+				63.2
+			],
+			[
+				-14,
+				62.5
+			],
+			[
+				-18,
+				62.6
+			],
+			[
+				-20.5,
+				63.4
+			],
+			[
+				-21.15,
+				63.86
+			],
+			[
+				-22,
+				63.5
+			],
+			[
+				-30,
+				62.5
+			],
+			[
+				-40,
+				60.0
+			],
+			[
+				-44,
+				59.4
+			],
+			[
+				-46,
+				59.65
+			],
+			[
+				-46.6,
+				60.3
+			],
+			[
+				-46.3,
+				60.5
+			],
+			[
+				-46.2,
+				60.7
+			],
+			[
+				-46.05,
+				60.85
+			],
+			[
+				-45.8,
+				60.95
+			],
+			[
+				-45.6,
+				61.03
+			],
+			[
+				-45.45,
+				61.13
+			],
+			[
+				-45.51,
+				61.15
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-stockholm--finland-turku",
 		"region": "sverige",
 		"from": "sverige-stockholm",
-		"to": "sverige-sigtuna",
-		"namn": "Stockholm–Sigtuna",
-		"slag": "landled",
+		"to": "finland-turku",
+		"namn": "Stockholm–Turku",
+		"slag": "sjöled",
 		"geometri": [
 			[
 				18.07,
 				59.33
 			],
 			[
-				18.031071047603998,
-				59.361428952396004
+				18.15,
+				59.33
 			],
 			[
-				17.975682009093582,
-				59.409317990906416
+				18.23,
+				59.36
 			],
 			[
-				17.933928952396002,
-				59.443571047603996
+				18.33,
+				59.39
 			],
 			[
-				17.908635981812836,
-				59.461364018187155
+				18.43,
+				59.4
 			],
 			[
-				17.846428952396003,
-				59.516071047603994
+				18.5,
+				59.35
 			],
 			[
-				17.800682009093578,
-				59.55431799090642
+				18.6,
+				59.3
 			],
 			[
-				17.768571047603995,
-				59.578928952396
+				18.8,
+				59.3
+			],
+			[
+				19.25,
+				59.65
+			],
+			[
+				19.7,
+				59.8
+			],
+			[
+				20.2,
+				59.75
+			],
+			[
+				21.0,
+				59.8
+			],
+			[
+				21.5,
+				59.95
+			],
+			[
+				21.85,
+				60.1
+			],
+			[
+				22.0,
+				60.25
+			],
+			[
+				22.1,
+				60.35
+			],
+			[
+				22.27,
+				60.45
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-stockholm--sverige-sigtuna",
+		"region": "sverige",
+		"from": "sverige-stockholm",
+		"to": "sverige-sigtuna",
+		"namn": "Stockholm–Sigtuna",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				18.07,
+				59.33
+			],
+			[
+				18.02,
+				59.32
+			],
+			[
+				17.94,
+				59.3
+			],
+			[
+				17.9,
+				59.32
+			],
+			[
+				17.82,
+				59.36
+			],
+			[
+				17.78,
+				59.42
+			],
+			[
+				17.82,
+				59.46
+			],
+			[
+				17.76,
+				59.49
+			],
+			[
+				17.72,
+				59.51
+			],
+			[
+				17.69,
+				59.57
 			],
 			[
 				17.72,
 				59.62
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
-		"id": "led-sverige-sigtuna--sverige-uppsala",
+		"id": "led-lb-sverige-sigtuna--sverige-uppsala",
 		"region": "sverige",
 		"from": "sverige-sigtuna",
 		"to": "sverige-uppsala",
@@ -58,207 +368,203 @@
 				59.62
 			],
 			[
-				17.712683281573,
-				59.647316718427
+				17.8,
+				59.68
 			],
 			[
-				17.696205266807798,
-				59.6837947331922
-			],
-			[
-				17.687316718427,
-				59.712683281573
-			],
-			[
-				17.687589466384402,
-				59.73241053361559
-			],
-			[
-				17.667316718427003,
-				59.772683281572995
-			],
-			[
-				17.6562052668078,
-				59.8037947331922
-			],
-			[
-				17.652683281572997,
-				59.827316718427
+				17.71,
+				59.78
 			],
 			[
 				17.64,
 				59.86
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
-		"id": "led-sverige-stockholm--sverige-skanninge",
+		"id": "led-lb-sverige-stockholm--sverige-alsno",
 		"region": "sverige",
 		"from": "sverige-stockholm",
-		"to": "sverige-skanninge",
-		"namn": "Stockholm–Skänninge",
-		"slag": "landled",
+		"to": "sverige-alsno",
+		"namn": "Stockholm–Alsnö",
+		"slag": "sjöled",
 		"geometri": [
 			[
 				18.07,
 				59.33
 			],
 			[
-				17.991555359428457,
-				59.30249869462559
+				18.02,
+				59.28
 			],
 			[
-				17.916530773041753,
-				59.271577335066354
+				17.8,
+				59.29
 			],
 			[
-				17.84283436078921,
-				59.23932780137295
+				17.6,
+				59.31
 			],
 			[
-				17.76766432828224,
-				59.20855188793398
+				17.53,
+				59.36
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-alsno--sverige-strangnas",
+		"region": "sverige",
+		"from": "sverige-alsno",
+		"to": "sverige-strangnas",
+		"namn": "Alsnö–Strängnäs",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				17.53,
+				59.36
 			],
 			[
-				17.688342052182204,
-				59.18192821808806
+				17.48,
+				59.4
 			],
 			[
-				17.603142569068503,
-				59.16118175525582
+				17.2,
+				59.42
 			],
 			[
-				17.511894388109226,
-				59.146483990269154
+				17.03,
+				59.38
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-strangnas--sverige-vasteras",
+		"region": "sverige",
+		"from": "sverige-strangnas",
+		"to": "sverige-vasteras",
+		"namn": "Strängnäs–Västerås",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				17.03,
+				59.38
 			],
 			[
-				17.41617781625316,
-				59.13625461617927
+				16.98,
+				59.45
 			],
 			[
-				17.319053745071265,
-				59.12743274141522
+				16.8,
+				59.52
 			],
 			[
-				17.22437691185318,
-				59.11616362868736
+				16.56,
+				59.56
 			],
 			[
-				17.135857691947187,
-				59.09873690264741
+				16.55,
+				59.61
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-vasteras--sverige-orebro",
+		"region": "sverige",
+		"from": "sverige-vasteras",
+		"to": "sverige-orebro",
+		"namn": "Västerås–Örebro",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.55,
+				59.61
 			],
 			[
-				17.056106040913953,
-				59.0725426077347
+				16.22,
+				59.51
 			],
 			[
-				16.985901966470845,
-				59.03680073623186
+				15.87,
+				59.37
 			],
 			[
-				16.923885426826615,
-				58.99287132993014
+				15.55,
+				59.38
 			],
 			[
-				16.86675720812543,
-				58.944053602685386
+				15.21,
+				59.27
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-soderkoping--sverige-linkoping",
+		"region": "sverige",
+		"from": "sverige-soderkoping",
+		"to": "sverige-linkoping",
+		"namn": "Söderköping–Linköping",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.33,
+				58.48
 			],
 			[
-				16.80995627619135,
-				58.894908588673516
+				16.02,
+				58.48
 			],
 			[
-				16.748659917024284,
-				58.850259001894635
+				15.77,
+				58.43
 			],
 			[
-				16.678870735988706,
-				58.81410223698427
+				15.62,
+				58.41
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-linkoping--sverige-skanninge",
+		"region": "sverige",
+		"from": "sverige-linkoping",
+		"to": "sverige-skanninge",
+		"namn": "Linköping–Skänninge",
+		"slag": "landled",
+		"geometri": [
+			[
+				15.62,
+				58.41
 			],
 			[
-				16.598330195448163,
-				58.78869683157886
-			],
-			[
-				16.507038295402662,
-				58.774042785678425
-			],
-			[
-				16.40725357348865,
-				58.76788156164649
-			],
-			[
-				16.302973424341644,
-				58.766215764847544
-			],
-			[
-				16.19902056196175,
-				58.764222681281495
-			],
-			[
-				16.0999560205249,
-				58.7573412767724
-			],
-			[
-				16.00907901388693,
-				58.74227233746442
-			],
-			[
-				15.927749583839077,
-				58.71765582156633
-			],
-			[
-				15.855187722663992,
-				58.684271736795466
-			],
-			[
-				15.788783474800995,
-				58.644730038712524
-			],
-			[
-				15.72482646490181,
-				58.60274110266576
-			],
-			[
-				15.659461955676791,
-				58.562159665944826
-			],
-			[
-				15.58962905555499,
-				58.52604662012069
-			],
-			[
-				15.51374745758761,
-				58.495982272142115
-			],
-			[
-				15.431988652606563,
-				58.47179513117722
-			],
-			[
-				15.346077604032454,
-				58.45176023380539
-			],
-			[
-				15.258692935203916,
-				58.433198956687974
-			],
-			[
-				15.172636440509537,
-				58.41330950543641
+				15.4,
+				58.43
 			],
 			[
 				15.09,
 				58.39
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
-		"id": "led-sverige-skanninge--sverige-varnhem",
+		"id": "led-lb-sverige-skanninge--sverige-alvastra",
 		"region": "sverige",
 		"from": "sverige-skanninge",
-		"to": "sverige-varnhem",
-		"namn": "Skänninge–Varnhem",
+		"to": "sverige-alvastra",
+		"namn": "Skänninge–Alvastra",
 		"slag": "landled",
 		"geometri": [
 			[
@@ -266,234 +572,740 @@
 				58.39
 			],
 			[
-				15.011628761774253,
-				58.38366535587281
+				14.87,
+				58.29
 			],
 			[
-				14.935598140004316,
-				58.3749900952898
-			],
-			[
-				14.844097663748556,
-				58.38178468919262
-			],
-			[
-				14.735855372220621,
-				58.405321098367615
-			],
-			[
-				14.632143305491567,
-				58.424327282743725
-			],
-			[
-				14.555712185141662,
-				58.41605252074069
-			],
-			[
-				14.504693775449779,
-				58.382365048079635
-			],
-			[
-				14.450859031463365,
-				58.351493909713106
-			],
-			[
-				14.366153149110424,
-				58.351493909713106
-			],
-			[
-				14.250576128390954,
-				58.382365048079635
-			],
-			[
-				14.132182773376956,
-				58.41605252074069
-			],
-			[
-				14.03920212902098,
-				58.424327282743725
-			],
-			[
-				13.97350243104415,
-				58.405321098367615
-			],
-			[
-				13.912332957866203,
-				58.38178468919262
-			],
-			[
-				13.834421669416082,
-				58.3749900952898
-			],
-			[
-				13.741040526480134,
-				58.38366535587281
-			],
-			[
-				13.65,
-				58.39
+				14.66,
+				58.3
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
-		"id": "led-sverige-varnhem--sverige-skara",
+		"id": "led-lb-sverige-alvastra--sverige-jonkoping",
 		"region": "sverige",
-		"from": "sverige-varnhem",
-		"to": "sverige-skara",
-		"namn": "Varnhem–Skara",
+		"from": "sverige-alvastra",
+		"to": "sverige-jonkoping",
+		"namn": "Alvastra–Jönköping",
 		"slag": "landled",
 		"geometri": [
 			[
-				13.65,
-				58.39
+				14.66,
+				58.3
 			],
 			[
-				13.62597738636074,
-				58.387772613639264
+				14.68,
+				58.13
 			],
 			[
-				13.59435,
-				58.39315
+				14.55,
+				58.03
 			],
 			[
-				13.56902261363926,
-				58.39222738636074
+				14.46,
+				57.92
 			],
 			[
-				13.5513,
-				58.3837
+				14.3,
+				57.83
 			],
 			[
-				13.516522613639262,
-				58.39222738636074
-			],
-			[
-				13.48935,
-				58.39315
-			],
-			[
-				13.468477386360737,
-				58.387772613639264
-			],
-			[
-				13.44,
-				58.39
+				14.17,
+				57.78
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
-		"id": "led-sverige-skanninge--sverige-kalmar",
+		"id": "led-lb-sverige-jonkoping--sverige-nydala",
 		"region": "sverige",
-		"from": "sverige-skanninge",
+		"from": "sverige-jonkoping",
+		"to": "sverige-nydala",
+		"namn": "Jönköping–Nydala",
+		"slag": "landled",
+		"geometri": [
+			[
+				14.17,
+				57.78
+			],
+			[
+				14.22,
+				57.61
+			],
+			[
+				14.28,
+				57.45
+			],
+			[
+				14.33,
+				57.32
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-nydala--sverige-vaxjo",
+		"region": "sverige",
+		"from": "sverige-nydala",
+		"to": "sverige-vaxjo",
+		"namn": "Nydala–Växjö",
+		"slag": "landled",
+		"geometri": [
+			[
+				14.33,
+				57.32
+			],
+			[
+				14.5,
+				57.13
+			],
+			[
+				14.81,
+				56.88
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-vaxjo--sverige-kalmar",
+		"region": "sverige",
+		"from": "sverige-vaxjo",
 		"to": "sverige-kalmar",
-		"namn": "Skänninge–Kalmar",
+		"namn": "Växjö–Kalmar",
 		"slag": "landled",
 		"geometri": [
 			[
-				15.09,
-				58.39
+				14.81,
+				56.88
 			],
 			[
-				15.145220141578674,
-				58.31637985842133
+				15.1,
+				56.82
 			],
 			[
-				15.20579108826349,
-				58.237408911736516
+				15.5,
+				56.75
 			],
 			[
-				15.26340643527834,
-				58.16139356472166
-			],
-			[
-				15.310190062292483,
-				58.09620993770751
-			],
-			[
-				15.344,
-				58.044
-			],
-			[
-				15.370657998398137,
-				57.99894200160186
-			],
-			[
-				15.401631901573982,
-				57.94956809842602
-			],
-			[
-				15.44821978547368,
-				57.884580214526316
-			],
-			[
-				15.515289360161113,
-				57.799110639838894
-			],
-			[
-				15.597999999999999,
-				57.698
-			],
-			[
-				15.683442437569594,
-				57.594157562430404
-			],
-			[
-				15.756550789410507,
-				57.50264921058949
-			],
-			[
-				15.807350789410506,
-				57.433449210589494
-			],
-			[
-				15.835842437569594,
-				57.386557562430404
-			],
-			[
-				15.852,
-				57.352
-			],
-			[
-				15.870889360161112,
-				57.314710639838886
-			],
-			[
-				15.905419785473681,
-				57.26178021452632
-			],
-			[
-				15.960431901573983,
-				57.18836809842602
-			],
-			[
-				16.031057998398136,
-				57.099342001601855
-			],
-			[
-				16.105999999999998,
-				57.006
-			],
-			[
-				16.173790062292483,
-				56.91980993770752
-			],
-			[
-				16.22860643527834,
-				56.84659356472166
-			],
-			[
-				16.27259108826349,
-				56.784208911736506
-			],
-			[
-				16.313620141578674,
-				56.72477985842133
+				15.9,
+				56.71
 			],
 			[
 				16.36,
 				56.66
 			]
-		]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-skara--sverige-varnhem",
+		"region": "sverige",
+		"from": "sverige-skara",
+		"to": "sverige-varnhem",
+		"namn": "Skara–Varnhem",
+		"slag": "landled",
+		"geometri": [
+			[
+				13.44,
+				58.39
+			],
+			[
+				13.65,
+				58.39
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-skara--sverige-lodose",
+		"region": "sverige",
+		"from": "sverige-skara",
+		"to": "sverige-lodose",
+		"namn": "Skara–Lödöse",
+		"slag": "landled",
+		"geometri": [
+			[
+				13.44,
+				58.39
+			],
+			[
+				13.2,
+				58.28
+			],
+			[
+				12.8,
+				58.28
+			],
+			[
+				12.42,
+				58.27
+			],
+			[
+				12.35,
+				58.12
+			],
+			[
+				12.16,
+				58.03
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-vasteras--sverige-norberg",
+		"region": "sverige",
+		"from": "sverige-vasteras",
+		"to": "sverige-norberg",
+		"namn": "Västerås–Norberg",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.55,
+				59.61
+			],
+			[
+				16.3,
+				59.83
+			],
+			[
+				15.92,
+				60.06
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-norberg--sverige-lapphyttan",
+		"region": "sverige",
+		"from": "sverige-norberg",
+		"to": "sverige-lapphyttan",
+		"namn": "Norberg–Lapphyttan",
+		"slag": "landled",
+		"geometri": [
+			[
+				15.92,
+				60.06
+			],
+			[
+				16.06,
+				60.03
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-norberg--sverige-torsang",
+		"region": "sverige",
+		"from": "sverige-norberg",
+		"to": "sverige-torsang",
+		"namn": "Norberg–Torsång",
+		"slag": "landled",
+		"geometri": [
+			[
+				15.92,
+				60.06
+			],
+			[
+				15.8,
+				60.26
+			],
+			[
+				15.57,
+				60.47
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-torsang--sverige-kopparberget",
+		"region": "sverige",
+		"from": "sverige-torsang",
+		"to": "sverige-kopparberget",
+		"namn": "Torsång–Kopparberget",
+		"slag": "landled",
+		"geometri": [
+			[
+				15.57,
+				60.47
+			],
+			[
+				15.62,
+				60.6
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-kalmar--sverige-kopingsvik",
+		"region": "sverige",
+		"from": "sverige-kalmar",
+		"to": "sverige-kopingsvik",
+		"namn": "Kalmar–Köpingsvik",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				16.36,
+				56.66
+			],
+			[
+				16.43,
+				56.7
+			],
+			[
+				16.52,
+				56.81
+			],
+			[
+				16.59,
+				56.92
+			],
+			[
+				16.72,
+				56.9
+			],
+			[
+				16.72,
+				56.88
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-kopingsvik--sverige-borgholm",
+		"region": "sverige",
+		"from": "sverige-kopingsvik",
+		"to": "sverige-borgholm",
+		"namn": "Köpingsvik–Borgholm",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.72,
+				56.88
+			],
+			[
+				16.65,
+				56.87
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-kopingsvik--sverige-ismantorp",
+		"region": "sverige",
+		"from": "sverige-kopingsvik",
+		"to": "sverige-ismantorp",
+		"namn": "Köpingsvik–Ismantorp",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.72,
+				56.88
+			],
+			[
+				16.65,
+				56.75
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-ismantorp--sverige-eketorp",
+		"region": "sverige",
+		"from": "sverige-ismantorp",
+		"to": "sverige-eketorp",
+		"namn": "Ismantorp–Eketorp",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.65,
+				56.75
+			],
+			[
+				16.62,
+				56.58
+			],
+			[
+				16.55,
+				56.41
+			],
+			[
+				16.49,
+				56.3
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-lodose--norge-kungahalla",
+		"region": "sverige",
+		"from": "sverige-lodose",
+		"to": "norge-kungahalla",
+		"namn": "Lödöse–Kungahälla",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				12.16,
+				58.03
+			],
+			[
+				12.11,
+				57.95
+			],
+			[
+				12.02,
+				57.9
+			],
+			[
+				11.98,
+				57.85
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-norge-kungahalla--norge-ragnhildsholmen",
+		"region": "norden",
+		"from": "norge-kungahalla",
+		"to": "norge-ragnhildsholmen",
+		"namn": "Kungahälla–Ragnhildsholmen",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				11.98,
+				57.85
+			],
+			[
+				11.97,
+				57.84
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-njurunda--norge-froson",
+		"region": "sverige",
+		"from": "sverige-njurunda",
+		"to": "norge-froson",
+		"namn": "Njurunda–Frösön",
+		"slag": "landled",
+		"geometri": [
+			[
+				17.38,
+				62.27
+			],
+			[
+				16.5,
+				62.32
+			],
+			[
+				15.7,
+				62.48
+			],
+			[
+				15.35,
+				62.8
+			],
+			[
+				14.8,
+				63.0
+			],
+			[
+				14.54,
+				63.18
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-norge-froson--norge-nidaros",
+		"region": "norden",
+		"from": "norge-froson",
+		"to": "norge-nidaros",
+		"namn": "Frösön–Nidaros",
+		"slag": "landled",
+		"geometri": [
+			[
+				14.54,
+				63.18
+			],
+			[
+				13.65,
+				63.35
+			],
+			[
+				12.7,
+				63.35
+			],
+			[
+				12.2,
+				63.45
+			],
+			[
+				11.4,
+				63.5
+			],
+			[
+				10.4,
+				63.43
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-stockholm--gotland-visby",
+		"region": "sverige",
+		"from": "sverige-stockholm",
+		"to": "gotland-visby",
+		"namn": "Stockholm–Visby",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				18.07,
+				59.33
+			],
+			[
+				18.15,
+				59.33
+			],
+			[
+				18.23,
+				59.36
+			],
+			[
+				18.33,
+				59.39
+			],
+			[
+				18.43,
+				59.4
+			],
+			[
+				18.5,
+				59.35
+			],
+			[
+				18.6,
+				59.3
+			],
+			[
+				18.8,
+				59.2
+			],
+			[
+				18.6,
+				58.9
+			],
+			[
+				18.5,
+				58.4
+			],
+			[
+				18.35,
+				57.9
+			],
+			[
+				18.29,
+				57.64
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-kalmar--danmark-falsterbo",
+		"region": "sverige",
+		"from": "sverige-kalmar",
+		"to": "danmark-falsterbo",
+		"namn": "Kalmar–Falsterbo",
+		"slag": "sjöled",
+		"geometri": [
+			[
+				16.36,
+				56.66
+			],
+			[
+				16.3,
+				56.37
+			],
+			[
+				16.0,
+				56.12
+			],
+			[
+				14.7,
+				55.8
+			],
+			[
+				14.5,
+				55.4
+			],
+			[
+				13.6,
+				55.2
+			],
+			[
+				12.9,
+				55.3
+			],
+			[
+				12.85,
+				55.39
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-danmark-falsterbo--danmark-lund",
+		"region": "norden",
+		"from": "danmark-falsterbo",
+		"to": "danmark-lund",
+		"namn": "Falsterbo–Lund",
+		"slag": "landled",
+		"geometri": [
+			[
+				12.85,
+				55.39
+			],
+			[
+				13.05,
+				55.57
+			],
+			[
+				13.19,
+				55.7
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-danmark-lund--danmark-bjaresjo",
+		"region": "norden",
+		"from": "danmark-lund",
+		"to": "danmark-bjaresjo",
+		"namn": "Lund–Bjäresjö",
+		"slag": "landled",
+		"geometri": [
+			[
+				13.19,
+				55.7
+			],
+			[
+				13.43,
+				55.6
+			],
+			[
+				13.72,
+				55.46
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-danmark-lund--danmark-helsingborg",
+		"region": "norden",
+		"from": "danmark-lund",
+		"to": "danmark-helsingborg",
+		"namn": "Lund–Helsingborg",
+		"slag": "landled",
+		"geometri": [
+			[
+				13.19,
+				55.7
+			],
+			[
+				12.96,
+				55.9
+			],
+			[
+				12.7,
+				56.05
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-danmark-helsingborg--danmark-laholm",
+		"region": "norden",
+		"from": "danmark-helsingborg",
+		"to": "danmark-laholm",
+		"namn": "Helsingborg–Laholm",
+		"slag": "landled",
+		"geometri": [
+			[
+				12.7,
+				56.05
+			],
+			[
+				12.88,
+				56.23
+			],
+			[
+				13.02,
+				56.42
+			],
+			[
+				13.04,
+				56.51
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
+	},
+	{
+		"id": "led-lb-sverige-kalmar--danmark-ronneby",
+		"region": "sverige",
+		"from": "sverige-kalmar",
+		"to": "danmark-ronneby",
+		"namn": "Kalmar–Ronneby",
+		"slag": "landled",
+		"geometri": [
+			[
+				16.36,
+				56.66
+			],
+			[
+				16.0,
+				56.5
+			],
+			[
+				15.83,
+				56.35
+			],
+			[
+				15.5,
+				56.25
+			],
+			[
+				15.28,
+				56.21
+			]
+		],
+		"underlag": "landsbocker-mundor-norden-sverige.md",
+		"status": "rimlig rekonstruktion; lokal linje ej inmätt 1280"
 	},
 	{
 		"id": "led-gotland-visby--gotland-roma",
