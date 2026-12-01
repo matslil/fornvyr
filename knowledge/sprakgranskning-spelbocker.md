@@ -45,3 +45,28 @@ Helsingborgs formulering *behöver vara kända* och Lutöknens *extrem dagshetta
 - `rtk make pdf-scientia-sueciae pdf-scientia-septentrionis` passerade med tomma diagnostikloggar. Samtliga åtta kartutsnitt exporterades på nytt från originalet. De faktiska PDF-sidorna granskades visuellt: Sverige 6, 7, 47, 50 och 53; Norden 7, 8 och 9. Kartor och bildtexter ryms på sidorna, och utsnitten visar de avsedda olika områdena. Detta är ingen ny kontroll av kartornas historiska riktighet eller varje etikett i detalj.
 
 Granskningen är agentens egen genomläsning, inte oberoende språkgranskning, mänsklig expertgranskning eller provspelning. Latinska artnamn och främmande språks translitterering har inte genomgått en fullständig språkvetenskaplig verifiering. Tekniskt giltiga länkar och bevarade tal bevisar inte i sig korrekt språk eller regelbalans.
+
+## Extra kontroll av geografiska prepositioner
+
+På användarens begäran kontrollerades prepositionsändringarna i `7fdc7a5` särskilt mot språkvårdsråd och hänvisningarnas geografiska innebörd. Den första genomgångens byte från *i* till *på* var för generellt för några av registrets områdesangivelser.
+
+### Språkligt underlag
+
+Språkrådets [*I eller på?*, Klarspråk 2010:2, sidan 3](https://www.isof.se/download/18.6c2fff4b176840dc2a41cb37/1608641664422/2010-2-klarsprak.pdf#page=3), skiljer mellan öar och stater men betonar etablerat bruk och variation: *i Japan* är den vedertagna formen, medan både *i* och *på* kan användas för vissa öriken beroende på perspektiv. Även *i Island* kan godtas när staten avses. Alla tidigare förekomster av *i* var alltså inte entydiga grammatikfel.
+
+Mikael Reuters [*I eller på Kimitoön?*, 15 oktober 2008, Institutet för de inhemska språken](https://sprakinstitutet.fi/kolumn/i-eller-pa-kimitoon/), bekräftar att *på Island* är normalt även för landet och att en ö måste skiljas från ett större administrativt område med samma namn. Källorna lästes 2026-12-01; de är äldre språkvårdsråd, inte en fullständig undersökning av dagens språkbruk.
+
+### Tillämpning i böckerna
+
+*På Island*, *på Grönland*, *på Java*, *på Lanka* och *på Madagaskar* behålls där de syftar på öarna eller följer etablerat bruk. *På Sicilien* och *på Gotland* behålls för platser på respektive huvudö. Formuleringar som *i Grönlands bygder* behåller *i*, eftersom prepositionen gäller bygderna. Uppgifterna om länder bedöms i böckernas historiska sammanhang; dagens statsgränser förs inte in i speltexten.
+
+Trettio registerrader preciserades:
+
+- Fjorton hänvisningar till platser i Japan använder nu *i Japan*. *På Japans öar* är grammatiskt möjligt, men det kortare landsnamnet ger här en naturligare områdesangivelse.
+- Elva hänvisningar under *Java och sundets öar* använder *i övärlden kring Java och sunden*. Landsbladet omfattar flera öar och sund; den tidigare formuleringen *Sund på Java och sundets öar* kunde inte beskriva läget korrekt.
+- Strongyle/Stromboli och Hiera/Vulcano anges med *i Siciliens övärld*, inte *på Sicilien*. Italiens kulturministerium [beskriver ögruppen och dess öar](https://unesco.cultura.gov.it/projects/isole-eolie/) utanför Siciliens kust. De fyra registeringångarna pekar fortfarande på samma atlasbeskrivningar.
+- Långhammars anges med *i Gotlands övärld*. [Länsstyrelsens platsbeskrivning](https://www.lansstyrelsen.se/gotland/besoksmal/naturreservat/langhammars.html) placerar området på Fårö. Registerhänvisningen ska därför inte läsas som ett läge på huvudön Gotland.
+
+Detta är agentens tillämpning av källorna på befintligt spelmaterial. Inga uppslagsord, atlasrubriker, länkmål, kartobjekt eller koordinater ändrades. De berörda atlasavsnitten lästes mot samtliga ändrade registeringångar och deras synonymer.
+
+Efter rättelserna passerade `rtk make docs` med varningar som fel. De trettio ändrade radernas trettio länkar följdes i byggd HTML till befintliga målfiler och fragment. Jämförelse med `7fdc7a5` bekräftade oförändrade uppslagsord och länkmål. `rtk git diff --check` passerade. PDF-kartbygget upprepades inte, eftersom tilläggsändringen endast berör registertexter och denna rapport.
