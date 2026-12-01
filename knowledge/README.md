@@ -4,6 +4,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 
 | Fråga | Underlag |
 | --- | --- |
+| Hur beskrivs världen, Norden och Sverige, och hur hålls kartorna samstämmiga? | [Landsböcker: mall, källor och granskning](landsbocker-mundor-norden-sverige.md) |
 | Var definieras termer och namn, och hur underhålls registret? | [Index Verborum: urval, underhåll och granskning](index-verborum.md) |
 | Vad har användaren beställt och vad antar vi? | [Projektdefinition](projekt.md) |
 | Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |

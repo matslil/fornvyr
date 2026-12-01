@@ -1,6 +1,6 @@
 # Skills för Fornvyr
 
-Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de elva böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
+Spelmaterial placeras enligt [bokindelningen](referenser/bokindelning.md); de tretton böckerna ändrar inte uppdelningen mellan berättelseutveckling och engineering.
 
 Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs bara berörda delar. Dessa repositorylokala skills läses via länkarna här; de förutsätter ingen global installation eller automatisk registrering i en agents verktygslista.
 
@@ -20,3 +20,5 @@ Börja i [AGENTS.md](../AGENTS.md). Välj arbetsflöde efter uppgiften och läs 
 Processförändringar lämnas för mänsklig granskning i PR. Agenten får färdigställa och kontrollera förslaget inom uppdraget; den behöver inte inhämta samma tillstånd igen. Förslaget kan inte ge sig självt nya befogenheter.
 
 [1280 och rimlig utfyllnad](referenser/1280-och-rimlighet.md) styr hur riktåret tillämpas vid skapande, forskning, verifiering och validering. Läs den när ett uppdrag berör historia, datering eller rimligheten i Mundors innehåll.
+
+För geografiska böcker används [världs-, regions- och landsmallen](referenser/landsbeskrivning.md), med [kartunderhåll](referenser/kartunderhall.md) för alla berörda skalor och textberoenden.

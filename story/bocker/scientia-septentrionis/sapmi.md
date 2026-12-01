@@ -44,4 +44,4 @@ De samiska tungomålen skiftar över landet. En del handlande kan norskt eller f
 
 Platsandar och förfäder är verkliga grannar. Stállu kallas i vissa berättelser och möten en stor, farlig motpart med mänsklig eller människolik gestalt; den som hört namnet skall inte därmed räkna varje jätte som samma slags väsen. Jättar och bergtroll finns också i fjälltrakterna och delar Dothraki. De samiska gemenskaperna är däremot människor, inte ett särskilt övernaturligt släkte.
 
-Landet har ingen gemensam regentlängd. Dess historia bör följas genom de lokala samhällenas band och de yttre herrarnas växande krav. <a href="../kartor/mundor-atlas-1280.svg#sapmi">Här är Sápmi på landsbladet.</a>
+Landet har ingen gemensam regentlängd. Dess historia bör följas genom de lokala samhällenas band och de yttre herrarnas växande krav. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sapmi">Här är Sápmi på landsbladet.</a>

@@ -39,4 +39,4 @@ Håll vikten redlig och avtalet tydligt. På landet skall grannarnas rätt till 
 
 Alver och gårdsandar finns på bestämda gårdar och vid höjder. Sjörån råder över vissa strandvatten; vid kalkklintar lever enstaka troll, och gravbundna döda kan hålla fast vid gamla ägodelar. Detta gör inte varje rauk till en förstenad jätte. Väsendena talar sin gemenskaps språk och kan lära gutniska; ett bergtroll behåller Dothraki även på en ö.
 
-Gotland har ingen egen följd av allmänt rådande kungar att ställa bredvid rikenas. Dess nuvarande styrelse är landets och stadens olika församlingar under de förbindelser som nämnts. <a href="../kartor/mundor-atlas-1280.svg#gotland">Här är öns landsblad.</a>
+Gotland har ingen egen följd av allmänt rådande kungar att ställa bredvid rikenas. Dess nuvarande styrelse är landets och stadens olika församlingar under de förbindelser som nämnts. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#gotland">Här är öns landsblad.</a>

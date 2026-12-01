@@ -8,25 +8,25 @@ De trettiosex kretsarna ger en början till bekantskap. Landens historia, härsk
 
 Nordiska språk möts kring gårdar, fiske, hamnar och ting. Latin hör till kyrka och lärdom; på Gotland och vid större hamnar hörs också tyska köpmän. Ylle, linne och vädermantlar skiftar efter arbete och råd. En fri bonde, ett tjänstehjon och en köpman har olika ställning även när de ber i samma kyrka.
 
-En båtbyggare kan följa en handelsfärd för att driva en fordran. Den lärde bör fråga vilket ting och vilket hushåll personen hör till. Se [land och färdvägar](../scientia-mundi/norden/inledning.md).
+En båtbyggare kan följa en handelsfärd för att driva en fordran. Den lärde bör fråga vilket ting och vilket hushåll personen hör till. Se [land och färdvägar](../scientia-septentrionis/inledning.md).
 
 ## 2. Finlands och Karelens sjöland
 
 Finska, tavastiska och karelska språkformer följer sjöar, skog och odling. Kyrkliga förbindelser går både västerut och mot östliga kloster. Fiske, svedjebruk, fångst och handel ger olika årsrytmer. Päls och skogskläder visar syssla och väder, inte att alla invånare lever på samma sätt.
 
-En fiskare kan söka återöppna en led mellan två sjöar; en kyrklig tolk kan behöva vittnen till ett avtal. Se [land och färdvägar](../scientia-mundi/norden/finland.md).
+En fiskare kan söka återöppna en led mellan två sjöar; en kyrklig tolk kan behöva vittnen till ett avtal. Se [land och färdvägar](../scientia-septentrionis/finland.md).
 
 ## 3. Samiska kust-, skogs- och fjällbygder
 
 Samiska språk skiljer bygderna åt. Havsfiske, jakt, fångst, insjöfiske och bruk av renar har olika betydelse från kust till inland. Släktband och rätt till särskilda vatten och fångstplatser väger tungt. Kläder av tillgängligt skinn och väv anpassas efter årstid; en senare dräkts exakta färgmönster är ingen allmän regel för alla bygder.
 
-En vägvisare kan föra en tvist om en fiskeplats till grannar som talar ett annat språk. Se [land och färdvägar](../scientia-mundi/norden/sapmi.md).
+En vägvisare kan föra en tvist om en fiskeplats till grannar som talar ett annat språk. Se [land och färdvägar](../scientia-septentrionis/sapmi.md).
 
 ## 4. Polarhavets fångstbygder
 
 De inuitiska samhällena vid Grönland och Västerlandens arktiska kuster har besläktade men skilda språk och lokala kunskaper. Havsfångst, redskap, skinnkläder och delning av byte formar vardagen. Hus, båtar och färdmetoder följer plats och årstid. Förhållandet till djurens makter ger skyldigheter som en gäst behöver lära hos sin värd.
 
-En båtkunnig person kan söka en bortdriven släkting eller en ny bytesförbindelse. Se [land och färdvägar](../scientia-mundi/norden/gronland.md).
+En båtkunnig person kan söka en bortdriven släkting eller en ny bytesförbindelse. Se [land och färdvägar](../scientia-septentrionis/gronland.md).
 
 ## 5. Västerlandets kronor, gods och städer
 

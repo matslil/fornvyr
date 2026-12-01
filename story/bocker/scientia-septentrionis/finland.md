@@ -45,4 +45,4 @@ Vid sidan av kyrkans helgon vördas på vissa håll skogens, vattnets och åskan
 
 Skogs- och vattenrå, gårdsbundna haltija och de dödas andar finns i dessa land. Jättar och troll håller till i vissa berg och ödemarker men är inte samma väsen som varje platsväktare. En talande granne kan förstå bygdens språk; ett gammalt förfäderssvar kan kräva en tolk som också känner äldre ord. Samiska väsen och heliga platser i norr har sina egna namn och vårdare.
 
-Någon gemensam finsk kungalängd finns inte. Där svensk kunglig rätt råder är Magnus den nuvarande kungen; övriga bygders furstliga förbindelser och lokala ledare måste anges för sig. <a href="../kartor/mundor-atlas-1280.svg#finland">Här visas kustens och sjölandets blad.</a>
+Någon gemensam finsk kungalängd finns inte. Där svensk kunglig rätt råder är Magnus den nuvarande kungen; övriga bygders furstliga förbindelser och lokala ledare måste anges för sig. <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#finland">Här visas kustens och sjölandets blad.</a>

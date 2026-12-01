@@ -6,7 +6,7 @@
 
 [Folk och vardagsliv](folk-och-vardag.md) beskriver människors olika perspektiv, färdvägar och magins plats i samhällslivet.
 
-[Länder och kulturkretsar](lander-och-kulturkretsar.md) förtecknar atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer. [Förslaget till landsböcker](landsbocker.md) för samman dem i 36 jämförelsekretsar. Den första skrivna volymen är [Nordens ting och kyrkor](../scientia-mundi/norden/inledning.md).
+[Länder och kulturkretsar](lander-och-kulturkretsar.md) förtecknar atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer. [Förslaget till landsböcker](landsbocker.md) för samman dem i 36 jämförelsekretsar. Den första skrivna volymen är [Nordens ting och kyrkor](../scientia-septentrionis/inledning.md).
 
 [Väsendenas språk](vasendenas-sprak.md) beskriver drakarnas tal, jinnhovets språk och jättarnas och bergtrollens gemensamma språk.
 

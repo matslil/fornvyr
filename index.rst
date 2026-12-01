@@ -76,18 +76,42 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :maxdepth: 1
 
    story/bocker/scientia-mundi/mundor
+   story/bocker/scientia-mundi/varldens-land
+   story/bocker/scientia-mundi/resande-och-samhallen
+   story/bocker/scientia-mundi/varldens-historia
    story/bocker/scientia-mundi/landatlas
-   story/bocker/scientia-mundi/norden/inledning
-   story/bocker/scientia-mundi/norden/tro-och-sed
-   story/bocker/scientia-mundi/norden/svear-och-gotar
-   story/bocker/scientia-mundi/norden/gotland
-   story/bocker/scientia-mundi/norden/danmark
-   story/bocker/scientia-mundi/norden/norge
-   story/bocker/scientia-mundi/norden/finland
-   story/bocker/scientia-mundi/norden/sapmi
-   story/bocker/scientia-mundi/norden/island
-   story/bocker/scientia-mundi/norden/gronland
-   story/bocker/scientia-mundi/norden/regentlangder
+
+.. toctree::
+   :caption: Scientia Septentrionis
+   :maxdepth: 1
+
+   story/bocker/scientia-septentrionis/inledning
+   story/bocker/scientia-septentrionis/riken-och-grannar
+   story/bocker/scientia-septentrionis/tro-och-sed
+   story/bocker/scientia-septentrionis/farder-och-utbyte
+   story/bocker/scientia-septentrionis/historia
+   story/bocker/scientia-septentrionis/gotland
+   story/bocker/scientia-septentrionis/danmark
+   story/bocker/scientia-septentrionis/norge
+   story/bocker/scientia-septentrionis/finland
+   story/bocker/scientia-septentrionis/sapmi
+   story/bocker/scientia-septentrionis/island
+   story/bocker/scientia-septentrionis/gronland
+   story/bocker/scientia-septentrionis/regentlangder
+
+.. toctree::
+   :caption: Scientia Sueciae
+   :maxdepth: 1
+
+   story/bocker/scientia-sueciae/inledning
+   story/bocker/scientia-sueciae/land-och-ar
+   story/bocker/scientia-sueciae/manniskor-och-vardag
+   story/bocker/scientia-sueciae/makt-och-ratt
+   story/bocker/scientia-sueciae/tro-och-umgange
+   story/bocker/scientia-sueciae/pengar-och-farder
+   story/bocker/scientia-sueciae/platser
+   story/bocker/scientia-sueciae/historia
+   story/bocker/scientia-sueciae/regenter
 
 .. toctree::
    :caption: Scientia Gentium

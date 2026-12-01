@@ -200,3 +200,7 @@ Följande A-poster har verkliga platsidentifierare men saknar tillräckligt doku
 Translitterering är ett redaktionellt hjälpmedel. Moderna former får inte göras till påstådda gemensamma namn för alla historiska språkgrupper. Missouri och Amazonas används som moderna, begripliga platsidentifierare: förslagen Mšošóçe respektive Paranaguasu har inte tillräckligt lokalt och tidsbestämt stöd för att fungera som 1280-endonymer i denna atlas. Kolumnen `namnstatus` i platsregistret skiljer moderna identifierare och skapade beskrivningar från övriga läsformer. Inte heller övriga läsformer är automatiskt daterade ortnamnsbelägg.
 
 Äldre K-poster och deras historiska/magiska motiv följs via [kartrevisionen](../kartrevision-1280.md) och [det tidigare registret](../kartinventering.tsv). Namnen och koordinaterna i det nya registret har inte skrivits tillbaka över den äldre kartbildens separata koordinatsystem.
+
+## Nordisk och svensk fördjupning
+
+Koderna **R-LB1–R-LB8** i platsregistret hör till [landsboksunderlagets källtabell](../landsbocker-mundor-norden-sverige.md#historiskt-underlag-och-läst-omfattning). Där anges läst omfattning, vad respektive källa stöder och vad som extrapolerats. Fördjupningen tillför också A-poster; de är fortfarande öppna dateringsfrågor och har inte omklassats till belagd 1280-kunskap.

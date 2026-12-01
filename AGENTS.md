@@ -10,6 +10,8 @@
 4. Läs bara berört underlag via [knowledge](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md). Granska resultat med [verify-output](skills/verify-output/SKILL.md). Vid processfrågor eller processändringar, läs [WoW-anpassningen](skills/anpassning.md).
 5. Vid ändringar av spelböckernas termer eller beskrivna namn, använd [maintain-index](skills/maintain-index/SKILL.md). Nya definitioner, fördjupningar, namnbyten, flyttar och borttagningar ska uppdatera Index Verborum i samma ändring. Validera därefter både täckning och hänvisningarnas innehåll samt byggda länkar.
 
+6. För värld, region och land används [landsmallen](skills/referenser/landsbeskrivning.md). Vid ändring av kartor eller geografiska uppgifter följs [kartunderhåll](skills/referenser/kartunderhall.md): gemensamt SVG-original, samordnade geodata, text och register samt kontroll av alla berörda skalor. Länder har skarpa gränser; verkligt omstridda områden lämnas utanför landspolygonerna.
+
 Skills läses från repot via dessa länkar; de förutsätter ingen global installation. Deras existens innebär inte ett uppdrag att skapa ytterligare verktyg eller spelmaterial.
 
 README-filer läses från den lokala utcheckningen när den finns. Deras GitHub-länkar gör hänvisningarna användbara även i dokumentationsbygget, där README-filerna inte publiceras.
@@ -22,7 +24,7 @@ Håll spelutveckling och programvaruutveckling åtskilda. Regler hör till berä
 
 Tillfälliga arbetsfiler ska ligga under `<reporoot>/tmp/`, inte under systemets `/tmp`, som kan vara RAM-baserat. Styr även hämtningar, uppackningar och verktygscacher dit när de behövs för arbetet. Katalogen är redan undantagen från Git.
 
-Spelmaterialet är indelat i elva böcker under `story/bocker/`. Använd [bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja spelbara släkten från övriga magiska respektive mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
+Spelmaterialet är indelat i tretton böcker under `story/bocker/`. Använd [bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) och [bokindelningen](skills/referenser/bokindelning.md) för att välja rätt hem, skilja spelbara släkten från övriga magiska respektive mundana varelser och hantera regionala varianter. Knowledge, skills och engineering är fortsatt separata från spelböckerna.
 
 **1280 är riktåret.** Håll historien så korrekt som möjligt. När exakt kunskap saknas får dokumentation före eller efter året användas för extrapolering, och luckor fyllas med rimliga tillägg. Andra aspekter har lägre krav på exakt årtalsöverensstämmelse. Tillämpa [1280 och rimlig utfyllnad](skills/referenser/1280-och-rimlighet.md) vid skapande, verifiering och validering; skilj kunskapsluckor från kända motsägelser.
 

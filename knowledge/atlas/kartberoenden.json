@@ -1,0 +1,85 @@
+{
+	"original": "story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg",
+	"projektion": {
+		"x": "1800 + (90 - latitud) * 140",
+		"y": "2700 + (180 - longitud) * 140"
+	},
+	"vyer": {
+		"kartnyckel-norden": [
+			6635,
+			24285,
+			515,
+			590
+		],
+		"norden": [
+			3500,
+			23000,
+			4100,
+			5000
+		],
+		"nordatlanten": [
+			2700,
+			26000,
+			4800,
+			11000
+		],
+		"lage-norden": [
+			0,
+			0,
+			28800,
+			55800
+		],
+		"lage-sverige": [
+			0,
+			0,
+			28800,
+			55800
+		],
+		"sverige": [
+			4550,
+			24200,
+			2750,
+			3300
+		],
+		"sverige-malardalen": [
+			5880,
+			25180,
+			500,
+			700
+		],
+		"sverige-gotaland": [
+			6070,
+			25250,
+			760,
+			1400
+		],
+		"sverige-nordliga-leder": [
+			4300,
+			24100,
+			1700,
+			2200
+		]
+	},
+	"kapitel": {
+		"varld": [
+			"story/bocker/scientia-mundi/mundor.md",
+			"story/bocker/scientia-mundi/landatlas.md"
+		],
+		"region": [
+			"story/bocker/scientia-septentrionis/inledning.md",
+			"story/bocker/scientia-septentrionis/riken-och-grannar.md",
+			"story/bocker/scientia-septentrionis/farder-och-utbyte.md"
+		],
+		"land": [
+			"story/bocker/scientia-sueciae/inledning.md",
+			"story/bocker/scientia-sueciae/platser.md",
+			"story/bocker/scientia-sueciae/pengar-och-farder.md"
+		]
+	},
+	"register": [
+		"story/bocker/index-verborum/namn.md",
+		"story/bocker/index-verborum/termer.md"
+	],
+	"publicering": "engineering/documentation/assets/story/bocker/scientia-mundi/kartor (symbolisk länk)",
+	"instruktion": "skills/referenser/kartunderhall.md"
+}

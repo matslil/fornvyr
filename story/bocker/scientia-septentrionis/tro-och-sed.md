@@ -70,4 +70,4 @@ Alver finns vid lundar, höjder och gårdarnas utmarker. Dvärgars verkstäder l
 
 Jättar och bergtroll talar båda Dothraki. Varför deras tal delar så många gamla eder är omtvistat även bland deras egna berättare. Drakar talar Dovahzul; människor som kan språket får därmed tillträde till samtalet, inte herravälde över draken. Alver och dvärgar har sina egna lokala tal; många grannar lär också människornas språk. Det vore förhastat att påstå att varje berg eller lund känner samma ord.
 
-Den som har tagit emot kyrkans välsignelse kan fortfarande gå vilse i en skog vars väktare han har förolämpat. Den som ger ett väsen en gåva kan fortfarande möta dess ovilja. Vilja och förbindelse måste räknas bland världens verksamma ting, som det utvecklas i [läran om magins natur](../../ars-magica-de-natura/tregrunden.md).
+Den som har tagit emot kyrkans välsignelse kan fortfarande gå vilse i en skog vars väktare han har förolämpat. Den som ger ett väsen en gåva kan fortfarande möta dess ovilja. Vilja och förbindelse måste räknas bland världens verksamma ting, som det utvecklas i [läran om magins natur](../ars-magica-de-natura/tregrunden.md).

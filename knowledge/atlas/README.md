@@ -8,7 +8,7 @@ Användaren beställde landsvisa listor över bosättningar, vegetation, vatten,
 
 Preciseringen 2026-11-28 tillämpas enligt [1280 och rimlig utfyllnad](../../skills/referenser/1280-och-rimlighet.md). Dokumentation före eller efter året får användas för extrapolering; saknade detaljer får skapas om de är rimliga utifrån tid och plats. Källstatus och användbarhet för Mundor bedöms var för sig. Kända historiska förändringar väger tyngre än kravet på exakt återgivning av en vik, skogskant eller namnform.
 
-Inventeringen omfattar 67 länder och kartregioner, med 550 namngivna objekt. Den täcker den tidigare kartans geografiska områden och utvidgar dem med bland annat Sápmi, Grönland, Navarra, Goryeo, Guineakusten, Kongobäckenet och Aotearoa. Maya och Chimú har fått var sitt avsnitt. Detta är ett globalt urval för spelbruk, **inte en folkräkning över alla medeltida byar eller en fullständig förteckning över samtliga självständiga stater 1280**. Italien, Indien, Rus och flera andra rubriker samlar flera politiska enheter. Rubriker och utsnittsrektanglar är geografisk indelning, inte rekonstruerade statsgränser.
+Den ursprungliga inventeringen omfattade 67 länder och kartregioner, med 550 namngivna objekt. [Fördjupningen om Mundor, Norden och Sverige](../landsbocker-mundor-norden-sverige.md) tillför 36 platser; det aktuella registret har 586 objekt. Den täcker den tidigare kartans geografiska områden och utvidgar dem med bland annat Sápmi, Grönland, Navarra, Goryeo, Guineakusten, Kongobäckenet och Aotearoa. Maya och Chimú har fått var sitt avsnitt. Detta är ett globalt urval för spelbruk, **inte en folkräkning över alla medeltida byar eller en fullständig förteckning över samtliga självständiga stater 1280**. Italien, Indien, Rus och flera andra rubriker samlar flera politiska enheter. Rubriker och utsnittsrektanglar är geografisk indelning. I det nordiska fokusområdet tillkommer nu skarpa landgränser i ett eget lager; övriga rubriker innebär inte rekonstruerade statsgränser.
 
 ## Beslut om gällande karta
 
@@ -28,7 +28,7 @@ Den äldre kartans fiktiva byar och landmärken har inte automatiskt flyttats ti
 | Kod | Innebörd | Vad den inte visar |
 | --- | --- | --- |
 | H + nummer | En platsanknuten UNESCO-källa har lästs; nummer motsvarar världsarvsposten. | Att hela dagens byggnadsbestånd, stadsfunktion eller stavning fanns 1280. Se begränsningarna i källregistret. |
-| R + nummer | Särskild platsanknuten källa, angiven i källregistret. | Att alla detaljer i spelbeskrivningen är historiska belägg. |
+| R + nummer, eller R-LB + nummer | Särskild platsanknuten källa, angiven i källregistret; R-LB hänvisar till det nya landsboksunderlaget. | Att alla detaljer i spelbeskrivningen är historiska belägg. |
 | K | Platsen eller motivet är återanvänt från det tidigare Mundorunderlaget. | En ny oberoende historisk verifiering av varje ort. Följ [kartrevisionen](../kartrevision-1280.md) och [dess inventering](../kartinventering.tsv). |
 | G | Geografisk utfyllnad: nutida naturgeografi, modern namnform eller schematisk komplettering. | En daterad rekonstruktion av 1280 års strand, vegetation, iskant eller lokala språkbruk. |
 | A | Verklig plats vald som kandidat till 1280-inventeringen, men tillräckligt platsspecifikt dateringsbelägg saknas i denna leverans. | Att ortens existens, funktion och namn 1280 redan är forskningsverifierade. |
@@ -63,7 +63,9 @@ Kontroller och undantag:
 
 [Färdledsregistret](fardleder.json) innehåller förbindelser mellan inventerade besöksplatser, namn, ändpunkternas ID:n och ritade mellanpunkter. Förbindelserna är **skapade för Mundor**. De är inte inmätta medeltida vägar. Urvalet förbinder närliggande platser inom respektive kartregion; detta är inte en historisk analys av trafikmängd eller ett fullständigt internationellt vägnät. Små slingor är illustrativa, inte påståenden om en väg genom ett bestämt pass.
 
-Landdelen av varje led ritas brun. Delar som går över grundkartans vatten ritas blåprickade. Detta förhindrar en tecknad landväg rakt över ett hav, men belägger inte en historisk färjeförbindelse. Ingen nutida motorväg har döpts om till medeltida väg. Kända historiska lednät, exempelvis Santiagovägarna och Sidenvägarna, är separat källbelagda sammanhang; de belägger inte automatiskt de här ritade linjerna.
+Den nordiska och svenska fördjupningen har tillfört 38 uttryckligt valda leder och ersatt den svenska delens äldre närhetsförbindelser, även med förbindelser över riksgränser och de nordliga haven. De har angivet färdsätt och mellanpunkter; landpassager, sjöfärd och omlastning behandlas i Sveriges färdkapitel. Se [landsboksunderlaget](../landsbocker-mundor-norden-sverige.md#kartornas-original-gränser-och-omfattning) för metod och begränsningar.
+
+För atlasens äldre genererade leder gäller följande: landdelen av varje led ritas brun. Delar som går över grundkartans vatten ritas blåprickade. Detta förhindrar en tecknad landväg rakt över ett hav, men belägger inte en historisk färjeförbindelse. Ingen nutida motorväg har döpts om till medeltida väg. Kända historiska lednät, exempelvis Santiagovägarna och Sidenvägarna, är separat källbelagda sammanhang; de belägger inte automatiskt de här ritade linjerna.
 
 Spelintresset i varje rad — handelsmöten, farliga vad, pilgrimer, passager, gömställen och möjliga konflikter — är egen författad speltext. Karttecknen är egna illustrationer, återbrukade och utökade från projektets SVG-symboler. De stiliserade stadssymbolerna är inte rekonstruktioner av en viss stads silhuett.
 
@@ -72,6 +74,8 @@ Spelintresset i varje rad — handelsmöten, farliga vad, pilgrimer, passager, g
 SVG-originalet är fristående vektorgrafik med öster uppåt. Projektionen är en roterad ekvidistant cylindrisk avbildning: `x = 1800 + (90 − latitud) × 140`, `y = 2700 + (180 − longitud) × 140`. Den ger konsekventa lägen, men stora skalförvrängningar vid polerna. Använd inte kartans pappersavstånd som restid. Kartans söm ligger vid 180°; Öhavet har därför två utsnitt.
 
 Varje region har en `<view>` i samma SVG. [Landförteckningen](../../story/bocker/scientia-mundi/landatlas.md) länkar till utsnitten. Utsnitt ska ändra `viewBox`, inte flytta platserna. Ortpricken behåller sitt läge även när etiketten flyttas för läsbarhet; en hänvisningslinje förbinder namn och prick. Symboler och etiketter ligger i separata grupper från bakgrundsgeografin.
+
+[Politiska områden](politiska-omraden.geojson) definierar det nordiska gränslagret, med separata poster för omstritt land utan landstillhörighet. [Kartberoenden](kartberoenden.json) håller de nya vyerna och deras bokkapitel. Följ [kartunderhåll](../../skills/referenser/kartunderhall.md) även när en ändring börjar i löptext; samtliga påverkade utsnitt och registret skall då prövas.
 
 Ingen ny kartgenerator levereras som programverktyg. SVG, TSV, GeoJSON och JSON är redigerbara original och underlag; eventuella framtida implementerade verktyg ska fortsatt använda Topal. Dokumentationsbygget publicerar filerna och texterna, men ritar inte om kartan. Vid ändringar måste register, speltext och SVG granskas tillsammans så att namn och lägen fortsätter stämma.
 

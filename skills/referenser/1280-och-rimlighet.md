@@ -32,3 +32,9 @@ En kort gemensam motivering kan täcka likartade smådetaljer; betydelsefulla un
 **Verifiera** att text, kartor och register hänger ihop, att källorna återges rätt och att belagd historia inte motsägs. **Validera** om den valda extrapoleringen eller utfyllnaden är rimlig för Mundor omkring 1280 och fungerar i sitt sammanhang.
 
 Redovisa exempelvis ”källans datering kontrollerad; överföringen till 1280 är en motiverad bedömning” eller ”rimligt skapat tillägg; exakt historiskt belägg saknas”. En öppen källfråga betyder inte automatiskt underkänd speltext, och tekniskt korrekt SVG betyder inte historiskt verifierad geografi. Bevara skillnaden mellan agentens bedömning, användarens beslut och mänsklig expertgranskning.
+
+## Precisering för landsböcker och kartor
+
+Användaren bestämmer efter Index Verborum att länder skall ha skarpa gränser i Mundor. Beskriv dem naturligt i speltexten. Verkligt omstridda landmassor lämnas utanför alla berörda länders gränser; bevara invånarnas egna samhällen och bruk. Dokumentera den valda gränsdragningen och dess historiska respektive skapade delar i knowledge.
+
+Äldre omnämnda bosättningar utan senare belägg får behandlas som ruiner 1280 om ingen ersättningsbebyggelse eller känd fortsatt funktion talar emot. Senare belagda platser som rimligen bör ha funnits får föras tillbaka. Tystnad i källan är inte i sig historiskt bevis för övergivande. Vid okänd väg eller sjöled får yngre sträckning prövas bakåt mot terräng, landhöjning och kända förändringar. Följ [kartunderhåll](kartunderhall.md) för tillstånd, geometri och samordnad granskning.
