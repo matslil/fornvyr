@@ -40,7 +40,7 @@ En sådan granne kan bistå den som söker råd och besvära den som bryter ett 
 
 ## Så känner den lärde igen släktet
 
-Den lilla vuxnas fötter är vända bakåt i förhållande till knän och bröst. Hon går ändå framåt med säkerhet, och spåret visar därför motsatt riktning. Detta skiljer henne från både vättar och aluxer; varken en dräkt eller en träfigur ensam bevisar vem man mött.
+Den lilla vuxnes fötter är vända bakåt i förhållande till knän och bröst. Han går ändå framåt med säkerhet, och spåret visar därför motsatt riktning. Detta skiljer honom från både vättar och aluxer; varken en dräkt eller en träfigur ensam bevisar vem man mött.
 
 ## Det förunderliga
 

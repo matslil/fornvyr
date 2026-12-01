@@ -14,7 +14,7 @@ I sydöst står barrskog kring sjöar och älvar; dalarnas jord bär korn och ha
 
 Älg finns i skogsland, vildren på fjället, björn, varg och lo i sina marker; räv, mård och ekorre ger skinn. Lax går i älvarna. Torskfisket i norr, sill längs kusten, säl och havsfågel ger föda och varor där åkern inte räcker. Fångstplatser och redskap fordrar rättigheter och samarbete, inte bara mod.
 
-Havets västkust har mildare vinter än inland på samma höjd mot norr, men regn, vind och snö driver hårt in över bergen. Vinterfisket kan ge årets stora inkomst. Våren når fjordbottnen innan den öppnar fjällpasset; sommarens ljus hjälper slåtter och färd men hindrar inte hastiga oväder. Hösten är tid för neddriven boskap och fyllda förråd. Nordlig vintermörker och sydlig vinterdag är inte samma villkor för arbetet.
+Landets västkust har mildare vinter än inland på samma höjd mot norr, men regn, vind och snö driver hårt in över bergen. Vinterfisket kan ge årets stora inkomst. Våren når fjordbottnen innan den öppnar fjällpasset; sommarens ljus hjälper slåtter och färd men hindrar inte hastiga oväder. Hösten är tid för neddriven boskap och fyllda förråd. Nordligt vintermörker och sydlig vinterdag är inte samma villkor för arbetet.
 
 ## Köpenskap
 

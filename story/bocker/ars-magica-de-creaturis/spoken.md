@@ -24,11 +24,11 @@ Spöke i kvinnlig gestalt.
 
 **Hemvist:** En plats eller tillhörighet som bär förbindelsen till den kroppsliga världen.
 
-**Förekomst:** Enstaka närvaron kring ett verksamt ankare; inte vid varje grav.
+**Förekomst:** Enstaka uppenbarelser kring ett verksamt ankare; inte vid varje grav.
 
 **Levnadssätt:** Självständiga viljor med minnen, relationer och möjlighet att lära nytt.
 
-**Namn och bygder:** Spöke i nordiskt tal, ghost i engelskt och umbra eller spiritus mortui i lärd latin avser här den dödes kroppslösa närvaro. Gengångaren bär däremot en verklig död kropp.
+**Namn och bygder:** Spöke i nordiskt tal, ghost i engelskt och umbra eller spiritus mortui i lärt latin avser här den dödes kroppslösa närvaro. Gengångaren bär däremot en verklig död kropp.
 
 **Typiskt utseende:** En genomskinlig gestalt som ofta återger den dödes ansikte, hållning och klädnad. Kroppens kontur kan framträda svagt medan omgivningen syns igenom.
 

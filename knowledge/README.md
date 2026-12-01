@@ -4,6 +4,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 
 | Fråga | Underlag |
 | --- | --- |
+| Hur har spelböckernas grammatik och ordval granskats? | [Språkgranskning av alla tretton böcker](sprakgranskning-spelbocker.md) |
 | Hur beskrivs världen, Norden och Sverige, och hur hålls kartorna samstämmiga? | [Landsböcker: mall, källor och granskning](landsbocker-mundor-norden-sverige.md) |
 | Vad visar Sveriges miljö- och myntbilder, och hur avgränsas titlar och yrken 1280? | [Bilder, titlar och yrken](sverige-bilder-titlar-yrken.md) |
 | Vilka befäl och tjänster finns ombord, och hur skiljer sig frälse från grevar och baroner 1280? | [Sjöfart och frälse](sjofart-och-fralse-1280.md) |

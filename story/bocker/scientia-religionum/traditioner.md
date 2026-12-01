@@ -170,7 +170,7 @@ En resa kan återupprätta relationer mellan platser och personer. Rätt att ver
 
 ## Ytterligare landskap
 
-**Cahokia och Mississippiska samhällen:** stadens riktningar och heliga material binder samman samhälle och kosmos. Den som förändrar en helig plats griper också in i relationerna som håller den samman.
+**Cahokia och mississippiska samhällen:** stadens riktningar och heliga material binder samman samhälle och kosmos. Den som förändrar en helig plats griper också in i relationerna som håller den samman.
 
 **Inuitiska miljöer:** havets härskarinna råder över havsdjurens förbindelse med människorna. Samhällen känner henne under olika namn och möter henne genom sina egna berättelser och skyldigheter.
 

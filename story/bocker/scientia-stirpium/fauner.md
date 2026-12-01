@@ -48,7 +48,7 @@ Musiken kan vara en vanlig konst eller bära vävens verkan. Den senare kräver 
 
 ## Samhälle, språk och färder
 
-De talar grannarnas språk och sina hems sätt att tala. En resande kan samla sånger, föra ett betesavtal eller söka en försvunnen lärling. Gästfrihet ger många vägar; en skuld efter ett missbrukat gästabud kan stänga lika många.
+De talar grannarnas språk och sina hembygders mål. En resande kan samla sånger, föra ett betesavtal eller söka en försvunnen lärling. Gästfrihet ger många vägar; en skuld efter ett missbrukat gästabud kan stänga lika många.
 
 ```{admonition} Regelruta
 :class: creature-rules

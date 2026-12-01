@@ -29,7 +29,7 @@ Ingen av dessa kretsar lyder under ett enda språk eller en enda vilja. Den som 
 
 Från Stockholm kan järn föras till Visby och vidare till Lübeck. Där möter det varor från andra skepp och vagnar: salt, kläde, vin och föremål som tillverkats långt från Östersjön. Den svenske köpmannen behöver inte själv ha sett vinberget för att sälja vinet. Varje omlastning kräver män som känner mått, avgifter, språk och vilka löften som går att lita på.
 
-Bergen står vänt mot Nordsjön. Torkad fisk och nordliga produkter söker köpare som för spannmål och kläde tillbaka. Skånes sillfångst drar till sig salt, tunnor, köpmän och arbetsfolk. Gotland knyter västliga sjöstäder till östersjökusterna och vidare till Rus. Norrut förbinder små båtar, skidor och vinterleder kusternas köpmän med fångstland vars invånare själva väljer förhandlare och färdvägar.
+Bergen vetter mot Nordsjön. Torkad fisk och nordliga produkter söker köpare som för spannmål och kläde tillbaka. Skånes sillfångst drar till sig salt, tunnor, köpmän och arbetsfolk. Gotland knyter västliga sjöstäder till östersjökusterna och vidare till Rus. Norrut förbinder små båtar, skidor och vinterleder kusternas köpmän med fångstland vars invånare själva väljer förhandlare och färdvägar.
 
 Kyrkans män färdas också söderut: brev, studier och rättsärenden kan föra en nordbo till universitet och påvens hov. Pilgrimer når främmande helgedomar. Kunskap rör sig därför i fler händer än handelsgodset. Ett brev från en känd föreståndare kan öppna ett härbärge där en tung pung endast väcker misstanke.
 

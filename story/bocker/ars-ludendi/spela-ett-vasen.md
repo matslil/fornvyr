@@ -13,7 +13,7 @@ Maror, spöken, fria andar, östliga vattendrakar, taniwha och besjälade byggda
 5. Fördela färdigheter som vanligt: en +4, två +3, tre +2 och fyra +1. Räkna stress från din egen Styrka och Vilja. Ta dina tre vanliga konsekvensplatser och påfyllning 3.
 6. Väv samman era [historiesegment](gemensam-bakgrund.md). Låt minst en kamrat känna till ett behov eller hinder hos dig och låt dig själv ha hjälpt någon annan. Skriv vad som håller er samman även när din hembygd kallar.
 
-Porträttets mötesvärden är en spelledarperson, inte ett paket att kopiera. En gammal jätte kan ha Styrka +5; din nya rollperson har fortfarande högst +4. Du är en egen individ och behöver inte börja som folkets mäktigaste företrädare. En fjärde eller femte förmåga kostar påfyllning enligt [grundreglerna](grundregler.md#välj-tre-specialförmågor).
+Porträttets mötesvärden beskriver en spelledarperson, inte ett paket att kopiera. En gammal jätte kan ha Styrka +5; din nya rollperson har fortfarande högst +4. Du är en egen individ och behöver inte börja som folkets mäktigaste företrädare. En fjärde eller femte förmåga kostar påfyllning enligt [grundreglerna](grundregler.md#välj-tre-specialförmågor).
 
 ## Kropp, gåva och kunnande
 
@@ -26,7 +26,7 @@ Porträttets mötesvärden är en spelledarperson, inte ett paket att kopiera. E
 
 En kortväxt person kan använda en liten öppning men bära mindre skrymmande gods. En jätte kan nå över ett plank men kanske inte komma genom porten. Bestäm konkreta möjligheter före ett slag. Storlek ger ingen automatisk bonus, extra tur eller extra stress. Om någon är så stor att vanliga scener inte kan rymma hen, välj en mindre individ eller bygg kampanjens platser och transporter för den större kroppen tillsammans.
 
-Lång livstid ger minnen och relationer, inte alla färdigheter på höga värden. Det du säkert känner från ditt liv behöver inget kunskapsslag; okända samband och nya problem kan fortfarande kräva Bildning eller Undersöka. Odödlighet mot åldrande är inte skydd mot svärd, sjukdom eller utslagning.
+Lång livstid ger minnen och relationer, inte alla färdigheter på höga värden. Det du säkert känner från ditt liv behöver inget kunskapsslag; okända samband och nya problem kan fortfarande kräva Bildning eller Undersöka. Att inte kunna dö av ålderdom ger inget skydd mot svärd, sjukdom eller utslagning.
 
 ## Ett sällskap som kan färdas tillsammans
 
@@ -36,7 +36,7 @@ Bestäm hur ni äter, vilar, talar och reser innan första färden. Ett havsväs
 
 Välj ett gemensamt språk eller en fungerande tolk. Drakar talar Dovahzul, jättar och bergtroll Dothraki; ett bestämt jinnhov använder High Valyrian. Andra modersmål väljs efter porträtt och hembygd. Ett språk ger ingen makt över den som talar det. [Språkkapitlet](../scientia-gentium/vasendenas-sprak.md) beskriver de etablerade förhållandena.
 
-En människas religion är inte automatiskt din fiende. Välj dina egna övertygelser och vilka förbund som faktiskt bär kraft. En klocka, ett järnverktyg eller ett heligt tecken gör bara den övernaturliga verkan som redan har beskrivits för din person eller för det konkreta skyddet. Alla väsen får inte samma svaghetslista.
+En människas religion är inte automatiskt din fiende. Välj dina egna övertygelser och vilka förbund som faktiskt bär kraft. En klocka, ett järnverktyg eller ett heligt tecken har bara den övernaturliga verkan som redan har beskrivits för din person eller för det konkreta skyddet. Alla väsen får inte samma svaghetslista.
 
 ## Hinder som går att spela
 

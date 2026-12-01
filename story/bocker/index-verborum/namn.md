@@ -17,12 +17,12 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Abel (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#danmarks-kungar) |
 | Aberdeen (plats) | [Hamn i Skottland: Nordsjöhandel vid flodmynningen](../scientia-mundi/landatlas.md#skottland) |
 | Accharā (varelse) | [Namnbruk och avgränsning: apsaror](../scientia-stirpium/apsaror.md#apsaror) |
-| Adams berg (plats) | [Berg i Lanka, Taprobane: Pilgrimsväg upp genom skogen](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Adams berg (plats) | [Berg på Lanka, Taprobane: Pilgrimsväg upp genom skogen](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Aden (plats) | [Hamn i Arabien: Skyddad hamn och handel över oceanen](../scientia-mundi/landatlas.md#arabien) |
 | adversarius (varelse) | [Lärd benämning på djävulen — satan](../ars-magica-de-creaturis/djavulen.md#djävulen--satan) |
 | Ælf (varelse) | [Namnbruk och avgränsning: alver](../scientia-stirpium/alver.md#alver) |
 | Áes síde (varelse) | [Namnbruk och avgränsning: sídfolk](../scientia-stirpium/sidfolk.md#sídfolk) |
-| Aetna (plats) | [Vulkan i Sicilien: Aska, lavagrottor och snöklädda höjder](../scientia-mundi/landatlas.md#sicilien) |
+| Aetna (plats) | [Vulkan på Sicilien: Aska, lavagrottor och snöklädda höjder](../scientia-mundi/landatlas.md#sicilien) |
 | Afon Tywi (plats) | [Flod i Wales: Färjelägen och slott i dalgången](../scientia-mundi/landatlas.md#wales) |
 | Áhkká (plats) | [Landmärke i Sápmi: Branta toppar över sjölandet](../scientia-mundi/landatlas.md#sápmi); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Ahrām al-Jīza (plats) | [Landmärke i Egypten: Stenbyggnader ovan öknen](../scientia-mundi/landatlas.md#egypten) |
@@ -49,7 +49,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | al-Quds (plats) | [Stad i Levanten och Heliga landet: Helgedomar, murar och vägar från flera håll](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | al-Rubʿ al-Khālī (plats) | [Öken i Arabien: Väldiga dyner och långa vattenlösa sträckor](../scientia-mundi/landatlas.md#arabien) |
 | al-Urdunn (plats) | [Flod i Levanten och Heliga landet: Vadställen i den djupa dalen](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
-| Alaotra (plats) | [Sjö i Madagaskar: Vassmarker, fiske och odlingar](../scientia-mundi/landatlas.md#madagaskar) |
+| Alaotra (plats) | [Sjö på Madagaskar: Vassmarker, fiske och odlingar](../scientia-mundi/landatlas.md#madagaskar) |
 | Albanska bygder (land eller kartregion) | [Balkans riken: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
 | Alborz (plats) | [Berg i Persien: Skog på nordsidan och torra sydsluttningar](../scientia-mundi/landatlas.md#persien) |
 | Albuferalagunen (plats) | [Sjö i Aragonien och Katalonien: Fiske mellan hav och odlingar](../scientia-mundi/landatlas.md#aragonien-och-katalonien) |
@@ -108,8 +108,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Antiochia (plats) | [Stad i Levanten och Heliga landet: Murar och flodövergång](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Anund från Gårdarike (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Anund Jakob (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
-| Anurādhapura (plats) | [Ruin i Lanka, Taprobane: Gamla helgedomar och övergivna stadskvarter](../scientia-mundi/landatlas.md#lanka-taprobane) |
-| Anuradhapura (plats) | [Ruin i Lanka, Taprobane: Gamla helgedomar och övergivna stadskvarter](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Anurādhapura (plats) | [Ruin på Lanka, Taprobane: Gamla helgedomar och övergivna stadskvarter](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Anuradhapura (plats) | [Ruin på Lanka, Taprobane: Gamla helgedomar och övergivna stadskvarter](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Aoraki (plats) | [Berg i Aotearoa: Snötopp och långa glaciärdalar](../scientia-mundi/landatlas.md#aotearoa) |
 | Aotearoa (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#aotearoa); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#västerlanden-och-de-stora-haven) |
 | Apenninerna (plats) | [Berg i Italiens städer och kyrkoland: Pass och dalar längs halvön](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
@@ -135,8 +135,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Arz Lubnān (plats) | [Skog i Levanten och Heliga landet: Höglandsskog och avskilda dalar](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Ashura (varelse) | [Namnbruk och avgränsning: asuror](../scientia-stirpium/asuror.md#asuror) |
 | Ask (växt) | [Växtmiljö eller odling i landskapitlet](../scientia-septentrionis/danmark.md#landskap-och-år) |
-| Aso (plats) | [Vulkan i Japans öar: Vidsträckt kaldera med betesmarker](../scientia-mundi/landatlas.md#japans-öar) |
-| Aso-san (plats) | [Vulkan i Japans öar: Vidsträckt kaldera med betesmarker](../scientia-mundi/landatlas.md#japans-öar) |
+| Aso (plats) | [Vulkan på Japans öar: Vidsträckt kaldera med betesmarker](../scientia-mundi/landatlas.md#japans-öar) |
+| Aso-san (plats) | [Vulkan på Japans öar: Vidsträckt kaldera med betesmarker](../scientia-mundi/landatlas.md#japans-öar) |
 | Aspidochelone (varelse) | [Lärd benämning på aspidokelon, övalen](../ars-magica-de-creaturis/aspidokelon.md#aspidokelon-övalen) |
 | Aspidokelon, övalen (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/aspidokelon.md#aspidokelon-övalen) |
 | Assuan (plats) | [Stad i Egypten: Båtar vid katarakterna](../scientia-mundi/landatlas.md#egypten) |
@@ -149,7 +149,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Athōs (plats) | [Kloster i Romarnas rike och grekiska land: Kloster längs den bergiga halvön](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Athos (plats) | [Kloster i Romarnas rike och grekiska land: Kloster längs den bergiga halvön](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Atlasbergen (plats) | [Berg i Maghrebs riken: Cederskog, snöpass och bergsbyar](../scientia-mundi/landatlas.md#maghrebs-riken) |
-| Atsinanana (plats) | [Skog i Madagaskar: Fuktiga skogar längs bergskusten](../scientia-mundi/landatlas.md#madagaskar) |
+| Atsinanana (plats) | [Skog på Madagaskar: Fuktiga skogar längs bergskusten](../scientia-mundi/landatlas.md#madagaskar) |
 | Aura å (plats) | [Flod i Finlands kust och sjöland: Småbåtar och broövergångar](../scientia-mundi/landatlas.md#finlands-kust-och-sjöland) |
 | Aurajoki (plats) | [Flod i Finlands kust och sjöland: Småbåtar och broövergångar](../scientia-mundi/landatlas.md#finlands-kust-och-sjöland) |
 | Australien (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#söderlandet) |
@@ -214,13 +214,13 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Besjälade träkroppar (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/besjalade-kroppar.md#besjälade-träkroppar) |
 | Bestiae loquentes dumetorum (varelse) | [Lärd benämning på tanukifolk](../scientia-stirpium/tanukifolk.md#tanukifolk) |
 | Betlehem (plats) | [By i Levanten och Heliga landet: Helgedom och odlingsterrasser](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
-| Betsiboka (plats) | [Flod i Madagaskar: Rödbrunt vatten och sandbankar](../scientia-mundi/landatlas.md#madagaskar) |
+| Betsiboka (plats) | [Flod på Madagaskar: Rödbrunt vatten och sandbankar](../scientia-mundi/landatlas.md#madagaskar) |
 | Bhaktapur (plats) | [By i Nepals dalar: Jordbruk, krukmakare och tempelgårdar](../scientia-mundi/landatlas.md#nepals-dalar) |
 | Białowieżaskogen (plats) | [Skog i Polens furstendömen: Stor lövskog och djurstigar](../scientia-mundi/landatlas.md#polens-furstendömen) |
 | Birger jarl (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#det-nuvarande-kungahusets-tid); [Jarlens värdighet och tidigare innehav](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Birka (plats) | [Handelsplats och Ansgars färder](../scientia-sueciae/land-och-ar.md#hur-riket-har-vuxit-fram); [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#birka); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#de-gamla-bygderna) |
-| Biwa-ko (plats) | [Sjö i Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
-| Biwasjön (plats) | [Sjö i Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
+| Biwa-ko (plats) | [Sjö på Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
+| Biwasjön (plats) | [Sjö på Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
 | Bjäresjö (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#bjäresjö) |
 | Björk (växt) | [Växtmiljö eller odling i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Växtmiljö eller odling i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Växtmiljö eller odling i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete); [Växtmiljö eller odling i landskapitlet — Sápmi — Natur och årets gång](../scientia-septentrionis/sapmi.md#natur-och-årets-gång); [Växtmiljö eller odling i landskapitlet — Island — Landskap, levande ting och år](../scientia-septentrionis/island.md#landskap-levande-ting-och-år) |
 | Björn (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete); [Förekomst och försörjning i landskapitlet — Sápmi — Natur och årets gång](../scientia-septentrionis/sapmi.md#natur-och-årets-gång) |
@@ -237,7 +237,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Borgholm (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#borgholm) |
 | Borgund (plats) | [By i Norge: Stavkyrka och rastplats i dalen](../scientia-mundi/landatlas.md#norge) |
 | Bornhöved (plats) | [Nederlaget 1227 och dess följder](../scientia-septentrionis/danmark.md#konungar-och-kyrkans-väg) |
-| Borobudur (plats) | [Helgedom i Java och sundets öar: Stenterrasser ovan odlingslandskapet](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Borobudur (plats) | [Helgedom på Java och sundets öar: Stenterrasser ovan odlingslandskapet](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Bosnien (land eller kartregion) | [Balkans riken: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
 | Bosporen (plats) | [Sund i Romarnas rike och grekiska land: Strömmande vatten mellan två hav](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Bosporos (plats) | [Sund i Romarnas rike och grekiska land: Strömmande vatten mellan två hav](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
@@ -265,7 +265,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Bäckahäst (varelse) | [Namnbruk och avgränsning: bäckahästar](../scientia-stirpium/backahastar.md#bäckahästar) |
 | Bäckahästar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/backahastar.md#bäckahästar); [Särskiljande kännetecken](../scientia-stirpium/backahastar.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/backahastar.md#samhälle-språk-och-färder) |
 | Bäckaman (varelse) | [Namnbruk och avgränsning: näckar](../scientia-stirpium/nackar.md#näckar) |
-| Bästeträsk (plats) | [Sjö i Gotland: Färskvatten nära kustens grunda vikar](../scientia-mundi/landatlas.md#gotland) |
+| Bästeträsk (plats) | [Sjö på Gotland: Färskvatten nära kustens grunda vikar](../scientia-mundi/landatlas.md#gotland) |
 | Bäver (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete) |
 | Böhmen (land eller kartregion) | [Romerska riket: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |
 | Böntraditioner (tradition) | [Tibet: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
@@ -290,7 +290,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Cenote (plats) | [Landmärke i Mayalanden: Djup karstbrunn med underjordiskt vatten](../scientia-mundi/landatlas.md#mayalanden) |
 | Centauri (varelse) | [Lärd benämning på kentaurer](../scientia-stirpium/kentaurer.md#kentaurer) |
 | Centaurus (varelse) | [Namnbruk och avgränsning: kentaurer](../scientia-stirpium/kentaurer.md#kentaurer) |
-| Centrala bäckenet (plats) | [Sankmark i De stora skogslanden: Översvämningsskog och slingrande båtleder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Centrala bäckenet (plats) | [Sankmark i de stora skogslanden: Översvämningsskog och slingrande båtleder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Centralasien (plats) | [Naturstråk och förbindelser mellan samhällen](../scientia-mundi/varldens-land.md#länderna-kring-de-stora-färderna) |
 | Centralmassivet (plats) | [Berg i Frankrike: Höga platåer och djupa dalar](../scientia-mundi/landatlas.md#frankrike) |
 | Chaco (plats) | [Ruin i Pueblolanden: Stora hus, vägar och gamla samlingsplatser](../scientia-mundi/landatlas.md#pueblolanden) |
@@ -341,7 +341,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Custodes lacuum (varelse) | [Lärd benämning på sjörån](../scientia-stirpium/sjoran.md#sjörån) |
 | Custodes opum et arborum (varelse) | [Lärd benämning på yakshaer](../scientia-stirpium/yaksha.md#yakshaer) |
 | Custodes silvarum (varelse) | [Lärd benämning på skogsrån](../scientia-stirpium/skogsran.md#skogsrån) |
-| Cuvette centrale (plats) | [Sankmark i De stora skogslanden: Översvämningsskog och slingrande båtleder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Cuvette centrale (plats) | [Sankmark i de stora skogslanden: Översvämningsskog och slingrande båtleder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 
 (namn-d)=
 ## D
@@ -358,13 +358,13 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Daintrees regnskog (plats) | [Skog i Söderlandet: Tät skog mellan berg och mangrovekust](../scientia-mundi/landatlas.md#söderlandet) |
 | Dàlǐ (plats) | [Stad i Cathay och södra Kina: Stad mellan berg och sjö](../scientia-mundi/landatlas.md#cathay-och-södra-kina) |
 | Dali (plats) | [Stad i Cathay och södra Kina: Stad mellan berg och sjö](../scientia-mundi/landatlas.md#cathay-och-södra-kina) |
-| Dalälven (plats) | [Flod i Svear och götar: Flottning, forsar och gränsbygder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Dalälven (plats) | [Flod i svearnas och götarnas land: Flottning, forsar och gränsbygder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Damaskus (plats) | [Stad i Levanten och Heliga landet: Trädgårdar och karavanportar](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Damāvand (plats) | [Vulkan i Persien: Snöklädd vulkankägla och heta källor](../scientia-mundi/landatlas.md#persien) |
 | Damavand (plats) | [Vulkan i Persien: Snöklädd vulkankägla och heta källor](../scientia-mundi/landatlas.md#persien) |
 | Dambadeniya (plats) | [Lanka, Taprobane: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
 | Danakil (plats) | [Öken i Etiopiens högland: Saltslätter och hetta](../scientia-mundi/landatlas.md#etiopiens-högland) |
-| Danau Toba (plats) | [Sjö i Java och sundets öar: Stor kalderasjö och öbygd](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Danau Toba (plats) | [Sjö på Java och sundets öar: Stor kalderasjö och öbygd](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Danmark (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#danmark-och-skåne); [Jämförelse av makt, rätt och gästens ingång](../scientia-septentrionis/riken-och-grannar.md#landens-skilda-ordningar) |
 | Danmark och Skåne (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#danmark-och-skåne); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena); [Land, historia, årstider, handel och seder](../scientia-septentrionis/danmark.md#danmark-och-skåne) |
 | Danska (språk eller skrift) | [Var och av vilka språket brukas](../scientia-septentrionis/tro-och-sed.md#människors-tal-och-skrift) |
@@ -374,7 +374,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Dartmoor (plats) | [Hed i England: Torvmyrar och granitklippor](../scientia-mundi/landatlas.md#england) |
 | Daryāche-ye Orūmīye (plats) | [Sjö i Persien: Saltvatten och öar](../scientia-mundi/landatlas.md#persien) |
 | Dasht-e Kavīr (plats) | [Öken i Persien: Saltkrustor och glest mellan brunnarna](../scientia-mundi/landatlas.md#persien) |
-| Dasht-e Lūt (plats) | [Öken i Persien: Sand, sten och extrema dagshettor](../scientia-mundi/landatlas.md#persien) |
+| Dasht-e Lūt (plats) | [Öken i Persien: Sand, sten och extrem dagshetta](../scientia-mundi/landatlas.md#persien) |
 | Daugava (plats) | [Flod i Livland och Estland: Handelsled mot inlandet](../scientia-mundi/landatlas.md#livland-och-estland) |
 | Dayr Sānt Kātrīn (plats) | [By i Egypten: Klosterby under höga berg](../scientia-mundi/landatlas.md#egypten) |
 | De finska och karelska sjölanden (kulturkrets) | [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
@@ -508,7 +508,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Etiopien (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#etiopiens-högland); [Plats i världens samhällen och handel](../scientia-mundi/varldens-land.md#länderna-kring-de-stora-färderna) |
 | Etiopiens högland (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#etiopiens-högland); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Etiopisk kristendom (religion) | [Etiopiens högland: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
-| Etna (plats) | [Vulkan i Sicilien: Aska, lavagrottor och snöklädda höjder](../scientia-mundi/landatlas.md#sicilien) |
+| Etna (plats) | [Vulkan på Sicilien: Aska, lavagrottor och snöklädda höjder](../scientia-mundi/landatlas.md#sicilien) |
 | Eufrat (plats) | [Flod i Mesopotamien: Långa slingor och bevattningskanaler](../scientia-mundi/landatlas.md#mesopotamien) |
 | Everest (plats) | [Berg i Tibet: Snöväggar och glaciärdalar](../scientia-mundi/landatlas.md#tibet) |
 | Eyresjön (plats) | [Sjö i Söderlandet: Saltsjö och säsongsvis vatten](../scientia-mundi/landatlas.md#söderlandet) |
@@ -560,8 +560,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Fria andar (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/fria-andar.md#fria-andar) |
 | Frisiska (språk eller skrift) | [Tal vid västkusten](../scientia-septentrionis/danmark.md#sed-språk-och-andra-invånare) |
 | Frösön (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#frösön) |
-| Fuji (plats) | [Vulkan i Japans öar: Heligt berg och vulkaniska sjöar](../scientia-mundi/landatlas.md#japans-öar) |
-| Fuji-san (plats) | [Vulkan i Japans öar: Heligt berg och vulkaniska sjöar](../scientia-mundi/landatlas.md#japans-öar) |
+| Fuji (plats) | [Vulkan på Japans öar: Heligt berg och vulkaniska sjöar](../scientia-mundi/landatlas.md#japans-öar) |
+| Fuji-san (plats) | [Vulkan på Japans öar: Heligt berg och vulkaniska sjöar](../scientia-mundi/landatlas.md#japans-öar) |
 | Fågel Fenix (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/fenix.md#fågel-fenix) |
 | Fågelkinnara (varelse) | [Namnbruk och avgränsning: fågelkinnarer](../scientia-stirpium/kinnarer.md#fågelkinnarer) |
 | Fågelkinnarer (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/kinnarer.md#fågelkinnarer); [Särskiljande kännetecken](../scientia-stirpium/kinnarer.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/kinnarer.md#samhälle-språk-och-färder) |
@@ -675,7 +675,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Gås (djur) | [Förekomst och försörjning i landskapitlet](../scientia-septentrionis/danmark.md#landskap-och-år) |
 | Gädda (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete) |
 | Göreme (plats) | [By i Anatoliens riken: Klippkyrkor och uthuggna boningar](../scientia-mundi/landatlas.md#anatoliens-riken) |
-| Göta älv (plats) | [Flod i Svear och götar: Forsar och omlastning mellan insjö och kust](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Göta älv (plats) | [Flod i svearnas och götarnas land: Forsar och omlastning mellan insjö och kust](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Götar (folk) | [Bygder, lag och tillhörighet](../scientia-sueciae/land-och-ar.md#land-folk-och-styrelse) |
 
 (namn-h)=
@@ -688,7 +688,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Hafsider (härskarhus) | [Maghrebs riken: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Hajarbergen (plats) | [Berg i Arabien: Klippraviner, pass och vattenkanaler](../scientia-mundi/landatlas.md#arabien) |
 | Hajtaniwha (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/hajtaniwha.md#hajtaniwha) |
-| Hakata (plats) | [Hamn i Japans öar: Handel och en utsatt bukt](../scientia-mundi/landatlas.md#japans-öar) |
+| Hakata (plats) | [Hamn på Japans öar: Handel och en utsatt bukt](../scientia-mundi/landatlas.md#japans-öar) |
 | Ḥalab (plats) | [Stad i Levanten och Heliga landet: Citadell och karavanhandel](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Halland (landskap) | [Tillhörighet och lokal ordning](../scientia-septentrionis/danmark.md#de-danska-landen); [Tillhörighet och grannskap år 1280](../scientia-sueciae/inledning.md#bokens-land) |
 | Hallkjell Krøkedans (historisk person) | [Norsk baron och deltagare i rådsstyret 1280](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
@@ -724,14 +724,14 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Havsman (varelse) | [Namnbruk och avgränsning: havsfolk](../scientia-stirpium/havsfolk.md#havsfolk) |
 | Hawaii (land eller kartregion) | [Öhavet: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#västerlanden-och-de-stora-haven) |
 | Hebriderna (landskap) | [Förhållandet till den norska kronan](../scientia-septentrionis/norge.md#kustvägen-och-kungens-land) |
-| Hekla (plats) | [Vulkan i Island: Askfält och farliga bergssidor](../scientia-mundi/landatlas.md#island) |
+| Hekla (plats) | [Vulkan på Island: Askfält och farliga bergssidor](../scientia-mundi/landatlas.md#island) |
 | Helgö (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#helgö) |
 | Heliga landet (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Helsingborg (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#helsingborg) |
 | Helvetet (annan värld) | [Själens mål och gudarnas mottagande](../ars-magica-de-natura/tregrunden.md#om-döden-och-själens-färd); [Läge i förhållande till jordskivan](../ars-magica-de-natura/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
 | Helvig (historisk person) | [Drottningens ställning, hushåll och skyldigheter](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Henrik (helgon) | [Förbindelsen med berättelsen om trons början](../scientia-septentrionis/finland.md#historien-fram-till-nu) |
-| Hiera (plats) | [Vulkan i Sicilien: Rök och heta källor på ön](../scientia-mundi/landatlas.md#sicilien) |
+| Hiera (plats) | [Vulkan på Sicilien: Rök och heta källor på ön](../scientia-mundi/landatlas.md#sicilien) |
 | High Valyrian (språk eller skrift) | [Talare, bruk och förmedling](../scientia-gentium/vasendenas-sprak.md#jinnhovets-språk) |
 | Hijaz (land eller kartregion) | [Arabien: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Himlen (annan värld) | [Själens mål och gudarnas mottagande](../ars-magica-de-natura/tregrunden.md#om-döden-och-själens-färd); [Läge i förhållande till jordskivan](../ars-magica-de-natura/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
@@ -740,8 +740,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Hippopotamus amphibius (djur) | [Lärd benämning på flodhäst](../scientia-creaturarum/flodhast.md#flodhäst) |
 | Hjort (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Danmark och Skåne — Landskap och år](../scientia-septentrionis/danmark.md#landskap-och-år) |
 | Hjortron (växt) | [Växtmiljö eller odling i landskapitlet](../scientia-septentrionis/sapmi.md#natur-och-årets-gång) |
-| Hoburgen (plats) | [Landmärke i Gotland: Kalkklint och sjömärke vid öns sydspets](../scientia-mundi/landatlas.md#gotland) |
-| Hólar (plats) | [By i Island: Biskopssäte mellan höga berg](../scientia-mundi/landatlas.md#island) |
+| Hoburgen (plats) | [Landmärke på Gotland: Kalkklint och sjömärke vid öns sydspets](../scientia-mundi/landatlas.md#gotland) |
+| Hólar (plats) | [By på Island: Biskopssäte mellan höga berg](../scientia-mundi/landatlas.md#island) |
 | Holstein (region) | [Delat grevligt herravälde söder om Danmark](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Homines (varelse) | [Lärd benämning på människor](../scientia-stirpium/manniskor.md#människor) |
 | Homines lupini (varelse) | [Lärd benämning på varulvar](../scientia-stirpium/varulvar.md#varulvar) |
@@ -822,7 +822,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Italien och de iberiska kronorna (kulturkrets) | [Regionalt liv, språk och spelarens utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#7-italien-och-de-iberiska-kronorna) |
 | Italiens städer och kyrkoland (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |
 | Itil (plats) | [Flod i Tartariet och stäpprikena: Båtväg mellan skog och saltsjö](../scientia-mundi/landatlas.md#tartariet-och-stäpprikena) |
-| Ituri (plats) | [Skog i De stora skogslanden: Tät skog med små färdstigar](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Ituri (plats) | [Skog i de stora skogslanden: Tät skog med små färdstigar](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Iztaccíhuatl (plats) | [Vulkan i Anáhuac och Mexikos högland: Snöryggar och skogsklädda sluttningar](../scientia-mundi/landatlas.md#anáhuac-och-mexikos-högland) |
 
 (namn-j)=
@@ -879,9 +879,9 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Kakatiya (rike) | [Indiens riken: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
 | Kalahari (plats) | [Öken i Södra Afrikas land: Sand, buskar och långa sträckor mellan vatten](../scientia-mundi/landatlas.md#södra-afrikas-land) |
 | Kalendrarnas och tempelstädernas land (kulturkrets) | [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
-| Kalmar (plats) | [Hamn i Svear och götar: Skyddad redd vid sundet](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Kalmar (plats) | [Hamn i svearnas och götarnas land: Skyddad redd vid sundet](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Kalmar borg (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#kalmar-borg) |
-| Kamakura (plats) | [Stad i Japans öar: Krigarstyrets stad mellan kullar och hav](../scientia-mundi/landatlas.md#japans-öar) |
+| Kamakura (plats) | [Stad på Japans öar: Krigarstyrets stad mellan kullar och hav](../scientia-mundi/landatlas.md#japans-öar) |
 | Kanem (rike) | [Mande och Sahels handelsland: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Kannada (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#18-indiens-tempel-byar-och-köpmanshus) |
 | Kanuri (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#21-sahel-och-de-västliga-karavanlanden) |
@@ -957,9 +957,9 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Kokemäenjoki (plats) | [Flod i Finlands kust och sjöland: Vattenväg mellan inland och hav](../scientia-mundi/landatlas.md#finlands-kust-och-sjöland) |
 | Koknese (plats) | [By i Livland och Estland: Borg och handelsplats vid floden](../scientia-mundi/landatlas.md#livland-och-estland) |
 | Kol (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
-| Kolmården (plats) | [Skog i Svear och götar: Branter och mörka skogsvägar](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Kolmården (plats) | [Skog i svearnas och götarnas land: Branter och mörka skogsvägar](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Konfuciansk lärdom (tradition) | [Kunskapsvägar och förhållande till andra läror](../scientia-religionum/traditioner.md#20-kinesiska-daoistiska-och-närliggande-miljöer) |
-| Kongo (plats) | [Flod i De stora skogslanden: Långa båtfärder, forsar och bifloder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Kongo (plats) | [Flod i de stora skogslanden: Långa båtfärder, forsar och bifloder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Kongobäckenet (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Kongobäckenets flodbygder (kulturkrets) | [Regionalt liv, språk och spelarens utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#26-kongobäckenets-flodbygder) |
 | Konstantinopel (plats) | [Stad i Romarnas rike och grekiska land: Murar, helgedomar och hamnar vid sundet](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land); [Erövringar och förändrade maktcentra](../scientia-mundi/varldens-historia.md#det-århundrade-vi-nu-lever-i) |
@@ -971,7 +971,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Koreanska (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#15-kina-goryeo-och-đại-việt) |
 | Korn (växt) | [Växtmiljö eller odling i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Växtmiljö eller odling i landskapitlet — Gotland — Mark, djur och årstid](../scientia-septentrionis/gotland.md#mark-djur-och-årstid); [Växtmiljö eller odling i landskapitlet — Danmark och Skåne — Landskap och år](../scientia-septentrionis/danmark.md#landskap-och-år); [Växtmiljö eller odling i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Växtmiljö eller odling i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete); [Växtmiljö eller odling i landskapitlet — Island — Landskap, levande ting och år](../scientia-septentrionis/island.md#landskap-levande-ting-och-år) |
 | Korois (plats) | [Biskopens säte uppströms Åbo](../scientia-septentrionis/finland.md#flera-bygder-vid-det-östra-havet) |
-| Krakatau (plats) | [Vulkan i Java och sundets öar: Vulkanö i sundets färdväg](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Krakatau (plats) | [Vulkan på Java och sundets öar: Vulkanö i sundets färdväg](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Kraków (plats) | [Stad i Polens furstendömen: Borg, köpmän och saltvägar](../scientia-mundi/landatlas.md#polens-furstendömen) |
 | Kristendom (religion) | [Svensk sockenpraktik och äldre platsbruk](../scientia-sueciae/tro-och-umgange.md#kyrka-hem-och-helig-plats); [Spridning och skillnader inom Norden](../scientia-septentrionis/historia.md#kristna-kungar-och-kyrkornas-växt) |
 | Kristoffer (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#danmarks-kungar) |
@@ -991,8 +991,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Kvarnrå (varelse) | [Namnbruk och avgränsning: näckar](../scientia-stirpium/nackar.md#näckar) |
 | Kyjiv (plats) | [Stad i Rus länder: Höjdstad över Dnepr](../scientia-mundi/landatlas.md#rus-länder) |
 | Kymriska (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#6-wales-och-de-gaeliska-bygderna) |
-| Kyōto (plats) | [Stad i Japans öar: Hov, tempel och verkstäder](../scientia-mundi/landatlas.md#japans-öar) |
-| Kyoto (plats) | [Stad i Japans öar: Hov, tempel och verkstäder](../scientia-mundi/landatlas.md#japans-öar) |
+| Kyōto (plats) | [Stad på Japans öar: Hov, tempel och verkstäder](../scientia-mundi/landatlas.md#japans-öar) |
+| Kyoto (plats) | [Stad på Japans öar: Hov, tempel och verkstäder](../scientia-mundi/landatlas.md#japans-öar) |
 | Kyūbi (varelse) | [Namnbruk och avgränsning: niosvansade rävfolk](../scientia-stirpium/niosvansade-ravfolk.md#niosvansade-rävfolk) |
 | Kyūbi no kitsune (varelse) | [Namnbruk och avgränsning: niosvansade rävfolk](../scientia-stirpium/niosvansade-ravfolk.md#niosvansade-rävfolk) |
 | Kızılırmak (plats) | [Flod i Anatoliens riken: Stora slingor över inlandet](../scientia-mundi/landatlas.md#anatoliens-riken) |
@@ -1060,7 +1060,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Loch Lomond (plats) | [Sjö i Skottland: Öar och stränder mellan högland och lågland](../scientia-mundi/landatlas.md#skottland) |
 | Loch Ness (plats) | [Sjö i Skottland: Djup sjö i en lång dalgång](../scientia-mundi/landatlas.md#skottland) |
 | Loire (plats) | [Flod i Frankrike: Sandbankar, färjor och vingårdar](../scientia-mundi/landatlas.md#frankrike) |
-| Lojsta hed (plats) | [Skog i Gotland: Tallskog och betesmark](../scientia-mundi/landatlas.md#gotland) |
+| Lojsta hed (plats) | [Skog på Gotland: Tallskog och betesmark](../scientia-mundi/landatlas.md#gotland) |
 | London (plats) | [Stad i England: Bro, flodhamn och maktens gårdar](../scientia-mundi/landatlas.md#england) |
 | Long (varelse) | [Namnbruk och avgränsning: österns vattendrakar](../ars-magica-de-creaturis/vattendrakar.md#österns-vattendrakar) |
 | Lough Corrib (plats) | [Sjö i Irland: Öar och fiskelägen](../scientia-mundi/landatlas.md#irland) |
@@ -1069,10 +1069,10 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Lubnān (plats) | [Berg i Levanten och Heliga landet: Snö, källor och bergspass](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Lucera (plats) | [Sicilien: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |
 | Lund (plats) | [Stad i Danmark och Skåne: Ärkebiskopssäte och marknader](../scientia-mundi/landatlas.md#danmark-och-skåne); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
-| Lutöknen (plats) | [Öken i Persien: Sand, sten och extrema dagshettor](../scientia-mundi/landatlas.md#persien) |
+| Lutöknen (plats) | [Öken i Persien: Sand, sten och extrem dagshetta](../scientia-mundi/landatlas.md#persien) |
 | Lyon (plats) | [Stad i Frankrike: Flodmöte och färdväg mot Alperna](../scientia-mundi/landatlas.md#frankrike) |
 | Lågtyska (språk eller skrift) | [Var och av vilka språket brukas](../scientia-septentrionis/tro-och-sed.md#människors-tal-och-skrift); [Vem som talar, skriver eller behöver tolk](../scientia-sueciae/manniskor-och-vardag.md#bygd-tal-och-tillhörighet) |
-| Långhammars (plats) | [Landmärke i Gotland: Raukar över stenstranden](../scientia-mundi/landatlas.md#gotland) |
+| Långhammars (plats) | [Landmärke på Gotland: Raukar över stenstranden](../scientia-mundi/landatlas.md#gotland) |
 | Lödöse (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#lödöse) |
 
 (namn-m)=
@@ -1098,17 +1098,17 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Magnus Henriksson (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Magnus Håkonsson lagabötaren (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Magnus Nilsson (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
-| Mahatittha (plats) | [Hamn i Lanka, Taprobane: Kusthandel och överfart mot fastlandet](../scientia-mundi/landatlas.md#lanka-taprobane) |
-| Mahaweli (plats) | [Flod i Lanka, Taprobane: Bevattning och flodövergångar](../scientia-mundi/landatlas.md#lanka-taprobane) |
-| Mahaweli Gaṅga (plats) | [Flod i Lanka, Taprobane: Bevattning och flodövergångar](../scientia-mundi/landatlas.md#lanka-taprobane) |
-| Mahilaka (plats) | [By i Madagaskar: Handelsbosättning nära den skyddade kusten](../scientia-mundi/landatlas.md#madagaskar) |
+| Mahatittha (plats) | [Hamn på Lanka, Taprobane: Kusthandel och överfart mot fastlandet](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Mahaweli (plats) | [Flod på Lanka, Taprobane: Bevattning och flodövergångar](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Mahaweli Gaṅga (plats) | [Flod på Lanka, Taprobane: Bevattning och flodövergångar](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Mahilaka (plats) | [By på Madagaskar: Handelsbosättning nära den skyddade kusten](../scientia-mundi/landatlas.md#madagaskar) |
 | Mahoraga (varelse) | [Namnbruk och avgränsning: mahoragaer](../scientia-stirpium/mahoraga.md#mahoragaer) |
 | Mahoragaer (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/mahoraga.md#mahoragaer); [Särskiljande kännetecken](../scientia-stirpium/mahoraga.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/mahoraga.md#samhälle-språk-och-färder) |
-| Mai-Ndombe (plats) | [Sjö i De stora skogslanden: Sumpskog och vida, mörka vatten](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Mai-Ndombe (plats) | [Sjö i de stora skogslanden: Sumpskog och vida, mörka vatten](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Mainz (plats) | [Stad i Romerska riket: Flodmöte och biskopens stad](../scientia-mundi/landatlas.md#romerska-riket) |
 | Makka (plats) | [Stad i Arabien: Pilgrimer och karavaner](../scientia-mundi/landatlas.md#arabien) |
 | Makuria (rike) | [Nubiens riken: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
-| Malackasundet (plats) | [Sund i Java och sundets öar: Sjöleder mellan halvö och ö](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Malackasundet (plats) | [Sund på Java och sundets öar: Sjöleder mellan halvö och ö](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Málaga (plats) | [Hamn i Granada: Sjöhandel vid den skyddade viken](../scientia-mundi/landatlas.md#granada) |
 | Malajiska (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#20-khmerlandet-champa-java-och-sunden) |
 | Mālaqa (plats) | [Hamn i Granada: Sjöhandel vid den skyddade viken](../scientia-mundi/landatlas.md#granada) |
@@ -1122,7 +1122,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Mande-språk (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#21-sahel-och-de-västliga-karavanlanden) |
 | Mandebele (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/mandebele.md#mandebele); [Särskiljande kännetecken](../scientia-stirpium/mandebele.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/mandebele.md#samhälle-språk-och-färder) |
 | Mandeo (varelse) | [Namnbruk och avgränsning: mandebele](../scientia-stirpium/mandebele.md#mandebele) |
-| Mantai (plats) | [Hamn i Lanka, Taprobane: Kusthandel och överfart mot fastlandet](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Mantai (plats) | [Hamn på Lanka, Taprobane: Kusthandel och överfart mot fastlandet](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Manticora (varelse) | [Lärd benämning på mantikora](../ars-magica-de-creaturis/mantikora.md#mantikora) |
 | Mantikora (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/mantikora.md#mantikora) |
 | Māori (folk) | [Härstamning, landskap och förmedlat kunnande](../scientia-religionum/traditioner.md#25-māori-och-polynesiska-samband) |
@@ -1155,14 +1155,14 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Medina (plats) | [Stad i Arabien: Helgedomar och dadelodling](../scientia-mundi/landatlas.md#arabien) |
 | Mekong (plats) | [Flod i Khmerernas land: Forsar, färjor och långa båtfärder](../scientia-mundi/landatlas.md#khmerernas-land) |
 | Meles mutabiles (varelse) | [Lärd benämning på mujinagrävlingar](../scientia-stirpium/mujina.md#mujinagrävlingar) |
-| Merapi (plats) | [Vulkan i Java och sundets öar: Askjordar, skog och branta vulkansidor](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Merapi (plats) | [Vulkan på Java och sundets öar: Askjordar, skog och branta vulkansidor](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Mermaid (varelse) | [Namnbruk och avgränsning: havsfolk](../scientia-stirpium/havsfolk.md#havsfolk) |
 | Merman (varelse) | [Namnbruk och avgränsning: havsfolk](../scientia-stirpium/havsfolk.md#havsfolk) |
 | Meroës pyramider (plats) | [Landmärke i Nubiens riken: Gravfält i den torra slätten](../scientia-mundi/landatlas.md#nubiens-riken) |
 | Merv (plats) | [Ruin i Transoxanien och oasvägarna: Murar och kvarvarande oasbebyggelse](../scientia-mundi/landatlas.md#transoxanien-och-oasvägarna) |
 | Mesa Verde (plats) | [By i Pueblolanden: Klippboningar och svårnådda förråd](../scientia-mundi/landatlas.md#pueblolanden) |
 | Mesopotamien (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#mesopotamien); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
-| Messina (plats) | [Hamn i Sicilien: Överfarten över det strömmande sundet](../scientia-mundi/landatlas.md#sicilien) |
+| Messina (plats) | [Hamn på Sicilien: Överfarten över det strömmande sundet](../scientia-mundi/landatlas.md#sicilien) |
 | Meymand (plats) | [By i Persien: Boningar uthuggna i berget](../scientia-mundi/landatlas.md#persien) |
 | Mikronesiska språk (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#35-öhavet-och-aotearoa) |
 | Millewa (plats) | [Flod i Söderlandet: Långa flodfärder och våtmarker](../scientia-mundi/landatlas.md#söderlandet) |
@@ -1183,7 +1183,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Mombasa (plats) | [Hamn i Östafrikas kust och inland: Öhamn mellan kustleder](../scientia-mundi/landatlas.md#östafrikas-kust-och-inland) |
 | Mon (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#19-lankas-pagans-och-tai-bygdernas-klosterland) |
 | Mongoliska (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#14-stäppens-tält-och-khaners-följen) |
-| Monreale (plats) | [By i Sicilien: Katedral över den odlade slätten](../scientia-mundi/landatlas.md#sicilien) |
+| Monreale (plats) | [By på Sicilien: Katedral över den odlade slätten](../scientia-mundi/landatlas.md#sicilien) |
 | Mortui ambulantes (varelse) | [Lärd benämning på gengångare](../scientia-stirpium/gengangare.md#gengångare) |
 | Mortui sanguinis sitientes (varelse) | [Lärd benämning på vampyrer](../scientia-stirpium/vampyrer.md#vampyrer) |
 | Mosi-oa-Tunya (plats) | [Landmärke i Södra Afrikas land: Vattenfallets dån och djupa raviner](../scientia-mundi/landatlas.md#södra-afrikas-land) |
@@ -1191,16 +1191,16 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Mosul (plats) | [Stad i Mesopotamien: Flodövergång och handel mot bergen](../scientia-mundi/landatlas.md#mesopotamien) |
 | Moundville (plats) | [Stad i Västerlandens flodriken: Ceremonihögar och flodtrafik](../scientia-mundi/landatlas.md#västerlandens-flodriken) |
 | Mount Kenya (plats) | [Berg i Östafrikas kust och inland: Skog, bergsängar och is](../scientia-mundi/landatlas.md#östafrikas-kust-och-inland) |
-| Muaro Jambi (plats) | [By i Java och sundets öar: Tempelbygd och flodhandel](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Muaro Jambi (plats) | [By på Java och sundets öar: Tempelbygd och flodhandel](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Mujina (varelse) | [Namnbruk och avgränsning: tanukifolk](../scientia-stirpium/tanukifolk.md#tanukifolk); [Namnbruk och avgränsning: mujinagrävlingar](../scientia-stirpium/mujina.md#mujinagrävlingar) |
 | Mujinagrävling (varelse) | [Namnbruk och avgränsning: mujinagrävlingar](../scientia-stirpium/mujina.md#mujinagrävlingar) |
 | Mujinagrävlingar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/mujina.md#mujinagrävlingar); [Särskiljande kännetecken](../scientia-stirpium/mujina.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/mujina.md#samhälle-språk-och-färder) |
 | Mundor (värld) | [Världens form, premiss och riktår](../scientia-mundi/mundor.md#mundor-år-1280); [Världens landkretsar och handelsförbindelser](../scientia-mundi/varldens-land.md#länderna-kring-de-stora-färderna) |
 | Murray (plats) | [Flod i Söderlandet: Långa flodfärder och våtmarker](../scientia-mundi/landatlas.md#söderlandet) |
-| Musi (plats) | [Flod i Java och sundets öar: Tidvatten, skog och båtleder](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Musi (plats) | [Flod på Java och sundets öar: Tidvatten, skog och båtleder](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Mỹ Sơn (plats) | [By i Pagan, Đại Việt och fastlandets riken: Helgedomar i skogsdalen](../scientia-mundi/landatlas.md#pagan-đại-việt-och-fastlandets-riken) |
 | Mård (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete); [Förekomst och försörjning i landskapitlet — Sápmi — Natur och årets gång](../scientia-septentrionis/sapmi.md#natur-och-årets-gång) |
-| Mälaren (plats) | [Sjö i Svear och götar: Öar, vikar och konkurrerande färjelägen](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Mälaren (plats) | [Sjö i svearnas och götarnas land: Öar, vikar och konkurrerande färjelägen](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Människa (varelse) | [Namnbruk och avgränsning: människor](../scientia-stirpium/manniskor.md#människor) |
 | Människor (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/manniskor.md#människor); [Mötesprofil och rollpersonsval](../scientia-stirpium/manniskor.md#hem-språk-och-färder) |
 
@@ -1271,7 +1271,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Nubiska språk (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#22-nilens-och-etiopiens-kristna-bygder) |
 | Nyanza (plats) | [Sjö i Östafrikas kust och inland: Öar, fiske och långa kustfärder](../scientia-mundi/landatlas.md#östafrikas-kust-och-inland) |
 | Nydala (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#nydala) |
-| Nzadi (plats) | [Flod i De stora skogslanden: Långa båtfärder, forsar och bifloder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Nzadi (plats) | [Flod i de stora skogslanden: Långa båtfärder, forsar och bifloder](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | Näck (varelse) | [Namnbruk och avgränsning: näckar](../scientia-stirpium/nackar.md#näckar) |
 | Näckar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/nackar.md#näckar); [Särskiljande kännetecken](../scientia-stirpium/nackar.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/nackar.md#samhälle-språk-och-färder) |
 | Näs (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#näs) |
@@ -1326,8 +1326,8 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Pagan (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#pagan-đại-việt-och-fastlandets-riken) |
 | Pagan (plats) | [Stad i Pagan, Đại Việt och fastlandets riken: Tempel och flodhamnar](../scientia-mundi/landatlas.md#pagan-đại-việt-och-fastlandets-riken) |
 | Pagan, Đại Việt och fastlandets riken (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#pagan-đại-việt-och-fastlandets-riken); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
-| Palembang (plats) | [Hamn i Java och sundets öar: Flodhamn och handel genom sunden](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
-| Palermo (plats) | [Hamn i Sicilien: Kunglig stad och hamn mot norr](../scientia-mundi/landatlas.md#sicilien) |
+| Palembang (plats) | [Hamn på Java och sundets öar: Flodhamn och handel genom sunden](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Palermo (plats) | [Hamn på Sicilien: Kunglig stad och hamn mot norr](../scientia-mundi/landatlas.md#sicilien) |
 | Pāli (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#19-lankas-pagans-och-tai-bygdernas-klosterland) |
 | Pampas (plats) | [Stäpp i Söderns berg och gräsland: Gräs, vind och långa horisonter](../scientia-mundi/landatlas.md#söderns-berg-och-gräsland) |
 | Pamplona (plats) | [Stad i Navarra: Befäst stad och vägen till bergspassen](../scientia-mundi/landatlas.md#navarra) |
@@ -1336,7 +1336,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Panthera onca (djur) | [Lärd benämning på jaguar](../scientia-creaturarum/jaguar.md#jaguar) |
 | Panthera pardus (djur) | [Lärd benämning på leopard](../scientia-creaturarum/leopard.md#leopard) |
 | Panthera tigris (djur) | [Lärd benämning på tiger](../scientia-creaturarum/tiger.md#tiger) |
-| Parākrama Samudra (plats) | [Sjö i Lanka, Taprobane: Stor uppdämd sjö som försörjer risfälten](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Parākrama Samudra (plats) | [Sjö på Lanka, Taprobane: Stor uppdämd sjö som försörjer risfälten](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Parī (varelse) | [Namnbruk och avgränsning: perier](../scientia-stirpium/perier.md#perier) |
 | Pariae (varelse) | [Lärd benämning på perier](../scientia-stirpium/perier.md#perier) |
 | Paris (plats) | [Stad i Frankrike: Broar, skolor och öar i Seine](../scientia-mundi/landatlas.md#frankrike) |
@@ -1367,7 +1367,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Polarhavets fångstfolk (kulturkrets) | [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
 | Polen (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#polens-furstendömen) |
 | Polens furstendömen (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#polens-furstendömen); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
-| Polonnaruwa (plats) | [Stad i Lanka, Taprobane: Palats, tempel och vattenreservoarer](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Polonnaruwa (plats) | [Stad på Lanka, Taprobane: Palats, tempel och vattenreservoarer](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Polska (språk eller skrift) | [Polens språk och samhällen](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
 | Polynesiska språk (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#35-öhavet-och-aotearoa) |
 | Popocatépetl (plats) | [Vulkan i Anáhuac och Mexikos högland: Vulkanhöjder ovan bördiga dalar](../scientia-mundi/landatlas.md#anáhuac-och-mexikos-högland) |
@@ -1443,7 +1443,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Rold Skov (plats) | [Skog i Danmark och Skåne: Skogsvägar över Jylland](../scientia-mundi/landatlas.md#danmark-och-skåne) |
 | Roldskogen (plats) | [Skog i Danmark och Skåne: Skogsvägar över Jylland](../scientia-mundi/landatlas.md#danmark-och-skåne) |
 | Rom (plats) | [Stad i Italiens städer och kyrkoland: Pilgrimer, antika ruiner och flodbroar](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
-| Roma (plats) | [By i Gotland: Kloster, jordbruk och mötesplats i inlandet](../scientia-mundi/landatlas.md#gotland); [Stad i Italiens städer och kyrkoland: Pilgrimer, antika ruiner och flodbroar](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
+| Roma (plats) | [By på Gotland: Kloster, jordbruk och mötesplats i inlandet](../scientia-mundi/landatlas.md#gotland); [Stad i Italiens städer och kyrkoland: Pilgrimer, antika ruiner och flodbroar](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
 | Romanska språk (språk eller skrift) | [Frankrike: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |
 | Romarnas rike (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Romarnas rike och grekiska land (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
@@ -1529,7 +1529,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Scientiae portatores aeris (varelse) | [Lärd benämning på vidyādharaer](../scientia-stirpium/vidyadhara.md#vidyādharaer) |
 | Seine (plats) | [Flod i Frankrike: Strandvägar och pråmleder](../scientia-mundi/landatlas.md#frankrike) |
 | Seirēn (varelse) | [Namnbruk och avgränsning: fågelsirener](../scientia-stirpium/sirener.md#fågelsirener) |
-| Selat Melaka (plats) | [Sund i Java och sundets öar: Sjöleder mellan halvö och ö](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Selat Melaka (plats) | [Sund på Java och sundets öar: Sjöleder mellan halvö och ö](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Selkie (varelse) | [Namnbruk och avgränsning: sälfolk](../scientia-stirpium/salfolk.md#sälfolk) |
 | Selva Lacandona (plats) | [Skog i Mayalanden: Regnskog och smala dalvägar](../scientia-mundi/landatlas.md#mayalanden) |
 | Senufospråk (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#25-guineaskogens-hov-och-marknader) |
@@ -1552,10 +1552,10 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Shibām (plats) | [By i Arabien: Tät bebyggelse över dalens odlingar](../scientia-mundi/landatlas.md#arabien) |
 | Shibam (plats) | [By i Arabien: Tät bebyggelse över dalens odlingar](../scientia-mundi/landatlas.md#arabien) |
 | Shiitisk islam (religion) | [Mesopotamien: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
-| Shinano (plats) | [Flod i Japans öar: Bergsvatten och odlingsslätter](../scientia-mundi/landatlas.md#japans-öar) |
-| Shinano-gawa (plats) | [Flod i Japans öar: Bergsvatten och odlingsslätter](../scientia-mundi/landatlas.md#japans-öar) |
-| Shirakawa (plats) | [By i Japans öar: Bergsby i en snörik dal](../scientia-mundi/landatlas.md#japans-öar) |
-| Shirakawa-gō (plats) | [By i Japans öar: Bergsby i en snörik dal](../scientia-mundi/landatlas.md#japans-öar) |
+| Shinano (plats) | [Flod på Japans öar: Bergsvatten och odlingsslätter](../scientia-mundi/landatlas.md#japans-öar) |
+| Shinano-gawa (plats) | [Flod på Japans öar: Bergsvatten och odlingsslätter](../scientia-mundi/landatlas.md#japans-öar) |
+| Shirakawa (plats) | [By på Japans öar: Bergsby i en snörik dal](../scientia-mundi/landatlas.md#japans-öar) |
+| Shirakawa-gō (plats) | [By på Japans öar: Bergsby i en snörik dal](../scientia-mundi/landatlas.md#japans-öar) |
 | Shīrāz (plats) | [Stad i Persien: Odlade dalar och poeter](../scientia-mundi/landatlas.md#persien) |
 | Shiraz (plats) | [Stad i Persien: Odlade dalar och poeter](../scientia-mundi/landatlas.md#persien) |
 | Shiva (gud) | [Gudagestalter, tempel och närvaro](../scientia-religionum/traditioner.md#17-hinduiska-tempeltraditioner-i-sydasien) |
@@ -1563,7 +1563,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Sídfolk (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/sidfolk.md#sídfolk); [Särskiljande kännetecken](../scientia-stirpium/sidfolk.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/sidfolk.md#samhälle-språk-och-färder) |
 | Sierra de Gredos (plats) | [Berg i Kastilien och León: Höga pass och skyddade dalar](../scientia-mundi/landatlas.md#kastilien-och-león) |
 | Sierra Nevada (plats) | [Berg i Granada: Höga pass över bevattnade dalar](../scientia-mundi/landatlas.md#granada) |
-| Sigtuna (plats) | [Stad i Svear och götar: Köpmän, kyrkor och bryggor vid Mälaren](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#sigtuna); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#från-erik-och-olof-till-biskoparnas-land) |
+| Sigtuna (plats) | [Stad i svearnas och götarnas land: Köpmän, kyrkor och bryggor vid Mälaren](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#sigtuna); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#från-erik-och-olof-till-biskoparnas-land) |
 | Sigurd Jorsalafar (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Sigurd Magnusson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Sigurd Markusfostre (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
@@ -1573,11 +1573,11 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Sijilmasa (plats) | [Stad i Maghrebs riken: Karavanernas oas vid ökenleden](../scientia-mundi/landatlas.md#maghrebs-riken) |
 | Sik (djur) | [Förekomst och försörjning i landskapitlet](../scientia-septentrionis/sapmi.md#natur-och-årets-gång) |
 | Sill (djur) | [Förekomst och försörjning i landskapitlet — Danmark och Skåne — Landskap och år](../scientia-septentrionis/danmark.md#landskap-och-år); [Förekomst och försörjning i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling) |
-| Simeto (plats) | [Flod i Sicilien: Flodslätt nedanför Etna](../scientia-mundi/landatlas.md#sicilien) |
+| Simeto (plats) | [Flod på Sicilien: Flodslätt nedanför Etna](../scientia-mundi/landatlas.md#sicilien) |
 | Simienbergen (plats) | [Berg i Etiopiens högland: Stup och höglandsstigar](../scientia-mundi/landatlas.md#etiopiens-högland) |
 | Sindhu (plats) | [Flod i Indiens riken: Båtleder mellan öken och åkrar](../scientia-mundi/landatlas.md#indiens-riken) |
 | Singaleser (folk) | [Lanka, Taprobane: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
-| Singhasari (plats) | [Stad i Java och sundets öar: Hovstad på den odlade högslätten](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Singhasari (plats) | [Stad på Java och sundets öar: Hovstad på den odlade högslätten](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Singhasari (rike) | [Java och sundets öar: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
 | Sinhala (språk eller skrift) | [Språkens bruk och regionala gemenskaper](../scientia-stirpium/manniskornas-hembygder.md#19-lankas-pagans-och-tai-bygdernas-klosterland) |
 | Sīr Daryā (plats) | [Flod i Transoxanien och oasvägarna: Bevattning längs stäppkanten](../scientia-mundi/landatlas.md#transoxanien-och-oasvägarna) |
@@ -1589,9 +1589,9 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Sjöfru (varelse) | [Namnbruk och avgränsning: sjörån](../scientia-stirpium/sjoran.md#sjörån) |
 | Sjörå (varelse) | [Namnbruk och avgränsning: sjörån](../scientia-stirpium/sjoran.md#sjörån) |
 | Sjörån (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/sjoran.md#sjörån); [Särskiljande kännetecken](../scientia-stirpium/sjoran.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/sjoran.md#samhälle-språk-och-färder) |
-| Skálholt (plats) | [By i Island: Biskopsgård, skola och gårdar](../scientia-mundi/landatlas.md#island) |
+| Skálholt (plats) | [By på Island: Biskopsgård, skola och gårdar](../scientia-mundi/landatlas.md#island) |
 | Skanör (plats) | [Sillhandel, avgifter och marknadsordning](../scientia-septentrionis/danmark.md#handelsleder-och-varor) |
-| Skara (plats) | [Stad i Svear och götar: Domkyrka och vägskäl på slätten](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Skara (plats) | [Stad i svearnas och götarnas land: Domkyrka och vägskäl på slätten](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Skogsfru (varelse) | [Namnbruk och avgränsning: skogsrån](../scientia-stirpium/skogsran.md#skogsrån) |
 | Skogsrå (varelse) | [Namnbruk och avgränsning: skogsrån](../scientia-stirpium/skogsran.md#skogsrån) |
 | Skogsrån (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/skogsran.md#skogsrån); [Särskiljande kännetecken](../scientia-stirpium/skogsran.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/skogsran.md#samhälle-språk-och-färder) |
@@ -1602,7 +1602,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Skåne (landskap) | [Tillhörighet och lokal ordning](../scientia-septentrionis/danmark.md#de-danska-landen); [Varuflöden, transit och färdvillkor](../scientia-septentrionis/farder-och-utbyte.md#de-stora-förbindelserna); [Tillhörighet och grannskap år 1280](../scientia-sueciae/inledning.md#bokens-land) |
 | Skånemarknaden (plats) | [Sillhandel, avgifter och marknadsordning](../scientia-septentrionis/danmark.md#handelsleder-och-varor) |
 | Skånska (språk eller skrift) | [Var och av vilka språket brukas](../scientia-septentrionis/tro-och-sed.md#människors-tal-och-skrift) |
-| Skänninge (plats) | [Stad i Svear och götar: Marknad och möten mellan färdvägar](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Skänninge (plats) | [Stad i svearnas och götarnas land: Marknad och möten mellan färdvägar](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Småfolket (varelse) | [Namnbruk och avgränsning: yunwi tsunsdi](../scientia-stirpium/yunwi-tsunsdi.md#yunwi-tsunsdi) |
 | Småland (landskap) | [Bygder och rikets lokala ordning](../scientia-sueciae/manniskor-och-vardag.md#bygd-tal-och-tillhörighet) |
 | Snowdon (plats) | [Berg i Wales: Höga pass och dimhöljda branter](../scientia-mundi/landatlas.md#wales) |
@@ -1622,14 +1622,14 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Spiritus sine carne (varelse) | [Lärd benämning på fria andar](../ars-magica-de-creaturis/fria-andar.md#fria-andar) |
 | Spöke (varelse) | [Namnbruk och avgränsning: spöken](../ars-magica-de-creaturis/spoken.md#spöken) |
 | Spöken (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/spoken.md#spöken) |
-| Śrī Pāda (plats) | [Berg i Lanka, Taprobane: Pilgrimsväg upp genom skogen](../scientia-mundi/landatlas.md#lanka-taprobane) |
+| Śrī Pāda (plats) | [Berg på Lanka, Taprobane: Pilgrimsväg upp genom skogen](../scientia-mundi/landatlas.md#lanka-taprobane) |
 | Stállu (varelse) | [Stor människolik motpart, skild från allmänna jättar](../scientia-septentrionis/sapmi.md#sed-språk-och-väsen) |
 | Stara Planina (plats) | [Berg i Balkans riken: Långa bergsryggar och trånga pass](../scientia-mundi/landatlas.md#balkans-riken) |
 | Staraja Ladoga (plats) | [By i Rus länder: Borg, bryggor och forngravar](../scientia-mundi/landatlas.md#rus-länder) |
 | Starr (växt) | [Växtmiljö eller odling i landskapitlet — Island — Landskap, levande ting och år](../scientia-septentrionis/island.md#landskap-levande-ting-och-år); [Växtmiljö eller odling i landskapitlet — Grönlands bygder och nordliga grannar — Naturen och året](../scientia-septentrionis/gronland.md#naturen-och-året) |
 | Stenkil (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Stjärnbergen (plats) | [Berg i Portugal: Snö och bergsbeten](../scientia-mundi/landatlas.md#portugal) |
-| Stockholm (plats) | [Stad i Svear och götar: Broar, handel och farleden mellan sjö och hav](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#stockholm) |
+| Stockholm (plats) | [Stad i svearnas och götarnas land: Broar, handel och farleden mellan sjö och hav](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#stockholm) |
 | Stonehenge (plats) | [Landmärke i England: Stenringar på öppen hed](../scientia-mundi/landatlas.md#england) |
 | Stora barriärrevet (plats) | [Rev i Söderlandet: Laguner, revkanaler och öar](../scientia-mundi/landatlas.md#söderlandet) |
 | Stora floden (plats) | [Flod i Pueblolanden: Bevattning och boplatser längs smala odlingsremsor](../scientia-mundi/landatlas.md#pueblolanden) |
@@ -1637,10 +1637,10 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Stora saltöknen (plats) | [Öken i Persien: Saltkrustor och glest mellan brunnarna](../scientia-mundi/landatlas.md#persien) |
 | Stora sandöknen (plats) | [Öken i Söderlandet: Sandryggar, buskar och avlägsna vattenhål](../scientia-mundi/landatlas.md#söderlandet) |
 | Stora Zimbabwe (plats) | [Stad i Södra Afrikas land: Stenmurar och handel med guld och boskap](../scientia-mundi/landatlas.md#södra-afrikas-land) |
-| Store Mosse (plats) | [Sankmark i Svear och götar: Spänger, torra öar och vilseledande dimma](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Store Mosse (plats) | [Sankmark i svearnas och götarnas land: Spänger, torra öar och vilseledande dimma](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Storpolen (land eller kartregion) | [Polens furstendömen: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
-| Stromboli (plats) | [Vulkan i Sicilien: Eldberg och sjömärke](../scientia-mundi/landatlas.md#sicilien) |
-| Strongyle (plats) | [Vulkan i Sicilien: Eldberg och sjömärke](../scientia-mundi/landatlas.md#sicilien) |
+| Stromboli (plats) | [Vulkan på Sicilien: Eldberg och sjömärke](../scientia-mundi/landatlas.md#sicilien) |
+| Strongyle (plats) | [Vulkan på Sicilien: Eldberg och sjömärke](../scientia-mundi/landatlas.md#sicilien) |
 | Strängnäs (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#strängnäs) |
 | Strömkarl (varelse) | [Namnbruk och avgränsning: näckar](../scientia-stirpium/nackar.md#näckar) |
 | Strömming (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Gotland — Mark, djur och årstid](../scientia-septentrionis/gotland.md#mark-djur-och-årstid); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete) |
@@ -1750,9 +1750,9 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Theravada (religion) | [Khmerernas land: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#asiens-östra-och-södra-land) |
 | Thessalonikē (plats) | [Hamn i Romarnas rike och grekiska land: Sjöhandel och vägar inåt Balkan](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Thessalonike (plats) | [Hamn i Romarnas rike och grekiska land: Sjöhandel och vägar inåt Balkan](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
-| Þingvallavatn (plats) | [Sjö i Island: Djup sjö nedanför tinget](../scientia-mundi/landatlas.md#island) |
-| Þingvellir (plats) | [Mötesplats i Island: Ting, rättstvister och sprickdalar](../scientia-mundi/landatlas.md#island) |
-| Þjórsá (plats) | [Flod i Island: Bred ström och svåra vad](../scientia-mundi/landatlas.md#island) |
+| Þingvallavatn (plats) | [Sjö på Island: Djup sjö nedanför tinget](../scientia-mundi/landatlas.md#island) |
+| Þingvellir (plats) | [Mötesplats på Island: Ting, rättstvister och sprickdalar](../scientia-mundi/landatlas.md#island) |
+| Þjórsá (plats) | [Flod på Island: Bred ström och svåra vad](../scientia-mundi/landatlas.md#island) |
 | Þorlákur (helgon) | [Helgonens förbindelser och nordiska kult](../scientia-septentrionis/tro-och-sed.md#kyrkans-land-och-de-äldre-makterna) |
 | Tian Shan (plats) | [Berg i Transoxanien och oasvägarna: Glaciärer och höga pass](../scientia-mundi/landatlas.md#transoxanien-och-oasvägarna) |
 | Tibern (plats) | [Flod i Italiens städer och kyrkoland: Vägen genom Rom till havet](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
@@ -1764,14 +1764,14 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Tigris (plats) | [Flod i Mesopotamien: Snabb ström, flottar och broar](../scientia-mundi/landatlas.md#mesopotamien) |
 | Tihany (plats) | [By i Ungern: Kloster och färjeläge på halvön](../scientia-mundi/landatlas.md#ungern) |
 | Tilimsān (plats) | [Stad i Maghrebs riken: Karavanhandel mellan kust och inland](../scientia-mundi/landatlas.md#maghrebs-riken) |
-| Tingvalla (plats) | [Mötesplats i Island: Ting, rättstvister och sprickdalar](../scientia-mundi/landatlas.md#island) |
+| Tingvalla (plats) | [Mötesplats på Island: Ting, rättstvister och sprickdalar](../scientia-mundi/landatlas.md#island) |
 | Tiskasjöberget (plats) | [Kopparbergets arbete och läge](../scientia-sueciae/platser.md#kopparberget) |
 | Tisza (plats) | [Flod i Ungern: Slingrande flod och vidsträckta våtmarker](../scientia-mundi/landatlas.md#ungern) |
 | Titicaca (plats) | [Sjö i Chimú och Andernas land: Öar, vassbåtar och höglandsfärder](../scientia-mundi/landatlas.md#chimú-och-andernas-land) |
-| Tiveden (plats) | [Skog i Svear och götar: Skogspassager mellan gömda sjöar](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Tiveden (plats) | [Skog i svearnas och götarnas land: Skogspassager mellan gömda sjöar](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Tjäder (djur) | [Förekomst och försörjning i landskapitlet](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar) |
 | Tlemcen (plats) | [Stad i Maghrebs riken: Karavanhandel mellan kust och inland](../scientia-mundi/landatlas.md#maghrebs-riken) |
-| Tobasjön (plats) | [Sjö i Java och sundets öar: Stor kalderasjö och öbygd](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
+| Tobasjön (plats) | [Sjö på Java och sundets öar: Stor kalderasjö och öbygd](../scientia-mundi/landatlas.md#java-och-sundets-öar) |
 | Toledo (plats) | [Stad i Kastilien och León: Klippstad omsluten av floden](../scientia-mundi/landatlas.md#kastilien-och-león) |
 | Tomma fjärdedelen (plats) | [Öken i Arabien: Väldiga dyner och långa vattenlösa sträckor](../scientia-mundi/landatlas.md#arabien) |
 | Tomtar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/tomtar.md#tomtar); [Särskiljande kännetecken](../scientia-stirpium/tomtar.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/tomtar.md#samhälle-språk-och-färder) |
@@ -1797,7 +1797,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Trädnymf (varelse) | [Namnbruk och avgränsning: dryader](../scientia-stirpium/dryader.md#dryader) |
 | Ts'ono'ot (plats) | [Landmärke i Mayalanden: Djup karstbrunn med underjordiskt vatten](../scientia-mundi/landatlas.md#mayalanden) |
 | Tsād (plats) | [Sjö i Mande och Sahels handelsland: Grunda vikar och vandrande strandlinjer](../scientia-mundi/landatlas.md#mande-och-sahels-handelsland) |
-| Tsaratanana (plats) | [Berg i Madagaskar: Skogiga höjder och branta floddalar](../scientia-mundi/landatlas.md#madagaskar) |
+| Tsaratanana (plats) | [Berg på Madagaskar: Skogiga höjder och branta floddalar](../scientia-mundi/landatlas.md#madagaskar) |
 | Tugu (varelse) | [Namnbruk och avgränsning: mandebele](../scientia-stirpium/mandebele.md#mandebele) |
 | Tugubele (varelse) | [Namnbruk och avgränsning: mandebele](../scientia-stirpium/mandebele.md#mandebele) |
 | Tulum (plats) | [Hamn i Mayalanden: Kuststad vid revets öppningar](../scientia-mundi/landatlas.md#mayalanden) |
@@ -1818,7 +1818,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Ubangi (plats) | [Flod i De stora skogslanden: Boplatser längs skogens vattenvägar](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
+| Ubangi (plats) | [Flod i de stora skogslanden: Boplatser längs skogens vattenvägar](../scientia-mundi/landatlas.md#de-stora-skogslanden) |
 | uKhahlamba (plats) | [Berg i Södra Afrikas land: Bergsväggar, grottor och höga beten](../scientia-mundi/landatlas.md#södra-afrikas-land) |
 | Ukko (gud) | [Skogens, vattnets och åskans makter](../scientia-septentrionis/finland.md#bruk-språk-och-väsen) |
 | Ulddát (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/ulddat.md#ulddát); [Särskiljande kännetecken](../scientia-stirpium/ulddat.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/ulddat.md#samhälle-språk-och-färder) |
@@ -1828,7 +1828,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Ungern (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#ungern); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
 | Ungerska (språk eller skrift) | [Ungern: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#östersjön-östra-rikena-och-västasien) |
 | Unicornis (varelse) | [Lärd benämning på enhörning](../ars-magica-de-creaturis/enhorning.md#enhörning) |
-| Uppsala (plats) | [Stad i Svear och götar: Biskopssäte vid ån och vägen till de gamla högarna](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Uppsala (plats) | [Stad i svearnas och götarnas land: Biskopssäte vid ån och vägen till de gamla högarna](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Upyr (varelse) | [Namnbruk och avgränsning: vampyrer](../scientia-stirpium/vampyrer.md#vampyrer) |
 | Urmiasjön (plats) | [Sjö i Persien: Saltvatten och öar](../scientia-mundi/landatlas.md#persien) |
 | Ursus arctos (djur) | [Lärd benämning på brunbjörn](../scientia-creaturarum/brunbjorn.md#brunbjörn) |
@@ -1865,10 +1865,10 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Varanasi (plats) | [Stad i Indiens riken: Pilgrimer och båtar vid flodtrapporna](../scientia-mundi/landatlas.md#indiens-riken) |
 | Vardar (plats) | [Flod i Romarnas rike och grekiska land: Flodslätt och övergångar](../scientia-mundi/landatlas.md#romarnas-rike-och-grekiska-land) |
 | Varg (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Danmark och Skåne — Landskap och år](../scientia-septentrionis/danmark.md#landskap-och-år); [Förekomst och försörjning i landskapitlet — Norge — Natur och årsväxling](../scientia-septentrionis/norge.md#natur-och-årsväxling); [Förekomst och försörjning i landskapitlet — Finlands kust och sjöland — Växtlighet, djur och årets arbete](../scientia-septentrionis/finland.md#växtlighet-djur-och-årets-arbete); [Förekomst och försörjning i landskapitlet — Sápmi — Natur och årets gång](../scientia-septentrionis/sapmi.md#natur-och-årets-gång); [Art, namnbruk och utseende](../scientia-creaturarum/varg.md#varg) |
-| Varnhem (plats) | [By i Svear och götar: Klosterby med gästhus och odlingar](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Varnhem (plats) | [By i svearnas och götarnas land: Klosterby med gästhus och odlingar](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Varulv (varelse) | [Namnbruk och avgränsning: varulvar](../scientia-stirpium/varulvar.md#varulvar) |
 | Varulvar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/varulvar.md#varulvar); [Särskiljande kännetecken](../scientia-stirpium/varulvar.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/varulvar.md#samhälle-språk-och-färder) |
-| Vatnajökull (plats) | [Glaciär i Island: Vidsträckt is och svarta sandfält](../scientia-mundi/landatlas.md#island) |
+| Vatnajökull (plats) | [Glaciär på Island: Vidsträckt is och svarta sandfält](../scientia-mundi/landatlas.md#island) |
 | Vattendrake (varelse) | [Namnbruk och avgränsning: österns vattendrakar](../ars-magica-de-creaturis/vattendrakar.md#österns-vattendrakar) |
 | Vattenherre (varelse) | [Namnbruk och avgränsning: vodjanojer](../scientia-stirpium/vodjanojer.md#vodjanojer) |
 | Venedig (plats) | [Hamn i Italiens städer och kyrkoland: Östad, skeppsvarv och lagunleder](../scientia-mundi/landatlas.md#italiens-städer-och-kyrkoland) |
@@ -1886,7 +1886,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Vildsvin (djur) | [Förekomst och försörjning i landskapitlet — Svearnas och götarnas rike — Skog, vatten och årets växlingar](../scientia-sueciae/land-och-ar.md#skog-vatten-och-årets-växlingar); [Förekomst och försörjning i landskapitlet — Danmark och Skåne — Landskap och år](../scientia-septentrionis/danmark.md#landskap-och-år); [Art, namnbruk och utseende](../scientia-creaturarum/vildsvin.md#vildsvin) |
 | Villarrica (plats) | [Vulkan i Söderns berg och gräsland: Eldberg över skog och sjöland](../scientia-mundi/landatlas.md#söderns-berg-och-gräsland) |
 | Vipera berus (djur) | [Lärd benämning på huggorm](../scientia-creaturarum/huggorm.md#huggorm) |
-| Visby (plats) | [Hamn i Gotland: Köpmansgårdar och hamnens varumagasin](../scientia-mundi/landatlas.md#gotland); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Visby (plats) | [Hamn på Gotland: Köpmansgårdar och hamnens varumagasin](../scientia-mundi/landatlas.md#gotland); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
 | Vishnu (gud) | [Gudagestalter, tempel och närvaro](../scientia-religionum/traditioner.md#17-hinduiska-tempeltraditioner-i-sydasien) |
 | Vita bergskedjan (plats) | [Berg i Chimú och Andernas land: Glaciärer och branta dalar](../scientia-mundi/landatlas.md#chimú-och-andernas-land) |
 | Vitera (varelse) | [Namnbruk och avgränsning: vittror](../scientia-stirpium/vittror.md#vittror) |
@@ -1901,11 +1901,11 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Volchov (plats) | [Flod i Rus länder: Vattenväg mellan Ilmen och Ladoga](../scientia-mundi/landatlas.md#rus-länder) |
 | Volga (plats) | [Flod i Tartariet och stäpprikena: Båtväg mellan skog och saltsjö](../scientia-mundi/landatlas.md#tartariet-och-stäpprikena) |
 | Vreta (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#vreta) |
-| Vulcano (plats) | [Vulkan i Sicilien: Rök och heta källor på ön](../scientia-mundi/landatlas.md#sicilien) |
+| Vulcano (plats) | [Vulkan på Sicilien: Rök och heta källor på ön](../scientia-mundi/landatlas.md#sicilien) |
 | Vulpes mutabiles (varelse) | [Lärd benämning på ensvansade rävfolk](../scientia-stirpium/ravfolk.md#ensvansade-rävfolk) |
 | Vulpes novem caudarum (varelse) | [Lärd benämning på niosvansade rävfolk](../scientia-stirpium/niosvansade-ravfolk.md#niosvansade-rävfolk) |
 | Väktaren (äventyrsväsen) | [Den lokala andens profil och gränser](../ars-narrandi/aventyr/klockan-under-vadstallet.md#vadställets-väktare) |
-| Vänern (plats) | [Sjö i Svear och götar: Överfarter, fiske och stormutsatta stränder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Vänern (plats) | [Sjö i svearnas och götarnas land: Överfarter, fiske och stormutsatta stränder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Västerbygden (landskap) | [Båda bygdernas läge på Grönlands västsida](../scientia-septentrionis/gronland.md#fjordgårdar-och-fångstfolk) |
 | Västergötland (landskap) | [Bygder och rikets lokala ordning](../scientia-sueciae/manniskor-och-vardag.md#bygd-tal-och-tillhörighet) |
 | Västerlandens flodriken (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#västerlandens-flodriken); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#västerlanden-och-de-stora-haven) |
@@ -1917,7 +1917,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Västra Ghats (plats) | [Berg i Indiens riken: Regnskogar och branta pass mot kusten](../scientia-mundi/landatlas.md#indiens-riken) |
 | Vättar (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/vattar.md#vättar); [Särskiljande kännetecken](../scientia-stirpium/vattar.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/vattar.md#samhälle-språk-och-färder) |
 | Vätte (varelse) | [Namnbruk och avgränsning: vättar](../scientia-stirpium/vattar.md#vättar) |
-| Vättern (plats) | [Sjö i Svear och götar: Djupa vatten mellan branta skogsbygder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
+| Vättern (plats) | [Sjö i svearnas och götarnas land: Djupa vatten mellan branta skogsbygder](../scientia-mundi/landatlas.md#svear-och-götar); [Terräng, färdhinder och lokal kunskap](../scientia-sueciae/platser.md#skogar-vatten-och-utmarker) |
 | Växjö (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#växjö) |
 
 (namn-w)=
@@ -2031,7 +2031,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Östafrikas kust och inland (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#östafrikas-kust-och-inland); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Österbygden (landskap) | [Båda bygdernas läge på Grönlands västsida](../scientia-septentrionis/gronland.md#fjordgårdar-och-fångstfolk) |
 | Östergötland (landskap) | [Bygder och rikets lokala ordning](../scientia-sueciae/manniskor-och-vardag.md#bygd-tal-och-tillhörighet) |
-| Österns skogar (plats) | [Skog i Madagaskar: Fuktiga skogar längs bergskusten](../scientia-mundi/landatlas.md#madagaskar) |
+| Österns skogar (plats) | [Skog på Madagaskar: Fuktiga skogar längs bergskusten](../scientia-mundi/landatlas.md#madagaskar) |
 | Österns skrivarsäten och risland (kulturkrets) | [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
 | Österns vattendrakar (varelse) | [Art, namnbruk och utseende](../ars-magica-de-creaturis/vattendrakar.md#österns-vattendrakar) |
 | Österrike (land eller kartregion) | [Romerska riket: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |

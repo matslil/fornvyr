@@ -44,7 +44,7 @@ Håret har en pärlglans som skiftar genom flera färger; andedräkten doftar sv
 
 ## Det förunderliga
 
-Skenverk och fördold närvaro hör till vissa periers gåvor. Andra lär läkande eller vävar kunskap genom musik. Ingen peri får därav tillgång till varje människa som drömmer om henne. En vingad gestalt kan vara en verklig kropp eller ett sken; den resande måste skilja dessa innan han sätter sitt hopp till en flykt.
+Skenverk och fördold närvaro hör till vissa periers gåvor. Andra lär läkande eller väver kunskap genom musik. Ingen peri får därav tillgång till varje människa som drömmer om henne. En vingad gestalt kan vara en verklig kropp eller ett sken; den resande måste skilja dessa innan han sätter sitt hopp till en flykt.
 
 ## Samhälle, språk och färder
 

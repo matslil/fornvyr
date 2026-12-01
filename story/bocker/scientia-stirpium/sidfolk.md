@@ -34,7 +34,7 @@ Kvinna.
 
 ## Kännetecken och lynne
 
-Síd-folkets resande bär ofta en människolik gestalt. Deras kläder kan visa rikedom, men en enkel mantel kan också dölja ett sändebud. En hövding, spelman och boskapsvakt har skilda värv. De skall inte alla kallas gudar därför att människan känner äldre berättelser om deras högar.
+Sídfolkets resande bär ofta en människolik gestalt. Deras kläder kan visa rikedom, men en enkel mantel kan också dölja ett sändebud. En hövding, spelman och boskapsvakt har skilda värv. De skall inte alla kallas gudar därför att människan känner äldre berättelser om deras högar.
 
 Gästning, gåva och löfte kan föra en besökare nära dem. Det som erbjuds kan vara gott och likväl få följder: ett gästabud tar tid, ett vittne behövs till en överenskommelse och den som lämnar sitt hem får inte anta att alla väntar. Fråga vem som lovar och vad återfärden kräver.
 
@@ -44,7 +44,7 @@ Rundade öron skiljer dem från alverna. I vardera ögats iris står en tunn gul
 
 ## Det förunderliga
 
-De kunniga kan förändra sken, stämma sinnen och nå minnen genom saker. En högingång kan leda till en verklig sal eller vara en särskild passage till annan boning. Att vara född bland síd-folk ger inte makt att öppna alla sådana vägar. Ett löfte binder genom det konkreta förbundet, inte genom varje hövlig fras.
+De kunniga kan förändra sken, stämma sinnen och nå minnen genom saker. En högingång kan leda till en verklig sal eller vara en särskild passage till annan boning. Att vara född bland sídfolk ger inte makt att öppna alla sådana vägar. Ett löfte binder genom det konkreta förbundet, inte genom varje hövlig fras.
 
 ## Samhälle, språk och färder
 

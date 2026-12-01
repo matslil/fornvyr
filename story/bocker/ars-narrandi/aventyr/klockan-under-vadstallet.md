@@ -35,7 +35,7 @@ Zoner: **bystranden**, **färjan mitt i strömmen**, **den motsatta stranden**. 
 
 Låt varje spelare först beskriva en insats. Exempel:
 
-- Hoppa till färjan: Smidighet mot +3. Misslyckande lämnar personen på broresten och förlorar tid; vid erbjuden framgång till stort pris kan hen hamna i vattnet och ta 2 kroppslig skada.
+- Hoppa till färjan: Smidighet mot +3. Vid ett misslyckande blir personen kvar på broresten och förlorar tid; vid erbjuden framgång till stort pris kan hen hamna i vattnet och ta 2 kroppslig skada.
 - Säkra en lina: Hantverk eller Färdas mot +2, Skapa övertag. **Säker väg över strömmen** hjälper andra.
 - Stabilisera den sjuka: Läkekonst mot +2, Övervinna. Framgång gör henne möjlig att flytta säkert. Annars behövs bättre skydd eller hjälp; ett enda misslyckande dödar henne inte.
 - Tala med rösten: den hörs redan, så ingen magisk tillåtelse krävs för samtal. Vältalighet mot +2 kan vinna en stunds stillhet om erbjudandet är begripligt för väktaren.
@@ -69,7 +69,7 @@ En annan lösning får fungera om den angriper ett faktiskt förhållande i situ
 
 ## Tre färdiga rollpersoner
 
-Alla har påfyllning 3, tre ödespoäng vid första mötet och konsekvensplatser 2/4/6. Alla onämnda färdigheter är 0. Använd [rollformuläret](../../ars-ludendi/rollformular.md) och låt spelarna justera relationerna tillsammans.
+Alla har påfyllning 3, tre ödespoäng vid första mötet och konsekvensplatser 2/4/6. Alla färdigheter som inte nämns är 0. Använd [rollformuläret](../../ars-ludendi/rollformular.md) och låt spelarna justera relationerna tillsammans.
 
 ### Liv, färdledare
 

@@ -34,7 +34,7 @@ Kvinnor sköter betydande delar av förråd, mjölkhushållning, textilarbete oc
 
 Giftermål angår de berörda och deras fränder, egendom och framtida barn. Kyrkan kräver ett giltigt samtycke och förbjuder vissa närskyldas förbund; familjer kan likväl lägga hårt tryck på den som skall gifta sig. Trohet, erkänd börd och gott rykte väger tungt. Den som bryter mot ordningen riskerar bot, förlorat anseende och uteslutning ur det skydd som ett hushåll ger.
 
-Tinget är en plats för rätt, kungörelser och uppgörelser. Där väger vittnen, ed och känd ställning. En främling utan släkt eller värd behöver någon som går i god för honom. Fria män har större utrymme än ofria, men också bland fria skiljer rikedom och följe. Kyrkan, kungen och lokala mäktiga kan konkurrera om vem som får döma.
+Tinget är en plats för rätt, kungörelser och uppgörelser. Där väger vittnen, ed och känd ställning. En främling utan släkt eller värd behöver någon som går i god för honom. Fria män har större utrymme än ofria, men också bland fria skapar rikedom och följe skillnader. Kyrkan, kungen och lokala mäktiga kan konkurrera om vem som får döma.
 
 ## Gästning, fred och vardag
 
@@ -56,7 +56,7 @@ Julen förenar kyrkofest och gästning. Fastan kräver återhållsamhet; påsken
 | Norska och västnorrönt tal | I Norge, på Island, Färöarna och bland Grönlands nordbor; avståndet märks i uttal och ordförråd. |
 | Finska, tavastiska och karelska tal | I östra havets kust- och sjöbygder; ingen ensam form råder över alla dessa land. |
 | Samiska tal | Hos samiska samhällen över mycket stora avstånd. En tolk från kusten kan behöva hjälp längre inåt land. |
-| Lågtyska | Bland många köpmän, hantverkare och deras hushåll i nordens handelsstäder. |
+| Lågtyska | Bland många köpmän, hantverkare och deras hushåll i Nordens handelsstäder. |
 | Latin | I kyrkans böcker, brev och lärdom; inte varje präst behärskar det lika väl, och de flesta bönder talar det inte. |
 | Östslaviska tal | Hos köpmän och resande från Rus och längs östra handelsförbindelserna. |
 

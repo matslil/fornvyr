@@ -36,7 +36,7 @@ Kvinna.
 
 Sjörået stiger upp där båten dragits i land och vet ofta vilka nät som ligger över en gammal passage. Varningen kan rädda fiskaren eller vara början på en svår förhandling. Rätten över en vik är inte rätt över varje människa som färdas där.
 
-En sjöfru kan söka handel, en sjöman efterfråga vittnen till ett brutet förbund. Båda behöver veta hur människornas nya kvarn ändrar vattnet. Deras utseende ger dem inga färdiga svar.
+En sjöfru kan söka handel, ett annat sjörå efterfråga vittnen till ett brutet förbund. Båda behöver veta hur människornas nya kvarn ändrar vattnet. Deras utseende ger dem inga färdiga svar.
 
 ## Så känner den lärde igen släktet
 

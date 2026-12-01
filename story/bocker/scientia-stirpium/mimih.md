@@ -40,7 +40,7 @@ Här beskriver jag en kroppslig vandrare som tar sig fram där en bredare männi
 
 ## Så känner den lärde igen släktet
 
-Kroppen och lemmarna är så smala i förhållande till längden att revben och leder tycks tecknade med en tunn pensel. Fingrarna är mycket långa. Denna hela kroppsbyggnad, inte en mager människas enskilda drag, gör bergens smala folk igenkännbart.
+Kroppen och lemmarna är så smala i förhållande till längden att revben och leder tycks tecknade med en tunn pensel. Fingrarna är mycket långa. Hela denna kroppsbyggnad, inte en mager människas enskilda drag, gör bergens smala folk igenkännbart.
 
 ## Det förunderliga
 
@@ -48,7 +48,7 @@ Kroppens smalhet förklarar många passager men inte färd genom obruten sten. E
 
 ## Samhälle, språk och färder
 
-Språk och förbindelser hör till den egna platsen och dess grannar. En vandrande lärare kan behöva finna någon som fört bort ett anförtrott föremål eller hjälpa ett besläktat hushåll. Kamraternas kännedom om andra färdleder gör dem betydelsefulla även för den skickligaste bergsbo.
+Språk och förbindelser hör till den egna platsen och dess grannar. En vandrande lärare kan behöva finna någon som fört bort ett anförtrott föremål eller hjälpa ett besläktat hushåll. Kamraternas kännedom om andra färdleder gör dem betydelsefulla även för den skickligaste bergsbon.
 
 ```{admonition} Regelruta
 :class: creature-rules

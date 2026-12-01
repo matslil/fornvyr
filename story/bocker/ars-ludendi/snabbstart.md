@@ -37,9 +37,9 @@ Detta är spelets viktigaste samarbete: gör något som hjälper en annan, och l
 
 ## Problem ger nya möjligheter
 
-Liv har också **Överger aldrig någon i vattnet**. Spelledaren erbjuder ett ödespoäng om hon stannar för en strandsatt främling och därmed låter sabotören komma undan. Liv väljer om hon vill ha den komplikationen. Ett nej kostar inget i Fornvyr.
+Liv har också **Överger aldrig någon i vattnet**. Spelledaren erbjuder en ödespoäng om hon stannar för en strandsatt främling och därmed låter sabotören komma undan. Liv väljer om hon vill ha den komplikationen. Ett nej kostar inget i Fornvyr.
 
-Ett misslyckat slag ger däremot inte automatiskt poäng. Förlorad tid, uppmärksammade vakter och en förstörd bro är följder av vad som hänt.
+Ett misslyckat slag ger däremot inte automatiskt poäng. Förlorad tid, vaksamma vakter och en förstörd bro är följder av vad som hänt.
 
 ## Om du blir träffad
 

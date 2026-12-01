@@ -18,4 +18,4 @@ Människors fördomar ger ingen säker kunskap om främmande folk. Varje samhäl
 
 Börja med en lokal plats och två personer som vill olika saker. En helgedom kan vara ett hem, ett ansvar och en maktfråga samtidigt. Den som ber om hjälp behöver förstå vilka relationer som berörs.
 
-Två traditioner kan skydda mot samma väsen på olika sätt. Den ena förhandlar, den andra avgränsar och en tredje bryter ett band. Använd [magireglerna](../ars-magica-de-usu/magi.md) för handlingen och låt platsens människor och väsen ge den betydelse.
+Olika traditioner kan skydda mot samma väsen på olika sätt. Den ena förhandlar, den andra avgränsar och en tredje bryter ett band. Använd [magireglerna](../ars-magica-de-usu/magi.md) för handlingen och låt platsens människor och väsen ge den betydelse.

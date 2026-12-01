@@ -64,6 +64,10 @@ AI har på användarens beställning flyttat och omarbetat spelbara släkten til
 
 AI har efter användarens korrigering ersatt könsbeskrivningar i 77 porträtt med korta sammanfattningar av deras redan etablerade utseende och rensat motsvarande bildtexter och löptext. Bilder och spelregler har behållits; porträttmallen och underlaget har uppdaterats.
 
+## Språkgranskning av alla spelböcker 2026-12-01
+
+På användarens beställning har AI granskat de tretton spelböckernas svenska grammatik och ordval, rättat språkfel och oklara syftningar samt samordnat berörd text i porträttöversikt, ordregister och kartans platsbeskrivningar. Den lärda berättarrösten har behållits. [Granskningsunderlaget](knowledge/sprakgranskning-spelbocker.md) anger basrevision, metod, rättelser, tekniska kontroller och begränsningar. Arbetet är AI-författade rättelser och egen granskning; ingen mänsklig språkexpert, historisk expertgranskning eller provspelning påstås.
+
 ## Sveriges bilder, titlar och yrken 2026-12-01
 
 Efter användarens precisering har AI också undersökt skeppsbefäl och frälse, skrivit en separat ombordtabell och fördjupat svenska och utländska värdigheter samt uppdaterat ordregistret. [Kompletteringsunderlaget](knowledge/sjofart-och-fralse-1280.md) redovisar källor, regional extrapolering och faktisk granskning.

@@ -40,7 +40,7 @@ Skämt kan ställa till skada när den som flyttar en rem inte förstår ryttare
 
 ## Så känner den lärde igen släktet
 
-En vuxen är knappt högre än en människas tumme, med gammalt ansikte, skrynklig hud och mycket små människolika händer. Till och med vättens barn verkar stora bredvid henne. Ingen vinge bär kroppen.
+En vuxen är knappt högre än en människas tumme, med gammalt ansikte, skrynklig hud och mycket små människolika händer. Till och med vättens barn verkar stora bredvid honom. Ingen vinge bär kroppen.
 
 ## Det förunderliga
 
@@ -61,7 +61,7 @@ De lär lokalt engelskt tal och kan känna en gårds vägar genom väggspringor.
 
 **Handlingar:** Platsens vittne och Skenverk. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
-**Att möta varelsen:** Små fotspår går genom spilled mjöl mot en säck med avskuren söm. Hjälp husets gäst ut ur den fälla som satts för möss och fråga vad som hänt.
+**Att möta varelsen:** Små fotspår går genom spillt mjöl mot en säck med avskuren söm. Hjälp husets gäst ut ur den fälla som satts för möss och fråga vad som hänt.
 
 **Som rollperson:** Bestäm transport och räckvidd före spel. Du kan inte svinga människovapen eller öppna en tung dörr med liten hand. Välj tre snäva gåvor eller yrkesförmågor; storleken ger inga gratis bonusar. Skriv **Jag hörde löftet som de stora förnekar**. Följ [rollpersonsskapandet](../ars-ludendi/spela-ett-vasen.md) med egna färdigheter, fem fakta och tre förmågor.
 ```

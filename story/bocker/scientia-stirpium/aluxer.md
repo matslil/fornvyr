@@ -40,7 +40,7 @@ Här beskriver jag en kroppslig alux med egen vilja. Den lerfigur som kan höra 
 
 ## Så känner den lärde igen släktet
 
-Den vuxne är liten, med ett ovanligt stort huvud och nästan hårlös hjässa; öronen har en utvikt, bladformad kant. Händer och fötter är människolika och framåtriktade. Barnets gestalt kan likna deras storlek men inte dessa vuxna proportioner.
+Den vuxne är liten, med ett ovanligt stort huvud och nästan hårlös hjässa; öronen har en utvikt, bladformad kant. Händer och fötter är människolika och framåtriktade. Ett barn kan vara lika litet men har inte dessa vuxna proportioner.
 
 ## Det förunderliga
 

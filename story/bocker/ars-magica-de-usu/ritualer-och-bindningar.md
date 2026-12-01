@@ -83,7 +83,7 @@ När verkan upphör finns vanliga följder kvar. Ett sår behöver vård, ett br
 
 Gruppen vill hålla en vadställesande borta från färjan under en överfart, som räknas som en scen. Siv har **Väktarens gräns**. Skydd för en grupp i en zon ger utvidgad magi, grundmotstånd +4. Gruppen får en ostörd förberedelsescen och erbjuder en värdefull silverring som andens motpart accepterar; ringen förbrukas när ritualen inleds.
 
-Liv knyter ett rep med kläppar runt färjan och skapar **Gränsen hörs även i dimman**, med ett fritt användande. Siv har Vävkunskap +3 och slår +, 0, 0, −: summa 0 och resultat 3. Anden försvarar sig med Vilja +2 och tärningssumma +1, alltså 3. Motståndet blir högsta av 4 och 3: **4**.
+Liv knyter ett rep med kläppar runt färjan och skapar **Gränsen hörs även i dimman**, med ett fritt användande. Siv har Vävkunskap +3 och slår +, 0, 0, −: summa 0 och resultat 3. Anden försvarar sig med Vilja +2 och tärningssumma +1, alltså 3. Motståndet blir det högsta av 4 och 3: **4**.
 
 Siv använder repet för +2 och får resultat **5**, marginal **1**. Handlingen är Skapa övertag: **Anden kan inte korsa färjans märkta gräns** uppstår med ett fritt användande. Effekten är verklig även efter att användandet är slut. Den upptar en av Sivs två platser, varar överfartsscenen och bryts om det sammanhängande repet kapas. Anden kan fortfarande förhandla, påverka vattnet utanför eller försöka få någon att kapa repet. Skydd till soluppgången skulle dessutom utvidga varaktigheten och därför kräva stor magi.
 

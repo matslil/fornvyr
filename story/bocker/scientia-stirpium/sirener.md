@@ -48,7 +48,7 @@ Vingarna bär i fri luft och kräver utrymme. Lockton är en annan gåva; den tv
 
 ## Samhälle, språk och färder
 
-Greker och latinska sjöfarare kan föra språk till öarna. Fötter och näbb kan hantera vissa små föremål, men resande behöver hjälp med finare handarbete. Ett bud, en förlorad häckningsplats eller ett fredsförslag kan föra sirenen till gruppen.
+Greker och latinska sjöfarare kan föra språk till öarna. Fötter och mun kan hantera vissa små föremål, men resande behöver hjälp med finare handarbete. Ett bud, en förlorad häckningsplats eller ett fredsförslag kan föra sirenen till gruppen.
 
 ```{admonition} Regelruta
 :class: creature-rules

@@ -30,7 +30,7 @@ Kvinna i människohamn.
 
 **Namn och bygder:** Mujina hörs i Japans grävlingsberättelser, bland annat i Echigos bygder. Även tanuki kan där och i andra bygder kallas så; namnet ensamt anger därför inte arten. Här avses grävlingarnas art; namnets hembygd måste alltid efterfrågas.
 
-**Typiskt utseende:** Grävlinghamnen har lång nos, mörka ansiktsränder och kort svans. I människohamn finns smala pälsstråk kvar över tinningar och kinder.
+**Typiskt utseende:** Grävlingshamnen har lång nos, mörka ansiktsränder och kort svans. I människohamn finns smala pälsstråk kvar över tinningar och kinder.
 
 ## Kännetecken och lynne
 
@@ -40,7 +40,7 @@ Ett fyndigt sken kan få människor att gå fel, men det kan också skydda ett h
 
 ## Så känner den lärde igen släktet
 
-Djurhamnen har lång grävlingnos, kort svans och två längsgående mörka ansiktsränder. I människohamn sitter samma ränder som smala pälsstråk från hårfäste över tinning till kind. Tanukins breda ögonmask är en annan teckning.
+Djurhamnen har lång grävlingsnos, kort svans och två längsgående mörka ansiktsränder. I människohamn sitter samma ränder som smala pälsstråk från hårfäste över tinning till kind. Tanukins breda ögonmask är en annan teckning.
 
 ## Det förunderliga
 

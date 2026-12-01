@@ -36,7 +36,7 @@ Havet håller många västkuster öppna när inlandets sjöar bär släde. Vinte
 
 Världskartans streck anger förbindelser, inte löften om jämn väg. Den som far mellan Oslo och Bergen möter bergspass och omlastning; den som för gods från Vänern till havet måste förbi älvens fall. En hamn kan ligga nära en annan och ändå hållas skild från den av motvind i många dagar.
 
-<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg">Här kan hela världskartan betraktas.</a> [Landsbladen](../scientia-mundi/landatlas.md) visar nordens platser och vatten. I följande kapitel anges vad som möter den som stiger iland.
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg">Här kan hela världskartan betraktas.</a> [Landsbladen](../scientia-mundi/landatlas.md) visar Nordens platser och vatten. I följande kapitel anges vad som möter den som stiger iland.
 
 ## Nordens kartblad
 

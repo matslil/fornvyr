@@ -74,7 +74,7 @@ Räkna färdighet + tärningssumma + relevanta bonusar. Jämför med motståndet
 
 Försvar jämförs direkt med den andres resultat enligt [grundreglerna](../ars-ludendi/grundregler.md#välj-en-av-fyra-handlingar). Där finns också utfallen för övertag på ett redan känt faktum. Ett fritt användande är ett kostnadsfritt +2 eller omslag när faktumet hjälper. En tillfällig fördel ger samma hjälp en gång och försvinner sedan, senast vid scenens slut.
 
-**Exempel:** du skapar **Dörren hålls av en skyddsruna** med ett fritt användande. När användandet är slut finns skyddet kvar så länge dess villkor gäller. Det ger ingen automatisk +2 varje gång någon försöker öppna dörren. En inkräktare måste däremot fortfarande hantera den verkliga spärren. Vid lika på skapelseslaget får du bara en tillfällig fördel, exempelvis **Runan bromsar öppningen**, som kan hjälpa någon att hinna ingripa.
+**Exempel:** du skapar **Dörren hålls av en skyddsruna** med ett fritt användande. När användandet är slut finns skyddet kvar så länge dess villkor gäller. Det ger ingen automatisk bonus på +2 varje gång någon försöker öppna dörren. En inkräktare måste däremot fortfarande hantera den verkliga spärren. Vid lika på skapelseslaget får du bara en tillfällig fördel, exempelvis **Runan bromsar öppningen**, som kan hjälpa någon att hinna ingripa.
 
 En formulering som **Min eviga slav** får inte ersätta en hel konflikt. Skydd, tvång och förvandling ska ha den avtalade gränsen, varaktigheten och möjligheten att påverkas. Regler för ankare och upphörande finns i [Ritualer och bestående magi](ritualer-och-bindningar.md#det-som-blir-kvar).
 

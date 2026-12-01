@@ -48,7 +48,7 @@ Flyktens kraft ligger i kroppen. Ögats bedrägeri är en annan sak och behöver
 
 ## Samhälle, språk och färder
 
-De talar bygdens språk och lärdom från dem de mött. En utsänd elev kan resa för att gottgöra ett angrepp, pröva ett löfte eller finna en försvunnen lärare. Kamrater på marken behövs där bud måste framföras öppet och avtal hållas över tid.
+De talar bygdens språk och lär av dem de mött. En utsänd elev kan resa för att gottgöra ett angrepp, pröva ett löfte eller finna en försvunnen lärare. Kamrater på marken behövs där bud måste framföras öppet och avtal hållas över tid.
 
 ```{admonition} Regelruta
 :class: creature-rules

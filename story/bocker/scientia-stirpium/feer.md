@@ -44,7 +44,7 @@ Pupillen är en stående romb, omgiven av en opalskimrande iris. Öronen är run
 
 ## Det förunderliga
 
-De lärda bland dem känner sken, läkande och band. Kunskap kan läras vidare, men en helande hand ger inte makt att väcka varje död. En fés mänskliga följeslagare blir inte ett nytt väsen genom att ta emot ett smycke. Förbundets person och föremålets verkan måste hållas isär.
+De lärda bland dem känner sken, läkande och band. Kunskap kan läras ut, men en helande hand ger inte makt att väcka varje död. En fés mänskliga följeslagare blir inte ett nytt väsen genom att ta emot ett smycke. Förbundets person och föremålets verkan måste hållas isär.
 
 ## Samhälle, språk och färder
 

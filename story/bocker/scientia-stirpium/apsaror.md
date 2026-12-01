@@ -28,7 +28,7 @@ Kvinna.
 
 Apsaran rör sig med en dansares vana men är mer än den dans betraktaren vill se. Hon kan vara lärare, budbärare, förhandlare eller någon som lämnat sin tjänst. Smycken och klädnad kan visa hem och värv; skönhet är ingen förklaring till lydnad och ingen rätt för en åskådare att bestämma över henne.
 
-I skilda heliga följen har rörelse, musik och närvaro olika innebörd. De flygande gestalter som i öster kallas feitian eller hiten har sina egna sammanhang; deras bilder gör inte alla sådana personer till samma släkt. Den som anlitar en skicklig dansare bör kunna säga vilket uppdrag som faktiskt avtalats.
+I skilda heliga följen har rörelse, musik och närvaro olika innebörd. De flygande gestalter som i öster kallas feitian eller hiten har sina egna sammanhang; deras bilder gör inte alla sådana personer till samma släkte. Den som anlitar en skicklig dansare bör kunna säga vilket uppdrag som faktiskt avtalats.
 
 ## Så känner den lärde igen släktet
 
@@ -36,7 +36,7 @@ Huden har rinnande vattens genomskinliga glans, tydligast över händer och skul
 
 ## Det förunderliga
 
-Dansen kan bära sken eller föra kroppen genom luften. Dessa är skilda verk. Den som låter en mantel se ut som ett moln skapar inte därför ett bärande moln för sina vänner. En guds uppdrag kan bära större kraft, men den enskilda resandes egen konst är fortfarande avgränsad.
+Dansen kan bära sken eller föra kroppen genom luften. Dessa är skilda verk. Den som låter en mantel se ut som ett moln skapar inte därför ett bärande moln för sina vänner. En guds uppdrag kan bära större kraft, men den enskilda resandens egen konst är fortfarande avgränsad.
 
 ## Samhälle, språk och färder
 

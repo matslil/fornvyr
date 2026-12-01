@@ -6,7 +6,7 @@ I de nordiska gårdsbygderna ger jord, släkt och gott namn tyngd åt människan
 
 Tinget, kyrkan och marknaden ger återkommande möten utanför gården. Där byts nyheter, avtal och äktenskapsförslag; där blir en förolämpning känd. Nordiska tungomål hjälper många över gränserna, men finska och samiska språk kräver andra kunskaper. Latin förbinder de lärda kyrkomiljöerna och lågtyska flera av hamnarnas köpmän.
 
-De nordiska kungarna och biskoparna tillhör den latinska kyrkans värld. Söndag, dop, vigsel, fasta och jordfästning känns igen över stora avstånd. Ändå skiljer helgonfester, rätt, avgifter och hushållsseder mellan bygderna. Att en resande har varit gäst i Danmark ger honom ingen rätt att befalla i en norsk gård.
+De nordiska kungarna och biskoparna tillhör den latinska kyrkans värld. Söndag, dop, vigsel, fasta och jordfästning känns igen över stora avstånd. Ändå skiljer sig helgonfester, rätt, avgifter och hushållsseder mellan bygderna. Att en resande har varit gäst i Danmark ger honom ingen rätt att befalla i en norsk gård.
 
 ## Landens skilda ordningar
 
@@ -22,7 +22,7 @@ De nordiska kungarna och biskoparna tillhör den latinska kyrkans värld. Sönda
 
 ## Kyrkans vägar går över kungarnas
 
-Lunds ärkebiskop har sitt säte i Danmark, Nidaros i Norge och Uppsala i Sverige. Men Jämtlands kyrkliga band går mot Uppsala medan kungens rätt går mot Norge. En präst kan därför lyda en annan överordnad än den som mottar bygdens kungsskatt. Fråga vilken sak som skall avgöras innan du väljer herre att uppsöka.
+Ärkebiskoparna i Lund, Nidaros och Uppsala har sina säten i Danmark, Norge respektive Sverige. Men Jämtlands kyrkliga band går mot Uppsala medan kungens rätt går mot Norge. En präst kan därför lyda en annan överordnad än den som mottar bygdens kungsskatt. Fråga vilken sak som skall avgöras innan du väljer herre att uppsöka.
 
 Finlands västra kyrkor hör till det latinska kyrkolivet; österut finns ortodoxa förbindelser genom karelska bygder och Novgorod. Samiska och finska heliga bruk lever i hushåll och vid särskilda platser. Den som bär ett kors har inte därmed upphört att känna rädsla eller vördnad för vattnets och skogens makter.
 

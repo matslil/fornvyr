@@ -10,7 +10,7 @@ Birka på Björkö samlade varor och resande under århundradena före vår tid.
 
 Med Erik Segersäll och Olof Skötkonung vid slutet av 900-talet börjar den följd som jag kan föra vidare genom rikets senare kungar. Olofs dop och myntning knöt kungens ställning till kristna förbindelser och Sigtunas nya roll. Hans efterträdare rådde över bygder som inte alltid lydde dem lika villigt.
 
-Under 1000- och 1100-talen växte kyrkor, biskopssäten och kloster. Kristnandet gick genom hushåll, stormän och kungar, med motstånd och återfall där makten streds om. Sverkers och Eriks släkter tävlade om kronan. Alvastra och Nydala, därefter Varnhem, blev bestående klostermiljöer. Ärkebiskopsstolen i Uppsala från 1164 gav den svenska kyrkan en egen högsta nordlig företrädare under påven.
+Under 1000- och 1100-talen växte kyrkor, biskopssäten och kloster. Kristnandet gick genom hushåll, stormän och kungar, med motstånd och återfall där det streds om makten. Sverkers och Eriks släkter tävlade om kronan. Alvastra och Nydala, därefter Varnhem, blev bestående klostermiljöer. Ärkebiskopsstolen i Uppsala från 1164 gav den svenska kyrkan en egen högsta nordliga företrädare under påven.
 
 ## Det nuvarande kungahusets tid
 

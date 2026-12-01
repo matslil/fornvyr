@@ -206,7 +206,7 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 
 | Plats eller landskap | Slag | Vad som möter den resande |
 | --- | --- | --- |
-| Helsingborg | Borgstad | Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver kännas var för sig. |
+| Helsingborg | Borgstad | Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver vara kända var för sig. |
 | Åhus | Hamn | Skånsk hamn med starka band till Lunds ärkebiskop. Varor från inlandet möter skepp, men kung och biskop är inte samma mottagare av alla skyldigheter. |
 | Laholm | Köpbygd | Dansk köpbygd vid Lagan. Vatten, väg och laxfiske ger försörjning; den som vill använda fiske eller färja frågar vem som håller rätten. |
 | Falsterbo | Hamn | Sillhandelns strand med bodar, tunnor, salt och många främmande tungor. Under säsongen kan nattläger och arbete vinnas, men trängsel och oklara leveransavtal väcker gräl. |
@@ -737,7 +737,7 @@ En flod eller skog kan fortsätta över flera landsblad. Karttecknen visar terr�
 | Daryāche-ye Orūmīye (Urmiasjön) | Sjö | Saltvatten och öar. |
 | Kārūn (Karun) | Flod | Flodtrafik mellan berg och lågland. |
 | Dasht-e Kavīr (Stora saltöknen) | Öken | Saltkrustor och glest mellan brunnarna. |
-| Dasht-e Lūt (Lutöknen) | Öken | Sand, sten och extrema dagshettor. |
+| Dasht-e Lūt (Lutöknen) | Öken | Sand, sten och extrem dagshetta. |
 | Alborz (Elburz) | Berg | Skog på nordsidan och torra sydsluttningar. |
 | Zāgros (Zagros) | Berg | Långa dalar och höga karavanpass. |
 | Damāvand (Damavand) | Vulkan | Snöklädd vulkankägla och heta källor. |

@@ -35,7 +35,7 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 | [Tomtar](tomtar.md) | Den låga, breda kroppen har armar som når nedanför knäna och täta grå fjun över kinder och handleder. Mössan är ett plagg; den långa armen är ett kännetecken. |
 | [Jättar](jattar.md) | En vuxens stora benstomme, väldiga händer och ansiktsben följer kroppens reslighet. Jätten saknar bergtrollets svans och breda öron. En reslig människa skiljs från en ung jätte först genom flera av dessa drag tillsammans. |
 | [Bergtroll](bergtroll.md) | De stora rundade öronen, den breda trubbiga näsan, de långa armarna och den hårtofsade svansen känns igen även hos mindre bergtroll. Huden drar ofta åt grått eller oliv. Svansen skiljer dem från jättarna. |
-| [Skogsrån](skogsran.md) | Framsidan liknar människans. Bakom skuldrorna öppnar sig en barkklädd hålighet, och en svans kan döljas under kläderna. Den är frisk kroppsform, inte ett sår; ingen vanlig avklädd människa kan förväxlas med den. |
+| [Skogsrån](skogsran.md) | Framsidan liknar människans. Bakom skuldrorna öppnar sig en barkklädd hålighet, och en svans kan döljas under kläderna. Håligheten hör till den friska kroppsformen och är inte ett sår; den skiljer rået från en vanlig avklädd människa. |
 | [Näckar](nackar.md) | Håret växer grönt eller silvervitt, och ur det faller friska vattendroppar även sedan resten av kroppen torkat. Näcken har människolika ben och fötter, utan nixerfolkets simhud. Musikskicklighet ensam avslöjar ingen näck. |
 | [Sjörån](sjoran.md) | Smala gälöppningar ligger bakom öronen och hårstråna glänser som blankt silver. Ben och händer är människolika och saknar simhud. Därmed skiljs de från nixerna och från havsfolkets fiskstjärt. |
 | [Bäckahästar](backahastar.md) | Hästkroppen är vit eller svart. Manen förblir genomvåt även efter lång tid under tak, och ögats iris är en sammanhängande silverskiva kring pupillen. Vanlig våt päls räcker inte för artbestämning: manen måste fortsätta avge vatten. |
@@ -43,7 +43,7 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 | [Sälfolk](salfolk.md) | I människohamn har de mycket mörka, stora ögon och smal simhud mellan fingrarnas rötter. Dessa drag stannar när sälhamnen lagts åt sidan. I sälhamn kan en kunnig betraktare skilja deras förstående svar från en vanlig säls rörelse, men en enda blick räcker sällan. |
 | [Svanfolk](svanfolk.md) | I människohamn har de en ovanligt lång hals och små vita fjädrar vid tinningar och bakom öron. Fjäderhamnen kan döljas eller läggas bort; de små huvudfjädrarna växer på kroppen. I svanhamn krävs närmare iakttagelse än en flyktig blick. |
 | [Varulvar](varulvar.md) | I människohamn finns en smal strimma styv vargpäls längs handryggens mitt och en svart rand på ytterörats kant. I varghamn syns en ljus ring runt varje pupill också på dagen. Håriga människor och vanliga vargar saknar kombinationen. |
-| [Gengångare](gengangare.md) | Kroppen förblir kall, har ingen andedräkt och ingen puls; gamla sår får vaxgrå kanter. Den kastar skugga och spegelbild. Därför bör den skiljas från både spöket och den blodberoende vampyren. |
+| [Gengångare](gengangare.md) | Kroppen förblir kall, har ingen andedräkt och ingen puls; gamla sår får vaxgrå kanter. Den kastar skugga och syns i speglar. Därför bör den skiljas från både spöket och den blodberoende vampyren. |
 
 ### Europas andra släkten
 
@@ -53,7 +53,7 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 | [Annwns folk](annwnfolk.md) | Öronens ytterkant är djupt röd medan övrig hud har en sval, porslinslik ton. Kanten bleknar inte i kyla och är lika på båda öronen. Folket har puls och andedräkt; de är inte de dödas skuggor. |
 | [Féer](feer.md) | Pupillen är en stående romb, omgiven av en opalskimrande iris. Öronen är rundade och kroppen människostor. En fé kan klä sig som en vanlig vandrare, men den som får se hennes öppna ögon i klart ljus kan skilja henne från alv och sídfolk. |
 | [Kobolder](kobolder.md) | Huden är matt tegelröd och den korta näsan har en platt triangelform. Kroppen är mindre än människans men större än portunens. Öronen är små, och tomtens grå kindfjun saknas. |
-| [Portuner](portuner.md) | En vuxen är knappt högre än en människas tumme, med gammalt ansikte, skrynklig hud och mycket små människolika händer. Till och med vättens barn verkar stora bredvid henne. Ingen vinge bär kroppen. |
+| [Portuner](portuner.md) | En vuxen är knappt högre än en människas tumme, med gammalt ansikte, skrynklig hud och mycket små människolika händer. Till och med vättens barn verkar stora bredvid honom. Ingen vinge bär kroppen. |
 | [Domovojer](domovojer.md) | Tätt mjukt hår täcker hela kroppen utom ansiktets mitt, handflator och fotsulor. Den breda bålen bärs av korta ben. Behåringen är jämn, medan varulvens människohamn bara har särskilda pälsstrimmor. |
 | [Nixer](nixer.md) | Tydlig genomskinlig simhud binder fingrar och tår. Huden är blekt blågrön och små fjäll ligger kring anklarna. Hela ben, inte fiskstjärt, bär dem på stranden. |
 | [Vodjanojer](vodjanojer.md) | Breda grodlika munnar, rund mage, grön fjällhud och utstående ögon gör dem främmande för människan. Händer och fötter har simhud; nixerna har smalare ansikte och saknar den rundade grodgestalten. |
@@ -73,11 +73,11 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 
 | Släkte | Igenkänning |
 | --- | --- |
-| [Jinner](jinner.md) | Den kroppslige jinnens iris glöder som kol i svagt ljus, och nära hans hud darrar luften som över en varm härd även när han fryser. Darrningen är svag och bränner ingen. Hon saknar perins doftande andedräkt och pärlglans i håret. |
+| [Jinner](jinner.md) | Den kroppslige jinnens iris glöder som kol i svagt ljus, och nära hans hud darrar luften som över en varm härd även när han fryser. Darrningen är svag och bränner ingen. Han saknar perins doftande andedräkt och pärlglans i håret. |
 | [Perier](perier.md) | Håret har en pärlglans som skiftar genom flera färger; andedräkten doftar svagt av ros även efter vatten och enkel föda. Öronen är rundade och pupillerna runda. Hon har inte den västliga féns rombformade pupill. |
 | [Diver](diver.md) | Tät kroppsbehåring, stora uppåtböjda betar och mörka klonaglar skiljer diven från en mänsklig jätte. Öronen är små i förhållande till bergtrollets, och diven saknar dess svans. |
 | [Shedim](shedim.md) | Fågellika fötter med tre framåtriktade tår och en baktå bär den människolika kroppen. Handsken kan dölja en hand men inte ändra ett fotspår. Den kroppsliga shed som här avses har inga vingar. |
-| [Mandebele](mandebele.md) | Den lilla vuxnas fötter är vända bakåt i förhållande till knän och bröst. Hon går ändå framåt med säkerhet, och spåret visar därför motsatt riktning. Detta skiljer henne från både vättar och aluxer; varken en dräkt eller en träfigur ensam bevisar vem man mött. |
+| [Mandebele](mandebele.md) | Den lilla vuxnes fötter är vända bakåt i förhållande till knän och bröst. Han går ändå framåt med säkerhet, och spåret visar därför motsatt riktning. Detta skiljer honom från både vättar och aluxer; varken en dräkt eller en träfigur ensam bevisar vem man mött. |
 
 ### Sydasiens släkten
 
@@ -102,7 +102,7 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 | [Ensvansade rävfolk](ravfolk.md) | Djurhamnen har en enda svans och en tunn svart linje som löper runt hela iris. I människohamn kvarstår samma ögonlinje och ett litet rött pälsfält bakom vartdera örat. Svansen kan döljas genom hamnbyte, men dessa märken stannar. |
 | [Niosvansade rävfolk](niosvansade-ravfolk.md) | Djurkroppen har nio egna svansar, inte en enda yvig svans. I människohamn framträder nio små stjärnliknande prickar runt varje iris. Ett sken kan dölja synintrycket men ett vanligt hamnbyte avlägsnar inte prickarna. |
 | [Tanukifolk](tanukifolk.md) | Kortbent mårdhundskropp, tät brun päls, mörk ansiktsmask och kort buskig svans skiljer djurhamnen från räven och grävlingen. I människohamn syns en mörk pälsrand kring ögonen och rundade hårklädda öron. Masken är päls, inte sot. |
-| [Mujinagrävlingar](mujina.md) | Djurhamnen har lång grävlingnos, kort svans och två längsgående mörka ansiktsränder. I människohamn sitter samma ränder som smala pälsstråk från hårfäste över tinning till kind. Tanukins breda ögonmask är en annan teckning. |
+| [Mujinagrävlingar](mujina.md) | Djurhamnen har lång grävlingsnos, kort svans och två längsgående mörka ansiktsränder. I människohamn sitter samma ränder som smala pälsstråk från hårfäste över tinning till kind. Tanukins breda ögonmask är en annan teckning. |
 | [Tengu](tengu.md) | Smal svart näbb, korpsvarta vingar, fågelben och människolika händer skiljer tengun från garuḍans kraftiga örnhuvud. Den kropp som här beskrivs har näbb, inte en förlängd människonäsa. |
 | [Oni](oni.md) | Två pannhorn, grova uppåtriktade betar och skinn som naturligt är järnrött, blått eller askviolett gör kroppen igenkännbar. Färgskillnaden följer individer och släktlinjer inom arten. Oni har människolika fötter, inte djävulens kluvna hovar. |
 
@@ -110,9 +110,9 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 
 | Släkte | Igenkänning |
 | --- | --- |
-| [Yunwi Tsunsdi](yunwi-tsunsdi.md) | Den lilla vuxnas hår växer tätt och når lätt till marken. Fingrarna är korta och starka, öronen små och tätt intill huvudet. Kombinationen av längd, hår och kroppsform skiljer dem från vättarnas stora öron och aluxernas släta huvud. |
-| [Aluxer](aluxer.md) | Den vuxne är liten, med ett ovanligt stort huvud och nästan hårlös hjässa; öronen har en utvikt, bladformad kant. Händer och fötter är människolika och framåtriktade. Barnets gestalt kan likna deras storlek men inte dessa vuxna proportioner. |
-| [Mimih](mimih.md) | Kroppen och lemmarna är så smala i förhållande till längden att revben och leder tycks tecknade med en tunn pensel. Fingrarna är mycket långa. Denna hela kroppsbyggnad, inte en mager människas enskilda drag, gör bergens smala folk igenkännbart. |
+| [Yunwi Tsunsdi](yunwi-tsunsdi.md) | Den lilla vuxnes hår växer tätt och når lätt till marken. Fingrarna är korta och starka, öronen små och tätt intill huvudet. Kombinationen av längd, hår och kroppsform skiljer dem från vättarnas stora öron och aluxernas släta huvud. |
+| [Aluxer](aluxer.md) | Den vuxne är liten, med ett ovanligt stort huvud och nästan hårlös hjässa; öronen har en utvikt, bladformad kant. Händer och fötter är människolika och framåtriktade. Ett barn kan vara lika litet men har inte dessa vuxna proportioner. |
+| [Mimih](mimih.md) | Kroppen och lemmarna är så smala i förhållande till längden att revben och leder tycks tecknade med en tunn pensel. Fingrarna är mycket långa. Hela denna kroppsbyggnad, inte en mager människas enskilda drag, gör bergens smala folk igenkännbart. |
 | [Patupaiarehe](patupaiarehe.md) | Huden har en sval pärlgrå underton och håret drar ofta åt rött. När dimma stryker över huden ligger dess droppar kvar som ett tunt nät och faller inte av när kroppen rör sig. Denna förening med dimman, inte en ljus människas hudfärg, är det säkra tecknet. |
 
 ### Himmelska och underjordiska färdande

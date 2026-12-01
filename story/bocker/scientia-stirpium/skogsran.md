@@ -40,7 +40,7 @@ Huldra och rå har skilda namn i grannbygderna. I östliga skogsland möter man 
 
 ## Så känner den lärde igen släktet
 
-Framsidan liknar människans. Bakom skuldrorna öppnar sig en barkklädd hålighet, och en svans kan döljas under kläderna. Den är frisk kroppsform, inte ett sår; ingen vanlig avklädd människa kan förväxlas med den.
+Framsidan liknar människans. Bakom skuldrorna öppnar sig en barkklädd hålighet, och en svans kan döljas under kläderna. Håligheten hör till den friska kroppsformen och är inte ett sår; den skiljer rået från en vanlig avklädd människa.
 
 ## Det förunderliga
 

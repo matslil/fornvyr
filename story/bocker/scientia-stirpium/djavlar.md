@@ -20,7 +20,7 @@ Vald jordgestalt.
 
 **Levnadssätt:** Egna förbund och vardagsbehov; enskildas värv och mål varierar.
 
-**Namn och bygder:** Diabolus i latin, diabolos i grekiska och djävul i nordiskt tal kan beteckna både mindre väsen och deras främste motståndare. Här står djävlar för det hornbärande släktet; [Djävulen/Satan](../ars-magica-de-creaturis/djavulen.md) har eget porträtt.
+**Namn och bygder:** Diabolus i latin, diabolos i grekiska och djävul i nordiskt tal kan beteckna både mindre väsen och Djävulen själv. Här står djävlar för det hornbärande släktet; [Djävulen/Satan](../ars-magica-de-creaturis/djavulen.md) har eget porträtt.
 
 **Typiskt utseende:** Kopparröd kropp med två böjda horn, kluvna hovar, lång tunn svans och lädervingar. Ansikte och händer är människolika.
 

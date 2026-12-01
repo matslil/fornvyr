@@ -48,7 +48,7 @@ Ett hushåll kan dölja sin ingång genom sken. Gången har ändå höjd, bredd 
 
 ## Samhälle, språk och färder
 
-De använder lokala samiska språk och lär kustens eller handelsplatsens tal efter behov. En färdkamrat kan söka en bortkommen släkting eller bära ett löfte mellan två bergshus. Färden behöver samma föda och skydd som andra kroppsliga resenärers.
+De använder lokala samiska språk och lär kustens eller handelsplatsens tal efter behov. En färdkamrat kan söka en bortkommen släkting eller bära ett löfte mellan två bergshus. På färden behöver resenären samma föda och skydd som andra kroppsliga varelser.
 
 ```{admonition} Regelruta
 :class: creature-rules

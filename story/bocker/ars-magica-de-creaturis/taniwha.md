@@ -34,9 +34,9 @@ Hona.
 
 ## Kännetecken och lynne
 
-Taniwha är ett maoriskt namn för flera vattenväktare i Aotearoa. Här beskriver jag reptiltaniwha med fyra strandgående ben; [hajtaniwha](hajtaniwha.md) har ett eget porträtt och saknar dessa lemmar. En farlig ström kan ha en fruktad granne; en annan vakar över dem som färdas förbi. Förbund och eget handlande avgör hur mötet slutar.
+Taniwha är ett maoriskt namn för flera vattenväktare i Aotearoa. Här beskriver jag reptiltaniwha med fyra strandgående ben; [hajtaniwha](hajtaniwha.md) har ett eget porträtt och saknar dessa lemmar. En väktare kan vara en fruktad granne vid en farlig ström; en annan vakar över dem som färdas förbi. Förbund och eget handlande avgör hur mötet slutar.
 
-Den mindre väktare jag här beskriver har lång kropp, simmande svans och ben som duger på stranden. Hon kan tala med färdfolk men kan inte följa en människa genom varje dörr. Ett föremål som måste räddas ur ett hus kan därför kräva lika mycket hjälp som ett som sjunkit i vattnet.
+Den mindre väktare jag här beskriver har lång kropp, simsvans och ben som duger på stranden. Hon kan tala med färdfolk men kan inte följa en människa genom varje dörr. Ett föremål som måste räddas ur ett hus kan därför kräva lika mycket hjälp som ett som sjunkit i vattnet.
 
 ## Det förunderliga
 
@@ -55,7 +55,7 @@ Det egna förbundets tal och hälsningar är viktiga. En väktare kan följa en 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Kroppen andas luft och vatten. **Vattnets hand** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 för bett, försvar Smidighet. Ingen automatisk Hamnbyte, flykt, virvelattack eller enorm storlek.
+**Handlingar:** Kroppen andas luft och vatten. **Vattnets hand** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 för bett, försvar Smidighet. Inget automatiskt Hamnbyte och ingen flykt, virvelattack eller enorm storlek.
 
 **Att möta väsendet:** Ett känt tecken vid en säker landning har flyttats. Fråga om faran, återställ förbindelsen eller hjälp en strandsatt farkost.
 

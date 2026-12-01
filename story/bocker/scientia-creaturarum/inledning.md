@@ -21,9 +21,9 @@ Varje porträtt beskriver ett typiskt vuxet djur som förenklad spelledarperson.
 
 **Beteende och grupper:** Djuret behöver ett mål, till exempel att komma undan, skydda ungar eller få föda. Det kämpar inte automatiskt till döden. En flock får ingen bonus bara för sitt namn. Den kan hjälpa, skapa övertag eller göra egna handlingar; hjälp kostar en handling och följer [grundreglerna](../ars-ludendi/grundregler.md#hjälp-varandra).
 
-**Gift och andra följder:** Giftets risk ingår i bettets attack. Stress beskriver nära ögat; en verklig förgiftning kan vara en fysisk konsekvens. Beskriv följden på ett sätt som passar dess svårighetsgrad. Samma bett ger inte också en dold giftattack. Behandling och återhämtning använder grundreglerna. Ett faktum som **Förgiftad** kan påverka senare handlingar men ger inte skada varje runda utan en särskilt beskriven fara.
+**Gift och andra följder:** Giftets risk ingår i bettets attack. Stress beskriver tillbud; en verklig förgiftning kan vara en fysisk konsekvens. Beskriv följden på ett sätt som passar dess svårighetsgrad. Samma bett ger inte också en dold giftattack. Behandling och återhämtning använder grundreglerna. Ett faktum som **Förgiftad** kan påverka senare handlingar men ger inte skada varje runda utan en särskilt beskriven fara.
 
-**Exempel:** En varg har Närstrid +3 och får +1 på tärningarna: resultat 4. Herdens försvar blir 2. De 2 skadorna kan tas som två kroppsliga stressrutor — ett nära bett — eller med en ledig lindrig konsekvens. Om en annan varg i stället hjälper får ledaren +1, men hjälparen gör ingen egen attack den rundan.
+**Exempel:** En varg har Närstrid +3 och får +1 på tärningarna: resultat 4. Herdens försvar blir 2. De 2 skadorna kan tas som två kroppsliga stressrutor — ett bett som nästan träffar — eller med en ledig lindrig konsekvens. Om en annan varg i stället hjälper får ledaren +1, men hjälparen gör ingen egen attack den rundan.
 
 **Möten utan strid:** Vildmark kan bedöma spår och beteende; Undersöka kan upptäcka det gömda djuret. Bestäm vad ett lyckat försök ger. Slå inte för en fri omväg utan risk. Skrämsel behöver en trovärdig metod och motstånd; ett djur förstår inte automatiskt en människas hot eller löften.
 ```
