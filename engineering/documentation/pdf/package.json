@@ -1,0 +1,8 @@
+{
+  "name": "fornvyr-pdf-map-export",
+  "private": true,
+  "description": "Standard Chromium CLI for rendering the atlas views used in book PDFs",
+  "devDependencies": {
+    "playwright": "1.59.1"
+  }
+}

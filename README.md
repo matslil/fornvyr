@@ -35,6 +35,8 @@ Söker du ett ord eller namn? [Index Verborum — Ordregistret](story/bocker/ind
 
 Bygg all dokumentation, inklusive `knowledge`, med `make docs` (Python 3.14 och GNU Make). HTML-resultatet finns i `_build/html/index.html`; `make docs-serve` startar en lokal förhandsvisning. [Bygganvisningen](engineering/documentation/README.md) beskriver installation, underhåll och Read the Docs-konfigurationen.
 
+Bygg en separat PDF av varje spelbok med `make docs-pdf`, eller enbart Sverige med `make pdf-scientia-sueciae`. Filerna hamnar i `_build/pdf/` och har egna innehållsförteckningar. Knowledge och utvecklingsdokument ingår inte. [PDF-anvisningen](engineering/documentation/pdf/README.md) beskriver beroenden, sidlayout och länkar mellan böcker.
+
 Den gemensamma mörka bokmallen visar tretton illustrerade omslag, gotiska rubriker och ett [anfangprov i snabbstarten](story/bocker/ars-ludendi/snabbstart.md). [Formunderlaget](knowledge/dokumentationsform.md) redovisar inspiration och typsnittsval.
 
 [AGENTS.md](AGENTS.md) ger ingången och de gemensamma ramarna. [Skillindexet](skills/README.md) leder till de konkreta arbetsflödena, och [WoW-anpassningen](skills/anpassning.md) förklarar deras ursprung och lokala ändringar. [Story-skills](story/skills/README.md) hanterar spelmaterialet; [engineering-skills](engineering/skills/README.md) hanterar eventuella framtida verktyg, som ska skrivas i Topal.

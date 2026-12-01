@@ -1,3 +1,5 @@
 /tmp/
 /.venv-docs/
 /_build/
+/.venv-pdf/
+/engineering/documentation/pdf/node_modules/
