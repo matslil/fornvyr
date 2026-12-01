@@ -107,8 +107,11 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/scientia-sueciae/land-och-ar
    story/bocker/scientia-sueciae/manniskor-och-vardag
    story/bocker/scientia-sueciae/makt-och-ratt
+   story/bocker/scientia-sueciae/titlar-och-ambeten
+   story/bocker/scientia-sueciae/yrken-och-arbete
    story/bocker/scientia-sueciae/tro-och-umgange
    story/bocker/scientia-sueciae/pengar-och-farder
+   story/bocker/scientia-sueciae/myntens-gestalt
    story/bocker/scientia-sueciae/platser
    story/bocker/scientia-sueciae/historia
    story/bocker/scientia-sueciae/regenter

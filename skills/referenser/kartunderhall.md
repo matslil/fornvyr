@@ -6,6 +6,10 @@ Använd vid varje ändring av karta, gräns, platsnamn, platsläge, ruinstatus, 
 
 `story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg` är gällande kartoriginal. Region-, lands- och detaljkartor är namngivna `<view>` i samma SVG. Lägeskartor visar samma geografi och markerar ett utsnitt; de är inte egna geografiska original. Håll samtliga bildlänkar till detta original. Eventuella exportbilder är härledda och skall förnyas tillsammans; kopiera aldrig ett utsnitt och börja underhålla dess geografi separat.
 
+Visa lokala kartblad som egna `<figure class="kartblad">` med `<img src="…/mundor-atlas-1280.svg#vy-id">` och en länk till samma vy för förstoring. Detta återanvänder fil och kartlager men ger varje utsnitt en separat bild i boken. Ange `aspect-ratio` som vybredd/vyhöjd enligt `kartberoenden.json`, beskrivande alternativtext och bildtext med orientering. Ändras en vys mått skall också bildens proportioner uppdateras. Registrera alla inbäddningar i beroendefilen; använd det publicerade gemensamma originalet, inte en kopia i `_images`.
+
+Kontrollera fragmentbeskärningen i byggd HTML på bred och smal skärm samt vid utskrift. Att bilden laddas räcker inte: jämför synliga orter med motsvarande fristående vy och kontrollera att flera utsnitt på samma sida förblir olika. Om en ny publiceringsform inte stöder SVG-vyer skall separata härledda bilder exporteras från samma original. Dokumentera då originalets revision eller kontrollsumma, vy-ID, utsnitt och exportinställningar; förnya alla berörda exporter i samma ändring och jämför dem visuellt. Det behövs inga rasterexporter för den nuvarande HTML-publiceringen.
+
 `knowledge/atlas/platser.tsv` håller stabila plats-ID:n, namn, typ, koordinater och källstatus. `fardleder.json` håller ändpunkter och färdlinjer. `politiska-omraden.geojson` håller den nordiska gränsgeometrin, och `kartberoenden.json` förtecknar berörda vyer och kapitel. Filerna och SVG ändras tillsammans; dokumentationsbygget ritar inte om dem. Geografiska koordinater använder longitud, latitud; SVG använder originalets dokumenterade projektion. En etikett får flyttas utan att ortens punkt flyttas.
 
 ## Gränser och årtal

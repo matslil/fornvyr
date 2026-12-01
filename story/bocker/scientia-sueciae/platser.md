@@ -10,9 +10,7 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 
 | Plats | Vad resanden möter och vem han söker |
 | --- | --- |
-| Stockholm | Stadens bryggor, broar och kungliga bevakning samlar Mälarens gods. Sök en köpman som kan hålla bod och svara för lasten; vid kungligt ärende behövs portfolk och skrivare. Vattenvägen är också en väg genom människors krav. |
 | Uppsala | Ärkebiskopens nya säte vid Fyris, kyrkbygge, helgedom och köpenskap. Präster, byggfolk och leverantörer behöver varandra. Den som kommer med ett löfte till Erik börjar vid helgedomens folk. |
-| Sigtuna | Kyrkor, klosterfolk, handelsgårdar och bryggor längs Mälarens strand. Gamla förbindelser kan öppna hus, men främlingen behöver ändå en värd. Besökaren kan finna läskunnig hjälp och båtfärd vidare. |
 | Skara | Biskopsstad och möte mellan slättens gårdar och färdvägar. Kyrkans hushåll behöver proviant och hantverk; lantmannens ärende kan i stället höra till tingets män. |
 | Skänninge | Köpstad på Östergötlands slätt, där marknad, kyrkoliv och genomfart möts. Den som söker varor frågar köpmännen, den som söker en förbindelse lyssnar till vilka som går i borgen för varandra. |
 | Kalmar | Hamn och stad vid sundet, med handel söderut och över till Öland. Skepparen behöver vind och lastfolk, köpmannen avtal och bevakad bod. Borgen vakar nära staden. |
@@ -20,7 +18,34 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 | Visby | Gutnisk hamnstad med köpmän från flera land och egen stadsordning. Sök lokal handelsvärd; stadens löfte ger inte fri rätt till öns beten och skogar. |
 | Lund | Ärkebiskopsstad i den danske kungens Skåne. Lärdom, kyrklig rätt och stora hushåll drar till sig människor. Sök rätt kyrkligt ämbete och blanda inte dess anspråk med kungens alla avgifter. |
 
+### Stockholm
+
+*Stad.* Stadens bryggor, broar och kungliga bevakning samlar Mälarens gods. Sök en köpman som kan hålla bod och svara för lasten; vid kungligt ärende behövs portfolk och skrivare. Vattenvägen är också en väg genom människors krav.
+
+```{figure} bilder/stockholm-1280.webp
+:alt: Bryggor, timmerhus och kunglig bevakning samlar godset vid Mälarens utlopp.
+:figclass: landsbild
+
+Bryggor, timmerhus och kunglig bevakning samlar godset vid Mälarens utlopp.
+```
+
+### Sigtuna
+
+*Stad.* Kyrkor, klosterfolk, handelsgårdar och bryggor längs Mälarens strand. Gamla förbindelser kan öppna hus, men främlingen behöver ändå en värd. Besökaren kan finna läskunnig hjälp och båtfärd vidare.
+
+```{figure} bilder/sigtuna-1280.webp
+:alt: Mellan kyrkorna och strandens handelsgårdar finner resanden bodar och båtförare.
+:figclass: landsbild
+
+Mellan kyrkorna och strandens handelsgårdar finner resanden bodar och båtförare.
+```
+
 ## Mälarbygderna
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-malardalen"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-malardalen" style="aspect-ratio: 500 / 700" alt="Mälarbygdernas städer, gårdar och vattenleder." loading="lazy"></a>
+<figcaption>Mälarbygdernas städer, gårdar och vattenleder. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
 
 (sverige-strangnas)=
 ### Strängnäs
@@ -42,6 +67,13 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 
 *Kungsgård.* Kungsgård och hus på Adelsö vid Mälarleden. Hushållets tjänare avgör tillträdet; bud, proviant och båtfärd kan öppna en väg till kungens män.
 
+```{figure} bilder/alsno-1280.webp
+:alt: Kungens tegelhus och tjänarnas gårdsbyggnader vetter mot Mälarleden.
+:figclass: landsbild
+
+Kungens tegelhus och tjänarnas gårdsbyggnader vetter mot Mälarleden.
+```
+
 (sverige-birka)=
 ### Birka
 
@@ -52,6 +84,13 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 
 *By.* Gammal kyrkplats vid stora högar och kungliga minnen. Den nya ärkebiskopsstolen finns längre ned vid ån; prästen och gårdarna här bevarar egna band till platsen.
 
+```{figure} bilder/gamla-uppsala-1280.webp
+:alt: Gårdarnas arbete fortgår vid kyrkan och de gamla kungshögarna.
+:figclass: landsbild
+
+Gårdarnas arbete fortgår vid kyrkan och de gamla kungshögarna.
+```
+
 (sverige-helgo)=
 ### Helgö
 
@@ -59,12 +98,24 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 
 ## Berg och nordliga leder
 
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-nordliga-leder"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-nordliga-leder" style="aspect-ratio: 1700 / 2200" alt="Nordliga älvar, bergsbygder och färdland." loading="lazy"></a>
+<figcaption>Nordliga älvar, bergsbygder och färdland. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
+
 Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. Norrut ligger samiska gemenskapers färdland; skaffa lokalt samtycke och kunskap innan du fiskar, jagar eller använder en helig plats. Frösön och Jämtland hör till Norge.
 
 (sverige-torsang)=
 ### Torsång
 
 *By.* Kyrkby vid vattenvägarnas möte i Dalbygden. Här söker man båt, föda och den som känner färden mot kopparberget; en försenad last binder flera hushålls arbete.
+
+```{figure} bilder/torsang-1280.webp
+:alt: Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsarbete.
+:figclass: landsbild
+
+Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsarbete.
+```
 
 (sverige-kopparberget)=
 ### Kopparberget
@@ -92,6 +143,11 @@ Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. No
 *By.* Jämtländsk mötes- och kyrkbygd vid Storsjön under Norges kung. Hit söker resanden hjälp inför fjällfärd; kyrkans band går samtidigt mot Uppsala.
 
 ## Götarnas land
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-gotaland"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-gotaland" style="aspect-ratio: 760 / 1400" alt="Götarnas land och södra grannbygder." loading="lazy"></a>
+<figcaption>Götarnas land och södra grannbygder. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
 
 (sverige-soderkoping)=
 ### Söderköping
@@ -123,6 +179,13 @@ Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. No
 
 *Borg.* Kunglig borg på Visingsös sydände, vänd mot Vätterns färder. Båtförare och borgfolk behövs för last och bud; överfarten kan fördröjas även när stränderna syns väl.
 
+```{figure} bilder/nas-1280.webp
+:alt: Vid Visingsös sydände tar borgens folk emot bud och proviant från sjön.
+:figclass: landsbild
+
+Vid Visingsös sydände tar borgens folk emot bud och proviant från sjön.
+```
+
 (sverige-jonkoping)=
 ### Jönköping
 
@@ -132,6 +195,13 @@ Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. No
 ### Lödöse
 
 *Hamn.* Svensk handelsstad vid Göta älv med hantverk, mynt och skepp. Köpmän och kungens folk delar intresset för godset; uppströms väntar fall och omlastning.
+
+```{figure} bilder/lodose-1280.webp
+:alt: Skepp, verkstäder och köpmän möts vid älven; utan kunniga händer blir ingen last färdig för färd.
+:figclass: landsbild
+
+Skepp, verkstäder och köpmän möts vid älven; utan kunniga händer blir ingen last färdig för färd.
+```
 
 (sverige-nydala)=
 ### Nydala
@@ -148,10 +218,24 @@ Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. No
 
 *Borg.* Borgen håller vakt över hamn och sund nära danskt land. Kungens folk behöver proviant, skeppare och trovärdiga bud; en främmande last kan bli föremål för noggranna frågor.
 
+```{figure} bilder/kalmarborg-1280.webp
+:alt: Murar, torn och förråd håller kungens vakt vid sundet.
+:figclass: landsbild
+
+Murar, torn och förråd håller kungens vakt vid sundet.
+```
+
 (sverige-borgholm)=
 ### Borgholm
 
 *Borg.* Borg på Ölands västra höjd, synlig från färden genom sundet. Gårdarna omkring försörjer människor och djur; borgens port är inte samma sak som en öppen hamnbod.
+
+```{figure} bilder/borgholm-1280.webp
+:alt: Den runda kastalen och ringmuren reser sig över Ölands västra kust.
+:figclass: landsbild
+
+Den runda kastalen och ringmuren reser sig över Ölands västra kust.
+```
 
 (sverige-kopingsvik)=
 ### Köpingsvik
@@ -176,6 +260,13 @@ Skåne, Halland och Blekinge lyder under Danmark; Älvsyssel vid älvens västra
 ### Helsingborg
 
 *Borgstad.* Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver kännas var för sig.
+
+```{figure} bilder/helsingborg-1280.webp
+:alt: Den danske kungens borg vakar ovanför köpstaden och sundets överfart.
+:figclass: landsbild
+
+Den danske kungens borg vakar ovanför köpstaden och sundets överfart.
+```
 
 (danmark-ahus)=
 ### Åhus
@@ -202,6 +293,13 @@ Skåne, Halland och Blekinge lyder under Danmark; Älvsyssel vid älvens västra
 
 *By.* Skånsk kyrkby bland åkrar, gårdar och beten. Husfolk, präst och jordägare har skilda uppgifter; gästning kräver överenskommelse också när ladorna ser välfyllda ut.
 
+```{figure} bilder/bjaresjo-1280.webp
+:alt: Kyrka, gårdar och åkertegar håller bygdens människor nära varandra.
+:figclass: landsbild
+
+Kyrka, gårdar och åkertegar håller bygdens människor nära varandra.
+```
+
 (norge-kungahalla)=
 ### Kungahälla
 
@@ -211,6 +309,13 @@ Skåne, Halland och Blekinge lyder under Danmark; Älvsyssel vid älvens västra
 ### Ragnhildsholmen
 
 *Borg.* Verksam norsk borg vid Kungahällas farled, med stenmur, träbyggnader och vakter. Börja hos portens män och ange ditt ärende; hovets band till grannrikena kan göra en gäst intressant eller misstänkt.
+
+```{figure} bilder/ragnhildsholmen-1280.webp
+:alt: Norska borgmän vakar över den öppna älvfåran vid Kungahälla.
+:figclass: landsbild
+
+Norska borgmän vakar över den öppna älvfåran vid Kungahälla.
+```
 
 ## Skogar, vatten och utmarker
 

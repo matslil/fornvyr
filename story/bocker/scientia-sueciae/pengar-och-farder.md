@@ -16,6 +16,8 @@ Två öre blir i svearnas räkning fyrtioåtta penningar och i götarnas nittios
 
 Kredit vilar på känt namn, pant, borgen och vittnen. Ett skuldbrev hjälper den läskunnige men bör kunna förstås av dem som skall fullgöra det. Fråga vem som får kräva betalning om köpmannen dör och vad som händer om lasten försenas. Den som lånar bort sin häst utan att tala om foder, skada och återlämning har lämnat hälften av avtalet osagt.
 
+[Bilderna av penningarnas gestalt](myntens-gestalt.md) visar kungens och gutarnas mynt, deras tecken och baksidor.
+
 ## Vad landet ger och behöver
 
 Järn, skinn, hudar, smör, fisk och skogsprodukter går från bygderna till köpplatserna. Kopparbergets arbete drar till sig mat, ved, kol och transport. Bergens rikedom äts därför delvis upp av vägen mellan gruva, hytta och hamn. Den som kan föra fram proviant i rätt tid kan vara lika efterfrågad som den som bryter malmen.

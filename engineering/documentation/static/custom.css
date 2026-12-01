@@ -338,3 +338,18 @@ div.body .creature-gallery figcaption {
   font-size: .9em;
   text-align: center;
 }
+
+/* Local atlas sheets share one SVG original and select named views. */
+div.body figure.kartblad { max-width: 46rem; margin: 1.8rem auto; }
+div.body figure.kartblad img { display: block; width: 100%; height: auto; }
+div.body figure.kartblad figcaption,
+div.body figure.landsbild figcaption,
+div.body figure.myntbild figcaption { color: var(--muted); font-size: .9em; line-height: 1.5; }
+div.body figure.landsbild { margin: 1.2rem 0 2rem; }
+div.body figure.landsbild img { display: block; width: 100%; height: auto; }
+div.body figure.myntbild { max-width: 30rem; margin: 1.4rem auto 2rem; }
+div.body figure.myntbild img { display: block; max-width: min(100%, 20rem); max-height: 25rem; width: auto; height: auto; margin: 0 auto .6rem; }
+@media print {
+  div.body figure.kartblad { max-width: 13cm; break-inside: avoid; }
+  div.body figure.landsbild, div.body figure.myntbild { break-inside: avoid; }
+}

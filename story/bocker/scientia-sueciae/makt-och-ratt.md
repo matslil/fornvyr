@@ -17,6 +17,8 @@ Biskopen råder över sitt stift och kyrkliga ärenden. Ärkebiskopen har sitt s
 | Stadens råd och köpmän | Ordna stadens angelägenheter, handel och tvister inom dess rätt. | En lokal handelskontakt, värd eller borgensman. |
 | Släkt, kreditgivare och inflytelserikt hushåll | Ge arbete, lån, vittnen och beskydd; hålla någon utanför samma fördelar. | Små hållna löften, redovisad skuld och ömsesidigt begriplig nytta. |
 
+[Förteckningen över titlar och ämbeten](titlar-och-ambeten.md) anger hur ställningen vinns och vilka rättigheter och skyldigheter den bär. Den som söker en kunnig hand kan följa [yrkenas förteckning](yrken-och-arbete.md).
+
 ## Rustning, ledung och uppbörd
 
 Rustad tjänst med häst och vapen ger genom kungens ordning på Alsnö frihet från vissa pålagor. Detta frälse kräver förmåga att utrusta och tjäna; det är inte bara ett vackert släktnamn. Stormän håller egna följen. Borgens män måste ha mat, ved, foder och sold eller annan försörjning också när inga fiender syns.

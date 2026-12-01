@@ -217,7 +217,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Betsiboka (plats) | [Flod i Madagaskar: Rödbrunt vatten och sandbankar](../scientia-mundi/landatlas.md#madagaskar) |
 | Bhaktapur (plats) | [By i Nepals dalar: Jordbruk, krukmakare och tempelgårdar](../scientia-mundi/landatlas.md#nepals-dalar) |
 | Białowieżaskogen (plats) | [Skog i Polens furstendömen: Stor lövskog och djurstigar](../scientia-mundi/landatlas.md#polens-furstendömen) |
-| Birger jarl (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#det-nuvarande-kungahusets-tid) |
+| Birger jarl (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#det-nuvarande-kungahusets-tid); [Jarlens värdighet och tidigare innehav](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Birka (plats) | [Handelsplats och Ansgars färder](../scientia-sueciae/land-och-ar.md#hur-riket-har-vuxit-fram); [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#birka); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#de-gamla-bygderna) |
 | Biwa-ko (plats) | [Sjö i Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
 | Biwasjön (plats) | [Sjö i Japans öar: Båttrafik och helgedomar vid stränderna](../scientia-mundi/landatlas.md#japans-öar) |
@@ -247,6 +247,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Bretonska (språk eller skrift) | [Frankrike: samhällen, tal och maktförhållanden](../scientia-gentium/lander-och-kulturkretsar.md#norden-och-de-västra-rikena) |
 | Brú na Bóinne (plats) | [Landmärke i Irland: Gamla gravhögar vid floden](../scientia-mundi/landatlas.md#irland) |
 | Brunbjörn (djur) | [Art, namnbruk och utseende](../scientia-creaturarum/brunbjorn.md#brunbjörn) |
+| Brynolf Algotsson (historisk person) | [Biskop i Skara 1280; ämbetets rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Buda (plats) | [Stad i Ungern: Borgstad över Donaus överfarter](../scientia-mundi/landatlas.md#ungern) |
 | Buddha (helig gestalt) | [Gestalten skyddad av en naga](../scientia-religionum/traditioner.md#22-khmersamhällen-kring-angkor) |
 | Buddhism (religion) | [Lärdomslinjer, invigning och livens samband](../scientia-religionum/traditioner.md#19-tibetanska-och-nepalesiska-buddhistiska-miljöer); [Lärornas historiska spridningsvägar](../scientia-mundi/varldens-historia.md#rikenas-och-lärornas-vandring) |
@@ -726,6 +727,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Heliga landet (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#levanten-och-heliga-landet) |
 | Helsingborg (plats) | [Platsens tillstånd, försörjning och tillträde år 1280](../scientia-sueciae/platser.md#helsingborg) |
 | Helvetet (annan värld) | [Själens mål och gudarnas mottagande](../ars-magica-de-natura/tregrunden.md#om-döden-och-själens-färd); [Läge i förhållande till jordskivan](../ars-magica-de-natura/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
+| Helvig (historisk person) | [Drottningens ställning, hushåll och skyldigheter](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Henrik (helgon) | [Förbindelsen med berättelsen om trons början](../scientia-septentrionis/finland.md#historien-fram-till-nu) |
 | Hiera (plats) | [Vulkan i Sicilien: Rök och heta källor på ön](../scientia-mundi/landatlas.md#sicilien) |
 | High Valyrian (språk eller skrift) | [Talare, bruk och förmedling](../scientia-gentium/vasendenas-sprak.md#jinnhovets-språk) |
@@ -827,6 +829,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | --- | --- |
 | Jaguar (djur) | [Art, namnbruk och utseende](../scientia-creaturarum/jaguar.md#jaguar) |
 | Jainism (religion) | [Liv, handlingars följder och frigörelse](../scientia-religionum/traditioner.md#18-jainiska-traditioner-i-sydasien) |
+| Jakob Israelsson (historisk person) | [Ärkebiskop i Uppsala 1280; ämbetets rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Japan (land eller kartregion) | [Geografi och färdleder på landsbladet](../scientia-mundi/landatlas.md#japans-öar); [Plats i världens samhällen och handel](../scientia-mundi/varldens-land.md#länderna-kring-de-stora-färderna) |
 | Japans hov, krigarhus och helgedomar (kulturkrets) | [Landsbokens områden och gemensamma drag](../scientia-gentium/landsbocker.md#böckernas-följd-och-släktskap) |
 | Japans öar (kulturkrets) | [Regionalt liv, språk och spelarens utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#16-japans-öar) |
@@ -1084,7 +1087,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Maghreb, Egypten och Levanten (kulturkrets) | [Regionalt liv, språk och spelarens utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#10-maghreb-egypten-och-levanten) |
 | Maghrebs riken (land eller kartregion) | [Landsblad: geografi och färdleder](../scientia-mundi/landatlas.md#maghrebs-riken); [Folk, språk, religion och social ordning](../scientia-gentium/lander-och-kulturkretsar.md#arabien-och-afrikas-land) |
 | Magnus Barfot (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
-| Magnus Birgersson (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#det-nuvarande-kungahusets-tid) |
+| Magnus Birgersson (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar); [Roll i Sveriges politiska utveckling](../scientia-sueciae/historia.md#det-nuvarande-kungahusets-tid); [Kungens tillträde, rätt och skyldighet](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Magnus den blinde (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Magnus den gode (historisk person) | [Ställning och tid i härskarföljden — Kungarnas följd till år 1280 — Danmarks kungar](../scientia-septentrionis/regentlangder.md#danmarks-kungar); [Ställning och tid i härskarföljden — Kungarnas följd till år 1280 — Norges kungar och jarlar](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Magnus Erlingsson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
@@ -1557,7 +1560,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Sídfolk (varelse) | [Art, namnbruk och utseende](../scientia-stirpium/sidfolk.md#sídfolk); [Särskiljande kännetecken](../scientia-stirpium/sidfolk.md#så-känner-den-lärde-igen-släktet); [Mötesprofil och rollpersonsval](../scientia-stirpium/sidfolk.md#samhälle-språk-och-färder) |
 | Sierra de Gredos (plats) | [Berg i Kastilien och León: Höga pass och skyddade dalar](../scientia-mundi/landatlas.md#kastilien-och-león) |
 | Sierra Nevada (plats) | [Berg i Granada: Höga pass över bevattnade dalar](../scientia-mundi/landatlas.md#granada) |
-| Sigtuna (plats) | [Stad i Svear och götar: Köpmän, kyrkor och bryggor vid Mälaren](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#från-erik-och-olof-till-biskoparnas-land) |
+| Sigtuna (plats) | [Stad i Svear och götar: Köpmän, kyrkor och bryggor vid Mälaren](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#sigtuna); [Äldre funktion och roll i rikets framväxt](../scientia-sueciae/historia.md#från-erik-och-olof-till-biskoparnas-land) |
 | Sigurd Jorsalafar (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Sigurd Magnusson (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
 | Sigurd Markusfostre (historisk person) | [Ställning och tid i härskarföljden](../scientia-septentrionis/regentlangder.md#norges-kungar-och-jarlar) |
@@ -1623,7 +1626,7 @@ Här finns beskrivna varelser, länder, platser, folk, språk, trosgemenskaper o
 | Starr (växt) | [Växtmiljö eller odling i landskapitlet — Island — Landskap, levande ting och år](../scientia-septentrionis/island.md#landskap-levande-ting-och-år); [Växtmiljö eller odling i landskapitlet — Grönlands bygder och nordliga grannar — Naturen och året](../scientia-septentrionis/gronland.md#naturen-och-året) |
 | Stenkil (historisk person) | [Ställning och tid i härskarföljden](../scientia-sueciae/regenter.md#svearnas-och-götarnas-kungar) |
 | Stjärnbergen (plats) | [Berg i Portugal: Snö och bergsbeten](../scientia-mundi/landatlas.md#portugal) |
-| Stockholm (plats) | [Stad i Svear och götar: Broar, handel och farleden mellan sjö och hav](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#de-första-knutpunkterna) |
+| Stockholm (plats) | [Stad i Svear och götar: Broar, handel och farleden mellan sjö och hav](../scientia-mundi/landatlas.md#svear-och-götar); [Lokala ärenden, mottagare och tillträde](../scientia-sueciae/platser.md#stockholm) |
 | Stonehenge (plats) | [Landmärke i England: Stenringar på öppen hed](../scientia-mundi/landatlas.md#england) |
 | Stora barriärrevet (plats) | [Rev i Söderlandet: Laguner, revkanaler och öar](../scientia-mundi/landatlas.md#söderlandet) |
 | Stora floden (plats) | [Flod i Pueblolanden: Bevattning och boplatser längs smala odlingsremsor](../scientia-mundi/landatlas.md#pueblolanden) |
