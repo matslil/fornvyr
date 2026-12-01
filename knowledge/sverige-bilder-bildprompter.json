@@ -1,0 +1,103 @@
+[
+	{
+		"slug": "stockholm",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Stockholm seen from a low waterside landing: a modest growing town on an island between lake and sea, densely set timber houses with plank roofs, jetties and simple wooden bridges, a few stone church walls and a royal round stone defensive tower in the distance. Small open clinker-built cargo boats unloading barrels and sacks; a merchant and port workers in foreground. Water and shoreline frame the island. No monumental later royal palace, no modern skyline.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/stockholm-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "sigtuna",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Sigtuna on Lake Malaren: view along the shoreline landing into a long street of modest timber merchant compounds, workshops and fenced yards, several Romanesque stone churches behind the wooden houses, a red brick Dominican church farther away. Boats, nets, and porters with bundles; women and men working. A small living lakeside town, not a vast walled city.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/sigtuna-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "lodose",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Lodose on the Gota river: close scene of a timber waterfront workshop and busy landing, a boatwright repairing a clinker-built cargo boat, merchants weighing small goods, barrels of imported salt and bundles of iron. Modest timber town houses and a stone church beyond. Broad flowing river, green shores. No canal locks, no later Gothenburg city.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/lodose-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "gamla-uppsala",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Gamla Uppsala in Sweden: a small inhabited farming village beside the three great smooth grass-covered burial mounds, a low medieval stone church in the former cathedral precinct, timber farmhouses, barns, strip fields and grazing sheep. View at ground level, a traveller arriving on a dirt track. No enormous new Gothic cathedral, no pagan temple, no excavated mounds.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/gamla-uppsala-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "bjaresjo",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Bjaresjo village in Danish Scania: low Romanesque stone parish church with rounded apse, thatched timber farm buildings with earth-coloured infill around uneven yards, open cultivated strips, fences, cattle, a woman carrying a wooden pail and a man mending a farm cart. Rolling fertile landscape, early autumn. No modern village street or standardized eighteenth-century enclosed farm quadrangles.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/bjaresjo-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "torsang",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Torsang village in Dalecarlia by a broad river junction: modest timber parish church, scattered log farmhouses and barns, small landing with a shallow wooden cargo boat. Charcoal sacks and provisions are loaded for inland copper-working settlements. Conifer and birch woodland, fields, damp autumn light. Do not show the later medieval stone church or modern mine infrastructure.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/torsang-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "alsno",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Alsno royal residence on Adelso island in Lake Malaren: unfortified thirteenth-century royal brick hall with a stone lower storey, steep simple roof, modest paired pointed windows, timber service buildings nearby and a small landing. A clerk and household servants receive a traveller carrying a sealed letter. Pasture and lake behind. It must read as an elegant royal residence, not a castle: no moat, battlements, defensive curtain wall or fantasy turrets.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/alsno-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "kalmarborg",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Kalmar royal castle in a thirteenth-century building phase at the shore of the Baltic: strong plain stone curtain walls and several round stone defensive towers with simple conical timber roofs, a gate, timber scaffolding on one unfinished section, humble buildings and boats outside. A provision cart approaching guards. Entirely medieval fortress, no Renaissance palace facades, ornamental gables, copper cupolas or modern gardens.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/kalmarborg-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "nas",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Nas royal castle at the southern tip of Visingso island in Lake Vattern: a compact low stone royal stronghold with a round defensive tower and an attached rectangular stone hall, modest courtyard and timber service structures on a grassy lakeside point. An open wooden boat arriving with provisions. Broad lake horizon, no mountains, no grand later palace, no expansive fantasy fortification.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/nas-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "borgholm",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Borgholm on Oland in the Baltic, circa1280: a stark limestone defensive keep with a modest enclosing stone wall and simple timber service structures on the edge of a high limestone escarpment. Sea and farmland below, a track climbing to a guarded gate. Compact early medieval fortress. Do not depict the vast rectangular four-wing Renaissance or Baroque ruined palace, no ornamental facades.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/borgholm-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning",
+		"korrigering": {
+			"prompt": "Edit this illustration of Borgholm in AD 1280. Change only the central defensive keep: replace its square plan and pyramidal roof with a clearly ROUND cylindrical limestone tower and simple conical timber roof, of similar height and diameter. Preserve the surrounding medieval curtain wall, timber service buildings, people, coastline, palette, composition and parchment illustration style. No text.",
+			"reference": "story/bocker/scientia-sueciae/bilder/borgholm-1280.webp",
+			"change": "Korrigerat fyrkantigt torn till rund kastal efter visuell kontroll."
+		}
+	},
+	{
+		"slug": "helsingborg",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Helsingborg in Danish Scania circa1280: view from the shore toward a fortified hilltop, a compact early stone stronghold with round tower within a curtain, a low church and small wooden town houses below, boats carrying people across the narrow sound. Foreground ferry landing and horses. Do NOT show the surviving tall square red-brick Karnan tower built in the fourteenth century, no modern ferry.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/helsingborg-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	},
+	{
+		"slug": "ragnhildsholmen",
+		"prompt": "Use case: historical-scene. Asset: horizontal illustrated scene for the Swedish medieval roleplaying book Scientia Sueciae. Date AD 1280. Detailed hand-painted tempera and ink on warm parchment, sober earthy colours, atmospheric yet legible architectural illustration, landscape 1536x1024. Ordinary people in thirteenth-century wool and linen clothing. No lettering, no captions, no modern flags, no fantasy towers, no Renaissance architecture, no plate armour, no horned helmets. This is a plausible setting illustration, not a measured architectural plan. Ragnhildsholmen Norwegian castle near Kungahalla circa1280: a compact irregular polygonal stone curtain enclosing low timber buildings, with a square defensive tower integrated at one corner, on a low rocky grassy island surrounded by an open river branch and marshy riverbanks. Small boat at landing, gate guards and provision bearers. No giant central keep, no mountains, no Bohus fortress, no later ruins: this castle is inhabited.",
+		"tool": "image_gen.imagegen",
+		"file": "story/bocker/scientia-sueciae/bilder/ragnhildsholmen-1280.webp",
+		"format": "WebP, kvalitet 90",
+		"status": "visuellt granskad som miljögestaltning"
+	}
+]

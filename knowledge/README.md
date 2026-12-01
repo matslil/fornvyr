@@ -5,6 +5,8 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Fråga | Underlag |
 | --- | --- |
 | Hur beskrivs världen, Norden och Sverige, och hur hålls kartorna samstämmiga? | [Landsböcker: mall, källor och granskning](landsbocker-mundor-norden-sverige.md) |
+| Vad visar Sveriges miljö- och myntbilder, och hur avgränsas titlar och yrken 1280? | [Bilder, titlar och yrken](sverige-bilder-titlar-yrken.md) |
+| Vilka befäl och tjänster finns ombord, och hur skiljer sig frälse från grevar och baroner 1280? | [Sjöfart och frälse](sjofart-och-fralse-1280.md) |
 | Var definieras termer och namn, och hur underhålls registret? | [Index Verborum: urval, underhåll och granskning](index-verborum.md) |
 | Vad har användaren beställt och vad antar vi? | [Projektdefinition](projekt.md) |
 | Hur är böckerna namngivna, avgränsade och ordnade? | [Bokindelning och flyttgranskning](bokindelning.md) |

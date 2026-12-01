@@ -20,13 +20,24 @@ Skåne, Halland och Blekinge hör till Danmark. Älvsyssel, Jämtland och Härje
 
 Öster är uppåt och norr åt vänster. Borg, by, stad, kloster, gruva och gammal ruin har skilda tecken. Bruna leder bär landfärd, blåprickade vattenfärd. Där en led möter fall eller farligt vatten behövs omlastning eller vägvisare. Läs [platsboken](platser.md) tillsammans med kartan: en prick ensam säger inte vem som håller nyckeln till boden eller varför en grind är stängd.
 
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#lage-sverige"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#lage-sverige" style="aspect-ratio: 28800 / 55800" alt="Sveriges läge i Mundor." loading="lazy"></a>
+<figcaption>Sveriges läge i Mundor. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige" style="aspect-ratio: 2750 / 3300" alt="Svearnas och götarnas land med närmaste grannar." loading="lazy"></a>
+<figcaption>Svearnas och götarnas land med närmaste grannar. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
+
 ## Bokens ordning
 
 1. [Landet, djuren och årets växlingar](land-och-ar.md).
-2. [Människorna och deras hushåll](manniskor-och-vardag.md).
-3. [Makt, lag och rätt](makt-och-ratt.md).
+2. [Människorna och deras hushåll](manniskor-och-vardag.md), [yrken och arbete](yrken-och-arbete.md).
+3. [Makt, lag och rätt](makt-och-ratt.md), [titlar och ämbeten](titlar-och-ambeten.md).
 4. [Tro, högtid och umgänge](tro-och-umgange.md).
-5. [Mynt, varor och färder](pengar-och-farder.md).
+5. [Mynt, varor och färder](pengar-och-farder.md) samt [penningarnas gestalt](myntens-gestalt.md).
 6. [Platser att söka och platser att minnas](platser.md).
 7. [Rikets historia](historia.md) och [kungarnas följd](regenter.md).
 

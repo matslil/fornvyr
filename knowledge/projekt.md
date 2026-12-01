@@ -80,3 +80,9 @@ Användarens presentationsbeslut ovan gäller fortsatt och tillämpas genom [den
 **Utseende i porträtten, precisering 2026-11-30:** användaren vill utelämna könsdelen i Kön och gestalt och ersätta den med typiskt utseende. Kön avgör endast om ett bildpar behövs; förklarande könstext och formuleringar som utan fortplantningskön hör inte till porträtten eller deras bildtexter. Befintliga bilder behålls.
 
 **Landsböcker efter Index Verborum:** användaren beställer en världsbok, en Nordenbok och en Sverigebok med gemensam nivåmall. Atmosfär, social orientering, makt/rätt och resor prioriteras. Länder har skarpa gränser; genuint omstridda områden lämnas utanför länderna. Äldre platser får behandlas som ruiner om de inte ersatts, senare belägg extrapoleras och yngre väg-/sjöstråk prövas bakåt. Speltexten har samtida lärd röst; kartor skall hållas samstämmiga genom agentinstruktioner. [Leveransunderlaget](landsbocker-mundor-norden-sverige.md) redovisar bokval, täckning och faktisk kontroll.
+
+## Komplettering efter landsböckernas PR 2026-12-01
+
+Användaren beställer bilder vid Sveriges mynt- och platsbeskrivningar, förteckningar över titlar med innehavare, tillträde, rättigheter och skyldigheter samt över yrken, arbete och organisation. Lokala kartor skall visas som egna bilder; samma fil och lager får återanvändas för enklare synkronisering. [Underlaget](sverige-bilder-titlar-yrken.md) redovisar utförande, bildursprung och kontroller.
+
+Användaren preciserar att skeppets titlar skall ha en egen tabell med styrman och andra samtida befattningar, grundad i forskning. Frälsets ställning och titlar som greve och baron skall förklaras med rättigheter och förpliktelser. [Sjöfarts- och frälseunderlaget](sjofart-och-fralse-1280.md) skiljer svenska förhållanden från grannländernas och senare tiders benämningar.

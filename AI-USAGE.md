@@ -61,3 +61,9 @@ Dokumentationsbygget har på användarens uppdrag konfigurerats och kontrollerat
 AI har på användarens beställning flyttat och omarbetat spelbara släkten till den föreslagna tionde boken Scientia Stirpium, skrivit nya artporträtt och mänskliga hembygder, kompletterat regler samt anpassat navigering och porträttmall. Nya illustrationer och omslag har genererats med det inbyggda bildverktyget. [Underlaget](knowledge/scientia-stirpium.md) skiljer historiska motiv från skapad taxonomi och kännetecken; [bildprompterna](knowledge/scientia-stirpium-prompter.json) dokumenterar de nya bildleveranserna. Agentens innehålls-, regel-, bild- och byggkontroller är inte mänsklig historisk expertgranskning, oberoende review eller provspelning. Befintliga licens- och erkännandevillkor gäller.
 
 AI har efter användarens korrigering ersatt könsbeskrivningar i 77 porträtt med korta sammanfattningar av deras redan etablerade utseende och rensat motsvarande bildtexter och löptext. Bilder och spelregler har behållits; porträttmallen och underlaget har uppdaterats.
+
+## Sveriges bilder, titlar och yrken 2026-12-01
+
+Efter användarens precisering har AI också undersökt skeppsbefäl och frälse, skrivit en separat ombordtabell och fördjupat svenska och utländska värdigheter samt uppdaterat ordregistret. [Kompletteringsunderlaget](knowledge/sjofart-och-fralse-1280.md) redovisar källor, regional extrapolering och faktisk granskning.
+
+AI-agenten har skrivit de tre kompletterande kapitlen, uppdaterat ordregister och kartvisning samt genererat tolv miljöbilder med den inbyggda bildgeneratorn. Myntfotografierna är i stället museets material med egen fotograf och licens, redovisade i [erkännanden](ERKANNANDEN.md) och [bildmanifest](knowledge/sverige-myntbilder.json). Agentens faktiska källkontroll, extrapoleringar och tekniska granskning redovisas i [underlaget](knowledge/sverige-bilder-titlar-yrken.md); ingen mänsklig historisk expertgranskning eller provspelning påstås.

@@ -81,5 +81,40 @@
 		"story/bocker/index-verborum/termer.md"
 	],
 	"publicering": "engineering/documentation/assets/story/bocker/scientia-mundi/kartor (symbolisk länk)",
-	"instruktion": "skills/referenser/kartunderhall.md"
+	"instruktion": "skills/referenser/kartunderhall.md",
+	"inbaddningar": [
+		{
+			"kapitel": "story/bocker/scientia-sueciae/inledning.md",
+			"vy": "lage-sverige"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/inledning.md",
+			"vy": "sverige"
+		},
+		{
+			"kapitel": "story/bocker/scientia-septentrionis/inledning.md",
+			"vy": "lage-norden"
+		},
+		{
+			"kapitel": "story/bocker/scientia-septentrionis/inledning.md",
+			"vy": "norden"
+		},
+		{
+			"kapitel": "story/bocker/scientia-septentrionis/inledning.md",
+			"vy": "nordatlanten"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/platser.md",
+			"vy": "sverige-malardalen"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/platser.md",
+			"vy": "sverige-nordliga-leder"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/platser.md",
+			"vy": "sverige-gotaland"
+		}
+	],
+	"visning": "Separata figure/img-element med SVG-fragment och aspect-ratio från vybredd/vyhöjd; ett gemensamt original, inga rasterexporter."
 }

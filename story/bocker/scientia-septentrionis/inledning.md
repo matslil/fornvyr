@@ -45,3 +45,19 @@ Världskartans streck anger förbindelser, inte löften om jämn väg. Den som f
 Öster är uppåt och norr åt vänster. Röda gränser och svag färg skiljer rikenas land; snedstreck anger de nordliga och östliga bygder där herrarnas anspråk möts. Där har de boende egna rättigheter och egna talesmän. Gränsen säger vem som gör anspråk på landet, inte att varje stig har en kunglig vakt.
 
 <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#kartnyckel-norden">Boplatsernas, gränsernas och färdledernas tecken</a> kan betraktas på eget blad.
+
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#lage-norden"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#lage-norden" style="aspect-ratio: 28800 / 55800" alt="Nordens läge bland världens land." loading="lazy"></a>
+<figcaption>Nordens läge bland världens land. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#norden"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#norden" style="aspect-ratio: 4100 / 5000" alt="Nordens huvudland och färdleder." loading="lazy"></a>
+<figcaption>Nordens huvudland och färdleder. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>
+
+<figure class="kartblad">
+<a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#nordatlanten"><img src="../scientia-mundi/kartor/mundor-atlas-1280.svg#nordatlanten" style="aspect-ratio: 4800 / 11000" alt="Nordens västra öar och sjöförbindelser." loading="lazy"></a>
+<figcaption>Nordens västra öar och sjöförbindelser. Öster är uppåt, norr åt vänster. Öppna bilden för att förstora.</figcaption>
+</figure>

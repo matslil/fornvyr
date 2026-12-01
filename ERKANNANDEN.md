@@ -56,10 +56,16 @@ Inga Fate-logotyper, typsnitt eller illustrationer har importerats.
 
 Mats Lils [svenska översättning](https://github.com/matslil/fate-condensed-svenska) har varit terminologiskt och innehållsligt jämförelseunderlag. Dess egen README anger att den kan vara ofullständig och felaktig. Fornvyr återanvänder inte längre ordagranna avsnitt ur översättningen eller dess separat skrivna magikapitel. Skillnader och utvecklade idéer redovisas i [designval](knowledge/designval.md).
 
-[WoW](https://github.com/matslil/wow) har inspirerat arbetsformerna. Inga kompletta processfiler har kopierats. Historiska källor anges vid de sakuppgifter de stöder och i [källförteckningen](knowledge/kallor.md); inga museibilder eller längre källtexter har införts.
+[WoW](https://github.com/matslil/wow) har inspirerat arbetsformerna. Inga kompletta processfiler har kopierats. Historiska källor anges vid de sakuppgifter de stöder och i [källförteckningen](knowledge/kallor.md); inga längre källtexter har införts. De senare införda myntfotografierna redovisas separat nedan.
 
 Se [AI-USAGE.md](AI-USAGE.md) för hur denna version skapats och [LICENSE.md](LICENSE.md) för Fornvyrs eget material. Detta erkännande innebär inte att källornas upphovspersoner har granskat eller rekommenderat Fornvyr.
 
 Mundorkartans omarbetade grundgeografi har Psalterkartan, British Library Add. MS 28681, f. 9r, som huvudförebild. En reproduktion och en spegel av annotationer med hänvisning till Virtual Mappa har använts för källjämförelse. [Kartrevisionen](knowledge/kartrevision-1280.md) anger bildkälla, forskningsanalys, äldre geografiska texter och läst omfattning. SVG-konturer och symboler är egna illustrationer; inga reproduktionsbilder eller längre annotationstexter har importerats.
 
 Den separata detaljatlasens bakgrundsgeografi är bearbetad från **Natural Earth**, vars vektordata är [public domain](https://www.naturalearthdata.com/about/terms-of-use/). Tom Patterson, Nathaniel Vaughn Kelso och övriga bidragsgivare står bakom underlaget. [Datamanifestet](knowledge/atlas/datamanifest.json) identifierar använda teman och arkiv. Platsanknutna UNESCO-beskrivningar och andra källor har använts som sakunderlag enligt [atlasens källregister](knowledge/atlas/kallor.md); deras fotografier och längre texter har inte kopierats. Atlasens symboler och svenska spelbeskrivningar är egna bearbetningar.
+
+## Sveriges miljö- och myntbilder 2026-12-01
+
+De tolv miljöbilderna i Scientia Sueciae är AI-genererade med den inbyggda bildgeneratorn för Fornvyr. [Promptförteckningen](knowledge/sverige-bilder-bildprompter.json) och [underlaget](knowledge/sverige-bilder-titlar-yrken.md) anger motiv, historiska begränsningar och granskning. De är gestaltningar, inte fotografier eller uppmätta rekonstruktioner.
+
+Myntfotografierna i `story/bocker/scientia-sueciae/bilder/penning-*.webp` har upphov **Helena Bonnevier, Ekonomiska museet – Kungliga myntkabinettet/SHM** och återges under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Bildmanifestet](knowledge/sverige-myntbilder.json) kopplar varje fil till museets föremålspost, bildoriginal och licens. Föremålen är 101485_KMK, 101537_KMK, 101601_KMK, 101613_KMK, 101649_KMK, 101703_KMK, 101828_KMK, 105598_KMK och 105603_KMK. Bilderna har hämtats i mindre upplösning och konverterats till WebP; motiven har inte retuscherats. Fornvyrs egen licens ersätter inte fotografiernas CC BY 4.0. Museet och fotografen har inte granskat eller rekommenderat Fornvyr.
