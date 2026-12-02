@@ -21,23 +21,20 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/ars-ludendi/rollformular
 
 .. toctree::
-   :caption: Ars Magica — De Natura
+   :caption: Ars Magica
    :maxdepth: 1
 
-   story/bocker/ars-magica-de-natura/tregrunden
-   story/bocker/ars-magica-de-natura/verkningssatt
-   story/bocker/ars-magica-de-natura/manskliga-utovare
+   story/bocker/ars-magica/inledning
+   story/bocker/ars-magica/tregrunden
+   story/bocker/ars-magica/verkningssatt
+   story/bocker/ars-magica/manskliga-utovare
 
-.. toctree::
-   :caption: Ars Magica — De Usu
-   :maxdepth: 1
-
-   story/bocker/ars-magica-de-usu/magi
-   story/bocker/ars-magica-de-usu/formagor
-   story/bocker/ars-magica-de-usu/vasensformagor
-   story/bocker/ars-magica-de-usu/magi-i-spel
-   story/bocker/ars-magica-de-usu/ritualer-och-bindningar
-   story/bocker/ars-magica-de-usu/fenomen
+   story/bocker/ars-magica/magi
+   story/bocker/ars-magica/formagor
+   story/bocker/ars-magica/vasensformagor
+   story/bocker/ars-magica/magi-i-spel
+   story/bocker/ars-magica/ritualer-och-bindningar
+   story/bocker/ars-magica/fenomen
 
 .. toctree::
    :caption: Ars Magica — De Creaturis
@@ -122,7 +119,7 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
 
    story/bocker/scientia-gentium/folk-och-vardag
    story/bocker/scientia-gentium/lander-och-kulturkretsar
-   story/bocker/scientia-gentium/landsbocker
+   story/bocker/scientia-gentium/kulturkretsar
    story/bocker/scientia-gentium/vasendenas-sprak
 
 .. toctree::

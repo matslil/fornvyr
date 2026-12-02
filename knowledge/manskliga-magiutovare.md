@@ -4,15 +4,15 @@
 
 Efter merge av PR #19 beställer användaren en sammanställning av de mänskliga yrken och utövare som kan använda magi och som nämns på olika ställen. Tillägget ska tydliggöra vilka de är och hur de skiljer sig. Basrevision: `0bff529bd90809a568631389bb508808e0f5bde5` på `main`. Arbetet sker på `feat/manskliga-magiutovare`.
 
-Resultatet är [Om människors magiska värv](../story/bocker/ars-magica-de-natura/manskliga-utovare.md), placerat som tredje kapitel i De Natura efter [verkningssätten](../story/bocker/ars-magica-de-natura/verkningssatt.md). Användarens tidigare beslut om lärd berättarröst, regelfri De Natura och utvecklingsdiskussion i knowledge gäller fortsatt.
+Resultatet är [Om människors magiska värv](../story/bocker/ars-magica/manskliga-utovare.md), placerat som tredje kapitel i De Natura efter [verkningssätten](../story/bocker/ars-magica/verkningssatt.md). Användarens tidigare beslut om lärd berättarröst, regelfri De Natura och utvecklingsdiskussion i knowledge gäller fortsatt.
 
 Inventeringen omfattar spelböckernas kapitel och berörda underlag, särskilt kulturavsnittens 25 miljöer och tre ytterligare landskap. Den sammanställer befintliga roller och härleder funktionella benämningar där bara en handling tidigare beskrivits. Den är inte en fullständig historisk katalog över alla magiska yrken i världen. Förteckningens 22 rader är överlappande värv, inte 22 nya regelklasser eller ett påstående att varje benämning var ett historiskt yrkesnamn 1280.
 
 ## Vad underlaget redan säger
 
-- [Tregrunden](../story/bocker/ars-magica-de-natura/tregrunden.md) fastställer andar, andekontakt, gudakraft och själens väg. [Verkningssätten](../story/bocker/ars-magica-de-natura/verkningssatt.md) skiljer egen natur, övad konst, bistånd och gudomlig förmedling. Bunden verkan är tvärgående.
+- [Tregrunden](../story/bocker/ars-magica/tregrunden.md) fastställer andar, andekontakt, gudakraft och själens väg. [Verkningssätten](../story/bocker/ars-magica/verkningssatt.md) skiljer egen natur, övad konst, bistånd och gudomlig förmedling. Bunden verkan är tvärgående.
 - [Traditionerna](../story/bocker/scientia-religionum/traditioner.md) ger regionala sammanhang. [Kulturunderlaget](kulturunderlag.md) skiljer historiska motiv och dateringar från fungerande Mundormagi. Dess källstatus återanvänds, inte uppgraderas.
-- [De Usu](../story/bocker/ars-magica-de-usu/magi.md) beskriver tillgång, nio exempel på magiska förmågor och gränsfall. Förmågenamnen ger stöd för funktioner, inte automatiskt etablerade yrken.
+- [De Usu](../story/bocker/ars-magica/magi.md) beskriver tillgång, nio exempel på magiska förmågor och gränsfall. Förmågenamnen ger stöd för funktioner, inte automatiskt etablerade yrken.
 - [Folk och vardag](../story/bocker/scientia-gentium/folk-och-vardag.md) ger den sociala ramen. [Grundreglernas](../story/bocker/ars-ludendi/grundregler.md) klosteranknutna läkekunniga och [äventyrets](../story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md) Tor visar varför bildning och vårdyrke inte är samma sak som magisk tillgång. Tor saknar uttryckligen övernaturliga krafter. Siv är ett lokalt exempel på invigning och begränsade förmågor; hennes lärare görs inte till en världsomfattande väktarorden.
 - [Språkunderlaget](vasen-och-sprak.md) nämner mänskliga mystiker och visionärer som möjliga brukare av heliga namn. Lingua Ignota är där ett förslag; kapitlet gör inte förslaget till ett valt eller universellt magispråk.
 

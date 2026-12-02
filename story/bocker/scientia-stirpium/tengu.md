@@ -59,7 +59,7 @@ De talar bygdens språk och lär av dem de mött. En utsänd elev kan resa för 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** Vingar medger vanlig flygande förflyttning när utrymme och väder tillåter; ingen extra handling. **Skenverk** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Vapen Närstrid, kroppsligt försvar Smidighet; inga fria vindattacker.
+**Handlingar:** Vingar medger vanlig flygande förflyttning när utrymme och väder tillåter; ingen extra handling. **Skenverk** enligt [förmågorna](../ars-magica/vasensformagor.md). Vapen Närstrid, kroppsligt försvar Smidighet; inga fria vindattacker.
 
 **Att möta tengun:** Fjädrar på en hög klippa och en stängd väg. Begär prövning av tvisten eller för fram den förbisedda partens bud.
 

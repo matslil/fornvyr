@@ -17,6 +17,7 @@ Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../.
 - Beskriv Mundor direkt: en verksam relik fungerar även om dess exakta villkor är skapade för spelet. Håll isär världsfakta, en persons tolkning och en hemlighet som spelledaren känner. Gör inte källkritiska reservationer till spelvärldens berättarröst.
 - Utforma lokala miljöer med människor som har olika mål. Ett äventyr behöver aktörer som kan reagera och följder som förändras med rollpersonernas handlingar. Förbered användbara ledtrådar, alternativa vägar och vad som händer om gruppen avstår.
 - Behåll mystik utan att göra etablerade regler eller lyckade handlingar godtyckliga. Förklara det spelarna behöver veta för att fatta meningsfulla beslut; avslöja inte varje hemlighet i spelartexten.
+- Genomför [språkgranskningen](../../../skills/referenser/sprakgranskning.md) av nya och ändrade texter, med kontroll mot etablerade termer och namn.
 - Granska kontinuitet, språk, rollpersonernas kunskap och oväntade men rimliga lösningar. Berättarråd är hjälpmedel; bedöm dem efter avsedd upplevelse, inte som en mall varje scen måste uppfylla.
 - Använd [verify-output](../../../skills/verify-output/SKILL.md). Dokumentera deltagarnas faktiska reaktioner när provspelning finns; egen genomläsning räcker inte för att påstå att ett äventyr fungerar vid bordet.
 

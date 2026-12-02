@@ -59,7 +59,7 @@ Lokalt nordiskt tal lärs vid vad och gårdar. Utan händer behöver hästen hj�
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Vattnets hand. Detta mötesexemplar har ingen människohamn. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Vattnets hand. Detta mötesexemplar har ingen människohamn. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En häst vägrar låta en vagn gå över det vanliga vadet och svarar när någon frågar varför. Undersök den underminerade bottnen.
 

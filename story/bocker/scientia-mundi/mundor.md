@@ -18,7 +18,7 @@ Olika samhällen ritar olika kartor. En sjöfarare, en teolog och en bonde kan h
 
 Mundors jord är en skiva under himlavalvet. Stjärnorna är öppningar till andra världar, där gudarna har sina boningar och där de kristnas himmel finns. Helvetet ligger långt under jordskivan. Naturens gudar är däremot invävda i lundar, berg, vatten och annat som omger oss; deras närvaro behöver inte sökas bortom stjärnorna.
 
-Att skåda en öppning är inte att kunna färdas genom den. Om dessa förbindelser, gudarnas kraft och själarnas färd handlar [Magins grundfundament](../ars-magica-de-natura/tregrunden.md).
+Att skåda en öppning är inte att kunna färdas genom den. Om dessa förbindelser, gudarnas kraft och själarnas färd handlar [Magins grundfundament](../ars-magica/tregrunden.md).
 
 Läs vidare om [folk och vardagsliv](../scientia-gentium/folk-och-vardag.md) och [religioner och traditioner](../scientia-religionum/traditioner.md).
 

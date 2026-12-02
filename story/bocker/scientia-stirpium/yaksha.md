@@ -59,7 +59,7 @@ Tal och ritualkunskap följer det lokala samhället. En yakshi kan föra en plan
 
 **Tålighet:** 6 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Platsens vittne** och **Bergsbäraren** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid för kroppsliga angrepp, Smidighet för undanmanöver, Vilja mot sinne. Inga gratis rikedomar eller allmän växtkontroll.
+**Handlingar:** **Platsens vittne** och **Bergsbäraren** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Närstrid för kroppsliga angrepp, Smidighet för undanmanöver, Vilja mot sinne. Inga gratis rikedomar eller allmän växtkontroll.
 
 **Att möta väktaren:** En granne som vet vilket träd som skadats men behöver hjälp att finna den skyldige. Förhandla om vård, uttag eller återställning.
 

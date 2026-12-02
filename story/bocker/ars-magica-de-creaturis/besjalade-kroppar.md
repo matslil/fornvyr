@@ -47,7 +47,7 @@ Språk och sed lärs av dem personen lever med. Hon kan söka någon som kan rep
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Bunden form** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, försvar Smidighet. Material ger ingen extra rustning eller gratis immunitet mot vanligt våld.
+**Handlingar:** **Bunden form** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, försvar Smidighet. Material ger ingen extra rustning eller gratis immunitet mot vanligt våld.
 
 **Att möta personen:** En väktare lämnar sin gamla post för att be om hjälp. Ta reda på vad hon själv vill och vad kroppen behöver.
 

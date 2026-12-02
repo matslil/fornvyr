@@ -59,7 +59,7 @@ De som har uppdrag i Wales lär landets tal; inom Annwn finns egna hov och talva
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#skenverk), vanliga vapen och försvar. Öppna världspassager följer [De Usu](../ars-magica-de-usu/fenomen.md#andefärd-och-andra-världar); porträttet ger ingen egen portförmåga.
+**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#skenverk), vanliga vapen och försvar. Öppna världspassager följer [Ars Magica](../ars-magica/fenomen.md#andefärd-och-andra-världar); porträttet ger ingen egen portförmåga.
 
 **Att möta besökaren:** En ryttare känner en passage som saknas på bybornas väg och söker ett uttryckligt tjänstebyte. Fråga efter uppdrag och återfärd.
 

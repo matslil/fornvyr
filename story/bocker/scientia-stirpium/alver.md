@@ -59,7 +59,7 @@ Lundbygderna har egna talformer och lär grannarnas språk när handel och gifte
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Vanliga vapen med Närstrid, kroppsligt försvar med Smidighet och själsligt med Vilja. Budbäraren kan **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#skenverk); beröring kan avslöja en falsk yta. Ingen automatisk osynlighet eller immunitet.
+**Handlingar:** Vanliga vapen med Närstrid, kroppsligt försvar med Smidighet och själsligt med Vilja. Budbäraren kan **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#skenverk); beröring kan avslöja en falsk yta. Ingen automatisk osynlighet eller immunitet.
 
 **Att möta alven:** Ovanligt väl vårdade gränsmärken och någon som använder ett gammalt gårdsnamn kan föregå mötet. Ett sanningsenligt bud eller återställd passage kan lösa tvisten.
 

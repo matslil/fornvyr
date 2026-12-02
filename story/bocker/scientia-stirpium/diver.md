@@ -59,7 +59,7 @@ De använder hembygdens språk och egna hovord. Dothraki följer inte automatisk
 
 **Tålighet:** 6 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Bergsbäraren** och **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid för angrepp och parering, Smidighet för undanmanöver. Ingen allmän osårbarhet eller flerarmsattack.
+**Handlingar:** **Bergsbäraren** och **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Närstrid för angrepp och parering, Smidighet för undanmanöver. Ingen allmän osårbarhet eller flerarmsattack.
 
 **Att möta diven:** Ett välbevakat pass och en väktare som frågar efter avtalets exakta ord. Erbjud en väg att fullgöra plikten utan rov.
 

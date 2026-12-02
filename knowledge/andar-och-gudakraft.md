@@ -2,7 +2,7 @@
 
 ## Uppdrag och förhållande till äldre underlag
 
-Användarens precisering 2026-11-29 efter merge av PR #17 utvecklar metafysiken i [De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md). [Den äldre alternativprövningen](magins-grund.md) bevaras som designhistorik; dess öppna frågor om gudakraftens källa och boningarnas läge är nu delvis besvarade. Spelmekanikens modell B med avgränsade förmågor behålls.
+Användarens precisering 2026-11-29 efter merge av PR #17 utvecklar metafysiken i [De Natura](../story/bocker/ars-magica/tregrunden.md). [Den äldre alternativprövningen](magins-grund.md) bevaras som designhistorik; dess öppna frågor om gudakraftens källa och boningarnas läge är nu delvis besvarade. Spelmekanikens modell B med avgränsade förmågor behålls.
 
 Följande är användarens världspremisser, inte historiska forskningsresultat:
 
@@ -44,8 +44,8 @@ Basrevision: `dd7d135fc517b0778fd54005fb1bbba45bae3e27` (main efter PR #17). Fö
 
 | Text | Kontrollerad fråga och utfall vid egen genomläsning |
 | --- | --- |
-| [De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md) | Användarens premisser täcks. Livsvilja, svagt kroppsligt band och återgiven gestalt skiljs åt. Lärd världsprosa separeras från regeltermer. |
-| [De Usu](../story/bocker/ars-magica-de-usu/magi.md) | En osynlig ande kräver passande förmåga; ett framträdande spöke kan höras av andra. Vadställets samtal blir inte obegränsad andekontakt. Kontakt ger inte lydnad och misslyckande följer befintliga regler. |
+| [De Natura](../story/bocker/ars-magica/tregrunden.md) | Användarens premisser täcks. Livsvilja, svagt kroppsligt band och återgiven gestalt skiljs åt. Lärd världsprosa separeras från regeltermer. |
+| [De Usu](../story/bocker/ars-magica/magi.md) | En osynlig ande kräver passande förmåga; ett framträdande spöke kan höras av andra. Vadställets samtal blir inte obegränsad andekontakt. Kontakt ger inte lydnad och misslyckande följer befintliga regler. |
 | De Usu: mirakel | Många tillbedjare/få mottagare och naturgudens krisingripande kan gestaltas med befintliga gåvor, ritualer och under. Ingen ny numerisk fördel. Andra rollpersoner kan fortfarande bidra med projektets kunskap, ankare och pris. |
 | De Usu: död och andra världar | Läkande av levande, själens räddning, förfäderssamtal och senare återförandeprojekt hålls isär. Stjärnans synlighet räcker inte för passage. |
 | [Scientia Mundi](../story/bocker/scientia-mundi/mundor.md) och [Scientia Religionum](../story/bocker/scientia-religionum/traditioner.md) | Äldre generell öppenhet om kosmos ersätts där den strider mot beställningen. Dyrkan och död hänvisar till samma huvudförklaring; historiska kulturavsnitt får inga generella nya efterlivsläror. |

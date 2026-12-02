@@ -55,7 +55,7 @@ Spöket behåller sina språk från livet. En bärbar tillhörighet kan låta de
 
 **Tålighet:** 6 själsliga stressrutor; inget användbart kroppsligt stresspår i andegestalt. Lindrig (2), måttlig (4), svår (6), gemensamma platser enligt grundreglerna.
 
-**Handlingar:** **Andekropp** och **Framträdande** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Ingen fysisk attack eller föremålshantering. Vilja försvarar sinnet; en metod som faktiskt når anden kan skada den. Ankarets förstörelse bryter närvaron enligt den överenskomna följden.
+**Handlingar:** **Andekropp** och **Framträdande** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Ingen fysisk attack eller föremålshantering. Vilja försvarar sinnet; en metod som faktiskt når anden kan skada den. Ankarets förstörelse bryter närvaron enligt den överenskomna följden.
 
 **Att möta anden:** Ett svar på en ny fråga skiljer närvaron från ett eko. Skydda ankaret, förmedla ett bud eller erbjud hjälp att finna vila utan tvång.
 

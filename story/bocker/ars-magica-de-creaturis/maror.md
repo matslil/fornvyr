@@ -55,7 +55,7 @@ Maran tillhör sin uppväxts hushåll och språk. En nattvakt, pilgrim eller lä
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Nattfärd**, beskriven i [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#nattfärd), och **Natttryck** med drömband. Kroppen och den utgående viljan ger en enda tur och delar skador. Vanlig kroppslig Närstrid och försvar gäller när personen är vaken i kroppen.
+**Handlingar:** **Nattfärd**, beskriven i [väsensförmågorna](../ars-magica/vasensformagor.md#nattfärd), och **Natttryck** med drömband. Kroppen och den utgående viljan ger en enda tur och delar skador. Vanlig kroppslig Närstrid och försvar gäller när personen är vaken i kroppen.
 
 **Att möta maran:** En sovande kropp reagerar på ett tilltal från långt bort i huset. Skydda kroppen, väck den vars dröm angrips eller erbjud hjälp att lösa ett oönskat band.
 

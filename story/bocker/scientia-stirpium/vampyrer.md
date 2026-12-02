@@ -59,7 +59,7 @@ Språk och seder följer det tidigare livet och senare lärdom. En vampyr kan l�
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Vampyrens hunger; Natttryck med ögonkontakt. Bett använder vanlig Närstrid utan fri läkning. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Vampyrens hunger; Natttryck med ögonkontakt. Bett använder vanlig Närstrid utan fri läkning. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En gäst ber att alla speglar täcks och erbjuder silver för färskt djurblod. Undersök villkoren och skilj behovet från ett hot mot ortens folk.
 

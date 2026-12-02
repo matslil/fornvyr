@@ -59,7 +59,7 @@ Rådaren känner jaktfolkets och skogsarbetarnas tal. Relationer kan vara nära 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Den kroppsliga rådaren har **Platsens vittne** och **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Vanliga angrepp Närstrid 0, kroppsligt försvar Smidighet. Platsbandet ger ingen omedelbar kunskap om en hel skog eller kontroll över alla djur.
+**Handlingar:** Den kroppsliga rådaren har **Platsens vittne** och **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Vanliga angrepp Närstrid 0, kroppsligt försvar Smidighet. Platsbandet ger ingen omedelbar kunskap om en hel skog eller kontroll över alla djur.
 
 **Att möta rådaren:** Jaktspår som möts vid samma sten, en varning före ett fallande träd och en vägran att låta byte förfaras. Förhandla om uttag, återställning eller en annan färdväg.
 

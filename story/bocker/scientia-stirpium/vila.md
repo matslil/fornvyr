@@ -51,7 +51,7 @@ Språk och seder följer hembygden. En källa kan hotas av något som sker lång
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Platsens vittne** och **Lockton** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, försvar Smidighet. Ingen tvångsdans till döden, automatisk flykt eller universell förbannelse.
+**Handlingar:** **Platsens vittne** och **Lockton** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, försvar Smidighet. Ingen tvångsdans till döden, automatisk flykt eller universell förbannelse.
 
 **Att möta väsendet:** Ett avsiktligt lagt hinder vid källan. Fråga vad det skyddar och undersök orsaken till tvisten innan hindret rivs.
 

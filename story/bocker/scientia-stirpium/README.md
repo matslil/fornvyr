@@ -8,4 +8,4 @@ Börja med [bokens inledning och 68 valbara släkten](inledning.md). Här finns 
 
 [Människorna](manniskor.md) tillhör en art. [Hembygderna](manniskornas-hembygder.md) beskriver 36 regionala utgångspunkter med språk, sed, tro, dräkt och möjliga värv. Mer utförlig kultur och samhällsordning hör till [Scientia Gentium](../scientia-gentium/README.md), historia och geografi till [Scientia Mundi](../scientia-mundi/README.md).
 
-Följ [Spela ett väsen](../ars-ludendi/spela-ett-vasen.md) för egna spelvärden och [De Usu](../ars-magica-de-usu/vasensformagor.md) för avgränsade gåvor. [De Creaturis](../ars-magica-de-creaturis/README.md) äger övriga övernaturliga mötesvarelser. [Underlaget](../../../knowledge/scientia-stirpium.md) redovisar namnval, historiska motiv, skapade kännetecken och granskning.
+Följ [Spela ett väsen](../ars-ludendi/spela-ett-vasen.md) för egna spelvärden och [Ars Magica](../ars-magica/vasensformagor.md) för avgränsade gåvor. [De Creaturis](../ars-magica-de-creaturis/README.md) äger övriga övernaturliga mötesvarelser. [Underlaget](../../../knowledge/scientia-stirpium.md) redovisar namnval, historiska motiv, skapade kännetecken och granskning.

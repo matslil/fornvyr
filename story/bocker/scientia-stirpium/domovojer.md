@@ -59,7 +59,7 @@ Lokala östslaviska mål är vanliga; vid handelsleder lärs andra språk. En do
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Bergsbäraren och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Bergsbäraren och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Djuren vägrar gå in i den nya ladugården. Domovojen har funnit en gammal brunn under golvet. Lyssna på varningen och undersök byggnaden.
 

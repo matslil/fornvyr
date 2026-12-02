@@ -59,7 +59,7 @@ De talar språk lärda i hem, tjänst och grannskap. En avskedad väktare, en ha
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Bergsbäraren** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Vapen eller horn Närstrid, försvar Smidighet. Hornen ger ingen automatisk extra skada och storlek ger ingen rustning.
+**Handlingar:** **Bergsbäraren** enligt [förmågorna](../ars-magica/vasensformagor.md). Vapen eller horn Närstrid, försvar Smidighet. Hornen ger ingen automatisk extra skada och storlek ger ingen rustning.
 
 **Att möta onin:** Tydliga avspärrningar och en väktare som vill höra ärendet. Förhandla om tillträde eller visa att ordern bygger på en lögn.
 

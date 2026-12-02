@@ -45,7 +45,7 @@ Den enskilde lär språk och sed av dem som möter den. En skicklig krukmakare k
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor. Lindrig (2), måttlig (4), svår (6), gemensamma konsekvensplatser.
 
-**Handlingar:** Bunden form med lera som bestämt material. Närstrid 0 och försvar Smidighet. Material ger ingen gratis rustning; reparation följer förmågans vanliga tider. Namngivna förmågor följer [De Usu](../ars-magica-de-usu/vasensformagor.md).
+**Handlingar:** Bunden form med lera som bestämt material. Närstrid 0 och försvar Smidighet. Material ger ingen gratis rustning; reparation följer förmågans vanliga tider. Namngivna förmågor följer [Ars Magica](../ars-magica/vasensformagor.md).
 
 **Att möta varelsen:** En självständig lerfigur söker sin tillverkares anteckningar för att kunna bli lagad utan att åter bindas till lydnad.
 

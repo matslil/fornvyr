@@ -1,3 +1,7 @@
+# Tidigare plan för regionala fördjupningar
+
+Planeringsunderlag bevarat vid bokrevisionen efter PR #30. De trettiosex kretsarna är en tematisk indelning, inte ett beslut om trettiosex ytterligare böcker. Den aktuella spelbeskrivningen finns i [Kulturkretsarnas förbindelser](../story/bocker/scientia-gentium/kulturkretsar.md). Den ursprungliga plantexten följer här.
+
 # Förslag till en följd av landsböcker
 
 En bok som ville säga allt om hela Mundor skulle bli så tung att ingen resande bar den. **Scientia Mundi** ger därför världens översikt. Regionernas böcker följer land vilkas folk delar betydande seder, heliga förbindelser och färdvägar; de särskilda landsböckerna går närmare in på varje rikes egna bygder och ordningar. De läses tillsammans med kunskapen om folken och religionerna.
@@ -47,6 +51,6 @@ En regionbok skall först beskriva det gemensamma och sedan landens skillnader: 
 
 ## Den första boken
 
-[Scientia Septentrionis](../scientia-septentrionis/inledning.md) följer den nordiska kretsen och beskriver också Finlands sjöland och Sápmi som grannland. Så kan läsaren färdas över hela den stora nordliga halvön utan att samer görs till svear eller deras heliga ordningar till en gren av kyrkan. Grönlands fångstfolk behandlas på samma sätt i öns kapitel. [Scientia Sueciae](../scientia-sueciae/inledning.md) ger den särskilda svenska landsboken, med hushåll, rätt, färder och platser utförligare beskrivna.
+[Scientia Septentrionis](../story/bocker/scientia-septentrionis/inledning.md) följer den nordiska kretsen och beskriver också Finlands sjöland och Sápmi som grannland. Så kan läsaren färdas över hela den stora nordliga halvön utan att samer görs till svear eller deras heliga ordningar till en gren av kyrkan. Grönlands fångstfolk behandlas på samma sätt i öns kapitel. [Scientia Sueciae](../story/bocker/scientia-sueciae/inledning.md) ger den särskilda svenska landsboken, med hushåll, rätt, färder och platser utförligare beskrivna.
 
 Fördjupningarna behöver inte vara lika stora. Där likheten är svag och skillnaderna många skall framställningen delas i tydliga delar, hellre än att en vacker boktitel får dölja människorna. Förteckningen över landen anger vilka kretsar som möts där; samma land kan därför öppna fler än en regional framställning, jämte sin egen landsbok.

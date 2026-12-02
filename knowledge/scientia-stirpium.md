@@ -72,7 +72,7 @@ Två kön har valts för de flesta kroppsliga fantasysläkten så att spelarens 
 
 Kroppsmarkörerna är igenkänning, inte gratis bonusar. Osäker upptäckt och tolkning använder Undersöka/Bildning mot faktiska hinder. Skenverk kan bedra syn men ändrar inte beröring. Hamnbyte bevarar de tecken som varje porträtt anger. Den som saknar tillfälle att se ett dolt tecken får ingen automatisk kunskap. Lång livstid, flera armar och hög börd ger inga extra handlingar eller färdigheter.
 
-Två nya förmågor finns i [De Usu](../story/bocker/ars-magica-de-usu/vasensformagor.md): **Tagen kropp** och **Vampyrens hunger**, vardera en vanlig förmågeplats. Den förra ger en fast, sårbar kropp utan gratis flykt ur den. Den senare ersätter Den dödes band för vampyren, kräver blodföda och ger ett tydligt dagsljushinder utan automatisk förbränning. Andekropp och Bunden form behålls för mötesvarelser och andra uttryckligen tillåtna verk, men öppnar inte den bortvalda artlistan för rollpersonsskapande.
+Två nya förmågor finns i [De Usu](../story/bocker/ars-magica/vasensformagor.md): **Tagen kropp** och **Vampyrens hunger**, vardera en vanlig förmågeplats. Den förra ger en fast, sårbar kropp utan gratis flykt ur den. Den senare ersätter Den dödes band för vampyren, kräver blodföda och ger ett tydligt dagsljushinder utan automatisk förbränning. Andekropp och Bunden form behålls för mötesvarelser och andra uttryckligen tillåtna verk, men öppnar inte den bortvalda artlistan för rollpersonsskapande.
 
 ### Register över markörernas status
 

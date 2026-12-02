@@ -59,7 +59,7 @@ De talar med sina egna och lär grannarnas tungomål. Släktband kan föra ett s
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Skenverk** och **Lockton** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, Smidighet 0. Ljusobehaget hanteras som det överenskomna faktumet, inte dold ständig skada.
+**Handlingar:** **Skenverk** och **Lockton** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, Smidighet 0. Ljusobehaget hanteras som det överenskomna faktumet, inte dold ständig skada.
 
 **Att möta väsendet:** Ett musikaliskt svar utan synlig musiker. Be om en mötesplats och fråga vad som räknas som en lämplig gåva.
 

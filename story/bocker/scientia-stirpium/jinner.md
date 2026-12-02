@@ -59,7 +59,7 @@ Jinner lär sina hems och grannars språk. Ett lärdomshov använder High Valyri
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Kroppslig jinn med **Fördold kropp** och **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Vanlig Närstrid 0, försvar Smidighet/Vilja. Ingen eldimmunitet, teleportation, önskeuppfyllelse eller automatisk sanningsplikt.
+**Handlingar:** Kroppslig jinn med **Fördold kropp** och **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Vanlig Närstrid 0, försvar Smidighet/Vilja. Ingen eldimmunitet, teleportation, önskeuppfyllelse eller automatisk sanningsplikt.
 
 **Att möta jinnen:** Ett till synes övergivet hus innehåller vårdade skrifter och någon kräver att gästen hälsar. Förhandla om tillträde eller hjälp med en orätt bindning.
 

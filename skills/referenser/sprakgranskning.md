@@ -1,0 +1,12 @@
+# Granska språk, termer och namn
+
+Gör detta steg när text skapas eller ändras, före leverans. Det gäller löptext, rubriker, tabeller, bildtexter, kartetiketter, register och användargränssnitt. Ett lyckat dokumentationsbygge ersätter inte språkgranskningen.
+
+1. **Läs sammanhanget först.** Slå upp berörda termer och namn i Index Verborum och läs deras definitioner i sakböckerna. Sök också befintliga användningar i berörda kapitel. Följ etablerad stavning, böjning, versalisering och betydelse när texten syftar på samma sak.
+2. **Skilj synonym från annan företeelse.** Regionala namn, historiska namnformer och artskillnader får inte jämnas ut bara för att orden liknar varandra. Välj den benämning som sammanhanget kräver och förklara ett alternativ när läsaren behöver sambandet. Byt inte en definierad term för språklig variation. En ny term eller ett namnbyte kräver samordning enligt [maintain-index](../maintain-index/SKILL.md).
+3. **Läs den färdiga texten som text.** Kontrollera grammatik, kongruens, böjning, sammansättningar, syftning, ordföljd, skiljetecken och idiomatiskt ordval. Följ meningarnas samband och kontrollera att omskrivningen bevarar innebörden. Behåll fungerande äldre språk i den lärda rösten; regeltexten ska vara direkt och begriplig.
+4. **Pröva prepositioner i sitt sammanhang.** Skilj exempelvis en ö från ett land eller en större övärld. Etablerat namnbruk väger tungt: *på Island* och *i Japan* kan inte härledas ur en enda mekanisk regel. Kontrollera tveksamma fall i en svensk ordbok eller hos Språkrådet/Institutet för de inhemska språken och dokumentera betydelsefulla bedömningar i knowledge. En sök-och-ersätt-lista är endast ett sökstöd.
+5. **Kontrollera hela den berörda kedjan.** Jämför ändrade termer, namn och beskrivningar med tabeller, porträttöversikter, kartor och register. Läs ändringarna en gång till efter flytt eller massersättning. Uppdatera hänvisningar och motsvarande beskrivningar i samma ändring.
+6. **Redovisa faktisk granskning.** Ange omfattning, rättelser, kontroller och kvarvarande osäkerhet i PR eller relevant underlag. Stavningsverktyg ger kandidater; främmande namn eller obekanta äldre ord är inte automatiskt fel. Påstå inte oberoende eller mänsklig språkgranskning när agenten har läst sin egen text.
+
+Exempel och språkvårdsunderlag finns i [språkgranskningen av spelböckerna](../../knowledge/sprakgranskning-spelbocker.md#extra-kontroll-av-geografiska-prepositioner).

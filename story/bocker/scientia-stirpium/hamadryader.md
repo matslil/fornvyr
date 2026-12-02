@@ -53,7 +53,7 @@ Grekiska och lokala grannars språk lärs genom möten. Hamadryaden kan söka bo
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Platsens vittne med livsträdets zon som hemplats, enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 och kroppsligt försvar Smidighet 0. Bark ger ingen rustning. Kroppen behöver föda, vila och vanlig vård.
+**Handlingar:** Platsens vittne med livsträdets zon som hemplats, enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Närstrid 0 och kroppsligt försvar Smidighet 0. Bark ger ingen rustning. Kroppen behöver föda, vila och vanlig vård.
 
 **Livsbandet:** Bestäm trädet och dess plats före spel. Det är ett verkligt träd som måste nås och fällas, brännas eller dödas med en tillräcklig metod; ett avbrutet löv är inte nog. Det har ingen extra stressreserv som skyddar henne. Trädets död är en möjlig dödsinsats för hamadryaden och måste vara känd före en konflikt där det hotas. Bandet ger varken fjärrsyn, läkning eller återfödelse. Vanliga konfliktregler och möjlighet att ge sig gäller.
 

@@ -8,11 +8,11 @@ I förteckningen anges de större gemenskaperna och de seder som en främling f�
 
 Tre ting har jag vägt: vilka språk och berättelser som förbinder människorna; vilka helgedomar, lärare och riter de erkänner; samt hur de ordnar hushåll, jord, arv, rätt och trohet. Där dessa ting liknar varandra förs bygderna samman. Enbart närhet, hudfärg eller lydnad under samma erövrare räcker inte.
 
-Siffrorna hänvisar till [den föreslagna följden av landsböcker](landsbocker.md). Den först nämnda boken är landets främsta hem; därefter följer böcker för andra gemenskaper inom samma kartblad. Där två hem är lika betydelsefulla står de jämsides. Ingen indelning upplöser de enskilda folkens namn.
+Siffrorna hänvisar till [kulturkretsarnas förbindelser](kulturkretsar.md). Den först nämnda kretsen omfattar de främsta gemenskaperna i landet; därefter följer andra kretsar som också finns där. Där två kretsar är lika betydelsefulla står de jämsides. Ingen indelning upplöser de enskilda folkens namn.
 
 ## Norden och de västra rikena
 
-| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Bok |
+| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Krets |
 | --- | --- | --- | --- | --- |
 | [Svear och götar](../scientia-mundi/landatlas.md#svear-och-götar) | Svearnas, götarnas och gränsbygdernas tungomål; lågtyska köpmän i städerna. | Latinska kyrkan, helgon och socknar; äldre makter får ännu enskildas gåvor. | Landskapsting, hushåll och jordägande; kunglig frid, landbor och rusttjänande herrar. | 1 |
 | [Gotland](../scientia-mundi/landatlas.md#gotland) | Gutniska landsbygder; gutniska och tyska borgare i Visby. | Latinsk kristendom, sockenkyrkor, kloster och sjöfararnas helgon. | Landsbygdens ting och handelsgårdar; stadens råd, köpmanseder och konkurrerande rättsanspråk. | 1 |
@@ -38,7 +38,7 @@ Siffrorna hänvisar till [den föreslagna följden av landsböcker](landsbocker.
 
 ## Östersjön, östra rikena och Västasien
 
-| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Bok |
+| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Krets |
 | --- | --- | --- | --- | --- |
 | [Polens furstendömen](../scientia-mundi/landatlas.md#polens-furstendömen) | Piastiska furstar i bland annat Kraków, Storpolen, Schlesien och Masovien; polska och tyska bygder, judiska församlingar. | Latinsk kristendom och judendom. | Delade furstendömen, jordherrar, byar och stadsrätt; invandrarnas rättsbrev kan skilja dem från grannarna. | 5 |
 | [Ungern](../scientia-mundi/landatlas.md#ungern) | Ungerska, slaviska, tyska och rumänska tal; kumanska grupper med egna förbund. | Latinsk och östlig kristendom, judendom; äldre bruk bland delar av kumansk befolkning. | Kung och stormän, länsförvaltning, byar och särskilda bosättarprivilegier; nomadiska följen passar illa i jordherrarnas ordning. | 5, 8, 14 |
@@ -57,7 +57,7 @@ Siffrorna hänvisar till [den föreslagna följden av landsböcker](landsbocker.
 
 ## Asiens östra och södra land
 
-| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Bok |
+| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Krets |
 | --- | --- | --- | --- | --- |
 | [Cathay och södra Kina](../scientia-mundi/landatlas.md#cathay-och-södra-kina) | Yuankejsarens välde efter södra Songs fall; kinesiska språkgemenskaper, mongoler och många andra folk. | Buddhistiska och daoistiska läror, förfädersriter och konfuciansk lärdom; islam och kristna gemenskaper. | Hushåll och släktjord, ämbeten, hantverk och handel; erövrarna ger olika grupper olika tillträde och skyldigheter. | 15, 14 |
 | [Tibet](../scientia-mundi/landatlas.md#tibet) | Tibetanska bygder, kloster och herdeland; Sakya och mongoliska beskyddare. | Flera buddhistiska lärarlinjer, böntraditioner och lokala bergsmakter. | Kloster och hushåll, gåvor, jordskyldigheter, invigning och lärarband. | 17 |
@@ -72,7 +72,7 @@ Siffrorna hänvisar till [den föreslagna följden av landsböcker](landsbocker.
 
 ## Arabien och Afrikas land
 
-| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Bok |
+| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Krets |
 | --- | --- | --- | --- | --- |
 | [Arabien](../scientia-mundi/landatlas.md#arabien) | Hijaz heliga städer, rasulidiska Jemen, omanska herrar, oaser och rörliga stammar. | Sunnitisk, shiitisk och ibadisk islam; judiska samhällen, bland annat i Jemen. | Släktgarantier och gästskydd på färdvägarna; rättslärda, handelskontrakt och bevattningsrätt i städer och odlingsbygder. | 12 |
 | [Egypten](../scientia-mundi/landatlas.md#egypten) | Mamluksultanatets flodland; arabisktalande bönder och stadsbor, koptiska gemenskaper och militärfolk med andra modersmål. | Islam, koptisk kristendom, andra kyrkor och judendom. | Militär elit, skatteanspråk på jord, stadsdomare och byarbete kring floden; olika rätt efter ställning och tro. | 10, 22 |
@@ -88,7 +88,7 @@ Siffrorna hänvisar till [den föreslagna följden av landsböcker](landsbocker.
 
 ## Västerlanden och de stora haven
 
-| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Bok |
+| Land på kartan | Folk, språk och samhällen | Religioner och heliga bruk | Rätt och sociala förpliktelser | Krets |
 | --- | --- | --- | --- | --- |
 | [Västerlandens flodriken](../scientia-mundi/landatlas.md#västerlandens-flodriken) | Cahokia, Moundville och andra flodbygder; skilda folk och tungomål. | Ceremoniplatser, himmelsordning, förfäder och orternas heliga föremål. | Jordhögar och samlingsplatser förenar jordbrukare med lokala ledare; majsjord och gåvoutbyte ger makt. | 28 |
 | [Pueblolanden](../scientia-mundi/landatlas.md#pueblolanden) | Många bygemenskaper i torra dalar och klippland, med olika språk och släktordningar. | Regn-, växt- och förfädersriter knutna till byarnas egna rum och platser. | Gemensamt arbete, lagring och vattenrätt; byråd och rituella skyldigheter; ingen kung över hela landet. | 29 |

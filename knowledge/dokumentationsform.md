@@ -27,8 +27,8 @@ Alla nio bilder är genererade med det inbyggda bildverktyget `image_gen`. Ars L
 | Bok och omslag | Skapat motiv |
 | --- | --- |
 | [Ars Ludendi](../story/bocker/ars-ludendi/borja-har.md) | Tre människor vid ett bord med tärningar |
-| [De Natura](../story/bocker/ars-magica-de-natura/tregrunden.md) | Träd med rötter och grenar mellan sol och måne |
-| [De Usu](../story/bocker/ars-magica-de-usu/magi.md) | Lärd med bok, örter och eldskål |
+| [De Natura](../story/bocker/ars-magica/tregrunden.md) | Träd med rötter och grenar mellan sol och måne |
+| [De Usu](../story/bocker/ars-magica/magi.md) | Lärd med bok, örter och eldskål |
 | [De Creaturis](../story/bocker/ars-magica-de-creaturis/inledning.md) | Bevingad drake i bestiarieform |
 | [Ars Narrandi](../story/bocker/ars-narrandi/moten-och-mystik.md) | Berättare och lyssnare under ett träd |
 | [Scientia Mundi](../story/bocker/scientia-mundi/mundor.md) | Symboliskt världslandskap med berg, vatten och stad |
@@ -43,3 +43,7 @@ Miniatyrerna är tematiska illustrationer, inga nya regler eller bestämningar a
 [Snabbstarten](../story/bocker/ars-ludendi/snabbstart.md) är enda aktiverade kapitelprovet. Det markerade inledningsstyckets D blir större, guldfärgat och inramat mot en rödbrun yta. Hela ordet och stycket finns kvar som vanlig text i läsordningen. Formen kan tillämpas på fler kapitel med samma markering enligt [bygganvisningen](https://github.com/matslil/fornvyr/blob/main/engineering/documentation/README.md#prov-med-anfang).
 
 AI har granskat alla nio omslag i en gemensam bildöversikt samt läst titlar och motiv. Teknisk och visuell egenkontroll av webbsidor, mobilvisning, typsnitt och anfang redovisas i [bygggranskningen](../engineering/documentation/knowledge.md). Det är inte mänsklig paleografisk expertgranskning, tillgänglighetscertifiering eller provspelning.
+
+## Sammanslaget magiomslag efter PR #30
+
+Ars Magica använder trädmotivet från De Natura. Det inbyggda bildverktyget fick instruktionen att behålla texten FORNVYR och Ars Magica, trädet, sol/måne, färger och bård, men ta bort undertiteln De Natura och fylla ytan med motsvarande mörka bakgrund. Den nya bilden sparas i magibokens katalog; de två tidigare omslagen bevaras i `knowledge/bokomslag/`. [Bokrevisionen](bokrevision-och-tryckutgavor.md) redovisar leveransen.

@@ -6,7 +6,7 @@ Aktuell artindelning, bilder och rollpersonslista finns i [Scientia Stirpium-und
 
 Efter merge av PR #25 beställer användaren beskrivningar av väsen som spelarna kan möta och spela, uttryckligen alver, älvor och dvärgar. Även senare belagda traditioner ska ingå när det finns skäl att föra dem tillbaka mot 1280. Världsprosan behåller den lärda berättarrösten; reglerna har direkt nutida språk.
 
-Leveransen innehåller **49 nya porträtt och en spelbar komplettering av elddraken**, alltså 50 länkar i [färdkamratsförteckningen](../story/bocker/scientia-stirpium/inledning.md). Därtill kommer [rollpersonsskapande med tre exempel](../story/bocker/ars-ludendi/spela-ett-vasen.md) och [15 väsensförmågor](../story/bocker/ars-magica-de-usu/vasensformagor.md). De nio huvudböckerna består. De Natura och de befintliga grundvärdena ändras inte.
+Leveransen innehåller **49 nya porträtt och en spelbar komplettering av elddraken**, alltså 50 länkar i [färdkamratsförteckningen](../story/bocker/scientia-stirpium/inledning.md). Därtill kommer [rollpersonsskapande med tre exempel](../story/bocker/ars-ludendi/spela-ett-vasen.md) och [15 väsensförmågor](../story/bocker/ars-magica/vasensformagor.md). De nio huvudböckerna består. De Natura och de befintliga grundvärdena ändras inte.
 
 Arbetsantagandet är global räckvidd i linje med tidigare landsbeställning. En valfri fråga om global eller nordisk omfattning ställdes; inget svar hade inkommit när den globala genomgången genomfördes. Antagandet är inte ett nytt användarbeslut om vilka kulturer som ska ges företräde.
 

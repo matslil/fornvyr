@@ -59,7 +59,7 @@ De talar den lokala strandbygdens språk. Små hushåll kan vårda samma vik i g
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Vattnets hand och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Vattnets hand och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Ett sönderskuret nät lämnas tillbaka tillsammans med fisk som fortfarande lever. Fråga vilken passage som spärrats.
 

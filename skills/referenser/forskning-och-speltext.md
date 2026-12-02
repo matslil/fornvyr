@@ -7,8 +7,8 @@ Ursprung: användarens instruktion inför PR #2. Den gäller fortsatt; detta dok
 | Material | Placering | Innehåll |
 | --- | --- | --- |
 | Värld, kulturer, religioner och varelser | Respektive bok under `story/bocker/`, enligt [bokindelningen](bokindelning.md) | Det som gäller i Mundor, beskrivet direkt |
-| Regler, exempel och formulär | `story/bocker/ars-ludendi/` och `story/bocker/ars-magica-de-usu/` | Hur spelet fungerar, utan forskningshänvisningar eller ändringshistorik |
-| Magins natur och samband | `story/bocker/ars-magica-de-natura/` | En stämningsbärande framställning inifrån världen, så regelfri som möjligt; spelmekaniken hör till De Usu |
+| Regler, exempel och formulär | `story/bocker/ars-ludendi/` och `story/bocker/ars-magica/` | Hur spelet fungerar, utan forskningshänvisningar eller ändringshistorik |
+| Magins natur och samband | `story/bocker/ars-magica/` | En stämningsbärande framställning inifrån världen, så regelfri som möjligt; spelmekaniken hör till Ars Magicas regelkapitel |
 | Spelledarstöd och äventyr | `story/bocker/ars-narrandi/` | Spelbara förhållanden, personer, hemligheter och möjliga följder |
 | Forskningsunderlag och designresonemang | `knowledge/` | Referenser, stödets räckvidd, osäkerheter och skapade världsval |
 | Processinstruktioner | `skills/`, `story/skills/`, `engineering/skills/` | Hur agenter arbetar; dessa är inte speltext |

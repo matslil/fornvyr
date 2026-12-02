@@ -29,7 +29,7 @@ Latinraden anger en lärd benämning, inte ett vetenskapligt artnamn. `Draco`, `
 
 ## Översättning till Mundors magi
 
-Grund: [De Naturas verkningssätt](../story/bocker/ars-magica-de-natura/verkningssatt.md), [De Usus förmågor](../story/bocker/ars-magica-de-usu/formagor.md) och [fenomen](../story/bocker/ars-magica-de-usu/fenomen.md). Urvalets gåvor är **egen natur**, men det betyder inte samma regel för alla.
+Grund: [De Naturas verkningssätt](../story/bocker/ars-magica/verkningssatt.md), [De Usus förmågor](../story/bocker/ars-magica/formagor.md) och [fenomen](../story/bocker/ars-magica/fenomen.md). Urvalets gåvor är **egen natur**, men det betyder inte samma regel för alla.
 
 | Mekanism | Vem och hur | Regelgräns |
 | --- | --- | --- |

@@ -59,7 +59,7 @@ De använder iriska talformer och egna hovregister; andra språk kräver inlärn
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Skenverk** och **Lockton** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Vanlig Närstrid 0, försvar Smidighet eller Vilja efter angrepp. Ingen fri världspassage, tidsresa eller magisk sanningsplikt.
+**Handlingar:** **Skenverk** och **Lockton** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Vanlig Närstrid 0, försvar Smidighet eller Vilja efter angrepp. Ingen fri världspassage, tidsresa eller magisk sanningsplikt.
 
 **Att möta dem:** En gäst kommer med en fråga som knyter en nutida tvist till en gammal gåva. Klargör villkor och återresa; ett frivilligt avtal kan räcka.
 

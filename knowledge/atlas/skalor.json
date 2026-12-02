@@ -1,0 +1,855 @@
+{
+	"projektion": "x = 1800 + (90 - latitud) * 140; y = 2700 + (180 - longitud) * 140",
+	"riktning": "nord–syd (vågrätt i kartan)",
+	"radie_km": 6371.0088,
+	"km_per_svg_enhet": 0.7942505730966636,
+	"vyer": {
+		"default": {
+			"viewBox": [
+				0,
+				0,
+				28800,
+				55800
+			],
+			"avstand_km": 5000,
+			"langd_svg": 6295.242546,
+			"enhet": "mil"
+		},
+		"hela-varlden": {
+			"viewBox": [
+				0.0,
+				0.0,
+				28800.0,
+				55800.0
+			],
+			"avstand_km": 5000,
+			"langd_svg": 6295.242546,
+			"enhet": "mil"
+		},
+		"sverige": {
+			"viewBox": [
+				4550.0,
+				24200.0,
+				2750.0,
+				3300.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"sverige-nordliga-leder": {
+			"viewBox": [
+				4300.0,
+				24100.0,
+				1700.0,
+				2200.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"sverige-gotaland": {
+			"viewBox": [
+				6070.0,
+				25250.0,
+				760.0,
+				1400.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"sverige-malardalen": {
+			"viewBox": [
+				5880.0,
+				25180.0,
+				500.0,
+				700.0
+			],
+			"avstand_km": 100,
+			"langd_svg": 125.904851,
+			"enhet": "km"
+		},
+		"lage-sverige": {
+			"viewBox": [
+				0.0,
+				0.0,
+				28800.0,
+				55800.0
+			],
+			"avstand_km": 5000,
+			"langd_svg": 6295.242546,
+			"enhet": "mil"
+		},
+		"lage-norden": {
+			"viewBox": [
+				0.0,
+				0.0,
+				28800.0,
+				55800.0
+			],
+			"avstand_km": 5000,
+			"langd_svg": 6295.242546,
+			"enhet": "mil"
+		},
+		"nordatlanten": {
+			"viewBox": [
+				2700.0,
+				26000.0,
+				4800.0,
+				11000.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"norden": {
+			"viewBox": [
+				3500.0,
+				23000.0,
+				4100.0,
+				5000.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"gotland": {
+			"viewBox": [
+				5852.0,
+				24770.0,
+				996.0,
+				1010.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"norge": {
+			"viewBox": [
+				3920.0,
+				23020.0,
+				2900.0,
+				4720.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"danmark": {
+			"viewBox": [
+				5880.0,
+				25260.0,
+				1290.0,
+				1990.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"finland": {
+			"viewBox": [
+				4200.0,
+				23020.0,
+				2340.0,
+				2620.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"sapmi": {
+			"viewBox": [
+				3920.0,
+				22180.0,
+				1780.0,
+				4720.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"island": {
+			"viewBox": [
+				4620.0,
+				29320.0,
+				1360.0,
+				2480.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"gronland": {
+			"viewBox": [
+				2380.0,
+				30300.0,
+				4160.0,
+				6400.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"england": {
+			"viewBox": [
+				6160.0,
+				27220.0,
+				1710.0,
+				1920.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"wales": {
+			"viewBox": [
+				6496.0,
+				27850.0,
+				1122.0,
+				1234.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"skottland": {
+			"viewBox": [
+				5460.0,
+				27570.0,
+				1710.0,
+				1850.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"irland": {
+			"viewBox": [
+				6160.0,
+				28200.0,
+				1500.0,
+				1640.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"frankrike": {
+			"viewBox": [
+				6790.0,
+				26380.0,
+				2130.0,
+				2620.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"riket": {
+			"viewBox": [
+				6300.0,
+				25120.0,
+				2200.0,
+				2620.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"italien": {
+			"viewBox": [
+				7420.0,
+				24840.0,
+				2270.0,
+				2620.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"sicilien": {
+			"viewBox": [
+				8540.0,
+				25260.0,
+				1290.0,
+				1430.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"navarra": {
+			"viewBox": [
+				7924.0,
+				27500.0,
+				1038.0,
+				1178.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"kastilien": {
+			"viewBox": [
+				7840.0,
+				27640.0,
+				1920.0,
+				1990.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"aragonien": {
+			"viewBox": [
+				7980.0,
+				26940.0,
+				1500.0,
+				1640.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"granada": {
+			"viewBox": [
+				8680.0,
+				27710.0,
+				1108.0,
+				1430.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"portugal": {
+			"viewBox": [
+				8050.0,
+				28340.0,
+				1640.0,
+				1360.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"polen": {
+			"viewBox": [
+				6300.0,
+				24000.0,
+				1780.0,
+				2340.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"ungern": {
+			"viewBox": [
+				7140.0,
+				23860.0,
+				1500.0,
+				2200.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"balkan": {
+			"viewBox": [
+				7560.0,
+				23440.0,
+				1640.0,
+				2620.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"bysans": {
+			"viewBox": [
+				8120.0,
+				23300.0,
+				1920.0,
+				2340.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"livland": {
+			"viewBox": [
+				5600.0,
+				23440.0,
+				1500.0,
+				1920.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"litauen": {
+			"viewBox": [
+				6020.0,
+				23440.0,
+				1360.0,
+				1920.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"rus": {
+			"viewBox": [
+				5040.0,
+				20500.0,
+				3040.0,
+				4020.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"anatolien": {
+			"viewBox": [
+				8050.0,
+				21340.0,
+				1850.0,
+				3320.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"armenien": {
+			"viewBox": [
+				7840.0,
+				20780.0,
+				1640.0,
+				2060.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"levant": {
+			"viewBox": [
+				8750.0,
+				22110.0,
+				1990.0,
+				1430.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"mesopotamien": {
+			"viewBox": [
+				8680.0,
+				20640.0,
+				2060.0,
+				2200.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"persien": {
+			"viewBox": [
+				8400.0,
+				18540.0,
+				3040.0,
+				3600.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"transoxanien": {
+			"viewBox": [
+				7560.0,
+				16020.0,
+				2480.0,
+				5000.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"tartariet": {
+			"viewBox": [
+				5880.0,
+				10700.0,
+				2900.0,
+				11720.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"cathay": {
+			"viewBox": [
+				8120.0,
+				10140.0,
+				3880.0,
+				4440.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"tibet": {
+			"viewBox": [
+				8960.0,
+				13500.0,
+				2060.0,
+				3880.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"nepal": {
+			"viewBox": [
+				9660.0,
+				15040.0,
+				1500.0,
+				2060.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"indien": {
+			"viewBox": [
+				9100.0,
+				14620.0,
+				4720.0,
+				4300.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"taprobane": {
+			"viewBox": [
+				12600.0,
+				16020.0,
+				1430.0,
+				1220.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"khmer": {
+			"viewBox": [
+				11760.0,
+				12380.0,
+				1640.0,
+				1780.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"sydostasien": {
+			"viewBox": [
+				10500.0,
+				12240.0,
+				3040.0,
+				3180.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"ostra-oarna": {
+			"viewBox": [
+				7560.0,
+				7060.0,
+				3040.0,
+				3180.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"goryeo": {
+			"viewBox": [
+				7980.0,
+				9160.0,
+				2200.0,
+				1780.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"java": {
+			"viewBox": [
+				13160.0,
+				10280.0,
+				3180.0,
+				4720.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"arabien": {
+			"viewBox": [
+				9520.0,
+				19100.0,
+				3600.0,
+				4440.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"egypten": {
+			"viewBox": [
+				9520.0,
+				22460.0,
+				2200.0,
+				2480.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"nubien": {
+			"viewBox": [
+				10780.0,
+				22460.0,
+				2060.0,
+				1920.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"etiopien": {
+			"viewBox": [
+				11760.0,
+				21480.0,
+				2200.0,
+				1920.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"maghreb": {
+			"viewBox": [
+				8680.0,
+				25820.0,
+				2340.0,
+				4300.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"sahel": {
+			"viewBox": [
+				10920.0,
+				24700.0,
+				2760.0,
+				5980.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"ostafrika": {
+			"viewBox": [
+				13860.0,
+				21480.0,
+				3880.0,
+				2760.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"sodra-afrika": {
+			"viewBox": [
+				15680.0,
+				22320.0,
+				4020.0,
+				4580.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"guinea": {
+			"viewBox": [
+				12600.0,
+				25400.0,
+				2900.0,
+				5280.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"kongo": {
+			"viewBox": [
+				13160.0,
+				23160.0,
+				3320.0,
+				3740.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"madagaskar": {
+			"viewBox": [
+				15540.0,
+				20360.0,
+				2900.0,
+				2060.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"vasterlanden": {
+			"viewBox": [
+				7000.0,
+				37300.0,
+				4300.0,
+				5700.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"pueblo": {
+			"viewBox": [
+				8540.0,
+				41920.0,
+				2200.0,
+				2480.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"maya": {
+			"viewBox": [
+				10920.0,
+				39540.0,
+				1920.0,
+				1920.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"anahuac": {
+			"viewBox": [
+				10780.0,
+				40940.0,
+				1780.0,
+				2060.0
+			],
+			"avstand_km": 200,
+			"langd_svg": 251.809702,
+			"enhet": "km"
+		},
+		"chimu": {
+			"viewBox": [
+				14000.0,
+				36740.0,
+				4020.0,
+				3040.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"amazonien": {
+			"viewBox": [
+				13160.0,
+				34220.0,
+				3740.0,
+				5000.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"patagonien": {
+			"viewBox": [
+				18200.0,
+				35480.0,
+				4440.0,
+				3460.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"nordvastra": {
+			"viewBox": [
+				3780.0,
+				42900.0,
+				4720.0,
+				8500.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"ohavet": {
+			"viewBox": [
+				10500.0,
+				2300.0,
+				8500.0,
+				6400.0
+			],
+			"avstand_km": 2000,
+			"langd_svg": 2518.097018,
+			"enhet": "mil"
+		},
+		"aotearoa": {
+			"viewBox": [
+				18620.0,
+				2440.0,
+				2900.0,
+				2760.0
+			],
+			"avstand_km": 500,
+			"langd_svg": 629.524255,
+			"enhet": "km"
+		},
+		"soderlandet": {
+			"viewBox": [
+				15400.0,
+				5940.0,
+				5560.0,
+				6680.0
+			],
+			"avstand_km": 1000,
+			"langd_svg": 1259.048509,
+			"enhet": "mil"
+		},
+		"ohavet-ost": {
+			"viewBox": [
+				10360.0,
+				47100.0,
+				8500.0,
+				6400.0
+			],
+			"avstand_km": 2000,
+			"langd_svg": 2518.097018,
+			"enhet": "mil"
+		}
+	}
+}

@@ -47,7 +47,7 @@ Ingen projektslug eller publik adress är hårdkodad i HTML-konfigurationen; rel
 
 ## PDF-utgåvor av böckerna
 
-`make docs-pdf` bygger en PDF per spelbok till `_build/pdf/`. Knowledge, skills och engineering ingår inte i PDF-innehållet. Varje bok får omslag, titelblad, egen innehållsförteckning, sidnummer och bokmärken. `make pdf-scientia-sueciae` bygger enbart Sverigeboken.
+`make docs-pdf` bygger en PDF per spelbok till `_build/pdf/`. Knowledge, skills och engineering ingår inte i PDF-innehållet. Varje bok får omslag, titelblad, egen innehållsförteckning, sidnummer och bokmärken. Även enskilda bokmål, exempelvis `make pdf-scientia-sueciae`, bygger hela serien så att tryckta hänvisningar mellan böckerna får rätt sidnummer.
 
 PDF har en ljus A4-mall och en separat kravfil för WeasyPrint. Kartorna exporteras med Chromium ur SVG-originalets namngivna vyer. Installation, mallens upplägg, underhåll och begränsningar finns i [PDF-anvisningen](https://github.com/matslil/fornvyr/blob/main/engineering/documentation/pdf/README.md); jämförelse och kontrollresultat finns i [PDF-underlaget](pdf-underlag.md). Webbplatsens publicering på Read the Docs ändras inte till en enda PDF av hela projektet.
 
@@ -59,7 +59,7 @@ Rubriker sätts med **Grenze Gotisch**, löptext med **Gentium Plus**. Fontfiler
 
 Varje bok har sitt omslag som `<boknamn>.webp` i den egna katalogen. Relativa symboliska länkar under `assets/_images` låter Sphinx kopiera omslagen till `_images` utan att läsa böckernas README. Bokhyllan och boksidorna använder samma bildfiler. Titlar, bokordning och varje boks första kapitel finns i `templates/books.html`; hela kapitelordningen anges i rotens `index.rst`.
 
-Boktiteln i innehållsförteckningen och omslaget i bokhyllan öppnar första kapitlets sida från början, med omslaget överst. Kapitellänken går till `#chapter-start` på samma sida, direkt efter omslaget. Kapitlets text har ett enda original och en enda sida i sökindexet. De Creaturis och Scientia Creaturarum saknar ännu kapitel och har därför varsin separat omslagssida, `index.rst` i respektive bokkatalog, utan någon kapitellänk.
+Boktiteln i innehållsförteckningen och omslaget i bokhyllan öppnar första kapitlets sida från början, med omslaget överst. Kapitellänken går till `#chapter-start` på samma sida, direkt efter omslaget. Kapitlets text har ett enda original och en enda sida i sökindexet.
 
 Makrot `contents` anpassar Sphinx 8.2:s genererade innehållsförteckning i Jinja: bokrubriker blir länkar och första kapitlets länk får sitt ankare. Vid uppgradering av Sphinx ska både aktuell och annan sida kontrolleras, liksom startsidans fullständiga innehållsförteckning. Vid byte av första kapitel uppdateras både `index.rst` och bokmetadata; vid namnbyte av omslag uppdateras även dess symboliska länk.
 
@@ -83,10 +83,12 @@ Skriv vidare i de befintliga källfilerna. Relativa länkar till `.md`-filer skr
 
 SVG-länkar med namngivna vyer, exempelvis `#sverige`, behöver behålla fragmentet och öppnas i webbläsaren. Landsatlasen använder därför vanliga HTML-länkar till `kartor/mundor-atlas-1280.svg#sverige`. `html_extra_path` kopierar kartorna till samma relativa plats i HTML-resultatet. Katalogen `assets/story/bocker/scientia-mundi/kartor` är en relativ symbolisk länk till originalens katalog, så inga dubbla SVG-original behöver underhållas. Git-utcheckningen måste bevara symboliska länkar; detta har kontrollerats på Linux, som också används i Read the Docs. Vanliga nedladdningslänkar finns kvar för övriga användningsfall.
 
-Rotens `index.rst` grupperar spelmaterialet efter de tretton böckerna och behåller separata grupper för kunskapsunderlag, utveckling/processer och projekt/villkor. Bokkapitlen listas uttryckligen i läsordning; lägg nya kapitel på rätt plats där. Övriga grupper använder globmönster. Byggets varning för föräldralösa dokument hjälper att upptäcka saknade poster. Dolda kataloger, `tmp`, `_build` och alla `README.md` är undantagna.
+Rotens `index.rst` grupperar spelmaterialet efter de tolv böckerna och behåller separata grupper för kunskapsunderlag, utveckling/processer och projekt/villkor. Bokkapitlen listas uttryckligen i läsordning; lägg nya kapitel på rätt plats där. Övriga grupper använder globmönster. Byggets varning för föräldralösa dokument hjälper att upptäcka saknade poster. Dolda kataloger, `tmp`, `_build` och alla `README.md` är undantagna.
 
 `conf.py` innehåller enbart deklarativa inställningar för Sphinx. Ingen egen Python-generator, plugin eller dokumentkopierare har implementerats. Kravet på Topal gäller fortfarande för egna programverktyg; här används befintliga byggverktyg, Jinja/CSS-mallar och deras standardkonfiguration.
 
 Ändra Sphinx/MyST och deras transitiva beroenden tillsammans. Skapa en ren virtuell miljö för den nya upplösningen, lås de verifierade versionerna i kravfilen och kontrollera sedan både ett rent CLI-bygge och ett bygge med separat HTML-utkatalog. Ändra inte kravfilen till ett `pip freeze` från en miljö med andra projektverktyg installerade.
 
 Behov, lösningsval, externa referenser och faktisk verifiering finns i [byggunderlaget](knowledge.md).
+
+Kunskapsunderlag, utvecklingsmaterial och projektvillkor visas i stängda, expanderbara grupper i navigeringen. Bokhyllans antal följer `books.html`; bokmetadata, omslagets symboliska länk och `index.rst` uppdateras tillsammans när en bok slås ihop eller tillkommer.

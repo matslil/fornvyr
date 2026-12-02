@@ -116,5 +116,6 @@
 			"vy": "sverige-gotaland"
 		}
 	],
-	"visning": "Separata figure/img-element med SVG-fragment och aspect-ratio från vybredd/vyhöjd; ett gemensamt original, inga rasterexporter."
+	"visning": "Separata figure/img-element med SVG-fragment och aspect-ratio från vybredd/vyhöjd; ett gemensamt original med vyberoende skalstock. PDF använder härledda rasterexporter.",
+	"skalor": "knowledge/atlas/skalor.json"
 }

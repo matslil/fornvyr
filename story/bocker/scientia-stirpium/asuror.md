@@ -59,7 +59,7 @@ Hemland, lärare och förbund bestämmer språken. En utsänd kan behöva vittne
 
 **Tålighet:** 6 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Bergsbäraren** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Vapen Närstrid, försvar Smidighet. Fler armar kan hålla fler lätta redskap men ger inga extra handlingar, attacker, försvarsslag eller stressrutor.
+**Handlingar:** **Bergsbäraren** enligt [förmågorna](../ars-magica/vasensformagor.md). Vapen Närstrid, försvar Smidighet. Fler armar kan hålla fler lätta redskap men ger inga extra handlingar, attacker, försvarsslag eller stressrutor.
 
 **Att möta väsendet:** Två parter kräver att samma väktare ska uppfylla oförenliga löften. Undersök ordalydelsen och föreslå en gottgörelse.
 

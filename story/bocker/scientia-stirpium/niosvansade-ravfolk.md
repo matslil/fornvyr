@@ -59,7 +59,7 @@ Kinesiska språk, koreanska eller japanska lärs efter hemmet; språkbyte är in
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Hamnbyte till en bestämd människogestalt och Skenverk. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Hamnbyte till en bestämd människogestalt och Skenverk. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En ort vill använda gästens närvaro som bevis för att dess härskare har himlens stöd. Fråga vad gästen själv lovat och skydda rätten att lämna platsen.
 

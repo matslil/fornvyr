@@ -1,6 +1,6 @@
 # Klockan under vadstället
 
-Ett startäventyr för Fornvyr 0.1, avsett för ett spelmöte. Använd [grundreglerna](../../ars-ludendi/grundregler.md) och [magireglerna](../../ars-magica-de-usu/magi.md). Äventyret handlar om räddning, samarbete och kontakt med ett väsen. En ritual är en av flera vägar framåt.
+Ett startäventyr för Fornvyr 0.1, avsett för ett spelmöte. Använd [grundreglerna](../../ars-ludendi/grundregler.md) och [magireglerna](../../ars-magica/magi.md). Äventyret handlar om räddning, samarbete och kontakt med ett väsen. En ritual är en av flera vägar framåt.
 
 ## Läs upp
 
@@ -87,7 +87,7 @@ Fakta: **Invigd hos vadställets väktare**; **Lovar för mycket för att slippa
 
 Färdigheter: Undersöka +4; Vävkunskap och Vilja +3; Empati, Bildning och Vältalighet +2; Hantverk, Smidighet, Färdas och Vildmark +1.
 
-Förmågor: Vadställets samtal; Väktarens gräns; Bindningens upplösare, enligt [förmågeförteckningen](../../ars-magica-de-usu/formagor.md#förmågor-att-börja-med).
+Förmågor: Vadställets samtal; Väktarens gräns; Bindningens upplösare, enligt [förmågeförteckningen](../../ars-magica/formagor.md#förmågor-att-börja-med).
 
 Stress: kropp 3, själ 6. Utrustning: stav, märksnöre, krita och en silverring som betyder mycket för henne. Ringen kan erbjudas i en större ritual men är ingen obegränsad bränslereserv.
 

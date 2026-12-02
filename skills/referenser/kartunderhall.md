@@ -14,6 +14,12 @@ PDF-utgåvorna använder automatiska rasterexporter enligt [PDF-anvisningen](htt
 
 `knowledge/atlas/platser.tsv` håller stabila plats-ID:n, namn, typ, koordinater och källstatus. `fardleder.json` håller ändpunkter och färdlinjer. `politiska-omraden.geojson` håller den nordiska gränsgeometrin, och `kartberoenden.json` förtecknar berörda vyer och kapitel. Filerna och SVG ändras tillsammans; dokumentationsbygget ritar inte om dem. Geografiska koordinater använder longitud, latitud; SVG använder originalets dokumenterade projektion. En etikett får flyttas utan att ortens punkt flyttas.
 
+## Skalstockar
+
+Varje geografisk vy i originalet ska ha en synlig skalstock längst ner. Anpassa längd och enhet till utsnittet; använd km eller uttryckligen mil om 10 km, inte en odefinierad historisk mil. Uppdatera `knowledge/atlas/skalor.json` tillsammans med SVG. Kartnyckeln är ingen avståndskarta.
+
+Atlasens horisontella axel följer latitud. Skalstocken gäller därför nord–syd; öst–västlig skala varierar med breddgrad och får inte framställas som konstant. Vid ändrad projektion måste skalornas beräkning omprövas. Vid ändrat utsnitt ska skalstocken flyttas och läsbarheten kontrolleras. Kontrollera direkt SVG, inbäddad HTML och exporterad PDF; bara den aktuella vyns skalstock ska visas. Arkiverade, schematiska kartor får ingen påhittad exakt skala.
+
 ## Gränser och årtal
 
 Länder har skarpa gränser i Mundor. Förklara inte detta som en förenkling i speltexten. Om ett område har verkligt konkurrerande territoriella anspråk lämnas det utanför ländernas polygoner och får en egen områdespost med tom landstillhörighet. Sådana bygder är inte obebodda eller rättslösa: deras människor, egna bruk och makthavare beskrivs. Kulturutbredning, kyrkoprovins, skatt, förbund och rikstillhörighet är skilda saker och får inte ritas som samma gräns.

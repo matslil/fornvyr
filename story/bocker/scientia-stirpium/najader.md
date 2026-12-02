@@ -51,7 +51,7 @@ Grekiska lokalmål är vanliga, och resande lär hamnarnas tal. Ett uppdrag kan 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Vattnets hand och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Vattnets hand och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Källan ger klart vatten på morgonen men grumlas efter byns arbete. Följ ledningen och förhandla om en gemensam lösning.
 

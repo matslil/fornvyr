@@ -53,7 +53,7 @@ Förbund knyts till namngivna färdande och deras efterkommande. Vakten känner 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor. Lindrig (2), måttlig (4), svår (6), gemensamma konsekvensplatser.
 
-**Handlingar:** Vattnets hand; bett med Närstrid, kroppsligt försvar Smidighet 0. Vattenandning och simning hör till kroppen. Ingen landgång, flykt eller automatiskt Hamnbyte. Namngivna förmågor följer [De Usu](../ars-magica-de-usu/vasensformagor.md).
+**Handlingar:** Vattnets hand; bett med Närstrid, kroppsligt försvar Smidighet 0. Vattenandning och simning hör till kroppen. Ingen landgång, flykt eller automatiskt Hamnbyte. Namngivna förmågor följer [Ars Magica](../ars-magica/vasensformagor.md).
 
 **Att möta varelsen:** En farkost saknar det överenskomna tecknet. Ta reda på om det förlorats, stulits eller medvetet undanhållits innan vakten dömer färden.
 

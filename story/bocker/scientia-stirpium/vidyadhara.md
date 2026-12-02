@@ -59,7 +59,7 @@ Lokala språk och lärdomsspråk följer studierna. En elev kan söka en lärare
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Luftsteg** och **Skenverk** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, försvar Smidighet. Bildning och folkets namn ger inga ytterligare magiska tillåtelser.
+**Handlingar:** **Luftsteg** och **Skenverk** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, försvar Smidighet. Bildning och folkets namn ger inga ytterligare magiska tillåtelser.
 
 **Att möta väsendet:** En resande söker hjälp att läsa ett skadat bud. Erbjud sakkunskap eller ledsagning i utbyte mot en avgränsad tjänst.
 

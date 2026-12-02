@@ -51,7 +51,7 @@ Språk lärs av tjänst, kontakt och undervisning. En avhoppad förhandlare kan 
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Tagen kropp; Skenverk och Natttryck med hörbar röst. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Tagen kropp; Skenverk och Natttryck med hörbar röst. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En besökare erbjuder ett namn i utbyte mot en natt under tak. Skuggan avslöjar arten. Undersök namnets betydelse och avtala om vad gästen får göra.
 

@@ -59,7 +59,7 @@ Varje kustgemenskap har sitt tal och sina varningsrop. Handel kräver inlärda s
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Lockton** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#lockton). Kroppen andas luft och vatten; på land krävs bår, vagn eller mödosamt släpande. Vanlig Närstrid 0; Smidighet för försvar när rörelse är möjlig.
+**Handlingar:** **Lockton** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#lockton). Kroppen andas luft och vatten; på land krävs bår, vagn eller mödosamt släpande. Vanlig Närstrid 0; Smidighet för försvar när rörelse är möjlig.
 
 **Att möta dem:** Sorterade strandfynd och röster som svarar från skäret. Byt järnredskap eller hjälp med en fångstplats; dra inte ett nät kring samtalspartnern.
 

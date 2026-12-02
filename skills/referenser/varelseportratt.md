@@ -24,7 +24,7 @@ Vad får varelsen att dra sig undan? Skriv som en lärd i Mundor omkring 1280.
 ## Det förunderliga
 
 Endast för övernaturliga varelser: beskriv vad som skiljer dem från vanliga
-djur, var kraften kommer ifrån och dess villkor enligt De Natura.
+djur, var kraften kommer ifrån och dess villkor enligt Ars Magicas naturkapitel.
 
 <!-- Lägg här en MyST-admonition med titeln Regelruta och klassen creature-rules. -->
 
@@ -77,7 +77,7 @@ Här står reglerna på enkel nutida svenska.
 - Ange vilka konsekvensrutor den förenklade spelledarpersonen faktiskt har.
   Ett exemplar kan få andra värden i ett äventyr.
 - En övernaturlig förmåga ska ha en begriplig gräns och ett möjligt gensvar.
-  En kroppsegenskap är inte automatiskt aktiv magi; följ De Natura och De Usu.
+  En kroppsegenskap är inte automatiskt aktiv magi; följ Ars Magicas natur- och regelkapitel.
 - Kontrollera läsbarhet och bilder i både smal och bred dokumentationsvy.
 
 Mallen är ett redaktionellt förslag som granskas tillsammans med sin tillämpning i PR.

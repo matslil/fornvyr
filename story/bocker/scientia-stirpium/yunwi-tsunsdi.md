@@ -59,7 +59,7 @@ De talar sitt hems och sina grannars språk. De som kallas Nunnehi är andra osy
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Fördold kropp** och **Skenverk** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, Smidighet 0. Storleken ger åtkomst till små öppningar men ingen generell smygbonus.
+**Handlingar:** **Fördold kropp** och **Skenverk** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, Smidighet 0. Storleken ger åtkomst till små öppningar men ingen generell smygbonus.
 
 **Att möta väsendet:** Musik upphör när någon ropar ett krav. Lägg ned vapnet, presentera ärendet och invänta svar.
 

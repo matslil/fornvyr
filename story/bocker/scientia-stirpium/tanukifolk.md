@@ -59,7 +59,7 @@ Bygdens tal lärs i hem och på gårdar. Resande kan söka en förlorad granne, 
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Hamnbyte** mellan djurkropp och en bestämd människohamn; **Skenverk**, enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, försvar Smidighet. Ett skenmynt har ingen verklig metall och avslöjas vid motsägande beröring.
+**Handlingar:** **Hamnbyte** mellan djurkropp och en bestämd människohamn; **Skenverk**, enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, försvar Smidighet. Ett skenmynt har ingen verklig metall och avslöjas vid motsägande beröring.
 
 **Att möta väsendet:** En röst talar ur snåret där ingen människa kan stå. Byt mat mot vägvisning eller hjälp lösa den skuld som håller vandraren kvar.
 

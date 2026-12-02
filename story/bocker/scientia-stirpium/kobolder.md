@@ -59,7 +59,7 @@ De talar husets tyska dialekt och lär andra språk där hushållet handlar. En 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Skenverk och Bergsbäraren. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Skenverk och Bergsbäraren. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Ett arbetslag hittar sina redskap samlade framför en låst dörr. Kobolden kräver den betalning som en död husbonde lovade. Utred skulden och erbjud ett hållbart nytt avtal.
 

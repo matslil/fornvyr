@@ -59,7 +59,7 @@ Samtal kräver ett lärt språk; arameiska, hebreiska, arabiska och andra lokala
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Fördold kropp** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#fördold-kropp). Denna individ är vinglös. Närstrid 0, kroppsligt försvar Smidighet och själsligt Vilja. Heliga skydd måste ha en beskriven faktisk verkan.
+**Handlingar:** **Fördold kropp** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#fördold-kropp). Denna individ är vinglös. Närstrid 0, kroppsligt försvar Smidighet och själsligt Vilja. Heliga skydd måste ha en beskriven faktisk verkan.
 
 **Att möta väsendet:** Spår vid ett förseglat rum och en röst som hävdar en äldre rätt. Läs avtalet, undersök ankaret och tala innan någon binder.
 
