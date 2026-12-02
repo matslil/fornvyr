@@ -6,7 +6,7 @@ Mundor rymmer många sätt att leva med gudar, andar och heliga platser. Traditi
 
 Tillbedjan för kraft till gudarna, och gudarna kan låta kraften verka genom sina trogna. Där många tillber men få bär gåvorna kan stor makt samlas hos de få. Där många både ger och tar emot fördelas hjälpen på fler, efter gudens vilja. En liten gåva vittnar därför inte ensam om en svag gud.
 
-Bandet mellan gud och anhängare består när kroppen dör. Guden kan ta hand om själen och avgör dess fortsatta väg. Somliga själar förs till boningar bortom himlavalvet, andra till helvetet under jordskivan. Naturens gudar kan låta sina döda få del i landskapet, där de som känner andemagin kan söka samtal med förfäderna. Om dessa samband berättas utförligare i [De Natura](../ars-magica-de-natura/tregrunden.md#om-döden-och-själens-färd).
+Bandet mellan gud och anhängare består när kroppen dör. Guden kan ta hand om själen och avgör dess fortsatta väg. Somliga själar förs till boningar bortom himlavalvet, andra till helvetet under jordskivan. Naturens gudar kan låta sina döda få del i landskapet, där de som känner andemagin kan söka samtal med förfäderna. Om dessa samband berättas utförligare i [Magins natur](../ars-magica/tregrunden.md#om-döden-och-själens-färd).
 
 Varje förbindelse måste likväl läras i sitt sammanhang. Vad en gud har lovat sina trogna säger inte vad en annan har lovat sina. Inte heller går all helig strävan genom en guds gåva: det finns vägar där övning, insikt och frigörelse står främst.
 

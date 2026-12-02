@@ -59,7 +59,7 @@ I sin öppna jordgestalt bär ängeln två ljusa fjädervingar och en tunn ljusr
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Tagen kropp; Skenverk och Luftsteg. Den avbildade vingkroppen har vanlig kroppslig flykt. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Tagen kropp; Skenverk och Luftsteg. Den avbildade vingkroppen har vanlig kroppslig flykt. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Sändebudet har ett brev men saknar vägen till dess mottagare. Hjälp hitta personen och undersök vad förseglingen faktiskt tillåter.
 

@@ -59,7 +59,7 @@ Språk lärs i hushåll och genom tjänst. Regionala gestalter och riter hålls 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** Kroppsliga vingar medger flykt, inga passagerare eller gratis bonusar. **Lockton** följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#lockton). Närstrid 0, försvar Smidighet. Denna profils händer kan hantera vanliga redskap; vingarna kräver utrymme.
+**Handlingar:** Kroppsliga vingar medger flykt, inga passagerare eller gratis bonusar. **Lockton** följer [väsensförmågorna](../ars-magica/vasensformagor.md#lockton). Närstrid 0, försvar Smidighet. Denna profils händer kan hantera vanliga redskap; vingarna kräver utrymme.
 
 **Att möta kinnarerna:** Ett par söker skydd undan vinden och är oense om vägen. Erbjud ett tak och hjälp att återfinna en förlorad följeslagare.
 

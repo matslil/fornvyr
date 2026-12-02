@@ -10,11 +10,11 @@ Bas: `0cba3a70fb52edb8b0124cf078252dd9580bea4f` på `main`, arbetsgren `feat/de-
 
 Den tidigare sammanhängande magitexten blandade tillgång, omfattning, kostnader och många specialfall. Den nya läsordningen är:
 
-1. [Börja använda magi](../story/bocker/ars-magica-de-usu/magi.md): mål, förklarade termer, faktum–förmåga–färdighet, ett genomräknat kontaktförsök och sedan kopplingen till tregrunden och de fyra ursprungen.
-2. [Välj och beskriv dina förmågor](../story/bocker/ars-magica-de-usu/formagor.md): utgå från ett önskat verk eller mänskligt värv, välj en färdig förmåga eller skriv en tydligt avgränsad ny. Egen natur och lärande behandlas här.
-3. [Använd magi i spel](../story/bocker/ars-magica-de-usu/magi-i-spel.md): handling → tillåtelse → omfattning och villkor → motstånd → utfall. Lika, misslyckande och förbrukade fria användanden förklaras uttryckligen.
-4. [Ritualer och bestående magi](../story/bocker/ars-magica-de-usu/ritualer-och-bindningar.md): större arbeten, gruppens bidrag, priser, ankare, föremål, motmagi och det befintliga ritualexemplet.
-5. [Andar, gudar och andra magiska fenomen](../story/bocker/ars-magica-de-usu/fenomen.md): uppslag efter aktuell fråga, från kontakt och bistånd till sinnen, kropp, död, färd och landskap.
+1. [Börja använda magi](../story/bocker/ars-magica/magi.md): mål, förklarade termer, faktum–förmåga–färdighet, ett genomräknat kontaktförsök och sedan kopplingen till tregrunden och de fyra ursprungen.
+2. [Välj och beskriv dina förmågor](../story/bocker/ars-magica/formagor.md): utgå från ett önskat verk eller mänskligt värv, välj en färdig förmåga eller skriv en tydligt avgränsad ny. Egen natur och lärande behandlas här.
+3. [Använd magi i spel](../story/bocker/ars-magica/magi-i-spel.md): handling → tillåtelse → omfattning och villkor → motstånd → utfall. Lika, misslyckande och förbrukade fria användanden förklaras uttryckligen.
+4. [Ritualer och bestående magi](../story/bocker/ars-magica/ritualer-och-bindningar.md): större arbeten, gruppens bidrag, priser, ankare, föremål, motmagi och det befintliga ritualexemplet.
+5. [Andar, gudar och andra magiska fenomen](../story/bocker/ars-magica/fenomen.md): uppslag efter aktuell fråga, från kontakt och bistånd till sinnen, kropp, död, färd och landskap.
 
 Introduktionen går att använda tillsammans med den valda förmågan utan att hela uppslagskapitlet måste läsas först. Bokens första URL är fortsatt `magi.html`, så generella inkommande länkar och omslagsnavigation har samma mål. Val av förmågor och Sivs förmågeförteckning får mer precisa länkar. README används fortsatt bara i repot.
 
@@ -22,7 +22,7 @@ Värvstabellen samlar de mänskliga rollerna i De Natura efter deras spelbara fu
 
 ## Spårning från De Natura
 
-Underlag är [tregrunden](../story/bocker/ars-magica-de-natura/tregrunden.md), [verkningssätten](../story/bocker/ars-magica-de-natura/verkningssatt.md) och [människornas värv](../story/bocker/ars-magica-de-natura/manskliga-utovare.md). Deras historiska underlag ligger kvar i respektive knowledge-fil. Uppdraget utvecklar spelregler och förklaringar utifrån befintlig fiktion; ingen ny historisk forskning eller nya anspråk om praktik 1280 tillförs.
+Underlag är [tregrunden](../story/bocker/ars-magica/tregrunden.md), [verkningssätten](../story/bocker/ars-magica/verkningssatt.md) och [människornas värv](../story/bocker/ars-magica/manskliga-utovare.md). Deras historiska underlag ligger kvar i respektive knowledge-fil. Uppdraget utvecklar spelregler och förklaringar utifrån befintlig fiktion; ingen ny historisk forskning eller nya anspråk om praktik 1280 tillförs.
 
 | Samband i De Natura | Regelmässig tillämpning och hem |
 | --- | --- |

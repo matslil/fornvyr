@@ -59,7 +59,7 @@ De lär omgivningens språk och bevarar egna ord för boskap, släkt och väg. G
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Fördold kropp** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#fördold-kropp). Dörrar öppnas kroppsligt; ingen passage genom fast sten. Närstrid 0 för angrepp, Smidighet för kroppsligt försvar.
+**Handlingar:** **Fördold kropp** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#fördold-kropp). Dörrar öppnas kroppsligt; ingen passage genom fast sten. Närstrid 0 för angrepp, Smidighet för kroppsligt försvar.
 
 **Att möta dem:** Bjällror utan synlig hjord, gräs som viker sig och en noggrant flyttad gärdesstör. Lämna en passage eller begär ett möte genom att tala vid ingången.
 

@@ -15,4 +15,4 @@ Skapa rollpersoner och en gemensam historia, avgör handlingar och låt gruppens
 - [Historiekort](historiekort.md)
 - [Rollformulär](rollformular.md)
 
-Magiska handlingar beskrivs i [Ars Magica — De Usu](../ars-magica-de-usu/README.md). [Ars Narrandi](../ars-narrandi/README.md) innehåller spelledarstöd och startäventyret.
+Magiska handlingar beskrivs i [Ars Magica](../ars-magica/README.md). [Ars Narrandi](../ars-narrandi/README.md) innehåller spelledarstöd och startäventyret.

@@ -59,7 +59,7 @@ Språk och seder följer uppväxten. För en färdkamrat blir förvaringen av kl
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Hamnbyte**, människa–varg, enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#hamnbyte). Bett använder Närstrid, försvar Smidighet. Inga nya stressrutor, skadetal eller turer i varghamn.
+**Handlingar:** **Hamnbyte**, människa–varg, enligt [väsensförmågorna](../ars-magica/vasensformagor.md#hamnbyte). Bett använder Närstrid, försvar Smidighet. Inga nya stressrutor, skadetal eller turer i varghamn.
 
 **Att möta varulven:** Mänskliga tillhörigheter vid ett färskt vargspår och en varg som tycks förstå ett tilltal. Lämna kläderna och en väg bort; pröva skuld genom gärningar.
 

@@ -27,7 +27,7 @@ Alla nedanstående destinationer ligger under `story/bocker/`. Tabellen och gran
 | Tidigare hem | Nytt hem och behandling |
 | --- | --- |
 | `story/regler/grundregler.md`, `snabbstart.md`, `gemensam-bakgrund.md`, `historiekort.md`, `rollformular.md` | Samma filnamn i `ars-ludendi/`; relativa länkar uppdaterade. |
-| `story/regler/magi.md` | Spelreglerna i `ars-magica-de-usu/magi.md`. Avsnittet ”Tre saker att förstå” flyttat till `ars-magica-de-natura/tregrunden.md`, med hänvisning från magireglerna. |
+| `story/regler/magi.md` | Spelreglerna i `ars-magica/magi.md`. Avsnittet ”Tre saker att förstå” flyttat till `ars-magica/tregrunden.md`, med hänvisning från magireglerna. |
 | `story/aventyr/klockan-under-vadstallet.md` | `ars-narrandi/aventyr/klockan-under-vadstallet.md`. Väktarens befintliga personblad finns i `ars-magica-de-creaturis/vadstallets-vaktare.md`, med länkar åt båda håll. Äventyrets hemlighet, scener och övriga personer ligger kvar tillsammans. |
 | `story/varld/mundor.md` | Kart- och världsintroduktionen i `scientia-mundi/mundor.md`. ”Verkliga under och osäkra förklaringar” finns i `ars-narrandi/moten-och-mystik.md`. ”Historien efter första spelmötet” finns i `ars-narrandi/kampanjens-historia.md`. ”Världens folk och färdvägar” samt ”Magi i vardagen” finns i `scientia-gentium/folk-och-vardag.md`. |
 | `story/varld/kulturer.md` | `scientia-religionum/traditioner.md`: filens faktiska tyngdpunkt är heliga traditioner och relationer. De 25 numrerade avsnitten och tre ytterligare områdena behålls med samma kunskapskoppling. Avsnittet ”Möten i spel” finns i Ars Narrandis ”Möten och mystik”. |

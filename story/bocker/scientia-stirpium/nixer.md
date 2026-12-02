@@ -59,7 +59,7 @@ Tyska lokalmål och handelsplatsernas språk används efter hem. Ett flodfolk ka
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Lockton och Vattnets hand. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Lockton och Vattnets hand. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En nixe erbjuder att återlämna en ring om gruppen finner dess levande ägare. Undersök vad som hänt innan någon lovar bort ringens bärare.
 

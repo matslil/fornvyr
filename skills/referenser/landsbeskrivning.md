@@ -37,7 +37,7 @@ Ingen nivå är en mekanisk upprepning av den föregående. Landet skall kunna a
 - **Scientia Septentrionis — Kunskapen om Norden** äger regional jämförelse, gemensamt årshjul, förbindelser och nordisk historia. Korta grannlandsporträtt hjälper orienteringen tills respektive landsbok finns.
 - **Scientia Sueciae — Kunskapen om Sverige** äger den utförliga svenska skildringen. Skilj Sveriges rike 1280 från dagens svenska landyta i underlaget och i dispositionsvalet. Beskriv också de danska, norska och samiska bygder som behövs för att täcka användarens geografiska fokus, med rätt dåtida tillhörighet i speltexten.
 - **Scientia Gentium**, **Scientia Religionum** och varelseböckerna behåller jämförande kultur, religionernas utförliga läror respektive artporträtt. Landsboken måste ändå förklara den lokala praktiken; en hänvisning får inte ersätta svaret på hur en gäst uppträder eller vilken domstol som hör saken.
-- Magins samband och regler stannar i **De Natura** och **De Usu**. Äventyrsfasit och spelledarhemligheter stannar i **Ars Narrandi**. Inga nya mekaniska straff eller bonusar uppstår genom landsprosan.
+- Magins samband och regler stannar i **Ars Magicas** natur- och regelkapitel. Äventyrsfasit och spelledarhemligheter stannar i **Ars Narrandi**. Inga nya mekaniska straff eller bonusar uppstår genom landsprosan.
 
 Landsbokens läsordning: ankomst och karta → land och år → människor och vardag → makt och rätt → tro och sed → pengar och färder → platsbok → historia och regenter. Dela långa områdeskataloger i detaljblad; ge varje beskriven plats en sökbar ingång. Regionens ordning är orientering → jämförelse → förbindelser → historia → korta grannlandsporträtt.
 

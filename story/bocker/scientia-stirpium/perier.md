@@ -59,7 +59,7 @@ Perierna i detta porträtt har kropp, äter, vilar och talar sin hembygds persis
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Skenverk** och **Fördold kropp** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Denna peri är vinglös; ett sken av vingar medger ingen flykt. Vanlig Närstrid 0 och försvar Smidighet/Vilja.
+**Handlingar:** **Skenverk** och **Fördold kropp** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Denna peri är vinglös; ett sken av vingar medger ingen flykt. Vanlig Närstrid 0 och försvar Smidighet/Vilja.
 
 **Att möta perin:** En röst vill få ett verkligt villkor bekräftat innan dess bärare träder fram. Låt förhandlingens innehåll väga mer än utseendet.
 

@@ -59,7 +59,7 @@ Tal följer hem och hov, och den resande lär sig grannarnas språk. Féer kan s
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Skenverk** och **Barmhärtighetens bön**, den senare med uttalad läkande vävkonst som avtalad metod i stället för gudabön, enligt [förmågereglerna](../ars-magica-de-usu/formagor.md). Behandlingssvårigheter och läketider är oförändrade. Närstrid 0, försvar Smidighet eller Vilja.
+**Handlingar:** **Skenverk** och **Barmhärtighetens bön**, den senare med uttalad läkande vävkonst som avtalad metod i stället för gudabön, enligt [förmågereglerna](../ars-magica/formagor.md). Behandlingssvårigheter och läketider är oförändrade. Närstrid 0, försvar Smidighet eller Vilja.
 
 **Att möta fén:** En kunnig främling begär ett klart löfte före hjälp. Pröva villkoren och erbjud en ömsesidig tjänst.
 

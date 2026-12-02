@@ -55,7 +55,7 @@ Det egna förbundets tal och hälsningar är viktiga. En väktare kan följa en 
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Kroppen andas luft och vatten. **Vattnets hand** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 för bett, försvar Smidighet. Inget automatiskt Hamnbyte och ingen flykt, virvelattack eller enorm storlek.
+**Handlingar:** Kroppen andas luft och vatten. **Vattnets hand** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0 för bett, försvar Smidighet. Inget automatiskt Hamnbyte och ingen flykt, virvelattack eller enorm storlek.
 
 **Att möta väsendet:** Ett känt tecken vid en säker landning har flyttats. Fråga om faran, återställ förbindelsen eller hjälp en strandsatt farkost.
 

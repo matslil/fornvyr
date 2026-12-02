@@ -59,7 +59,7 @@ Rävfolk talar sina hems språk och lär resmålens. En kitsune, en kinesisk rä
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** Räv är grundkropp; **Hamnbyte** ger en bestämd människohamn. **Skenverk** ger inte ytterligare verkliga kroppar. Båda följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Betten använder Närstrid 0; försvar Smidighet. Ingen automatisk besatthet eller livskraftsstöld.
+**Handlingar:** Räv är grundkropp; **Hamnbyte** ger en bestämd människohamn. **Skenverk** ger inte ytterligare verkliga kroppar. Båda följer [väsensförmågorna](../ars-magica/vasensformagor.md). Betten använder Närstrid 0; försvar Smidighet. Ingen automatisk besatthet eller livskraftsstöld.
 
 **Att möta räven:** Samma halsband syns på ett djur och en resande. Erbjud diskretion i utbyte mot hjälp; avslöjandet behöver inte sluta med jakt.
 

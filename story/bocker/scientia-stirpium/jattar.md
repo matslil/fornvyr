@@ -59,7 +59,7 @@ En passage kan förvaltas genom gästning, släktskap och avtal. Jättens dotter
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6), extra lindrig kroppslig (2).
 
-**Handlingar:** **Bergsbäraren** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#bergsbäraren). Närstrid angriper en nåbar person, utan gratis zonattack. Smidighet försvarar; en klubba kan parera möjlig närstrid. Storleken ger inga automatiska bonusar.
+**Handlingar:** **Bergsbäraren** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#bergsbäraren). Närstrid angriper en nåbar person, utan gratis zonattack. Smidighet försvarar; en klubba kan parera möjlig närstrid. Storleken ger inga automatiska bonusar.
 
 **Att möta jätten:** Breda fotspår, högt hängda redskap och en väg röjd för stora steg. Förhandla om passage, mat eller hjälp med ett verkligt byggnadsproblem.
 

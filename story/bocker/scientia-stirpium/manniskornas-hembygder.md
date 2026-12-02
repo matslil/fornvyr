@@ -2,7 +2,7 @@
 
 Jag delar här människornas hem efter färdvägar, språk, försörjning och förbund. Gränserna är inte murar kring deras kroppar. I varje land finns olika hushåll, och den som lämnat en kust kan bära dess tal till ett nytt hem långt inåt land. Hudton och ansiktsdrag bestämmer inte vilken sed en människa följer.
 
-De trettiosex kretsarna ger en början till bekantskap. Landens historia, härskare och mer fullständiga samhällsbeskrivningar finns i [landsförteckningen](../scientia-gentium/lander-och-kulturkretsar.md), [atlasen](../scientia-mundi/landatlas.md) och [landsböckerna](../scientia-gentium/landsbocker.md). En hel trosgemenskap kan gå tvärs genom flera av dessa kretsar. Judiska, kristna, muslimska och andra resande lämnar inte automatiskt sina förbund vid nästa gräns.
+De trettiosex kretsarna ger en början till bekantskap. Landens samhällen och förbindelser beskrivs närmare i [landsförteckningen](../scientia-gentium/lander-och-kulturkretsar.md), [atlasen](../scientia-mundi/landatlas.md) och [kulturkretsarnas förbindelser](../scientia-gentium/kulturkretsar.md). En hel trosgemenskap kan gå tvärs genom flera av dessa kretsar. Judiska, kristna, muslimska och andra resande lämnar inte automatiskt sina förbund vid nästa gräns.
 
 ## 1. Nordens ting och kyrkor
 

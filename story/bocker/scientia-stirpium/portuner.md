@@ -59,7 +59,7 @@ De lär lokalt engelskt tal och kan känna en gårds vägar genom väggspringor.
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Platsens vittne och Skenverk. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Platsens vittne och Skenverk. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Små fotspår går genom spillt mjöl mot en säck med avskuren söm. Hjälp husets gäst ut ur den fälla som satts för möss och fråga vad som hänt.
 

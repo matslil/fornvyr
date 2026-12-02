@@ -59,7 +59,7 @@ Lokala språk och heliga lärdomsspråk lärs efter hem och värv. En utsänd ka
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Ormfolkets kropp andas luft och vatten. **Vattnets hand** och **Hamnbyte** till en bestämd människolik gestalt följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Grundkroppen har armar och ormsvans; ingen automatisk giftattack. Närstrid 0 för vapen eller grepp, Smidighet för försvar.
+**Handlingar:** Ormfolkets kropp andas luft och vatten. **Vattnets hand** och **Hamnbyte** till en bestämd människolik gestalt följer [väsensförmågorna](../ars-magica/vasensformagor.md). Grundkroppen har armar och ormsvans; ingen automatisk giftattack. Närstrid 0 för vapen eller grepp, Smidighet för försvar.
 
 **Att möta nāgan:** Ett vårdat källområde och ett krav på att först undersöka grumlingen. Hjälp återställa flödet eller skapa ett avtal som även grannarna kan leva med.
 

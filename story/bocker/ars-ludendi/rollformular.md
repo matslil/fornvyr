@@ -68,7 +68,7 @@ Vid Styrka eller Vilja +5: ytterligare lindrig plats för motsvarande skadetyp. 
 
 Faktum om tillgången (egen natur, lärdom, förbund eller gudagåva): __________
 
-För varje magisk förmåga: vad får den göra, med vilken handling och färdighet, på vem eller vad, med vilket medel, och vad ligger utanför? Använd [förmågemallen](../ars-magica-de-usu/formagor.md#skriv-en-egen-förmåga).
+För varje magisk förmåga: vad får den göra, med vilken handling och färdighet, på vem eller vad, med vilket medel, och vad ligger utanför? Använd [förmågemallen](../ars-magica/formagor.md#skriv-en-egen-förmåga).
 
 Aktiva bindningar (högst två upprätthållna effekter per person):
 

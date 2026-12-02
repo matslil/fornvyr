@@ -55,7 +55,7 @@ Dovahzul hör till drakarnas tungomål. Därtill lär de lokala språk, bland an
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Exemplet är en mindre vatten- och luftandande drake med gripande framklor. **Vattnets hand** och **Luftsteg** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 för klor, försvar Smidighet. Ingen eld eller automatisk vädermakt.
+**Handlingar:** Exemplet är en mindre vatten- och luftandande drake med gripande framklor. **Vattnets hand** och **Luftsteg** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0 för klor, försvar Smidighet. Ingen eld eller automatisk vädermakt.
 
 **Att möta draken:** Omsorgsfullt rensad botten vid en annars igensatt överfart. Hjälp undersöka vem som avlett vattnet, eller förhandla om en ny kanal.
 

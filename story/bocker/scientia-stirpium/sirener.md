@@ -59,7 +59,7 @@ Greker och latinska sjöfarare kan föra språk till öarna. Fötter och mun kan
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Lockton; vanlig vingflykt är kroppslig. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Lockton; vanlig vingflykt är kroppslig. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** Sången återkommer varje gång båten närmar sig en dold klippa. Svara med en tydlig fråga och sök säker ankarplats.
 

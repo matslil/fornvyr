@@ -59,7 +59,7 @@ Språk och sed följer hem och tjänst. Sydasiatiska och javanesiska väktare ha
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#skenverk). Klor eller vapen använder Närstrid utan extra skadevärde; parera möjlig närstrid eller undvik med Smidighet. Inga fria hamnar eller övernaturliga attacker genom artnamnet.
+**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#skenverk). Klor eller vapen använder Närstrid utan extra skadevärde; parera möjlig närstrid eller undvik med Smidighet. Inga fria hamnar eller övernaturliga attacker genom artnamnet.
 
 **Att möta rakshasan:** En port bevakas mot en verklig fara; den skrämmande väktaren kan förklara den. Tala om vem som behöver skydd och vilka order som kan omförhandlas.
 

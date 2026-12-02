@@ -14,7 +14,7 @@
 html { color: #251e17; background: white; font: 11pt/1.35 Gentium, serif; hyphens: auto; }
 body { margin: 0; }
 .cover { page: cover; break-after: page; height: 297mm; text-align: center; background: #171512; }
-.cover img { width: 210mm; height: 297mm; object-fit: contain; }
+.cover img { display: block; width: 210mm; height: 297mm; max-width: none; max-height: none; object-fit: cover; }
 .title-page { page: title; break-after: page; text-align: center; padding-top: 40mm; }
 .title-page h1 { font: 34pt/1.2 Grenze, serif; string-set: book-title content(); bookmark-level: none; }
 .series { text-transform: uppercase; letter-spacing: 1pt; font-size: 11pt; }
@@ -60,3 +60,6 @@ figcaption { font-size: 9pt; font-style: italic; margin-top: 2mm; }
 .admonition, blockquote { border-left: 2pt solid #906044; padding: 3mm 5mm; margin: 4mm 0; background: #f6f2e9; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 8pt; }
 code { font-size: .9em; }
+
+.pdf-reference { color: #514638; font-size: .9em; }
+.reference-page { display: inline-block; min-width: 3ch; text-align: right; white-space: nowrap; }

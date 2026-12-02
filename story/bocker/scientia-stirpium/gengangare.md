@@ -59,7 +59,7 @@ Den döde talar de språk han kände, kanske på ett sätt som nu låter främma
 
 **Tålighet:** 6 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Den dödes band** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#den-dödes-band). Vanlig Närstrid och parering, Smidighet för undanmanöver. Ingen fri regeneration eller smitta; det konkreta ankaret kan angripas när någon når det.
+**Handlingar:** **Den dödes band** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#den-dödes-band). Vanlig Närstrid och parering, Smidighet för undanmanöver. Ingen fri regeneration eller smitta; det konkreta ankaret kan angripas när någon når det.
 
 **Att möta den döde:** Jord i husets gång, ett gammalt namn på dörren och ett anspråk ingen levande kan förklara. Undersök löftet och erbjud rättelse eller vila.
 

@@ -59,9 +59,9 @@ Verkstäderna bär egna dvärgiska talformer och handelsmän lär sig människor
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Mörkeröga** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#mörkeröga). Hantverk för byggande; Närstrid för vapen och parering, Smidighet för undanmanöver. Ingen gratis magisk tillverkning.
+**Handlingar:** **Mörkeröga** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#mörkeröga). Hantverk för byggande; Närstrid för vapen och parering, Smidighet för undanmanöver. Ingen gratis magisk tillverkning.
 
 **Att möta dvärgen:** Noggrant märkta stenblock, luftschakt och en räkning över utlånade verktyg. Erbjud arbete, rimlig tid eller hjälp med en farlig tillförselväg.
 
-**Som rollperson:** Mörkeröga behövs om du skall se i fullständigt mörker; annars ingen obligatorisk gåva. Förslag: Mörkeröga och två smala yrkesförmågor. Magiskt smide kräver en separat förmåga från De Usu. Skriv **Jag ansvarar för ett verk någon annan saboterat** och ge gruppen ett skäl att lita på ditt arbete. [Brokk](../ars-ludendi/spela-ett-vasen.md#brokk-dvärgisk-brobyggare) är ett färdigt exempel.
+**Som rollperson:** Mörkeröga behövs om du skall se i fullständigt mörker; annars ingen obligatorisk gåva. Förslag: Mörkeröga och två smala yrkesförmågor. Magiskt smide kräver en separat förmåga från Ars Magica. Skriv **Jag ansvarar för ett verk någon annan saboterat** och ge gruppen ett skäl att lita på ditt arbete. [Brokk](../ars-ludendi/spela-ett-vasen.md#brokk-dvärgisk-brobyggare) är ett färdigt exempel.
 ```

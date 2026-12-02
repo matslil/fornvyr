@@ -80,3 +80,7 @@ Varje region har en `<view>` i samma SVG. [Landförteckningen](../../story/bocke
 Ingen ny kartgenerator levereras som programverktyg. SVG, TSV, GeoJSON och JSON är redigerbara original och underlag; eventuella framtida implementerade verktyg ska fortsatt använda Topal. Dokumentationsbygget publicerar filerna och texterna, men ritar inte om kartan. Vid ändringar måste register, speltext och SVG granskas tillsammans så att namn och lägen fortsätter stämma.
 
 Faktiska kontroller och kvarstående frågor redovisas i [granskningen](granskning.md) och [genomgången av årtalsprincipen](../1280-genomgang.md). Historisk expertgranskning, språkgranskning av alla endonymer, rekonstruktion av medeltida politiska gränser och heltäckande inventering av byar är inte genomförda. De är möjliga fördjupningar, inte generella förkrav för att använda rimliga detaljer i Mundor. Tekniska kontroller ersätter varken rimlighetsbedömning eller sådan fördjupad granskning.
+
+## Skalstockar efter bokrevisionen
+
+Originalets geografiska vyer har skalstockar längst ner, anpassade till utsnittet. De anger nord–sydliga avstånd i km eller uttryckligen mil om 10 km. [Skalregistret](skalor.json) redovisar beräkning och vyer. Atlasprojektionens öst–västliga skala varierar med breddgrad; skalstocken får inte användas som ett generellt mått på färdsträcka i valfri riktning. [Bokrevisionen](../bokrevision-och-tryckutgavor.md) anger omfattning och faktisk kontroll.

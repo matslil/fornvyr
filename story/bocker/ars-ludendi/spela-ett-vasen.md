@@ -9,7 +9,7 @@ Maror, spöken, fria andar, östliga vattendrakar, taniwha och besjälade byggda
 1. Välj ett porträtt i [Scientia Stirpium — släkten att spela](../scientia-stirpium/inledning.md). Läs både världstexten och stycket **Som rollperson**.
 2. Skriv en grundidé som förenar väsen och värv: **Dvärg och brobyggare från bergets verkstäder**. Välj hembygd och de språk personen faktiskt har lärt sig.
 3. Skriv kroppens möjligheter och hinder. Bestäm storlek, händer, sinnen, föda, vila och rörelse. Vattenandning innebär inte att en fiskstjärt kan gå på en landsväg.
-4. Välj tre specialförmågor sammanlagt. Börja med porträttets nödvändiga förmåga om det anger en sådan; övriga förslag får bytas. Alla återkommande övernaturliga gåvor måste rymmas här. Se [väsensförmågor](../ars-magica-de-usu/vasensformagor.md).
+4. Välj tre specialförmågor sammanlagt. Börja med porträttets nödvändiga förmåga om det anger en sådan; övriga förslag får bytas. Alla återkommande övernaturliga gåvor måste rymmas här. Se [väsensförmågor](../ars-magica/vasensformagor.md).
 5. Fördela färdigheter som vanligt: en +4, två +3, tre +2 och fyra +1. Räkna stress från din egen Styrka och Vilja. Ta dina tre vanliga konsekvensplatser och påfyllning 3.
 6. Väv samman era [historiesegment](gemensam-bakgrund.md). Låt minst en kamrat känna till ett behov eller hinder hos dig och låt dig själv ha hjälpt någon annan. Skriv vad som håller er samman även när din hembygd kallar.
 

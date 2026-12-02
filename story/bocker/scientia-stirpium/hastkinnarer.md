@@ -59,7 +59,7 @@ Språk lärs i hushåll och vid tempel; sanskrit kan vara lärdomsspråk, inte a
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Lockton och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Lockton och Platsens vittne. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En budbärare förstår brevet men kan inte få värden att lyssna. Ordna ett samtal och skilj uppdraget från dess bärares utseende.
 

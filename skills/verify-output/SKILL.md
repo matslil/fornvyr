@@ -19,6 +19,8 @@ För spelmaterial används [forskningsunderlag och speltext](../referenser/forsk
 
 Tillämpa [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md): verifiera belagd historia och återgivningen av källor, och validera extrapoleringar och skapade detaljer mot tidens och platsens förutsättningar. Bedöm källstatus och rimlighet separat. Underkänn inte en detalj enbart för att exakt stöd från 1280 saknas; rätta däremot en känd historisk motsägelse. Undantag måste följa Mundors etablerade premiss eller ett uttryckligt användarbeslut, inte bara vara bekväm utfyllnad. Omklassificera inte äldre belägg till säkrare fakta genom den nya bedömningen.
 
+För skapad eller ändrad text ska [språkgranskningen](../referenser/sprakgranskning.md) vara genomförd. Läs den slutliga texten och kontrollera att samma benämning behåller samma betydelse i berörda böcker.
+
 Kontrollera relativlänkar, diffens blanksteg och relevant navigering. Läs [AI-användning](../../AI-USAGE.md) och redovisa vad agenten faktiskt har skrivit eller granskat; mänsklig review ändrar inte ursprunget. Bevara befintliga licensvillkor.
 
 Landsbeskrivningar granskas mot [landsmallens läsarärenden](../referenser/landsbeskrivning.md#röst-och-kontroll). Kartändringar granskas med [kartunderhåll](../referenser/kartunderhall.md), inklusive gemensamma koordinater, gränser, omstridda områden, ledändpunkter och samtliga påverkade utsnitt. En godkänd världsvy ersätter inte kontroll av landsbladets etiketter.

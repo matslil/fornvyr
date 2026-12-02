@@ -44,19 +44,49 @@ _build/pdf-maps/%.png: $(PDF_ATLAS) tmp/pdf-browsers/.installed $(PDF_CONFIG)/pd
 	PLAYWRIGHT_BROWSERS_PATH=$(PDF_BROWSER_CACHE) TMPDIR=$(CURDIR)/tmp $(PDF_PLAYWRIGHT) screenshot --browser chromium --viewport-size="$$viewport" --wait-for-timeout=1000 'file://$(CURDIR)/$(PDF_ATLAS)#$*' '$@'; \
 	printf '%s\t%s\t%s\n' '$*' "$$viewbox" "$$viewport" > '$@.view.tsv'
 
-docs-pdf: $(addprefix pdf-,$(PDF_BOOKS))
+# Every requested book belongs to a coordinated edition: cross-book page numbers
+# are collected from actual PDF destinations and checked until they stabilize.
+.PHONY: pdf-edition pdf-render-pass
 
-$(addprefix pdf-,$(PDF_BOOKS)): pdf-%: docs-pdf-maps
-	mkdir -p _build/pdf _build/pdf-html _build/pdf-logs
+docs-pdf $(addprefix pdf-,$(PDF_BOOKS)): pdf-edition
+
+pdf-edition: docs-pdf-maps
+	mkdir -p _build/pdf _build/pdf-html _build/pdf-logs _build/pdf-refs _build/pdf-stage
+	printf '%s\n' '{% set reference_pages = {} %}' > _build/pdf-refs/references.html
+	printf '%s\n' '{}' > _build/pdf-refs/pages.json
+	set -eu; stable=no; \
+	for pass in 1 2 3 4 5; do \
+		$(MAKE) --no-print-directory pdf-render-pass; \
+		for book in $(PDF_BOOKS); do pdfinfo -enc UTF-8 -dests _build/pdf-stage/$$book.pdf; done > _build/pdf-refs/destinations.txt; \
+		jq -RnS '[inputs | capture("^ +(?<page>[0-9]+) .*\\] \"(?<key>document-[^\"]+)\"$$") | {key: .key, value: (.page | tonumber)}] | from_entries' \
+			< _build/pdf-refs/destinations.txt > _build/pdf-refs/pages.next.json; \
+		test "$$(jq length _build/pdf-refs/pages.next.json)" -gt 0; \
+		if cmp -s _build/pdf-refs/pages.json _build/pdf-refs/pages.next.json; then stable=yes; break; fi; \
+		mv _build/pdf-refs/pages.next.json _build/pdf-refs/pages.json; \
+		jq -r '"{% set reference_pages = " + tojson + " %}"' _build/pdf-refs/pages.json > _build/pdf-refs/references.html; \
+	done; \
+	test "$$stable" = yes || { echo 'PDF page references did not stabilize' >&2; exit 1; }; \
+	if grep -l 'class="reference-page">???' _build/pdf-html/*.html; then echo 'Unresolved PDF page reference' >&2; exit 1; fi; \
+	for book in $(PDF_BOOKS); do mv _build/pdf-stage/$$book.pdf _build/pdf/$$book.pdf; done; \
+	for file in _build/pdf/*.pdf; do \
+		book=$$(basename "$$file" .pdf); \
+		case " $(PDF_BOOKS) " in *" $$book "*) ;; *) mkdir -p _build/pdf-archive; mv "$$file" _build/pdf-archive/ ;; esac; \
+	done
+
+# One Sphinx render per pass emits all books; awk only separates the marked HTML
+# documents. No separate chapter inventory or custom Sphinx extension is needed.
+pdf-render-pass:
 	$(DOCS_PYTHON) -m sphinx -q -b singlehtml --fail-on-warning --keep-going \
-		-D templates_path=$(PDF_CONFIG)/templates,engineering/documentation/templates \
+		-D templates_path=_build/pdf-refs,$(PDF_CONFIG)/templates,engineering/documentation/templates \
 		-D html_static_path=engineering/documentation/static,$(PDF_CONFIG)/static \
-		-D html_permalinks=0 -A pdf_book=$* \
+		-D html_permalinks=0 -A pdf_book=all \
 		-d _build/pdf-doctrees . _build/pdf-html
-	mv _build/pdf-html/index.html _build/pdf-html/$*.html
-	TMPDIR=$(CURDIR)/tmp $(PDF_PYTHON) -m weasyprint --allowed-protocols=file,data --fail-on-http-errors \
-		--optimize-images --dpi 180 _build/pdf-html/$*.html _build/pdf/$*.pending.pdf \
-		2> _build/pdf-logs/$*.log
-	cat _build/pdf-logs/$*.log
-	test ! -s _build/pdf-logs/$*.log
-	mv _build/pdf/$*.pending.pdf _build/pdf/$*.pdf
+	awk '/^<!-- FORNVYR-PDF / {close(out); out="_build/pdf-html/" $$3 ".html"; next} out {print > out}' _build/pdf-html/index.html
+	set -eu; for book in $(PDF_BOOKS); do \
+		echo "Rendering $$book"; \
+		TMPDIR=$(CURDIR)/tmp $(PDF_PYTHON) -m weasyprint --allowed-protocols=file,data --fail-on-http-errors \
+			--optimize-images --dpi 180 _build/pdf-html/$$book.html _build/pdf-stage/$$book.pdf \
+			2> _build/pdf-logs/$$book.log; \
+		cat _build/pdf-logs/$$book.log; \
+		test ! -s _build/pdf-logs/$$book.log; \
+	done

@@ -59,7 +59,7 @@ Han lär hemspråk, lärdomsspråk och de sånger som tjänsten kräver. Att åt
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Lockton** och **Luftsteg** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Detta är en kroppslig person. Närstrid 0, försvar Smidighet/Vilja; musik ger inte gratis attacker eller tankeläsning.
+**Handlingar:** **Lockton** och **Luftsteg** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Detta är en kroppslig person. Närstrid 0, försvar Smidighet/Vilja; musik ger inte gratis attacker eller tankeläsning.
 
 **Att möta sångaren:** Ett välkänt verk framförs med ett nytt bud dolt i ordens vanliga mening. Fråga vem det är avsett för och erbjud hjälp att föra det fram.
 

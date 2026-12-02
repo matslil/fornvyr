@@ -59,7 +59,7 @@ De talar ortens språk och kan minnas äldre namn på vattnet. Ett rådarförbun
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** Kroppen andas i luft och vatten. **Lockton** och **Vattnets hand** följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Ingendera ger gratis drunkning eller gruppkontroll. Kroppsliga attacker Närstrid 0, försvar Smidighet. Vattnets vanliga fara måste visas och avtalas separat.
+**Handlingar:** Kroppen andas i luft och vatten. **Lockton** och **Vattnets hand** följer [väsensförmågorna](../ars-magica/vasensformagor.md). Ingendera ger gratis drunkning eller gruppkontroll. Kroppsliga attacker Närstrid 0, försvar Smidighet. Vattnets vanliga fara måste visas och avtalas separat.
 
 **Att möta rådaren:** Musik mot strömmens riktning, ett nät som återlämnats omsorgsfullt och någon som vet var bottnen brister. Ställ undan fiskeredskap och tala om den verkliga tvisten.
 

@@ -59,7 +59,7 @@ Hushållets språk blir ofta väktarens. Han minns vilka som höll ordning innan
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Bergsbäraren** och **Platsens vittne** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Den första ger bärförmåga, inte extra skada. Vanlig Närstrid 0 och Smidighet för kroppsligt försvar.
+**Handlingar:** **Bergsbäraren** och **Platsens vittne** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Den första ger bärförmåga, inte extra skada. Vanlig Närstrid 0 och Smidighet för kroppsligt försvar.
 
 **Att möta väktaren:** Ett djur får foder fast ingen gått till stallet; ett felställt verktyg läggs tillbaka. Fråga efter det försummade arbetet och erbjud en ömsesidig tjänst.
 

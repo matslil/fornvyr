@@ -13,6 +13,7 @@ Läs [AGENTS](../../AGENTS.md), [projektdefinitionen](../../knowledge/projekt.md
 - Läs [AI-användning](../../AI-USAGE.md) för relevant omfattning. Bevara befintliga bidrag och skilj användarens val från egna antaganden.
 - Vid korrigerad avsikt, spåra berörda speltexter, knowledge och skills. Förändras förhållandet mellan forskning och fiktion, läs [den gemensamma instruktionen](../referenser/forskning-och-speltext.md). En flyttad referens måste ha ett nytt hem.
 - För innehåll i Mundor, använd [1280 och rimlig utfyllnad](../referenser/1280-och-rimlighet.md) för att välja historisk precision och granskningsnivå. Ett saknat exakt årtalsbelägg är inte i sig ett hinder för att färdigställa materialet.
+- Vid skapad eller ändrad text, ta med [språkgranskningen](../referenser/sprakgranskning.md) före leverans.
 - Planera ett sammanhängande arbetsstycke och relevanta kontroller. Använd en separat gren från aktuell bas vid ändringar. Dokumentera varaktiga beslut nära deras ämne; små uppdrag behöver ingen separat planfil.
 - Berör uppdraget en term eller ett beskrivet namn i spelböckerna, ta med [maintain-index](../maintain-index/SKILL.md). Index Verborum uppdateras och valideras tillsammans med definitionen, även vid namnbyte, delning, flytt eller borttagning.
 - För värld, region och land används [landsmallen](../referenser/landsbeskrivning.md). Geografiska ändringar omfattar även beroendena i [kartunderhåll](../referenser/kartunderhall.md), oavsett om uppdraget börjar i text eller bild.

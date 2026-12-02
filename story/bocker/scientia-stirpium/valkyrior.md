@@ -51,7 +51,7 @@ Valkyriorna lär nordiskt tal och andra språk efter sina färder. En resande ka
 
 **Tålighet:** 4 kroppsliga och 6 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Luftsteg och Platsens vittne; ingen automatisk makt över död eller öde. Namngivna gåvor följer [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
+**Handlingar:** Luftsteg och Platsens vittne; ingen automatisk makt över död eller öde. Namngivna gåvor följer [väsensförmågorna](../ars-magica/vasensformagor.md). En förmåga ger bara sin angivna verkan. Kroppsligt angrepp använder Närstrid och kroppsligt försvar Smidighet; inga fria bonusar för artnamnet.
 
 **Att möta varelsen:** En valkyria söker vittnen till vad som faktiskt hände vid en övergiven bro. Hjälp henne skilja ett brutet löfte från en falsk anklagelse.
 

@@ -59,7 +59,7 @@ Lärdomsspråk och lokala tungomål följer utbildningen. En sångare kan resa m
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Lockton** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0, försvar Smidighet. Två armar, två ben och luftandning; ingen fri giftattack, hamnväxling eller osårbarhet.
+**Handlingar:** **Lockton** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0, försvar Smidighet. Två armar, två ben och luftandning; ingen fri giftattack, hamnväxling eller osårbarhet.
 
 **Att möta väsendet:** En sång avbryts av ett upprepat krav på vittnen. Hjälp pröva anspråket eller för bud till den saknade parten.
 

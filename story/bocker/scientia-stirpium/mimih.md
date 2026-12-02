@@ -59,7 +59,7 @@ Språk och förbindelser hör till den egna platsen och dess grannar. En vandran
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Platsens vittne** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). **Säkert fotfäste** ger +2 Smidighet för att övervinna en smal, torr klipphylla. Närstrid 0, försvar Smidighet. Kroppen är inte osårbar eller kroppslös.
+**Handlingar:** **Platsens vittne** enligt [förmågorna](../ars-magica/vasensformagor.md). **Säkert fotfäste** ger +2 Smidighet för att övervinna en smal, torr klipphylla. Närstrid 0, försvar Smidighet. Kroppen är inte osårbar eller kroppslös.
 
 **Att möta mimih:** Smala fotspår slutar vid en verklig spricka. Vänta på tillträde och erbjud hjälp med något som måste bäras över öppet land.
 

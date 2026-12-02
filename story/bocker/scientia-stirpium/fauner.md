@@ -59,7 +59,7 @@ De talar grannarnas språk och sina hembygders mål. En resande kan samla sånge
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Lockton**, framförd med flöjt och med samma hörselvillkor som sång, enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 för horn eller vapen, försvar Smidighet. Ingen automatisk berusning eller sexuell påverkan.
+**Handlingar:** **Lockton**, framförd med flöjt och med samma hörselvillkor som sång, enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0 för horn eller vapen, försvar Smidighet. Ingen automatisk berusning eller sexuell påverkan.
 
 **Att möta faunen:** Musik vid ett vägskäl och en inbjudan att dela kvällsmål. Bidra med en berättelse, fråga om vägen eller hjälp återställa ett brutet avtal.
 

@@ -4,7 +4,7 @@ Alla levande varelser bär sin natur, men hos somliga visar den sig så främman
 
 Fråga därför vad varelsen söker, hur den lever och genom vad dess gåva verkar. En vinge är icke en bön. En giftgadd är icke en förbannelse. Den som sammanblandar dem kan bära rätt skydd mot fel fara.
 
-Här beskrives varelser som den färdande kan möta: märkliga djur, nattfarande, kroppslösa gestalter och skapade kroppar. Somliga kan hjälpa eller förhandla utan att dela människans sätt att resa. De släkten som kan bli färdkamrater, däribland elddraken, har sina egna porträtt i [Scientia Stirpium](../scientia-stirpium/inledning.md). Om verkens ursprung berättar [De Natura](../ars-magica-de-natura/verkningssatt.md).
+Här beskrives varelser som den färdande kan möta: märkliga djur, nattfarande, kroppslösa gestalter och skapade kroppar. Somliga kan hjälpa eller förhandla utan att dela människans sätt att resa. De släkten som kan bli färdkamrater, däribland elddraken, har sina egna porträtt i [Scientia Stirpium](../scientia-stirpium/inledning.md). Om verkens ursprung berättar [Magins natur](../ars-magica/verkningssatt.md).
 
 ## Varelsernas förteckning
 
@@ -36,7 +36,7 @@ Porträtten använder samma [gemensamma profilregler](../scientia-creaturarum/in
 
 **Börja med det förunderliga:** Läs vilken egenskap som faktiskt gör väsendet annorlunda. En ständig kroppsegenskap, som eldsalamanderns eldtålighet, behöver inget aktiveringsslag. Flykt behöver vingar och utrymme; hög Styrka ensam ger inte flygförmåga. Osäker jakt, flykt eller bärande använder däremot vanlig färdighet.
 
-**Aktiv magi:** Förmågan anger mål, metod, motstånd och gräns. Elddrakens utandning och basiliskens blick är lokala magiska attacker: en handling, en person i samma zon, mot det högsta av +2 och försvarsresultatet. Marginalen ger skada. Ingen generell stressavgift tillkommer. De blir inte gratis gruppattacker genom att väsendet är stort. För större verk krävs en uttryckligen tillåten förmåga och [De Usus regler](../ars-magica-de-usu/magi-i-spel.md).
+**Aktiv magi:** Förmågan anger mål, metod, motstånd och gräns. Elddrakens utandning och basiliskens blick är lokala magiska attacker: en handling, en person i samma zon, mot det högsta av +2 och försvarsresultatet. Marginalen ger skada. Ingen generell stressavgift tillkommer. De blir inte gratis gruppattacker genom att väsendet är stort. För större verk krävs en uttryckligen tillåten förmåga och [Ars Magicas regler](../ars-magica/magi-i-spel.md).
 
 **Undantag är avgränsade:** Fenixens återkomst och caladrius behandling har egna villkor. Deras regler ger ingen annan varelse samma gåva. Att få en drakfjällsbit, ett horn eller en fjäder överför inte automatiskt en förmåga till rollpersonen.
 
@@ -46,5 +46,5 @@ Porträtten använder samma [gemensamma profilregler](../scientia-creaturarum/in
 
 **Exempel:** Basilisken får 5 med blicken. Rollpersonen får 1 på Vilja; motståndet blir ändå +2 och skadan 3. Om rollpersonen redan står bakom en ogenomskinlig skärm finns ingen blickförbindelse och inget sådant angrepp kan göras. Skärmen ger däremot inget säkert skydd mot giftig luft. En kamrat kan skapa ett övertag genom att flytta skärmen eller hjälpa någon ut ur lyan.
 
-**Hjälp är inte ägande:** En räddad fågel, en gripunge eller ett avtal med en drake ger inte en spelare obegränsade extra turer. Frivilliga allierade och styrda hjälpare följer [reglerna för hjälpare](../ars-magica-de-usu/fenomen.md#hjälpare-och-skapade-tjänare). Beskriv deras egna mål och villkor.
+**Hjälp är inte ägande:** En räddad fågel, en gripunge eller ett avtal med en drake ger inte en spelare obegränsade extra turer. Frivilliga allierade och styrda hjälpare följer [reglerna för hjälpare](../ars-magica/fenomen.md#hjälpare-och-skapade-tjänare). Beskriv deras egna mål och villkor.
 ```

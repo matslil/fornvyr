@@ -5,8 +5,7 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | Bok | Svensk titel | Innehåll |
 | --- | --- | --- |
 | [Ars Ludendi](ars-ludendi/README.md) | Konsten att spela | Regler, rollpersoner, gemensam bakgrund och formulär |
-| [Ars Magica — De Natura](ars-magica-de-natura/README.md) | Magins konst — Om dess natur | Magins grundfundament och världens övernaturliga samband |
-| [Ars Magica — De Usu](ars-magica-de-usu/README.md) | Magins konst — Om dess bruk | Förmågor, ritualer, mirakel och magins spelregler |
+| [Ars Magica](ars-magica/README.md) | Magins konst | Magins natur, utövare, förmågor, ritualer och spelregler |
 | [Ars Magica — De Creaturis](ars-magica-de-creaturis/README.md) | Magins konst — Om varelserna | Övriga magiska och övernaturliga mötesvarelser |
 | [Ars Narrandi](ars-narrandi/README.md) | Konsten att berätta | Spelledarstöd, mystik, kampanjer och äventyr |
 | [Scientia Mundi](scientia-mundi/README.md) | Kunskapen om världen | Atlas, platser, naturmiljöer, klimat och historia |
@@ -18,7 +17,7 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
 | [Index Verborum](index-verborum/README.md) | Ordregistret | Termer och beskrivna namn med länkar till sina definitioner |
 
-[Scientia Mundi](scientia-mundi/README.md), [Scientia Septentrionis](scientia-septentrionis/README.md) och [Scientia Sueciae](scientia-sueciae/README.md) ger värld, region och land var sin bok. Serien omfattar tolv sakböcker och Index Verborum, sammanlagt tretton. Nya region- och landsböcker följer [den gemensamma mallen](../../skills/referenser/landsbeskrivning.md). Det tidigare [förslaget till 36 kulturkretsvolymer](scientia-gentium/landsbocker.md) är en tematisk orientering; den nya geografiska serien kan växa med fler regioner och länder.
+[Scientia Mundi](scientia-mundi/README.md), [Scientia Septentrionis](scientia-septentrionis/README.md) och [Scientia Sueciae](scientia-sueciae/README.md) ger värld, region och land var sin bok. Serien omfattar elva sakböcker och Index Verborum, sammanlagt tolv. Nya region- och landsböcker följer [den gemensamma mallen](../../skills/referenser/landsbeskrivning.md). [Kulturkretsarnas förbindelser](scientia-gentium/kulturkretsar.md) ger tematisk orientering. Den tidigare bokplanen finns i [kunskapsunderlaget](../../knowledge/landsboksplan.md).
 
 Varelseböckerna beskriver Mundors värld. Väsen och individer som är skapade för ett särskilt äventyr hålls lokalt tillsammans med det äventyret i Ars Narrandi.
 

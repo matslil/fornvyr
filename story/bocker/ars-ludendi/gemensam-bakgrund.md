@@ -52,7 +52,7 @@ Läs hela kortet. Lägg efter samtal med de berörda spelarna till din rollperso
 
 Välj ditt **fria faktum** utifrån ditt eget bidrag. Det kan handla om en relation, ett rykte, en övertygelse eller något annat som blev viktigt. Skriv det på ditt rollformulär.
 
-*Exempel:* Kettils spelare får Runas kort med Ilvas tillägg. Kettil släckte lågorna närmast bryggan med magi så att räddningsvägen förblev öppen; sedan dess vägrar han utföra eldmagi i slutna rum. Han skriver det fria faktumet **Elden får aldrig stängas inne**. För att kunna släcka eld på det sättet i spel väljer han också Eldvaktens hand och ett faktum om traditionen enligt [magireglerna](../ars-magica-de-usu/magi.md); historien ger ingen extra förmåga.
+*Exempel:* Kettils spelare får Runas kort med Ilvas tillägg. Kettil släckte lågorna närmast bryggan med magi så att räddningsvägen förblev öppen; sedan dess vägrar han utföra eldmagi i slutna rum. Han skriver det fria faktumet **Elden får aldrig stängas inne**. För att kunna släcka eld på det sättet i spel väljer han också Eldvaktens hand och ett faktum om traditionen enligt [magireglerna](../ars-magica/magi.md); historien ger ingen extra förmåga.
 
 Exemplen följer **ett kort**. Samtidigt skriver Runa och Ilva på andra kort och hämtar sina återstående fakta därifrån.
 

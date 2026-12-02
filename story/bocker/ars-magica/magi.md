@@ -2,7 +2,7 @@
 
 Magi låter din rollperson göra sådant som annars vore omöjligt. Du kanske kan tala med en osynlig ande, låta en ristning hålla en dörr stängd eller be om läkande kraft. **Börja med en tydlig sak som din rollperson kan göra.** Du behöver inte lära dig alla världens magiska traditioner.
 
-De Usu förklarar hur magin används vid spelbordet. Läs först [snabbstarten](../ars-ludendi/snabbstart.md) om du är ny i Fornvyr. Magi använder samma tärningar, fakta, fyra handlingar och följder som [grundreglerna](../ars-ludendi/grundregler.md). Några ord återkommer ofta:
+Bokens regelkapitel förklarar hur magin används vid spelbordet. Läs först [snabbstarten](../ars-ludendi/snabbstart.md) om du är ny i Fornvyr. Magi använder samma tärningar, fakta, fyra handlingar och följder som [grundreglerna](../ars-ludendi/grundregler.md). Några ord återkommer ofta:
 
 | Ord | Vad det betyder i spelet |
 | --- | --- |
@@ -39,9 +39,9 @@ Utan tidspress, motstånd eller annan meningsfull osäkerhet skulle en möjlig k
 
 Du betalar inte automatiskt stress eller ödespoäng för ett magiskt försök. Ödespoäng används som vanligt för att [åberopa relevanta fakta](../ars-ludendi/fakta.md#låt-ett-faktum-hjälpa-ett-försök), till exempel för +2 efter slaget. De köper inte en förmåga som du saknar.
 
-## Hur De Naturas samband blir regler
+## Hur magins samband blir regler
 
-De Natura beskriver vad som finns och hur det hänger ihop. Här använder ni den kunskapen för att avgöra **om en metod fungerar och vad den behöver**.
+Kapitlet [Magins grundfundament](tregrunden.md) beskriver vad som finns och hur det hänger ihop. Här använder ni den kunskapen för att avgöra **om en metod fungerar och vad den behöver**.
 
 | Grundfundament | Fråga vid bordet | Regelmässig följd |
 | --- | --- | --- |
@@ -71,4 +71,4 @@ Ursprungen använder samma grundregler. De avgör vad som behöver finnas och ve
 | Göra något större, samarbeta eller låta en effekt bestå | [Ritualer och bestående magi](ritualer-och-bindningar.md). |
 | Tala med andar, använda gudagåvor, byta hamn eller hantera andra särskilda fenomen | [Andar, gudar och andra magiska fenomen](fenomen.md). Använd det som uppslagskapitel när frågan uppstår. |
 
-Du kan spela ditt första försök efter introduktionen och beskrivningen av din förmåga. Slå upp de större reglerna när de behövs. Bakgrunden till världens samband finns i [De Natura](../ars-magica-de-natura/tregrunden.md); dess [mänskliga värv](../ars-magica-de-natura/manskliga-utovare.md) ger idéer till rollpersoner.
+Du kan spela ditt första försök efter introduktionen och beskrivningen av din förmåga. Slå upp de större reglerna när de behövs. Bakgrunden till världens samband finns i [Magins grundfundament](tregrunden.md); kapitlet om [människors magiska värv](manskliga-utovare.md) ger idéer till rollpersoner.

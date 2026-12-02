@@ -59,7 +59,7 @@ Språk lärs i hem och tjänst, inte av fjäderdräkten. En budfärd kan föra v
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** Grundkroppen har armar och verkliga vingar. Närstrid för vapen eller klor, Smidighet för försvar. **Bergsbäraren** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Ingen automatisk giftimmunitet eller extra skada mot nāgaer.
+**Handlingar:** Grundkroppen har armar och verkliga vingar. Närstrid för vapen eller klor, Smidighet för försvar. **Bergsbäraren** enligt [förmågorna](../ars-magica/vasensformagor.md). Ingen automatisk giftimmunitet eller extra skada mot nāgaer.
 
 **Att möta väsendet:** En budbärare vägrar lämna en skadad reskamrat. Erbjud vård eller hjälp hålla en fredad mötesplats.
 

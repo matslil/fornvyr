@@ -92,3 +92,9 @@ Genomgången vid införandet av årtalsprincipen finns i [granskningen 2026-11-2
 **Lokala kartbilder 2026-12-01:** användaren tillåter uttryckligen separata bildytor som återanvänder världskartans fil och lager. Kartunderhållet kompletteras med SVG-vyer i `img`, gemensamma proportioner och beroenden, kontroll på skärm och vid utskrift samt regler för eventuella framtida exportbilder. Formuleringen är ett genomförandeförslag för granskning; inget nytt programverktyg införs.
 
 **Bok-PDF:er efter PR #28:** användaren beställer separata PDF-utgåvor utan knowledge. Kartunderhållet kopplas till det nya PDF-byggets härledda exportbilder, deras kontrollsummor och granskning i PDF. Detta är en precisering av befintligt synkroniseringskrav, lämnad för mänsklig granskning; agenten registrerar inget eget mänskligt godkännande.
+
+## Språkgranskning och bokrevision efter PR #30
+
+Användaren beställer uttryckligen språk- och grammatikkontroll vid skapande av text, med konsekventa befintliga termer och namn. [Språkgranskningen](referenser/sprakgranskning.md) samlar steget; AGENTS, handle-request, develop-story, develop-rules och verify-output leder dit. En allmän prepositionsregel får inte ersätta kontext och etablerat språkbruk. Arbetsgången tillämpas även på rubriker, tabeller, kartetiketter och register.
+
+Användaren slår samtidigt ihop De Natura och De Usu till Ars Magica. Bokindelning och skrivinstruktioner skiljer nu perspektiven mellan natur- och regelkapitel, i stället för mellan två böcker. Kartunderhållet kräver en riktningstydlig skalstock och PDF-kontrollen omfattar bok- och sidreferenser från samma byggda utgåva. Detta genomför uttryckliga krav; instruktionernas formulering lämnas för mänsklig granskning i PR och ges inte status som mänskligt godkänd av agenten.

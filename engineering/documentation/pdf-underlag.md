@@ -64,3 +64,9 @@ Kontrollerna kördes med standardverktyg, biblioteken BeautifulSoup/PyMuPDF/Pill
 Atlasoriginalets kontrollerade SHA-256 är `97497f9be2b2dd0cb19ea355f0b9009ce7ceba728c8e204e1f5da51296055094`. Kartor är rasterbilder i PDF och blir inte skarpare vid obegränsad förstoring. Systemets fontfallback och bibliotek kan påverka layout på andra maskiner trots låsta Python- och npm-paket. Låsta versioner innebär alltså inte ett löfte om bitidentiska PDF-filer över olika operativsystem.
 
 Ingen mänsklig typografisk granskning, historisk expertgranskning, provspelning, PDF/UA-validering eller tryckerikontroll påstås. Processförtydligandet om kartexporter lämnas för mänsklig granskning enligt projektets arbetsordning.
+
+## Revidering efter PR #30
+
+Den tidigare begränsningen med enbart GitHub-länkar ersätts på användarens beställning av bok- och sidangivelser. `pdfinfo -dests` ger destinationernas faktiska sidor; Make/Jinja samordnar serien i upprepade pass tills sidkartan är stabil. Originalets kapitelordning förblir `index.rst`. Ett enda Sphinx-anrop per pass levererar de tolv bokdokumenten; ingen separat kapitellista eller egen Sphinx-plugin tillkommer.
+
+Omslaget fyller nu A4: bildens generella maxhöjd upphävs för omslaget, och `object-fit: cover` bevarar proportionerna med centrerad beskärning. Nytt beroende är Popplers `pdfinfo`. Separata bokmål bygger också hela serien, eftersom korshänvisningarna behöver samma utgåvas målsidor. [Revisionsunderlaget](../../knowledge/bokrevision-och-tryckutgavor.md) redovisar aktuell kontroll; de tretton äldre böckernas sidantal ovan är historik.

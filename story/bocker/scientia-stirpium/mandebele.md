@@ -59,7 +59,7 @@ Språk och avtal hör till den egna bygden. Ett sändebud kan behöva mänskliga
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Fördold kropp** och **Platsens vittne** enligt [förmågorna](../ars-magica-de-usu/vasensformagor.md). Närstrid 0 och Smidighet 0; skydd söks genom terräng och förberedelse, inte automatisk immunitet.
+**Handlingar:** **Fördold kropp** och **Platsens vittne** enligt [förmågorna](../ars-magica/vasensformagor.md). Närstrid 0 och Smidighet 0; skydd söks genom terräng och förberedelse, inte automatisk immunitet.
 
 **Att möta väsendet:** Någon har avsiktligt lagt tillbaka en glömd gåva. Undersök det gamla avtalet eller erbjud en budfärd.
 

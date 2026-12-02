@@ -8,7 +8,7 @@ Du har normalt tre specialförmågor totalt enligt [rollpersonsskapandet](../ars
 
 ## Välj utifrån vad du vill göra
 
-De Naturas [mänskliga värv](../ars-magica-de-natura/manskliga-utovare.md) beskriver personer och kunnande. Vid rollpersonsskapandet väljer du deras konkreta möjligheter. En präst som både kan läka och tala med en ande behöver två avgränsade förmågor, precis som en besvärjare som vill kunna båda sakerna.
+Kapitlet om [människors magiska värv](../ars-magica/manskliga-utovare.md) beskriver personer och kunnande. Vid rollpersonsskapandet väljer du deras konkreta möjligheter. En präst som både kan läka och tala med en ande behöver två avgränsade förmågor, precis som en besvärjare som vill kunna båda sakerna.
 
 | Din idé | Möjlig början |
 | --- | --- |

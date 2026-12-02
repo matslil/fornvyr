@@ -67,5 +67,5 @@ Välj hembygd, hushåll, värv, språk och egna övertygelser. En regional beskr
 
 **Exempel:** **Skeppsbyggare från Gotland med en skuld till Lübecks köpmän** förenar hem, yrke och en möjlig konflikt. **Översättare från Maghreb som söker sitt försvunna resesällskap** gör detsamma på en annan väg. Båda kan ha Hantverk, Bildning eller Närstrid högt om deras egna liv motiverar det.
 
-En mänsklig magiutövare väljer tillgång och förmågor enligt [De Usu](../ars-magica-de-usu/magi.md). Varken folkgrupp, hudton, kön eller religion ger gratis magiska krafter.
+En mänsklig magiutövare väljer tillgång och förmågor enligt [Ars Magica](../ars-magica/magi.md). Varken folkgrupp, hudton, kön eller religion ger gratis magiska krafter.
 ```

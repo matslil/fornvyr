@@ -45,7 +45,7 @@ Tal lärs genom möten. En gammal broande kan förstå färdfolkets språk men s
 
 **Tålighet:** 6 själsliga stressrutor; inget kroppsligt stresspår i andegestalt. Lindrig (2), måttlig (4), svår (6), gemensamma konsekvensplatser.
 
-**Handlingar:** Andekropp och Framträdande. Ingen fysisk attack. Vilja försvarar sinnet; endast en metod som når andar kan skada närvaron. Ankarets förstörelse bryter den enligt förmågans villkor. Namngivna förmågor följer [De Usu](../ars-magica-de-usu/vasensformagor.md).
+**Handlingar:** Andekropp och Framträdande. Ingen fysisk attack. Vilja försvarar sinnet; endast en metod som når andar kan skada närvaron. Ankarets förstörelse bryter den enligt förmågans villkor. Namngivna förmågor följer [Ars Magica](../ars-magica/vasensformagor.md).
 
 **Att möta varelsen:** Bron skall byggas om. Anden behöver ett begripligt nytt fäste och kan berätta vilka som nyligen passerat, men bara vad den själv sett.
 

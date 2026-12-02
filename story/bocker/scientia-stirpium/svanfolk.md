@@ -59,7 +59,7 @@ De talar sina hems språk i människohamn och kan använda fågelns läten i den
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Hamnbyte**, svan och människolik kropp, enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#hamnbyte). Scenförmågan har människogestalten som grundkropp; längre fågelfärder kräver utvidgad varaktighet. Vingar medger flykt där de får plats; ingen passagerare och ingen extra tur. Närstrid 0 för näbb eller vanligt vapen, Smidighet för försvar.
+**Handlingar:** **Hamnbyte**, svan och människolik kropp, enligt [väsensförmågorna](../ars-magica/vasensformagor.md#hamnbyte). Scenförmågan har människogestalten som grundkropp; längre fågelfärder kräver utvidgad varaktighet. Vingar medger flykt där de får plats; ingen passagerare och ingen extra tur. Närstrid 0 för näbb eller vanligt vapen, Smidighet för försvar.
 
 **Att möta svanfolket:** Fjädrar sammanfogade som ett plagg och mänskliga spår intill landningsplatsen. Lämna en säker återväg och tala om färdens syfte.
 

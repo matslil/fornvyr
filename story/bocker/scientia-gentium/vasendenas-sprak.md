@@ -26,4 +26,4 @@ Det gemensamma språket gör inte folken till en enda kultur eller till självkl
 
 Rollpersonens bakgrund och Bildning avgör vad personen kan förstå enligt [grundreglerna](../ars-ludendi/grundregler.md). Spelaren behöver inte lära sig språket. Återge gärna en hälsning eller ett namn, men för samtalet på svenska när rollpersonerna förstår varandra.
 
-Magins [Vadställets samtal](../ars-magica-de-usu/formagor.md#förmågor-att-börja-med) ger fortfarande begriplig kontakt inom sina vanliga gränser. Gemensamma ord innebär inte samtycke, lydnad eller sanningsplikt.
+Magins [Vadställets samtal](../ars-magica/formagor.md#förmågor-att-börja-med) ger fortfarande begriplig kontakt inom sina vanliga gränser. Gemensamma ord innebär inte samtycke, lydnad eller sanningsplikt.

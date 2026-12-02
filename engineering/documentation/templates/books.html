@@ -1,8 +1,7 @@
 {# Book metadata and opening chapter; the full chapter order remains in index.rst. #}
 {% set books = [
   ('ars-ludendi', 'Ars Ludendi', 'Konsten att spela', 'borja-har'),
-  ('ars-magica-de-natura', 'Ars Magica — De Natura', 'Magins natur', 'tregrunden'),
-  ('ars-magica-de-usu', 'Ars Magica — De Usu', 'Magins bruk', 'magi'),
+  ('ars-magica', 'Ars Magica', 'Magins konst', 'inledning'),
   ('ars-magica-de-creaturis', 'Ars Magica — De Creaturis', 'Övernaturliga väsen', 'inledning'),
   ('ars-narrandi', 'Ars Narrandi', 'Konsten att berätta', 'moten-och-mystik'),
   ('scientia-mundi', 'Scientia Mundi', 'Kunskapen om världen', 'mundor'),
@@ -47,5 +46,18 @@
   {% endif %}
   {% set tree.html = tree.html | replace('<span class="caption-text">' ~ name ~ '</span>', '<a class="book-title" href="' ~ opening ~ '">' ~ name ~ '</a>') %}
 {% endfor %}
-{{ tree.html }}
+{# Non-book material is available without displacing the book navigation. #}
+{% for part in tree.html.split('<p class="caption"') %}
+  {% if loop.first %}{{ part }}
+  {% else %}
+    {% set heading = part.split('</p>', 1)[0] %}
+    {% set extra = namespace(title='') %}
+    {% for title in ['Kunskapsunderlag', 'Utveckling och arbetsprocesser', 'Projekt och villkor'] %}
+      {% if title in heading %}{% set extra.title = title %}{% endif %}
+    {% endfor %}
+    {% if extra.title %}
+      <details class="support-navigation"><summary>{{ extra.title }}</summary>{{ part.split('</p>', 1)[1] }}</details>
+    {% else %}<p class="caption"{{ part }}{% endif %}
+  {% endif %}
+{% endfor %}
 {% endmacro %}

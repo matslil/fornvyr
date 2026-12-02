@@ -101,7 +101,7 @@ Alla modellförklaringar i tabellen är fiktion, även när fenomenet inspirerat
 - B: använd Vadställets samtal för kontakt, förhandla, eller använd en särskild gränsförmåga medan andra frigör båten.
 - C: påkalla den beskyddare gruppen har ett förbund med och fullgör förbundets villkor för fri passage.
 
-B används i [magikapitlet](../story/bocker/ars-magica-de-usu/magi.md). A kan provas genom att ersätta avgränsade förmågor med smala kombinationer inom ett enda område, exempelvis eld. C kan provas genom att låta alla direkta förmågor behöva ett aktivt förbund. Behåll samma omfattningar, motstånd och återhämtningsregler under jämförelsen, annars går det inte att avgöra vad som gjorde skillnad.
+B används i [magikapitlet](../story/bocker/ars-magica/magi.md). A kan provas genom att ersätta avgränsade förmågor med smala kombinationer inom ett enda område, exempelvis eld. C kan provas genom att låta alla direkta förmågor behöva ett aktivt förbund. Behåll samma omfattningar, motstånd och återhämtningsregler under jämförelsen, annars går det inte att avgöra vad som gjorde skillnad.
 
 ## Alternativ inom tregrunden
 

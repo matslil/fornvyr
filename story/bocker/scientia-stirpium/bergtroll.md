@@ -59,7 +59,7 @@ Bergtroll delar Dothraki med jättarna, med egna talvanor. Varför förblir olö
 
 **Tålighet:** 6 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4), svår (6).
 
-**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#skenverk). Vanlig Närstrid för attack och parering, Smidighet för undanmanöver. Ingen påhittad ljusskada eller automatisk återväxt av sår.
+**Handlingar:** **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md#skenverk). Vanlig Närstrid för attack och parering, Smidighet för undanmanöver. Ingen påhittad ljusskada eller automatisk återväxt av sår.
 
 **Att möta trollen:** Bakdoft ur en klippspringa, gödsel vid en till synes tom backe och dörrar som ger efter för handen trots sitt stenutseende. Erbjud ett avgränsat avtal och be att få återvägen visad.
 

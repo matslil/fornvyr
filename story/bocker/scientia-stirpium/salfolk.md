@@ -59,7 +59,7 @@ Havsgruppens rop fungerar mellan sälkroppar; människogestalten kan lära sig k
 
 **Tålighet:** 4 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Hamnbyte** mellan säl och människolik kropp enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md#hamnbyte). Scenförmågan använder människogestalten som grundkropp; längre sälfärder kräver utvidgad varaktighet. Sälbett använder Närstrid 0, försvar Smidighet; inga händer eller mänskligt tal i sälhamn. Skinnets stöld hindrar byte till säl men gör ingen lydig.
+**Handlingar:** **Hamnbyte** mellan säl och människolik kropp enligt [väsensförmågorna](../ars-magica/vasensformagor.md#hamnbyte). Scenförmågan använder människogestalten som grundkropp; längre sälfärder kräver utvidgad varaktighet. Sälbett använder Närstrid 0, försvar Smidighet; inga händer eller mänskligt tal i sälhamn. Skinnets stöld hindrar byte till säl men gör ingen lydig.
 
 **Att möta sälfolket:** Ett omsorgsfullt dolt skinn och fotspår som slutar vid tidvattnet. Lämna hamnen orörd och erbjud hjälp med den verkliga fångenskapen.
 

@@ -190,4 +190,4 @@ Fortfarande saknas egna tillräckligt underbyggda profiler för bland annat slav
 
 Välj en **lokal miljö**, inte bara en kontinent. Beskriv två personer i den som vill olika saker. Dokumentera i knowledge vilket motiv som har källstöd och vad som är tillagt för världen. Beskriv sedan företeelsen direkt i speltexten, utan forskningshänvisningar eller etiketter om historiskt ursprung. Ge det ett ankare, en vilja om det är ett väsen, en begriplig gräns och ett problem som gruppen kan påverka.
 
-Två traditioner kan båda skydda mot samma väsen utan att vara historiskt eller teologiskt identiska. Den ena kan förhandla, den andra avgränsa och en tredje bryta en bindning. [Magireglerna](../story/bocker/ars-magica-de-usu/magi.md) förenar deras spelmekanik; de gör inte deras betydelser likadana.
+Två traditioner kan båda skydda mot samma väsen utan att vara historiskt eller teologiskt identiska. Den ena kan förhandla, den andra avgränsa och en tredje bryta en bindning. [Magireglerna](../story/bocker/ars-magica/magi.md) förenar deras spelmekanik; de gör inte deras betydelser likadana.

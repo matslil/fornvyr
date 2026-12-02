@@ -59,7 +59,7 @@ De talar med grannarna och bär dessutom sånger där namn och släktskap hålls
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Lockton** och **Skenverk**, båda enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Vanliga attacker använder Närstrid 0; Smidighet försvarar kroppen. Sången orsakar ingen automatisk skada, rörelse eller förälskelse.
+**Handlingar:** **Lockton** och **Skenverk**, båda enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Vanliga attacker använder Närstrid 0; Smidighet försvarar kroppen. Sången orsakar ingen automatisk skada, rörelse eller förälskelse.
 
 **Att möta älvorna:** En svarande melodi, nedtrampat gräs och ett erbjudande om plats i ringen. Hälsa, fråga efter värden och avtala när gästen skall gå.
 

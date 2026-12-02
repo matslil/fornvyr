@@ -51,7 +51,7 @@ Språk följer hem, lärare och tjänst. En apsara kan söka en förlorad elev, 
 
 **Tålighet:** 3 kroppsliga och 4 själsliga stressrutor; lindrig (2), måttlig (4).
 
-**Handlingar:** **Luftsteg** och **Skenverk** enligt [väsensförmågorna](../ars-magica-de-usu/vasensformagor.md). Vanlig Närstrid 0, Smidighet för försvar. Ingen automatisk kärlek, själslig skada eller gudomlig auktoritet.
+**Handlingar:** **Luftsteg** och **Skenverk** enligt [väsensförmågorna](../ars-magica/vasensformagor.md). Vanlig Närstrid 0, Smidighet för försvar. Ingen automatisk kärlek, själslig skada eller gudomlig auktoritet.
 
 **Att möta apsaran:** Ett framträdande avbryts för en verklig begäran om hjälp. Lyssna till uppdraget och ge möjlighet att säga nej.
 

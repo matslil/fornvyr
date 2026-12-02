@@ -2,7 +2,7 @@
 
 Fornvyr handlar om vad gruppen väljer att göra och hur världen svarar. Spelarna bestämmer sina rollpersoners avsikter och handlingar. Spelledaren spelar omvärlden och dess personer, beskriver hinder och visar följderna. Alla får föreslå detaljer. Det är tillåtet att överraska varandra; ingen behöver följa en färdig berättelse.
 
-Detta är version 0.1. Börja med [spelintroduktionen](borja-har.md) och [Fakta — det som är sant och spelar roll](fakta.md). [Snabbstarten](snabbstart.md) lär sedan ut det första slaget. Här samlas de fullständiga reglerna. [Magireglerna](../ars-magica-de-usu/magi.md) använder samma grundregler.
+Detta är version 0.1. Börja med [spelintroduktionen](borja-har.md) och [Fakta — det som är sant och spelar roll](fakta.md). [Snabbstarten](snabbstart.md) lär sedan ut det första slaget. Här samlas de fullständiga reglerna. [Magireglerna](../ars-magica/magi.md) använder samma grundregler.
 
 ## Förbered ett spel
 
@@ -32,7 +32,7 @@ Skriv namn, hemort och språk. Du har plats för fem personliga fakta:
 4. **Förankring:** en plats, gemenskap, övertygelse eller person som betyder något.
 5. **Fritt faktum:** något annat viktigt som du själv väljer ämne för; platsen kan lämnas tom tills det blir tydligt i spel. ”Fritt” handlar här om ämnesvalet, inte om ett kostnadsfritt åberopande.
 
-Ett bra faktum hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica-de-usu/formagor.md).
+Ett bra faktum hjälper ibland och ställer till det ibland. **Klostrets utsända läkekunniga** kan ge tillträde och kunskap men också skyldigheter. **Allsmäktig** passar inte som genväg till obegränsade krafter. Övernaturliga möjligheter avgränsas med [förmågor](../ars-magica/formagor.md).
 
 ### Väv samman era historier
 
@@ -71,7 +71,7 @@ En specialförmåga ger ett avgränsat undantag. Välj tre; börja med dessa for
 
 - **+2 i en tydlig situation:** ”Jag får +2 på Läkekonst när jag behandlar fysiska konsekvenser med tillgång till min läkarväska.”
 - **Byt färdighet i ett snävt fall:** ”Jag får använda Hantverk i stället för Lönndom för att övervinna ett lås som jag själv har tillverkat.”
-- **En särskild möjlighet:** en magisk förmåga från [De Usu](../ars-magica-de-usu/formagor.md). Den ger tillåtelse, ingen automatisk +2-bonus.
+- **En särskild möjlighet:** en magisk förmåga från [Ars Magica](../ars-magica/formagor.md). Den ger tillåtelse, ingen automatisk +2-bonus.
 
 En förmåga ska inte göra en annan spelares huvudsakliga färdighet överflödig. Alla godkänner omfattningen innan spel. Vill du börja med en fjärde förmåga minskar din påfyllning från 3 till 2; en femte minskar den till 1. Påfyllningen får aldrig bli lägre än 1.
 
