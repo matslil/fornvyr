@@ -1,0 +1,2754 @@
+[
+  {
+    "register": "namn",
+    "label": "Kristendom (religion)",
+    "file": "kristendom.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/kristendom.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Kristendom (religion)",
+    "file": "kristendom.md",
+    "heading": "Den döptes vardag",
+    "link": "../ars-sacra/kristendom.md#den-döptes-vardag",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Kristendom (religion)",
+    "file": "kristendom.md",
+    "heading": "Hur en förseelse prövas",
+    "link": "../ars-sacra/kristendom.md#hur-en-förseelse-prövas",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Präst",
+    "file": "kristendom.md",
+    "heading": "Hur en förseelse prövas",
+    "link": "../ars-sacra/kristendom.md#hur-en-förseelse-prövas",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Kristendom (religion)",
+    "file": "kristendom.md",
+    "heading": "Året och livets övergångar",
+    "link": "../ars-sacra/kristendom.md#året-och-livets-övergångar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Kristendom (religion)",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Diakon",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Präst",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Biskop",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Abbot",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Abbedissa",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Patriark",
+    "file": "kristendom.md",
+    "heading": "Vägar till tjänst och lydnad",
+    "link": "../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Islam (religion)",
+    "file": "islam.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/islam.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Adam (religiöst namn)",
+    "file": "islam.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/islam.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Muhammed (religiöst namn)",
+    "file": "islam.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/islam.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Islam (religion)",
+    "file": "islam.md",
+    "heading": "Plikterna genom dagen och året",
+    "link": "../ars-sacra/islam.md#plikterna-genom-dagen-och-året",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Islam (religion)",
+    "file": "islam.md",
+    "heading": "Från anklagelse till följd",
+    "link": "../ars-sacra/islam.md#från-anklagelse-till-följd",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Imam",
+    "file": "islam.md",
+    "heading": "Från anklagelse till följd",
+    "link": "../ars-sacra/islam.md#från-anklagelse-till-följd",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Islam (religion)",
+    "file": "islam.md",
+    "heading": "Bönen, högtiderna och livets övergångar",
+    "link": "../ars-sacra/islam.md#bönen-högtiderna-och-livets-övergångar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Islam (religion)",
+    "file": "islam.md",
+    "heading": "Lärande, tjänst och auktoritet",
+    "link": "../ars-sacra/islam.md#lärande-tjänst-och-auktoritet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Qadi",
+    "file": "islam.md",
+    "heading": "Lärande, tjänst och auktoritet",
+    "link": "../ars-sacra/islam.md#lärande-tjänst-och-auktoritet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Mufti",
+    "file": "islam.md",
+    "heading": "Lärande, tjänst och auktoritet",
+    "link": "../ars-sacra/islam.md#lärande-tjänst-och-auktoritet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Ulama",
+    "file": "islam.md",
+    "heading": "Lärande, tjänst och auktoritet",
+    "link": "../ars-sacra/islam.md#lärande-tjänst-och-auktoritet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Shaykh",
+    "file": "islam.md",
+    "heading": "Lärande, tjänst och auktoritet",
+    "link": "../ars-sacra/islam.md#lärande-tjänst-och-auktoritet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Judendom (religion)",
+    "file": "judendom.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/judendom.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Abraham (religiöst namn)",
+    "file": "judendom.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/judendom.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Judendom (religion)",
+    "file": "judendom.md",
+    "heading": "Hushållets minneslista",
+    "link": "../ars-sacra/judendom.md#hushållets-minneslista",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Judendom (religion)",
+    "file": "judendom.md",
+    "heading": "Förseelser och återvändande",
+    "link": "../ars-sacra/judendom.md#förseelser-och-återvändande",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Bet din",
+    "file": "judendom.md",
+    "heading": "Förseelser och återvändande",
+    "link": "../ars-sacra/judendom.md#förseelser-och-återvändande",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Herem",
+    "file": "judendom.md",
+    "heading": "Förseelser och återvändande",
+    "link": "../ars-sacra/judendom.md#förseelser-och-återvändande",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Judendom (religion)",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Judendom (religion)",
+    "file": "judendom.md",
+    "heading": "Att vinna ansvar",
+    "link": "../ars-sacra/judendom.md#att-vinna-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Bet din",
+    "file": "judendom.md",
+    "heading": "Att vinna ansvar",
+    "link": "../ars-sacra/judendom.md#att-vinna-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Rabbin",
+    "file": "judendom.md",
+    "heading": "Att vinna ansvar",
+    "link": "../ars-sacra/judendom.md#att-vinna-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "file": "amazonas-forbund.md",
+    "heading": "Flodmoderns första färd",
+    "link": "../ars-sacra/amazonas-forbund.md#flodmoderns-första-färd",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Flodmodern (religiöst namn)",
+    "file": "amazonas-forbund.md",
+    "heading": "Flodmoderns första färd",
+    "link": "../ars-sacra/amazonas-forbund.md#flodmoderns-första-färd",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "file": "amazonas-forbund.md",
+    "heading": "Flodbyns hushållsplikt",
+    "link": "../ars-sacra/amazonas-forbund.md#flodbyns-hushållsplikt",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "file": "amazonas-forbund.md",
+    "heading": "Att återställa flodfreden",
+    "link": "../ars-sacra/amazonas-forbund.md#att-återställa-flodfreden",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "file": "amazonas-forbund.md",
+    "heading": "Från första fångst till dödsfall",
+    "link": "../ars-sacra/amazonas-forbund.md#från-första-fångst-till-dödsfall",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "file": "amazonas-forbund.md",
+    "heading": "Att lära och få ansvar",
+    "link": "../ars-sacra/amazonas-forbund.md#att-lära-och-få-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "file": "andinska-kulter.md",
+    "heading": "Källans släkt",
+    "link": "../ars-sacra/andinska-kulter.md#källans-släkt",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "file": "andinska-kulter.md",
+    "heading": "Terrassförbundets skyldigheter",
+    "link": "../ars-sacra/andinska-kulter.md#terrassförbundets-skyldigheter",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "file": "andinska-kulter.md",
+    "heading": "Vattenrätt och helgedomsfred",
+    "link": "../ars-sacra/andinska-kulter.md#vattenrätt-och-helgedomsfred",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "file": "andinska-kulter.md",
+    "heading": "Vattnets år",
+    "link": "../ars-sacra/andinska-kulter.md#vattnets-år",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "file": "andinska-kulter.md",
+    "heading": "Vårdare, förvaltare och lärlingar",
+    "link": "../ars-sacra/andinska-kulter.md#vårdare-förvaltare-och-lärlingar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Chimús månkult (religion eller tradition)",
+    "file": "chimu.md",
+    "heading": "Månen över den första kanalen",
+    "link": "../ars-sacra/chimu.md#månen-över-den-första-kanalen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Si (religiöst namn)",
+    "file": "chimu.md",
+    "heading": "Månen över den första kanalen",
+    "link": "../ars-sacra/chimu.md#månen-över-den-första-kanalen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Chimús månkult (religion eller tradition)",
+    "file": "chimu.md",
+    "heading": "Ett kusthushålls tjänst",
+    "link": "../ars-sacra/chimu.md#ett-kusthushålls-tjänst",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Chimús månkult (religion eller tradition)",
+    "file": "chimu.md",
+    "heading": "Försummelse och härskarens tvång",
+    "link": "../ars-sacra/chimu.md#försummelse-och-härskarens-tvång",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Chimús månkult (religion eller tradition)",
+    "file": "chimu.md",
+    "heading": "Månadsrit och skördegåva",
+    "link": "../ars-sacra/chimu.md#månadsrit-och-skördegåva",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Chimús månkult (religion eller tradition)",
+    "file": "chimu.md",
+    "heading": "Vägar in i tempeltjänsten",
+    "link": "../ars-sacra/chimu.md#vägar-in-i-tempeltjänsten",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Mayatro (religion eller tradition)",
+    "file": "mayatro.md",
+    "heading": "Människorna som kunde minnas",
+    "link": "../ars-sacra/mayatro.md#människorna-som-kunde-minnas",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mayatro (religion eller tradition)",
+    "file": "mayatro.md",
+    "heading": "Hushållet och kalendern",
+    "link": "../ars-sacra/mayatro.md#hushållet-och-kalendern",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Mayatro (religion eller tradition)",
+    "file": "mayatro.md",
+    "heading": "Ansvar inför tempel och råd",
+    "link": "../ars-sacra/mayatro.md#ansvar-inför-tempel-och-råd",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Mayatro (religion eller tradition)",
+    "file": "mayatro.md",
+    "heading": "Hushållets och byns år",
+    "link": "../ars-sacra/mayatro.md#hushållets-och-byns-år",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mayatro (religion eller tradition)",
+    "file": "mayatro.md",
+    "heading": "Kalenderlärdom och tjänst",
+    "link": "../ars-sacra/mayatro.md#kalenderlärdom-och-tjänst",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Livet efter de äldre världarna",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#livet-efter-de-äldre-världarna",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Quetzalcoatl (religiöst namn)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Livet efter de äldre världarna",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#livet-efter-de-äldre-världarna",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Pilgrimens och tempelhushållets plikter",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#pilgrimens-och-tempelhushållets-plikter",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Kvarterets rättelse och stadens dom",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#kvarterets-rättelse-och-stadens-dom",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "En pilgrimsfärd och en årsrit",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#en-pilgrimsfärd-och-en-årsrit",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Tjänst, studium och rang",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#tjänst-studium-och-rang",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Högen mellan vatten och himmel",
+    "link": "../ars-sacra/mississippiska-traditioner.md#högen-mellan-vatten-och-himmel",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Samlingshögens förbund",
+    "link": "../ars-sacra/mississippiska-traditioner.md#samlingshögens-förbund",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Arbetsandel, rang och samlingsfred",
+    "link": "../ars-sacra/mississippiska-traditioner.md#arbetsandel-rang-och-samlingsfred",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Årstidens samling",
+    "link": "../ars-sacra/mississippiska-traditioner.md#årstidens-samling",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Huset, rådet och föremålen",
+    "link": "../ars-sacra/mississippiska-traditioner.md#huset-rådet-och-föremålen",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "file": "inuitisk-tro.md",
+    "heading": "Hur havet fick sina djur",
+    "link": "../ars-sacra/inuitisk-tro.md#hur-havet-fick-sina-djur",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "file": "inuitisk-tro.md",
+    "heading": "Ett kustlägers fångstsed",
+    "link": "../ars-sacra/inuitisk-tro.md#ett-kustlägers-fångstsed",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "file": "inuitisk-tro.md",
+    "heading": "Erkännande utan godtycklig skuld",
+    "link": "../ars-sacra/inuitisk-tro.md#erkännande-utan-godtycklig-skuld",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "file": "inuitisk-tro.md",
+    "heading": "Första fångst, sjukdom och död",
+    "link": "../ars-sacra/inuitisk-tro.md#första-fångst-sjukdom-och-död",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "termer",
+    "label": "Angakkuq",
+    "file": "inuitisk-tro.md",
+    "heading": "Första fångst, sjukdom och död",
+    "link": "../ars-sacra/inuitisk-tro.md#första-fångst-sjukdom-och-död",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "file": "inuitisk-tro.md",
+    "heading": "Vem leder vad?",
+    "link": "../ars-sacra/inuitisk-tro.md#vem-leder-vad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Angakkuq",
+    "file": "inuitisk-tro.md",
+    "heading": "Vem leder vad?",
+    "link": "../ars-sacra/inuitisk-tro.md#vem-leder-vad",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Korpen släpper ut ljuset",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#korpen-släpper-ut-ljuset",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Husets rättigheter och gåvoskulder",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#husets-rättigheter-och-gåvoskulder",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Vittnenas betydelse",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#vittnenas-betydelse",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Gåvofesten som offentlig handling",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#gåvofesten-som-offentlig-handling",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Rang och kunnande",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#rang-och-kunnande",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "file": "pueblotraditioner.md",
+    "heading": "Framträdandet och vandringen",
+    "link": "../ars-sacra/pueblotraditioner.md#framträdandet-och-vandringen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "file": "pueblotraditioner.md",
+    "heading": "Byns vatten- och ceremoniplikt",
+    "link": "../ars-sacra/pueblotraditioner.md#byns-vatten--och-ceremoniplikt",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "file": "pueblotraditioner.md",
+    "heading": "Råd, vårdare och rättelse",
+    "link": "../ars-sacra/pueblotraditioner.md#råd-vårdare-och-rättelse",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "file": "pueblotraditioner.md",
+    "heading": "Sådd, regn och skörd",
+    "link": "../ars-sacra/pueblotraditioner.md#sådd-regn-och-skörd",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "file": "pueblotraditioner.md",
+    "heading": "Flera vägar till ansvar",
+    "link": "../ars-sacra/pueblotraditioner.md#flera-vägar-till-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Marken som reste sig ur floden",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#marken-som-reste-sig-ur-floden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Traktens väktare (religiöst namn)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Marken som reste sig ur floden",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#marken-som-reste-sig-ur-floden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Färd, jakt och gästskydd",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#färd-jakt-och-gästskydd",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Brott mot vägen och förbundet",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#brott-mot-vägen-och-förbundet",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Årstidssamlingen",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#årstidssamlingen",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Kunnande och erkännande",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#kunnande-och-erkännande",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ranginui och Papatūānuku (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ranginui (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Papatūānuku (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Tāne (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "file": "polynesisk-tro.md",
+    "heading": "Ett kusthushåll på Aotearoa",
+    "link": "../ars-sacra/polynesisk-tro.md#ett-kusthushåll-på-aotearoa",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "file": "polynesisk-tro.md",
+    "heading": "Tapu och återställande",
+    "link": "../ars-sacra/polynesisk-tro.md#tapu-och-återställande",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Tohunga",
+    "file": "polynesisk-tro.md",
+    "heading": "Tapu och återställande",
+    "link": "../ars-sacra/polynesisk-tro.md#tapu-och-återställande",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "file": "polynesisk-tro.md",
+    "heading": "Kanoten och fångstens återkomst",
+    "link": "../ars-sacra/polynesisk-tro.md#kanoten-och-fångstens-återkomst",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "file": "polynesisk-tro.md",
+    "heading": "Kunnande och släktskap",
+    "link": "../ars-sacra/polynesisk-tro.md#kunnande-och-släktskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Tohunga",
+    "file": "polynesisk-tro.md",
+    "heading": "Kunnande och släktskap",
+    "link": "../ars-sacra/polynesisk-tro.md#kunnande-och-släktskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Revets första öppning",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#revets-första-öppning",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Revförbundets vardag",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#revförbundets-vardag",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Skada på rev och förtroende",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#skada-på-rev-och-förtroende",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Färdsäsongens öppnande",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#färdsäsongens-öppnande",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Navigatör, vårdare och ledare",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#navigatör-vårdare-och-ledare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Vattenvägen som fortfarande finns",
+    "link": "../ars-sacra/soderlandets-traditioner.md#vattenvägen-som-fortfarande-finns",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Förbundets öppna föreskrifter",
+    "link": "../ars-sacra/soderlandets-traditioner.md#förbundets-öppna-föreskrifter",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Vatten, kunskap och släktskap",
+    "link": "../ars-sacra/soderlandets-traditioner.md#vatten-kunskap-och-släktskap",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Att gå och vårda vägen",
+    "link": "../ars-sacra/soderlandets-traditioner.md#att-gå-och-vårda-vägen",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Att bli en erkänd kunskapsbärare",
+    "link": "../ars-sacra/soderlandets-traditioner.md#att-bli-en-erkänd-kunskapsbärare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Kanalen och vattenväktaren",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#kanalen-och-vattenväktaren",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Kanalförbundets åtaganden",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#kanalförbundets-åtaganden",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Skada och religiös återställning",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#skada-och-religiös-återställning",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Rensning, plantering och skörd",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#rensning-plantering-och-skörd",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Flera auktoriteter i samma by",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#flera-auktoriteter-i-samma-by",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Buddhism (religion)",
+    "file": "buddhism.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/buddhism.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Buddhism (religion)",
+    "file": "buddhism.md",
+    "heading": "Löften som går att minnas",
+    "link": "../ars-sacra/buddhism.md#löften-som-går-att-minnas",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Buddhism (religion)",
+    "file": "buddhism.md",
+    "heading": "Bedöm handlingen efter ställning",
+    "link": "../ars-sacra/buddhism.md#bedöm-handlingen-efter-ställning",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Vinaya",
+    "file": "buddhism.md",
+    "heading": "Bedöm handlingen efter ställning",
+    "link": "../ars-sacra/buddhism.md#bedöm-handlingen-efter-ställning",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Buddhism (religion)",
+    "file": "buddhism.md",
+    "heading": "Övningens kalender",
+    "link": "../ars-sacra/buddhism.md#övningens-kalender",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Buddhism (religion)",
+    "file": "buddhism.md",
+    "heading": "Vägar till ansvar",
+    "link": "../ars-sacra/buddhism.md#vägar-till-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Lama",
+    "file": "buddhism.md",
+    "heading": "Vägar till ansvar",
+    "link": "../ars-sacra/buddhism.md#vägar-till-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Jainism (religion)",
+    "file": "jainism.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/jainism.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mahavira (religiöst namn)",
+    "file": "jainism.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/jainism.md#berättelsen-att-föra-vidare",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Jainism (religion)",
+    "file": "jainism.md",
+    "heading": "Hushållarens och asketens löften",
+    "link": "../ars-sacra/jainism.md#hushållarens-och-asketens-löften",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Jainism (religion)",
+    "file": "jainism.md",
+    "heading": "Rättelse utan straffstat",
+    "link": "../ars-sacra/jainism.md#rättelse-utan-straffstat",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Jainism (religion)",
+    "file": "jainism.md",
+    "heading": "Dagens och årets övningar",
+    "link": "../ars-sacra/jainism.md#dagens-och-årets-övningar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Jainism (religion)",
+    "file": "jainism.md",
+    "heading": "Lärande och ledning",
+    "link": "../ars-sacra/jainism.md#lärande-och-ledning",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Nordisk tro (religion eller tradition)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Oden (gud)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Valhall (annan värld)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ymer (religiöst namn)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ragnarök (religiöst namn)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Nordisk tro (religion eller tradition)",
+    "file": "nordisk-tro.md",
+    "heading": "Hushållets förbund",
+    "link": "../ars-sacra/nordisk-tro.md#hushållets-förbund",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Nordisk tro (religion eller tradition)",
+    "file": "nordisk-tro.md",
+    "heading": "Brott mot fred och gåva",
+    "link": "../ars-sacra/nordisk-tro.md#brott-mot-fred-och-gåva",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "termer",
+    "label": "Blot",
+    "file": "nordisk-tro.md",
+    "heading": "Brott mot fred och gåva",
+    "link": "../ars-sacra/nordisk-tro.md#brott-mot-fred-och-gåva",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Nordisk tro (religion eller tradition)",
+    "file": "nordisk-tro.md",
+    "heading": "Offer, årstid och liv",
+    "link": "../ars-sacra/nordisk-tro.md#offer-årstid-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Nordisk tro (religion eller tradition)",
+    "file": "nordisk-tro.md",
+    "heading": "Vem kan föra förbundet vidare?",
+    "link": "../ars-sacra/nordisk-tro.md#vem-kan-föra-förbundet-vidare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Gode",
+    "file": "nordisk-tro.md",
+    "heading": "Vem kan föra förbundet vidare?",
+    "link": "../ars-sacra/nordisk-tro.md#vem-kan-föra-förbundet-vidare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Gydja",
+    "file": "nordisk-tro.md",
+    "heading": "Vem kan föra förbundet vidare?",
+    "link": "../ars-sacra/nordisk-tro.md#vem-kan-föra-förbundet-vidare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Hinduism (religion)",
+    "file": "hinduism.md",
+    "heading": "Tre sätt att återberätta början",
+    "link": "../ars-sacra/hinduism.md#tre-sätt-att-återberätta-början",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Shiva (gud)",
+    "file": "hinduism.md",
+    "heading": "Tre sätt att återberätta början",
+    "link": "../ars-sacra/hinduism.md#tre-sätt-att-återberätta-början",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Vishnu (gud)",
+    "file": "hinduism.md",
+    "heading": "Tre sätt att återberätta början",
+    "link": "../ars-sacra/hinduism.md#tre-sätt-att-återberätta-början",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Brahma (religiöst namn)",
+    "file": "hinduism.md",
+    "heading": "Tre sätt att återberätta början",
+    "link": "../ars-sacra/hinduism.md#tre-sätt-att-återberätta-början",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Gudinnan (gud)",
+    "file": "hinduism.md",
+    "heading": "Tre sätt att återberätta början",
+    "link": "../ars-sacra/hinduism.md#tre-sätt-att-återberätta-början",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Hinduism (religion)",
+    "file": "hinduism.md",
+    "heading": "Plikt efter hushåll och väg",
+    "link": "../ars-sacra/hinduism.md#plikt-efter-hushåll-och-väg",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Hinduism (religion)",
+    "file": "hinduism.md",
+    "heading": "Att avgöra följden",
+    "link": "../ars-sacra/hinduism.md#att-avgöra-följden",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Hinduism (religion)",
+    "file": "hinduism.md",
+    "heading": "Puja, högtider och liv",
+    "link": "../ars-sacra/hinduism.md#puja-högtider-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Hinduism (religion)",
+    "file": "hinduism.md",
+    "heading": "Karriärer och gränser",
+    "link": "../ars-sacra/hinduism.md#karriärer-och-gränser",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Guru",
+    "file": "hinduism.md",
+    "heading": "Karriärer och gränser",
+    "link": "../ars-sacra/hinduism.md#karriärer-och-gränser",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Daoism (tradition)",
+    "file": "daoism.md",
+    "heading": "Berättelsen om hur formerna framträder",
+    "link": "../ars-sacra/daoism.md#berättelsen-om-hur-formerna-framträder",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "termer",
+    "label": "Yin",
+    "file": "daoism.md",
+    "heading": "Berättelsen om hur formerna framträder",
+    "link": "../ars-sacra/daoism.md#berättelsen-om-hur-formerna-framträder",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "termer",
+    "label": "Yang",
+    "file": "daoism.md",
+    "heading": "Berättelsen om hur formerna framträder",
+    "link": "../ars-sacra/daoism.md#berättelsen-om-hur-formerna-framträder",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Daoism (tradition)",
+    "file": "daoism.md",
+    "heading": "Vardag och invigning",
+    "link": "../ars-sacra/daoism.md#vardag-och-invigning",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Daoism (tradition)",
+    "file": "daoism.md",
+    "heading": "Ansvar och rättelse",
+    "link": "../ars-sacra/daoism.md#ansvar-och-rättelse",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Daoism (tradition)",
+    "file": "daoism.md",
+    "heading": "Återkommande handlingar",
+    "link": "../ars-sacra/daoism.md#återkommande-handlingar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Daoism (tradition)",
+    "file": "daoism.md",
+    "heading": "Lärarlinje och tjänst",
+    "link": "../ars-sacra/daoism.md#lärarlinje-och-tjänst",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "file": "kami.md",
+    "heading": "Öarnas och reningens berättelse",
+    "link": "../ars-sacra/kami.md#öarnas-och-reningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Amaterasu (religiöst namn)",
+    "file": "kami.md",
+    "heading": "Öarnas och reningens berättelse",
+    "link": "../ars-sacra/kami.md#öarnas-och-reningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Susanoo (religiöst namn)",
+    "file": "kami.md",
+    "heading": "Öarnas och reningens berättelse",
+    "link": "../ars-sacra/kami.md#öarnas-och-reningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Izanagi (religiöst namn)",
+    "file": "kami.md",
+    "heading": "Öarnas och reningens berättelse",
+    "link": "../ars-sacra/kami.md#öarnas-och-reningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Izanami (religiöst namn)",
+    "file": "kami.md",
+    "heading": "Öarnas och reningens berättelse",
+    "link": "../ars-sacra/kami.md#öarnas-och-reningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "file": "kami.md",
+    "heading": "Hushållets åtaganden",
+    "link": "../ars-sacra/kami.md#hushållets-åtaganden",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "file": "kami.md",
+    "heading": "Rening eller brott?",
+    "link": "../ars-sacra/kami.md#rening-eller-brott",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "file": "kami.md",
+    "heading": "Besök och festår",
+    "link": "../ars-sacra/kami.md#besök-och-festår",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "file": "kami.md",
+    "heading": "Tjänster att lära och ärva",
+    "link": "../ars-sacra/kami.md#tjänster-att-lära-och-ärva",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Miko",
+    "file": "kami.md",
+    "heading": "Tjänster att lära och ärva",
+    "link": "../ars-sacra/kami.md#tjänster-att-lära-och-ärva",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Vad hushållet berättar",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#vad-hushållet-berättar",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Vad som skall hållas i ordning",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#vad-som-skall-hållas-i-ordning",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Fel och gottgörelse",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#fel-och-gottgörelse",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Hemmets och ortens kalender",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#hemmets-och-ortens-kalender",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Ansvar utan gemensam präststege",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#ansvar-utan-gemensam-präststege",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Den lärdes förklaring",
+    "link": "../ars-sacra/konfuciansk-rit.md#den-lärdes-förklaring",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Konfucius (religiöst namn)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Den lärdes förklaring",
+    "link": "../ars-sacra/konfuciansk-rit.md#den-lärdes-förklaring",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Relationernas skyldigheter",
+    "link": "../ars-sacra/konfuciansk-rit.md#relationernas-skyldigheter",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Moralisk skuld och offentlig dom",
+    "link": "../ars-sacra/konfuciansk-rit.md#moralisk-skuld-och-offentlig-dom",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Övning genom livet",
+    "link": "../ars-sacra/konfuciansk-rit.md#övning-genom-livet",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Konfucius (religiöst namn)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Övning genom livet",
+    "link": "../ars-sacra/konfuciansk-rit.md#övning-genom-livet",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "file": "konfuciansk-rit.md",
+    "heading": "Från elev till ansvarig",
+    "link": "../ars-sacra/konfuciansk-rit.md#från-elev-till-ansvarig",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Berättelsen om himmel, berg och hem",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#berättelsen-om-himmel-berg-och-hem",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Det egna husets tjänst",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#det-egna-husets-tjänst",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Vem svarar för en skada?",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#vem-svarar-för-en-skada",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "När hjälp söks",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#när-hjälp-söks",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Att bli förrättare",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#att-bli-förrättare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Mudang",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Att bli förrättare",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#att-bli-förrättare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Bön (religion eller tradition)",
+    "file": "bon.md",
+    "heading": "En förklaring att återge",
+    "link": "../ars-sacra/bon.md#en-förklaring-att-återge",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Bön (religion eller tradition)",
+    "file": "bon.md",
+    "heading": "Förbund och antagna löften",
+    "link": "../ars-sacra/bon.md#förbund-och-antagna-löften",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Bön (religion eller tradition)",
+    "file": "bon.md",
+    "heading": "Rättelse och indragen behörighet",
+    "link": "../ars-sacra/bon.md#rättelse-och-indragen-behörighet",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Bön (religion eller tradition)",
+    "file": "bon.md",
+    "heading": "Dagen, dalen och de döda",
+    "link": "../ars-sacra/bon.md#dagen-dalen-och-de-döda",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Bön (religion eller tradition)",
+    "file": "bon.md",
+    "heading": "Vägar genom lärande",
+    "link": "../ars-sacra/bon.md#vägar-genom-lärande",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Drusisk tro (religion eller tradition)",
+    "file": "drusisk-tro.md",
+    "heading": "Vad den oinvigde kan återberätta",
+    "link": "../ars-sacra/drusisk-tro.md#vad-den-oinvigde-kan-återberätta",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Drusisk tro (religion eller tradition)",
+    "file": "drusisk-tro.md",
+    "heading": "Sju hållpunkter i livet",
+    "link": "../ars-sacra/drusisk-tro.md#sju-hållpunkter-i-livet",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Drusisk tro (religion eller tradition)",
+    "file": "drusisk-tro.md",
+    "heading": "Förtroendets följder",
+    "link": "../ars-sacra/drusisk-tro.md#förtroendets-följder",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Drusisk tro (religion eller tradition)",
+    "file": "drusisk-tro.md",
+    "heading": "Sammankomst och livets övergångar",
+    "link": "../ars-sacra/drusisk-tro.md#sammankomst-och-livets-övergångar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Drusisk tro (religion eller tradition)",
+    "file": "drusisk-tro.md",
+    "heading": "Att bli en av de invigda",
+    "link": "../ars-sacra/drusisk-tro.md#att-bli-en-av-de-invigda",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Uqqal",
+    "file": "drusisk-tro.md",
+    "heading": "Att bli en av de invigda",
+    "link": "../ars-sacra/drusisk-tro.md#att-bli-en-av-de-invigda",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Mandeism (religion eller tradition)",
+    "file": "mandeism.md",
+    "heading": "Själens hem och världens tillblivelse",
+    "link": "../ars-sacra/mandeism.md#själens-hem-och-världens-tillblivelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mandeism (religion eller tradition)",
+    "file": "mandeism.md",
+    "heading": "Renhet och vardagsansvar",
+    "link": "../ars-sacra/mandeism.md#renhet-och-vardagsansvar",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Mandeism (religion eller tradition)",
+    "file": "mandeism.md",
+    "heading": "Återställande och ansvar",
+    "link": "../ars-sacra/mandeism.md#återställande-och-ansvar",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Mandeism (religion eller tradition)",
+    "file": "mandeism.md",
+    "heading": "Dop, måltid och de döda",
+    "link": "../ars-sacra/mandeism.md#dop-måltid-och-de-döda",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mandeism (religion eller tradition)",
+    "file": "mandeism.md",
+    "heading": "Vägen till prästerligt ansvar",
+    "link": "../ars-sacra/mandeism.md#vägen-till-prästerligt-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Tarmida",
+    "file": "mandeism.md",
+    "heading": "Vägen till prästerligt ansvar",
+    "link": "../ars-sacra/mandeism.md#vägen-till-prästerligt-ansvar",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Manikeism (religion eller tradition)",
+    "file": "manikeism.md",
+    "heading": "Blandningen och befrielsen",
+    "link": "../ars-sacra/manikeism.md#blandningen-och-befrielsen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mani (religiöst namn)",
+    "file": "manikeism.md",
+    "heading": "Blandningen och befrielsen",
+    "link": "../ars-sacra/manikeism.md#blandningen-och-befrielsen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Manikeism (religion eller tradition)",
+    "file": "manikeism.md",
+    "heading": "Två levnadsstånd",
+    "link": "../ars-sacra/manikeism.md#två-levnadsstånd",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Manikeism (religion eller tradition)",
+    "file": "manikeism.md",
+    "heading": "Bekännelse och ställning",
+    "link": "../ars-sacra/manikeism.md#bekännelse-och-ställning",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Manikeism (religion eller tradition)",
+    "file": "manikeism.md",
+    "heading": "Bön, gåvomåltid och minne",
+    "link": "../ars-sacra/manikeism.md#bön-gåvomåltid-och-minne",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mani (religiöst namn)",
+    "file": "manikeism.md",
+    "heading": "Bön, gåvomåltid och minne",
+    "link": "../ars-sacra/manikeism.md#bön-gåvomåltid-och-minne",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Manikeism (religion eller tradition)",
+    "file": "manikeism.md",
+    "heading": "Från hörare till lärare",
+    "link": "../ars-sacra/manikeism.md#från-hörare-till-lärare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Berättelsen om den anförtrodda världen",
+    "link": "../ars-sacra/yezidiska-forbund.md#berättelsen-om-den-anförtrodda-världen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Tawus Melek (religiöst namn)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Berättelsen om den anförtrodda världen",
+    "link": "../ars-sacra/yezidiska-forbund.md#berättelsen-om-den-anförtrodda-världen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Gud (gud)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Berättelsen om den anförtrodda världen",
+    "link": "../ars-sacra/yezidiska-forbund.md#berättelsen-om-den-anförtrodda-världen",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Ett hushålls regel kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#ett-hushålls-regel-kring-lalish",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "termer",
+    "label": "Shejk",
+    "file": "yezidiska-forbund.md",
+    "heading": "Ett hushålls regel kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#ett-hushålls-regel-kring-lalish",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "termer",
+    "label": "Pir",
+    "file": "yezidiska-forbund.md",
+    "heading": "Ett hushålls regel kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#ett-hushålls-regel-kring-lalish",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Förbundets disciplin",
+    "link": "../ars-sacra/yezidiska-forbund.md#förbundets-disciplin",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Besök, årsfester och liv",
+    "link": "../ars-sacra/yezidiska-forbund.md#besök-årsfester-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "file": "yezidiska-forbund.md",
+    "heading": "Ärvt ansvar och inlärd kunskap",
+    "link": "../ars-sacra/yezidiska-forbund.md#ärvt-ansvar-och-inlärd-kunskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Shejk",
+    "file": "yezidiska-forbund.md",
+    "heading": "Ärvt ansvar och inlärd kunskap",
+    "link": "../ars-sacra/yezidiska-forbund.md#ärvt-ansvar-och-inlärd-kunskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Zoroastrism (religion)",
+    "file": "zoroastrism.md",
+    "heading": "Den goda skapelsens strid",
+    "link": "../ars-sacra/zoroastrism.md#den-goda-skapelsens-strid",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ahura Mazda (religiöst namn)",
+    "file": "zoroastrism.md",
+    "heading": "Den goda skapelsens strid",
+    "link": "../ars-sacra/zoroastrism.md#den-goda-skapelsens-strid",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Zoroastrism (religion)",
+    "file": "zoroastrism.md",
+    "heading": "Den invigdes minneslista",
+    "link": "../ars-sacra/zoroastrism.md#den-invigdes-minneslista",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Zoroastrism (religion)",
+    "file": "zoroastrism.md",
+    "heading": "Skuld, orenhet och behörighet",
+    "link": "../ars-sacra/zoroastrism.md#skuld-orenhet-och-behörighet",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Zoroastrism (religion)",
+    "file": "zoroastrism.md",
+    "heading": "Dag, år och övergång",
+    "link": "../ars-sacra/zoroastrism.md#dag-år-och-övergång",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Zoroastrism (religion)",
+    "file": "zoroastrism.md",
+    "heading": "Prästsläkt och förtroendetjänst",
+    "link": "../ars-sacra/zoroastrism.md#prästsläkt-och-förtroendetjänst",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Tengritro (religion eller tradition)",
+    "file": "tengri.md",
+    "heading": "Himmeln ovanför och jorden under",
+    "link": "../ars-sacra/tengri.md#himmeln-ovanför-och-jorden-under",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Tengritro (religion eller tradition)",
+    "file": "tengri.md",
+    "heading": "Tältets och färdens ordning",
+    "link": "../ars-sacra/tengri.md#tältets-och-färdens-ordning",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Tengritro (religion eller tradition)",
+    "file": "tengri.md",
+    "heading": "Fred, ed och militärt ansvar",
+    "link": "../ars-sacra/tengri.md#fred-ed-och-militärt-ansvar",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Tengritro (religion eller tradition)",
+    "file": "tengri.md",
+    "heading": "Färd, årstid och liv",
+    "link": "../ars-sacra/tengri.md#färd-årstid-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Tengritro (religion eller tradition)",
+    "file": "tengri.md",
+    "heading": "Lärande i lägret",
+    "link": "../ars-sacra/tengri.md#lärande-i-lägret",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "file": "annwn-och-sid.md",
+    "heading": "Vad en förbundsbärare berättar",
+    "link": "../ars-sacra/annwn-och-sid.md#vad-en-förbundsbärare-berättar",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Arawn (religiöst namn)",
+    "file": "annwn-och-sid.md",
+    "heading": "Vad en förbundsbärare berättar",
+    "link": "../ars-sacra/annwn-och-sid.md#vad-en-förbundsbärare-berättar",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "file": "annwn-och-sid.md",
+    "heading": "Avtalet som inte får glömmas",
+    "link": "../ars-sacra/annwn-och-sid.md#avtalet-som-inte-får-glömmas",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "file": "annwn-och-sid.md",
+    "heading": "Följden följer villkoret",
+    "link": "../ars-sacra/annwn-och-sid.md#följden-följer-villkoret",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "file": "annwn-och-sid.md",
+    "heading": "Möte, återgäldning och avsked",
+    "link": "../ars-sacra/annwn-och-sid.md#möte-återgäldning-och-avsked",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "file": "annwn-och-sid.md",
+    "heading": "Tjänst mellan världarna",
+    "link": "../ars-sacra/annwn-och-sid.md#tjänst-mellan-världarna",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Baltisk tro (religion eller tradition)",
+    "file": "baltisk-tro.md",
+    "heading": "En lunds berättelse",
+    "link": "../ars-sacra/baltisk-tro.md#en-lunds-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Perkunas (religiöst namn)",
+    "file": "baltisk-tro.md",
+    "heading": "En lunds berättelse",
+    "link": "../ars-sacra/baltisk-tro.md#en-lunds-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Baltisk tro (religion eller tradition)",
+    "file": "baltisk-tro.md",
+    "heading": "Åtaganden i lundförbundet",
+    "link": "../ars-sacra/baltisk-tro.md#åtaganden-i-lundförbundet",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Baltisk tro (religion eller tradition)",
+    "file": "baltisk-tro.md",
+    "heading": "Från försummelse till uteslutning",
+    "link": "../ars-sacra/baltisk-tro.md#från-försummelse-till-uteslutning",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Baltisk tro (religion eller tradition)",
+    "file": "baltisk-tro.md",
+    "heading": "Lundens år",
+    "link": "../ars-sacra/baltisk-tro.md#lundens-år",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Baltisk tro (religion eller tradition)",
+    "file": "baltisk-tro.md",
+    "heading": "Vägar till vård och ledning",
+    "link": "../ars-sacra/baltisk-tro.md#vägar-till-vård-och-ledning",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Äggets och ursprungens sång",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#äggets-och-ursprungens-sång",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Jaktlagets och hushållets ansvar",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#jaktlagets-och-hushållets-ansvar",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Praktiska följder",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#praktiska-följder",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Före jakt, efter fångst och vid sjukdom",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#före-jakt-efter-fångst-och-vid-sjukdom",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Hur kunskapen förvärvas",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#hur-kunskapen-förvärvas",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Samisk tro (religion eller tradition)",
+    "file": "samisk-tro.md",
+    "heading": "Ett kusthushålls berättelse",
+    "link": "../ars-sacra/samisk-tro.md#ett-kusthushålls-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Samisk tro (religion eller tradition)",
+    "file": "samisk-tro.md",
+    "heading": "Den lokala regel som följs här",
+    "link": "../ars-sacra/samisk-tro.md#den-lokala-regel-som-följs-här",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Samisk tro (religion eller tradition)",
+    "file": "samisk-tro.md",
+    "heading": "Vad gemenskapen kan kräva",
+    "link": "../ars-sacra/samisk-tro.md#vad-gemenskapen-kan-kräva",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Samisk tro (religion eller tradition)",
+    "file": "samisk-tro.md",
+    "heading": "Plats, fångst och återkomst",
+    "link": "../ars-sacra/samisk-tro.md#plats-fångst-och-återkomst",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Samisk tro (religion eller tradition)",
+    "file": "samisk-tro.md",
+    "heading": "Erkänd kunskap",
+    "link": "../ars-sacra/samisk-tro.md#erkänd-kunskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "termer",
+    "label": "Nåjd",
+    "file": "samisk-tro.md",
+    "heading": "Erkänd kunskap",
+    "link": "../ars-sacra/samisk-tro.md#erkänd-kunskap",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Vatten, jord och hem",
+    "link": "../ars-sacra/slaviska-platskulter.md#vatten-jord-och-hem",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Perun (religiöst namn)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Vatten, jord och hem",
+    "link": "../ars-sacra/slaviska-platskulter.md#vatten-jord-och-hem",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Veles (religiöst namn)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Vatten, jord och hem",
+    "link": "../ars-sacra/slaviska-platskulter.md#vatten-jord-och-hem",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Hemmets förbund",
+    "link": "../ars-sacra/slaviska-platskulter.md#hemmets-förbund",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Två ordningar kan mötas",
+    "link": "../ars-sacra/slaviska-platskulter.md#två-ordningar-kan-mötas",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Årstid och hushåll",
+    "link": "../ars-sacra/slaviska-platskulter.md#årstid-och-hushåll",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "file": "slaviska-platskulter.md",
+    "heading": "Vårdansvar och kunnande",
+    "link": "../ars-sacra/slaviska-platskulter.md#vårdansvar-och-kunnande",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Flodbyns berättelse",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#flodbyns-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Flodförbundets vardag",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#flodförbundets-vardag",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Beslut som rådet kan fatta",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#beslut-som-rådet-kan-fatta",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Skörd, fångst och liv",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#skörd-fångst-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Ansvar att växa in i",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#ansvar-att-växa-in-i",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Jordens och bosättningens berättelse",
+    "link": "../ars-sacra/igbo-jordforbund.md#jordens-och-bosättningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Ala (religiöst namn)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Jordens och bosättningens berättelse",
+    "link": "../ars-sacra/igbo-jordforbund.md#jordens-och-bosättningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Chukwu (religiöst namn)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Jordens och bosättningens berättelse",
+    "link": "../ars-sacra/igbo-jordforbund.md#jordens-och-bosättningens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Byns gemensamma regel",
+    "link": "../ars-sacra/igbo-jordforbund.md#byns-gemensamma-regel",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Ala (religiöst namn)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Byns gemensamma regel",
+    "link": "../ars-sacra/igbo-jordforbund.md#byns-gemensamma-regel",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Från skada till återställd jordfred",
+    "link": "../ars-sacra/igbo-jordforbund.md#från-skada-till-återställd-jordfred",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Före och efter skörden",
+    "link": "../ars-sacra/igbo-jordforbund.md#före-och-efter-skörden",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Ala (religiöst namn)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Före och efter skörden",
+    "link": "../ars-sacra/igbo-jordforbund.md#före-och-efter-skörden",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "file": "igbo-jordforbund.md",
+    "heading": "Tjänst och myndighet",
+    "link": "../ars-sacra/igbo-jordforbund.md#tjänst-och-myndighet",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "file": "mande-forbund.md",
+    "heading": "Berättelsen om kunskapens gåvor",
+    "link": "../ars-sacra/mande-forbund.md#berättelsen-om-kunskapens-gåvor",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "file": "mande-forbund.md",
+    "heading": "Yrke, jord och minne",
+    "link": "../ars-sacra/mande-forbund.md#yrke-jord-och-minne",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "file": "mande-forbund.md",
+    "heading": "Förbundets följder",
+    "link": "../ars-sacra/mande-forbund.md#förbundets-följder",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "file": "mande-forbund.md",
+    "heading": "Årets och verkstadens handlingar",
+    "link": "../ars-sacra/mande-forbund.md#årets-och-verkstadens-handlingar",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "file": "mande-forbund.md",
+    "heading": "Vägar till kunnande",
+    "link": "../ars-sacra/mande-forbund.md#vägar-till-kunnande",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Ifes jord och människans form",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#ifes-jord-och-människans-form",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Olodumare (religiöst namn)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Ifes jord och människans form",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#ifes-jord-och-människans-form",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Obatala (religiöst namn)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Ifes jord och människans form",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#ifes-jord-och-människans-form",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Oduduwa (religiöst namn)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Ifes jord och människans form",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#ifes-jord-och-människans-form",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Det egna gudsförbundet",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#det-egna-gudsförbundet",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Handling, råd och dom",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#handling-råd-och-dom",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Helgedom, spådom och högtid",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#helgedom-spådom-och-högtid",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Ifa (religiöst namn)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Helgedom, spådom och högtid",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#helgedom-spådom-och-högtid",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "termer",
+    "label": "Babalawo",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Helgedom, spådom och högtid",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#helgedom-spådom-och-högtid",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Skilda karriärer",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#skilda-karriärer",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "file": "madagaskars-tro.md",
+    "heading": "Ett kusthushålls berättelse",
+    "link": "../ars-sacra/madagaskars-tro.md#ett-kusthushålls-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Zanahary (religiöst namn)",
+    "file": "madagaskars-tro.md",
+    "heading": "Ett kusthushålls berättelse",
+    "link": "../ars-sacra/madagaskars-tro.md#ett-kusthushålls-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "file": "madagaskars-tro.md",
+    "heading": "Förbud som måste vara kända",
+    "link": "../ars-sacra/madagaskars-tro.md#förbud-som-måste-vara-kända",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "file": "madagaskars-tro.md",
+    "heading": "Rättelse inom släkten",
+    "link": "../ars-sacra/madagaskars-tro.md#rättelse-inom-släkten",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "file": "madagaskars-tro.md",
+    "heading": "Minnets tider",
+    "link": "../ars-sacra/madagaskars-tro.md#minnets-tider",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "file": "madagaskars-tro.md",
+    "heading": "Förvaltare och förmedlare",
+    "link": "../ars-sacra/madagaskars-tro.md#förvaltare-och-förmedlare",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Regnlandets berättelse",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#regnlandets-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Jord, boskap och gemensam föda",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#jord-boskap-och-gemensam-föda",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Påföljder i odlingsförbundet",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#påföljder-i-odlingsförbundet",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Året i förbundet",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#året-i-förbundet",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Plats i tjänsten",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#plats-i-tjänsten",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Vattenplatsens berättelse",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#vattenplatsens-berättelse",
+    "description": "Skapelseberättelse att återge"
+  },
+  {
+    "register": "namn",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Förbundets dagliga plikter",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#förbundets-dagliga-plikter",
+    "description": "Vardagsplikter och undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "När förbundet bryts",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#när-förbundet-bryts",
+    "description": "Prövning, rättelse och påföljder"
+  },
+  {
+    "register": "namn",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Regn, färd och liv",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#regn-färd-och-liv",
+    "description": "Riternas tillfällen och genomförande"
+  },
+  {
+    "register": "namn",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Ansvar kring vatten och människor",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#ansvar-kring-vatten-och-människor",
+    "description": "Utbildning, tjänst och auktoritet"
+  },
+  {
+    "register": "namn",
+    "label": "Ask (urtidsmänniska)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Tillkomst ur träd och plats i skapelsen"
+  },
+  {
+    "register": "namn",
+    "label": "Embla (urtidsmänniska)",
+    "file": "nordisk-tro.md",
+    "heading": "Berättelsen kring elden",
+    "link": "../ars-sacra/nordisk-tro.md#berättelsen-kring-elden",
+    "description": "Tillkomst ur träd och plats i skapelsen"
+  },
+  {
+    "register": "termer",
+    "label": "Matsuri",
+    "file": "kami.md",
+    "heading": "Besök och festår",
+    "link": "../ars-sacra/kami.md#besök-och-festår",
+    "description": "Helgedomsfestens förberedelse och deltagande"
+  },
+  {
+    "register": "termer",
+    "label": "Gut",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "När hjälp söks",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#när-hjälp-söks",
+    "description": "Andeförrättningens ärende och genomförande"
+  },
+  {
+    "register": "termer",
+    "label": "Masbuta",
+    "file": "mandeism.md",
+    "heading": "Dop, måltid och de döda",
+    "link": "../ars-sacra/mandeism.md#dop-måltid-och-de-döda",
+    "description": "Upprepat dop i rinnande vatten"
+  },
+  {
+    "register": "termer",
+    "label": "Masiqta",
+    "file": "mandeism.md",
+    "heading": "Dop, måltid och de döda",
+    "link": "../ars-sacra/mandeism.md#dop-måltid-och-de-döda",
+    "description": "Själens uppstiganderit och de efterlevandes uppgifter"
+  },
+  {
+    "register": "termer",
+    "label": "Bema",
+    "file": "manikeism.md",
+    "heading": "Bön, gåvomåltid och minne",
+    "link": "../ars-sacra/manikeism.md#bön-gåvomåltid-och-minne",
+    "description": "Manis minneshögtid och beredelse"
+  },
+  {
+    "register": "termer",
+    "label": "Pesach",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Shavuot",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Rosh hashana",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Jom kippur",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Försoningsdagen",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Sukkot",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Purim",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Chanukka",
+    "file": "judendom.md",
+    "heading": "Vecka, år och liv",
+    "link": "../ars-sacra/judendom.md#vecka-år-och-liv",
+    "description": "Högtidens innebörd och hushållets handlingar"
+  },
+  {
+    "register": "termer",
+    "label": "Sabbat",
+    "file": "judendom.md",
+    "heading": "Hushållets minneslista",
+    "link": "../ars-sacra/judendom.md#hushållets-minneslista",
+    "description": "Förberedelse, avstående och undantag för livräddning"
+  },
+  {
+    "register": "termer",
+    "label": "Sabbatsvila",
+    "file": "judendom.md",
+    "heading": "Hushållets minneslista",
+    "link": "../ars-sacra/judendom.md#hushållets-minneslista",
+    "description": "Förberedelse, avstående och undantag för livräddning"
+  },
+  {
+    "register": "termer",
+    "label": "Fasta",
+    "file": "kristendom.md",
+    "heading": "Den döptes vardag",
+    "link": "../ars-sacra/kristendom.md#den-döptes-vardag",
+    "description": "Latinsk lekmannafasta och undantag"
+  },
+  {
+    "register": "termer",
+    "label": "Fasta",
+    "file": "islam.md",
+    "heading": "Plikterna genom dagen och året",
+    "link": "../ars-sacra/islam.md#plikterna-genom-dagen-och-året",
+    "description": "Ramadanfastans tid, innehåll och undantag"
+  },
+  {
+    "register": "termer",
+    "label": "Fasta",
+    "file": "buddhism.md",
+    "heading": "Löften som går att minnas",
+    "link": "../ars-sacra/buddhism.md#löften-som-går-att-minnas",
+    "description": "Skillnaden mellan fem och åtta övningsregler"
+  },
+  {
+    "register": "termer",
+    "label": "Bot",
+    "file": "kristendom.md",
+    "heading": "Hur en förseelse prövas",
+    "link": "../ars-sacra/kristendom.md#hur-en-förseelse-prövas",
+    "description": "Religiös bot, gottgörelse och behörig kyrklig rätt"
+  },
+  {
+    "register": "termer",
+    "label": "Dop",
+    "file": "mandeism.md",
+    "heading": "Dop, måltid och de döda",
+    "link": "../ars-sacra/mandeism.md#dop-måltid-och-de-döda",
+    "description": "Mandeiskt upprepat dop och deltagande"
+  },
+  {
+    "register": "termer",
+    "label": "Dop",
+    "file": "kristendom.md",
+    "heading": "Året och livets övergångar",
+    "link": "../ars-sacra/kristendom.md#året-och-livets-övergångar",
+    "description": "Kristet dop och lekmannens nöddop"
+  },
+  {
+    "register": "termer",
+    "label": "Religiös förpliktelse",
+    "file": "inledning.md",
+    "heading": "Att leva inom en tro",
+    "link": "../ars-sacra/inledning.md#att-leva-inom-en-tro",
+    "description": "Personlig minneslista över tillhörighet, plikter och auktoriteter"
+  },
+  {
+    "register": "termer",
+    "label": "Religiös förpliktelse",
+    "file": "inledning.md",
+    "heading": "När en skyldighet blir svår att hålla",
+    "link": "../ars-sacra/inledning.md#när-en-skyldighet-blir-svår-att-hålla",
+    "description": "Resa, lokala villkor och antagna löften"
+  },
+  {
+    "register": "termer",
+    "label": "Religiös överträdelse",
+    "file": "inledning.md",
+    "heading": "Att pröva en överträdelse vid spelbordet",
+    "link": "../ars-sacra/inledning.md#att-pröva-en-överträdelse-vid-spelbordet",
+    "description": "Regel, avsikt, bevis, domsrätt och återinträde"
+  },
+  {
+    "register": "termer",
+    "label": "Puja",
+    "file": "hinduism.md",
+    "heading": "Puja, högtider och liv",
+    "link": "../ars-sacra/hinduism.md#puja-högtider-och-liv",
+    "description": "Hushållspujans steg och deltagande"
+  },
+  {
+    "register": "termer",
+    "label": "Bannlysning",
+    "file": "kristendom.md",
+    "heading": "Hur en förseelse prövas",
+    "link": "../ars-sacra/kristendom.md#hur-en-förseelse-prövas",
+    "description": "Prövning, kyrklig myndighet och återinträde"
+  },
+  {
+    "register": "termer",
+    "label": "Bann",
+    "file": "kristendom.md",
+    "heading": "Hur en förseelse prövas",
+    "link": "../ars-sacra/kristendom.md#hur-en-förseelse-prövas",
+    "description": "Kyrklig avstängning och återinträde"
+  },
+  {
+    "register": "termer",
+    "label": "Bikt",
+    "file": "kristendom.md",
+    "heading": "Året och livets övergångar",
+    "link": "../ars-sacra/kristendom.md#året-och-livets-övergångar",
+    "description": "Förberedelse inför påsk och vid svår sjukdom"
+  },
+  {
+    "register": "termer",
+    "label": "Nattvard",
+    "file": "kristendom.md",
+    "heading": "Året och livets övergångar",
+    "link": "../ars-sacra/kristendom.md#året-och-livets-övergångar",
+    "description": "Förberedelse och mottagande vid gudstjänst och sjukdom"
+  },
+  {
+    "register": "termer",
+    "label": "Ramadan",
+    "file": "islam.md",
+    "heading": "Plikterna genom dagen och året",
+    "link": "../ars-sacra/islam.md#plikterna-genom-dagen-och-året",
+    "description": "Fastedagens gränser och villkor för undantag"
+  },
+  {
+    "register": "namn",
+    "label": "Adam (religiöst namn)",
+    "file": "judendom.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/judendom.md#berättelsen-att-föra-vidare",
+    "description": "Människans ursprung och ansvar i judisk skapelselära"
+  },
+  {
+    "register": "namn",
+    "label": "Eva (religiöst namn)",
+    "file": "judendom.md",
+    "heading": "Berättelsen att föra vidare",
+    "link": "../ars-sacra/judendom.md#berättelsen-att-föra-vidare",
+    "description": "Människans ursprung och ansvar i judisk skapelselära"
+  },
+  {
+    "register": "namn",
+    "label": "Tane (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Åtskillnaden av urföräldrarna och skogens ansvar"
+  },
+  {
+    "register": "namn",
+    "label": "Tangaroa (religiöst namn)",
+    "file": "polynesisk-tro.md",
+    "heading": "När himmel och jord skildes",
+    "link": "../ars-sacra/polynesisk-tro.md#när-himmel-och-jord-skildes",
+    "description": "Havets släktskap och förbindelse med skogens gåvor"
+  },
+  {
+    "register": "namn",
+    "label": "Sedna (religiöst namn)",
+    "file": "inuitisk-tro.md",
+    "heading": "Hur havet fick sina djur",
+    "link": "../ars-sacra/inuitisk-tro.md#hur-havet-fick-sina-djur",
+    "description": "Havsdjurens tillkomst och människornas förpliktelse"
+  },
+  {
+    "register": "namn",
+    "label": "Tönpa Shenrab (religiöst namn)",
+    "file": "bon.md",
+    "heading": "En förklaring att återge",
+    "link": "../ars-sacra/bon.md#en-förklaring-att-återge",
+    "description": "Undervisningens roll i världens ordning"
+  }
+]

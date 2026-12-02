@@ -32,6 +32,12 @@ Förfäderna återges genom härstamningsberättelser, föremål och mänskliga 
 
 Mörker, framträdande, gudomliga släkter och himmel och jord bildar flera skapelsevägar. En ö kan beskrivas som uppfiskad, en annan som upphöjd eller född. Aotearoas urföräldrar är inte den ordagranna berättelsen på Tonga, Samoa och Hawaii.
 
+### När himmel och jord skildes
+
+I Aotearoa berättas att Ranginui och Papatūānuku höll varandra så tätt att deras barn levde i mörker mellan dem. Barnen längtade efter rum och ljus men var oense om vad de fick göra mot sina föräldrar. Tāne lyckades skilja himmel från jord, och världen öppnades för växande liv. Åtskillnaden gav frihet men också sorg och strid inom gudasläkten.
+
+Skog och hav hör därför samman genom släktskap även när deras makter råkar i konflikt. Människan möter dem som beroende släkting och mottagare av gåvor. Den som fäller ett träd till en kanot berör både Tānes skog och Tangaroas hav. En samoansk eller tongansk värd kan ge en annan berättelse om sin ö; Aotearoas version gör inte värdens härstamning falsk.
+
 ## Andra religioner
 
 Främmande öars makter kan kännas igen genom besläktade namn, men rätten till land och rit följer härstamning och avtal. En resande kan lära en ny bön utan att ärva värdens alla rättigheter.
@@ -40,17 +46,39 @@ Främmande öars makter kan kännas igen genom besläktade namn, men rätten til
 
 Håll tapu, heliga begränsningar, och fullgör gåvor, gästskydd och ansvar mot släkt och land. Mana avser bland annat verkan och auktoritet i relationer; det är ingen fritt plundringsbar förrådssäck.
 
+### Ett kusthushåll på Aotearoa
+
+Det kusthushåll som beskrivs här håller tre uttryckliga begränsningar: gravplatsens mark brukas inte till föda, träd som utsetts till helig kanot fälls bara under behörig ledning och ett fredat fångstvatten öppnas först av dess erkända vårdare. Den som inför en begränsning skall ange plats, berörda människor, varaktighet och vem som kan häva den.
+
+Hushållet bidrar till kanotarbete, försörjer gäster efter förmåga och delar den första gemensamma fångsten. Löften om mat, hjälp och giftermålsförbindelser får inte användas för att dölja redan givna löften. Den som reser ordnar sin del genom släkten. Sjukdom flyttar arbetet till andra; den sjuke förlorar inte därför sin härstamning eller försörjning.
+
 ## Rätt, överträdelser och påföljder
 
 Brott mot tapu kräver återställande och kan leda till förlust av tillträde eller hårda ingripanden från hövdingar. Stöld och övergrepp kräver gottgörelse mellan släkter och kan utlösa våld. Påföljden beror på makt, släktskap och den kränkta förbindelsen.
+
+### Tapu och återställande
+
+Ett oavsiktligt intrång avbryts och följs av föreskriven rening. Den som medvetet tar fångst ur stängt vatten lämnar tillbaka eller ersätter den och deltar i bevakningen tills platsen öppnas. Upprepning kan ge förlust av egen fångsträtt där under nästa säsong. Släktens äldre och platsvårdaren hör vad personen visste och gjorde.
+
+Gravskändning eller stulna rangföremål kräver återlämning, återställande och offentlig försoning mellan berörda släkter. Vägran kan utlösa beslag och fejd genom hövdingens ingripande. Dödliga angrepp kan mötas med dödligt våld; ett ritualfel ger inte automatiskt samma rätt. En tohunga anger hur en rituell begränsning hävs men avgör inte ensam varje krav på egendom eller hämnd.
 
 ## Riter och seder
 
 Sång, genealogisk recitation, matgåvor, sjösättningar och gravvård knyter öarnas liv till gudomliga förfäder. Heliga platser kan ha särskilda tider och tillträdesregler.
 
+### Kanoten och fångstens återkomst
+
+Före trädfällning samlar den ansvarige släkt och hantverkare, nämner trädets ändamål och ber skogens makt om tillstånd med de ord han fått lära. Arbetsplatsens begränsningar meddelas. Under arbetet sköter medhjälpare mat och redskap så att de avskilda uppgifterna hålls isär. Vid sjösättning nämns kanotens namn, förrättaren avslutar byggtidens begränsning och följet delar måltid. En gäst hjälper där hantverkaren anvisar.
+
+Vid den första gemensamma fångsten avsätts en liten gåva innan resten delas till hushållen. Nyfödda mottas i släktens namn och omsorg; en kunnig förmedlar de särskilda reningshandlingar som hör till barnet. Vid död samlas de närstående, sörjer och återger härstamning och gärningar. Gravplatsens tillträde anges innan följet skingras. Ingen allmän veckogudstjänst föreskrivs för alla öar.
+
 ## Människor med särställning
 
 Ritualkunniga, genealogiska berättare och hövdingar bär olika former av auktoritet. Aotearoas tohunga är kunnig specialist, inte en enda sorts präst för alla kunskaper.
+
+### Kunnande och släktskap
+
+En lärling följer en erkänd specialist i exempelvis kanotbygge, läkande eller helig recitation. Titeln tohunga anger särskilt kunnande; en mästare inom ett område får inte därför alla andra uppdrag. Självständig tjänst kräver att läraren och rättighetsbärarna erkänner den. Hövdingens rang vilar på härstamning och förmåga att bära släktens ansvar. En skicklig person utan rätt härstamning kan vinna inflytande utan att ärva denna rang. Under byggandet följs hantverksmästaren, vid riten förrättaren och i släktens förbund de erkända ledarna.
 
 ## Regionala skillnader
 

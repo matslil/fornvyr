@@ -4,6 +4,8 @@ Datum: 2026-12-02. Basrevision: `d70e3f066645`, main efter merge av PR #31. Anv�
 
 ## Bokval och täckning
 
+Efter merge av denna grundboks PR har samtliga religionskapitel fått en [spelbar fördjupning](religioner-spelbar-fordjupning.md). Det underlaget redovisar den nya basrevisionen, nya världsval, registerändringar och aktuella kontroller. Resultaten längre ned på denna sida avser grundleveransen.
+
 **Ars Sacra — Mundors religioner** är agentens titelval, ungefär ”den heliga konsten”. Titeln följer användarens föreslagna serieplacering; det är ingen ny regel om att all religion är magi. Boken ersätter Scientia Religionum och bevarar dess kapitel `traditioner.md`. Serien har fortfarande tolv böcker. Det gamla omslaget bevaras i `knowledge/bokomslag/`; det nya har rätt titel. Bokhylla, innehållsförteckningar, saklänkar och Index Verborum följer flytten.
 
 [Religionsförteckningen](../story/bocker/ars-sacra/religioner.md) har 45 alfabetiska kapitel och en andra ingång från atlasens samtliga 67 land- och regionposter. [Täckningsinventeringen](religioner-tackning.json) bevarar jämförelsen med atlasens religionsuppgifter. De tidigare 25 traditionsavsnitten och tre ytterligare områdena finns kvar som lokala fördjupningar.

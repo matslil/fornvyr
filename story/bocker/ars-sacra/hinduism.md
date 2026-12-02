@@ -66,6 +66,14 @@ Vishnu återges blå eller mörk, krönt och fyrarmad, med snäcka, diskus, klub
 
 Skapelse, bestånd och upplösning återkommer i stora världsåldrar. Vissa lärare förklarar allt genom Vishnu, andra genom Shiva eller gudinnan; andra skiljer ett yttersta varande från de gestalter genom vilka det möts. Brahmas skapelseberättelser är därför inte en enda trosbekännelse som alla måste uttala likadant. Återfödelse och handlingarnas följder binder levande varelser tills frigörelse uppnås.
 
+### Tre sätt att återberätta början
+
+En vaishnavit kan berätta: När en världsålder gått till vila återstår det stora vattnet och Vishnu. Ur lotusen som växer från honom framträder Brahma och ordnar en ny värld. Livet får åter sina former; när ordningen hotas stiger Vishnu ned för att återställa den. När åldern fullbordats upplöses formerna, men tillvaron tar inte slut för alltid.
+
+En shaivit kan i stället börja med Shiva som den oändliga kraft som skapelse, bestånd och upplösning vilar i. Hans dans bär världens rörelse; Brahmas skapande är en uppgift inom denna större verkan. En anhängare av gudinnan kan berätta att det är hennes kraft som gör varje guds handling möjlig och att världen föds, bärs och återtas genom henne. Den troende väljer sin lärares berättelse och kan förklara grannens avvikelse utan att blanda ihop dem.
+
+Gemensamt för dessa vägar är att ett liv inte är hela resan. Handlingarnas följder och återfödelse binder; frigörelsen är mer än en lycklig nästa skörd.
+
 ## Andra religioner
 
 Gemensamma heliga platser och skilda gudars festdagar kan förena samma hushåll. Jainiska och buddhistiska lärare delar vissa frågor om återfödelse och frigörelse men bestrider viktiga svar. Islamiska och kristna gemenskaper har andra gudsanspråk. Samlevnad, patronage och konkurrens följer också jordägande, handel och härskarmakt; religiös mångfald är inget löfte om jämlikhet.
@@ -74,12 +82,45 @@ Gemensamma heliga platser och skilda gudars festdagar kan förena samma hushåll
 
 **Dharma** betecknar rätt ordning och plikt. Den enskildes skyldigheter påverkas av livsskede, härkomst, gemenskap och lärarband. Gåvor, sannfärdighet, gästfrihet, renhet och återhållsamhet värderas, men matregler och offerbruk varierar. En tempeltjänare, köpman och kringvandrande asket har olika plikter. Den hängivnes kärlek till gudomen kan utmana anspråk på ärftlig rang utan att genast upplösa byns maktordning.
 
+### Plikt efter hushåll och väg
+
+| Område | Vad som behöver vara känt |
+| --- | --- |
+| Dagens början | Tvätta dig, hälsa den egna gudomen och gör den bön eller puja hushållet lärt. Särskilda recitationsplikter gäller den som invigts till dem. |
+| Föda och renhet | Känn hushållets regler om kött, tillagare, kärl och gemensam måltid. Vegetarianism är vanlig i flera fromma miljöer men inte ett enda krav för alla. Rituell rening efter död och födsel följer särskild ordning. |
+| Hushåll och försörjning | Försörj beroende, hedra föräldrar och lärare, ge gäster vad som skäligen kan ges och håll avtal. Donationer får inte bekostas med stulna löner. |
+| Självbehärskning | Tala sant, undvik grymhet och stöld och håll sexuella förpliktelser. Yrkesplikt och våld måste prövas inom den egna läran, inte rättfärdigas enbart med begär. |
+| Löften och fastedagar | Skriv upp gudom, dag, avstående och avslutning. Den som tagit ett bestämt löfte skall inte tillskriva alla andra samma plikt. Sjukdom kan kräva ändrad fullgörelse genom lärarens råd. |
+| Asketliv | Celibat, avstående och lärarlydnad tillkommer efter antagande. Hushållaren får inte överge familjen och kalla försummelsen frigörelse. |
+
+För en spelbar tillhörighet behövs därför hemort, hushållssed, huvudsaklig gudom och eventuell invigning. Dessa avgör vilka plikter som tillkommer den gemensamma moraliska grunden.
+
 ## Rätt, överträdelser och påföljder
 
 Lärda rättstexter, kunglig rätt och lokala sedordningar samverkar. Stöld från ett tempel kan leda till återbetalning, böter och härskarens straff. Brutna renhets- eller gemenskapsregler kan kräva fasta, rening, gåvor eller tillfällig uteslutning från måltider och riter. Allvarliga brott mot släkt- och äktenskapsordningar kan leda till varaktig uteslutning. Straff skiljer sig efter ort och ställning; ingen präst har genom sin lärdom ensam rätt att utdöma alla kungliga straff. Karma är följd av handling, inte ett bötesbelopp.
+
+### Att avgöra följden
+
+Misstag i föda eller ritual leder vanligtvis till rengöring, upprepad handling eller föreskriven bot; det gör inte automatiskt någon brottslig. Avsiktlig stöld från tempel eller hushåll kräver återbetalning och kan föras till härskarens rätt. Bruten ed eller upprepat brott mot måltidsgemenskapens regler kan leda till offentlig försoning och tillfälligt nekad gemenskap. Grova familjeöverträdelser kan ge varaktig uteslutning, men vem som får fatta beslutet beror på släktråd, ort och ställning.
+
+Prästen avgör ritualens giltighet inom sitt uppdrag; ett råd prövar gemenskapsfrågor; kungens domare prövar den världsliga skadan. Hör den anklagade, fastställ vilken regel han var bunden av och skilj avsikt från tvång. En låg ställning kan ge sämre skydd i den rådande ordningen, men en förövares sociala makt gör inte gärningen helig. Återinträde kräver att rätt instans godtar den bestämda boten.
 
 ## Riter, ämbeten och regionala skillnader
 
 **Puja** är tjänst och vördnad inför gudomen med bland annat vatten, ljus, doft och föda. Att se och ses av gudomen, **darshan**, är centralt. Festprocessioner för bilden ut till människorna; pilgrimsfärder, hushållsriter och livsövergångar förbinder tempel och hem. Invigd bild och gudomlig närvaro hör samman utan att stenen blir gudens fängelse.
 
 Präster förrättar riter, **guruer** undervisar, asketer avstår hushållsliv och tempelförvaltare vårdar jord och gåvor. Brahmansk härkomst ger en särskild ställning i många miljöer men gör inte alla sådana människor till präster. Södra Indien har starka shaiviska och vaishnaviska tempelvägar; Bengalen och andra östliga land rymmer framträdande gudinnekulter. Nepal sammanför flera traditioner. Java och khmerernas land binder indiska gudomar till egna kungahus, förfäder och platsmakter. Bokens samlingsnamn ersätter inte dessa skillnader.
+
+### Puja, högtider och liv
+
+Vid en enkel hushållspuja rengörs platsen, gudomen hälsas och erbjuds vatten, blommor, ljus och lämplig föda. Bön eller namnrecitation följer; gudomen tackas och den välsignade födan delas enligt hushållsseden. En lekman kan göra detta hemma utan rätt att öppna ett tempels innersta rum. Vid tempelbesök följs prästens ordning för darshan och gåvor.
+
+Shaiviter kan vaka och fasta under Shivas särskilda natt; vaishnaviter uppmärksammar sin gudoms och dess nedstigningars högtider; gudinnekulter samlas under höstens särskilda nätter. Ljusfest, skördefester och stora processioner har skilda berättelser och datum efter region. Tempelkalendern anger vilka av dem hushållet faktiskt håller; hela Sydasiens festår är inte varje persons plikt.
+
+Namngivning, barnets första föda, undervisning, eventuell invigning, vigsel och dödsriter ger livet hållpunkter. Vid död ordnas kroppen och begravning eller kremering efter ställning och sed; de efterlevande följer sorgetid, rening och förfädersgåvor. En främmande följeslagare frågar vem som får röra kropp och kärl innan han hjälper.
+
+### Karriärer och gränser
+
+En tempelhjälpare kan lära förråd, musik, blomsterberedning och räkenskaper. Prästtjänst kräver den aktuella helgedomens härkomstvillkor, lärande och invigning; alla portar öppnas inte genom skicklighet ensam. En guru erkänns genom kunskap och lärarlinje, medan en tempelförvaltare råder över jord och gåvor. Asketen lämnar hushållslivet under en lärare och kan senare själv undervisa när linjen erkänner honom eller henne.
+
+Kvinnor kan bära starkt religiöst ansvar som hushållsförrättare, donatorer, diktare, asketer eller lärare i vissa miljöer, samtidigt som andra ämbeten stängs genom lokal sed. Följ hushållets äldste i dess gemensamma åtaganden, prästen vid tempelrit och gurun i antagen övning. Ingen av dessa funktioner ensam är överstepräst över alla hinduiska vägar.

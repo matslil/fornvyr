@@ -4,15 +4,15 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 [Så används registret](inledning.md) · [Namnregister](namn.md)
 
-[A](#termer-a) · [B](#termer-b) · [D](#termer-d) · [E](#termer-e) · [F](#termer-f) · [G](#termer-g) · [H](#termer-h) · [I](#termer-i) · [J](#termer-j) · [K](#termer-k) · [L](#termer-l) · [M](#termer-m) · [N](#termer-n) · [O](#termer-o) · [P](#termer-p) · [Q](#termer-q) · [R](#termer-r) · [S](#termer-s) · [T](#termer-t) · [U](#termer-u) · [V](#termer-v) · [W](#termer-w) · [Y](#termer-y) · [Z](#termer-z) · [Å](#termer-aa) · [Ä](#termer-ae) · [Ö](#termer-oe)
+[A](#termer-a) · [B](#termer-b) · [C](#termer-c) · [D](#termer-d) · [E](#termer-e) · [F](#termer-f) · [G](#termer-g) · [H](#termer-h) · [I](#termer-i) · [J](#termer-j) · [K](#termer-k) · [L](#termer-l) · [M](#termer-m) · [N](#termer-n) · [O](#termer-o) · [P](#termer-p) · [Q](#termer-q) · [R](#termer-r) · [S](#termer-s) · [T](#termer-t) · [U](#termer-u) · [V](#termer-v) · [W](#termer-w) · [Y](#termer-y) · [Z](#termer-z) · [Å](#termer-aa) · [Ä](#termer-ae) · [Ö](#termer-oe)
 
 (termer-a)=
 ## A
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Abbedissa | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
-| Abbot | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
+| Abbedissa | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
+| Abbot | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
 | Aktiv magi | [Väsendets aktiva verk, handling och gränser](../ars-magica-de-creaturis/inledning.md#så-använder-du-väsensporträtten) |
 | Aktivt motstånd | [När och mot vad man slår](../ars-ludendi/grundregler.md#bestäm-vad-slaget-handlar-om); [Förhållandet mellan grundsvårighet och försvar](../ars-magica/magi-i-spel.md#bestäm-motståndet) |
 | Alkemi | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#beredning-ristning-och-smide) |
@@ -31,7 +31,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Andemagi | [Livsvilja utan kropp, förnimmelse och svagt kroppsligt band](../ars-magica/tregrunden.md#om-andar-och-deras-förnimmande); [Vad världens samband betyder vid spelbordet](../ars-magica/magi.md#hur-magins-samband-blir-regler); [Skilda mål för kontakt, hjälp, tvång och fördrivning](../ars-magica/fenomen.md#kontakt-förhandling-och-tvång) |
 | Andetalare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#andetalare-och-förfädernas-samtalspartner) |
 | Andligt frälse | [Kyrkans särskilda rätt skild från världslig rusttjänst](../scientia-sueciae/titlar-och-ambeten.md#frälse-och-ädel-börd) |
-| Angakkuq | [Ämbete, uppgift och regional användning](../ars-sacra/inuitisk-tro.md#människor-med-särställning) |
+| Angakkuq | [Ämbete, uppgift och regional användning](../ars-sacra/inuitisk-tro.md#människor-med-särställning); [Riternas tillfällen och genomförande](../ars-sacra/inuitisk-tro.md#första-fångst-sjukdom-och-död); [Utbildning, tjänst och auktoritet](../ars-sacra/inuitisk-tro.md#vem-leder-vad) |
 | Ankare | [De tre förutsättningarna för stor magi](../ars-magica/ritualer-och-bindningar.md#villkor-och-priser); [Varaktighet, två effekter och hur verkan upphör](../ars-magica/ritualer-och-bindningar.md#det-som-blir-kvar) |
 | Anlag | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#om-lärjungar-anlag-och-samverkan) |
 | Arbetslag | [Samverkan kring arbete eller färd](../scientia-sueciae/yrken-och-arbete.md#hur-man-finner-en-kunnig-hand) |
@@ -47,15 +47,17 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Babalawo | [Ämbete, uppgift och regional användning](../ars-sacra/yorubiska-orishakulter.md#människor-med-särställning) |
+| Babalawo | [Ämbete, uppgift och regional användning](../ars-sacra/yorubiska-orishakulter.md#människor-med-särställning); [Riternas tillfällen och genomförande](../ars-sacra/yorubiska-orishakulter.md#helgedom-spådom-och-högtid) |
 | Badstugufolk | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
 | Bagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
-| Bannlysning | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd); [Betydelse och religiöst sammanhang](../ars-sacra/kristendom.md#rätt-överträdelser-och-påföljder) |
+| Bann | [Kyrklig avstängning och återinträde](../ars-sacra/kristendom.md#hur-en-förseelse-prövas) |
+| Bannlysning | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd); [Betydelse och religiöst sammanhang](../ars-sacra/kristendom.md#rätt-överträdelser-och-påföljder); [Prövning, kyrklig myndighet och återinträde](../ars-sacra/kristendom.md#hur-en-förseelse-prövas) |
 | Barmhärtighetens bön | [Förmågans handling, medel och gräns](../ars-magica/formagor.md#förmågor-att-börja-med) |
 | Baron | [Norsk värdighet, innehavare och kunglig tjänst](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Bastu | [Tvagning och hushållets omsorg](../scientia-septentrionis/finland.md#bruk-språk-och-väsen) |
 | Behandling | [Behandlingsmotstånd och läkningstid](../ars-ludendi/grundregler.md#återhämtning) |
 | Bekymmer | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är) |
+| Bema | [Manis minneshögtid och beredelse](../ars-sacra/manikeism.md#bön-gåvomåltid-och-minne) |
 | Beredning | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#beredning-ristning-och-smide) |
 | Bergsbäraren | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica/vasensformagor.md#bergsbäraren) |
 | Bergsman | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
@@ -64,10 +66,10 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Besatthet | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#besatthet-och-färd-med-anden); [Kontroll, försvar och intrångets upphörande](../ars-magica/fenomen.md#besatthet-och-påverkan-på-viljan) |
 | Besvärjare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#besvärjare-skriftlärda-och-namnens-uttolkare) |
 | Besvärjelse | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#besvärjelse-sång-och-namn); [Metod, gudomlig vilja och regelmässig tillgång](../ars-magica/fenomen.md#gudagåvor-och-mirakel) |
-| Bet din | [Betydelse och religiöst sammanhang](../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder) |
+| Bet din | [Betydelse och religiöst sammanhang](../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder); [Prövning, rättelse och påföljder](../ars-sacra/judendom.md#förseelser-och-återvändande); [Utbildning, tjänst och auktoritet](../ars-sacra/judendom.md#att-vinna-ansvar) |
 | Bhikkhu | [Ämbete, uppgift och regional användning](../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader) |
 | Bhikshu | [Ämbete, uppgift och regional användning](../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader) |
-| Bikt | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
+| Bikt | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten); [Förberedelse inför påsk och vid svår sjukdom](../ars-sacra/kristendom.md#året-och-livets-övergångar) |
 | Bildmakare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#alkemister-smeder-och-föremålens-mästare) |
 | Bildning | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Bildvårdare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#helgedomsvårdare-bildvårdare-och-förbundens-väktare) |
@@ -75,10 +77,10 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bindning | [Förhållandet mellan grundsvårighet och försvar](../ars-magica/magi-i-spel.md#bestäm-motståndet) |
 | Bindningens upplösare | [Förmågans handling, medel och gräns](../ars-magica/formagor.md#förmågor-att-börja-med) |
 | Bindningslösare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#bindare-fördrivare-och-väktare) |
-| Biskop | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
+| Biskop | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
 | Bistånd | [De fyra ursprungens åtskillnad](../ars-magica/verkningssatt.md#om-de-fyra-ursprungen-till-en-verkan); [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#om-bistånd-förbund-och-tvång) |
 | Bitecken | [Präglingens kännetecken med bilder](../scientia-sueciae/myntens-gestalt.md#magnus-penningar-i-svearnas-land) |
-| Blot | [Kyrkans anspråk och äldre kultbruk](../scientia-septentrionis/tro-och-sed.md#kyrkans-land-och-de-äldre-makterna); [Betydelse och religiöst sammanhang](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader) |
+| Blot | [Kyrkans anspråk och äldre kultbruk](../scientia-septentrionis/tro-och-sed.md#kyrkans-land-och-de-äldre-makterna); [Betydelse och religiöst sammanhang](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader); [Prövning, rättelse och påföljder](../ars-sacra/nordisk-tro.md#brott-mot-fred-och-gåva) |
 | Bodhisattva | [Betydelse och religiöst sammanhang](../ars-sacra/buddhism.md#avalokiteshvara) |
 | Bokbindare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
 | Bokskrivare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
@@ -86,7 +88,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Borgare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Borgen | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Borgens hövitsman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
-| Bot | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
+| Bot | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom); [Religiös bot, gottgörelse och behörig kyrklig rätt](../ars-sacra/kristendom.md#hur-en-förseelse-prövas) |
 | Botgöring | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Brahman | [Betydelse och religiöst sammanhang](../ars-sacra/hinduism.md#brahma) |
 | Bryggare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
@@ -106,6 +108,13 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bärare av en gudagåva | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#präster-ritförrättare-och-gåvornas-bärare) |
 | Böter | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 
+(termer-c)=
+## C
+
+| Uppslagsord | Här förklaras det |
+| --- | --- |
+| Chanukka | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
+
 (termer-d)=
 ## D
 
@@ -118,9 +127,10 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Den dödes band | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica/vasensformagor.md#den-dödes-band) |
 | Den ristade spärren | [Förmågans handling, medel och gräns](../ars-magica/formagor.md#förmågor-att-börja-med) |
 | Dharma | [Betydelse och religiöst sammanhang](../ars-sacra/hinduism.md#levnadsregler-och-förpliktelser) |
-| Diakon | [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
+| Diakon | [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
 | Domkapitel | [Gemenskap och uppgifter vid domkyrkan](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Domprost | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
+| Dop | [Mandeiskt upprepat dop och deltagande](../ars-sacra/mandeism.md#dop-måltid-och-de-döda); [Kristet dop och lekmannens nöddop](../ars-sacra/kristendom.md#året-och-livets-övergångar) |
 | Drots | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Drottning | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Dråp | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
@@ -160,7 +170,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Fakta | [Grundbetydelse och äldre benämning](../ars-ludendi/fakta.md#fakta--det-som-är-sant-och-spelar-roll); [Vad som är möjligt och sant utan bonus](../ars-ludendi/fakta.md#börja-med-vad-beskrivningen-betyder); [Kostnad, användning, komplikation och poängöverföring](../ars-ludendi/grundregler.md#fakta-och-ödespoäng) |
 | Faktum | [Grundbetydelse och äldre benämning](../ars-ludendi/fakta.md#fakta--det-som-är-sant-och-spelar-roll); [Vad som är möjligt och sant utan bonus](../ars-ludendi/fakta.md#börja-med-vad-beskrivningen-betyder); [Kostnad, användning, komplikation och poängöverföring](../ars-ludendi/grundregler.md#fakta-och-ödespoäng) |
 | Fast motstånd | [När och mot vad man slår](../ars-ludendi/grundregler.md#bestäm-vad-slaget-handlar-om) |
-| Fasta | [Gästskydd, missbruk och återhållsamhet](../scientia-septentrionis/tro-och-sed.md#gästning-fred-och-vardag); [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
+| Fasta | [Gästskydd, missbruk och återhållsamhet](../scientia-septentrionis/tro-och-sed.md#gästning-fred-och-vardag); [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten); [Latinsk lekmannafasta och undantag](../ars-sacra/kristendom.md#den-döptes-vardag); [Ramadanfastans tid, innehåll och undantag](../ars-sacra/islam.md#plikterna-genom-dagen-och-året); [Skillnaden mellan fem och åtta övningsregler](../ars-sacra/buddhism.md#löften-som-går-att-minnas) |
 | Fiqh | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder) |
 | Fiskare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
 | Flygande bärare | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/grip.md#det-förunderliga) |
@@ -201,6 +211,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Förlikning | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Förmåga | [Avgränsade undantag, startbudget och extra förmågor](../ars-ludendi/grundregler.md#välj-tre-specialförmågor) |
 | Förmågeplats | [Avgränsade undantag, startbudget och extra förmågor](../ars-ludendi/grundregler.md#välj-tre-specialförmågor) |
+| Försoningsdagen | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Försvagad av hunger | [Namngivet tillstånd och hur det hävs](../ars-magica/vasensformagor.md#vampyrens-hunger) |
 | Försvara | [Mål och följder för de fyra utfallen](../ars-ludendi/grundregler.md#välj-en-av-fyra-handlingar); [Kort definition av handlingarnas mål](../ars-ludendi/snabbstart.md#fyra-sätt-att-agera) |
 | Förvandling | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#skepnad-sken-och-fördold-närvaro); [Kropp, resurser och tillåtna hamnar](../ars-magica/fenomen.md#förvandling-och-varelsens-natur) |
@@ -221,7 +232,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Gjutare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
 | Glasmästare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Glödens bett | [Förmågans handling, medel och gräns](../ars-magica/formagor.md#förmågor-att-börja-med) |
-| Gode | [Ämbete, uppgift och regional användning](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader) |
+| Gode | [Ämbete, uppgift och regional användning](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/nordisk-tro.md#vem-kan-föra-förbundet-vidare) |
 | Greve | [Holsteinsk värdighet, innehavare och befogenheter](../scientia-sueciae/titlar-och-ambeten.md#grevar-och-baroner-bland-grannarna) |
 | Grundidé | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är) |
 | Grundmotstånd | [Mål, nivåer, motstånd och förberedelser](../ars-magica/magi-i-spel.md#omfattning-utan-formelräkning); [Förhållandet mellan grundsvårighet och försvar](../ars-magica/magi-i-spel.md#bestäm-motståndet) |
@@ -236,8 +247,9 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Gudakraft | [Kraftens tillflöde och gudens fördelning](../ars-magica/tregrunden.md#om-tillbedjans-kraft-och-gudarnas-gåvor); [Vad världens samband betyder vid spelbordet](../ars-magica/magi.md#hur-magins-samband-blir-regler) |
 | Gudomlig förmedling | [De fyra ursprungens åtskillnad](../ars-magica/verkningssatt.md#om-de-fyra-ursprungen-till-en-verkan); [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#om-gudomlig-förmedling) |
 | Guldsmed | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
-| Guru | [Ämbete, uppgift och regional användning](../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader) |
-| Gydja | [Ämbete, uppgift och regional användning](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader) |
+| Guru | [Ämbete, uppgift och regional användning](../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/hinduism.md#karriärer-och-gränser) |
+| Gut | [Andeförrättningens ärende och genomförande](../ars-sacra/koreanska-andetraditioner.md#när-hjälp-söks) |
+| Gydja | [Ämbete, uppgift och regional användning](../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/nordisk-tro.md#vem-kan-föra-förbundet-vidare) |
 | Gåvobärare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#präster-ritförrättare-och-gåvornas-bärare) |
 | Gästning | [Gästskydd, missbruk och återhållsamhet](../scientia-septentrionis/tro-och-sed.md#gästning-fred-och-vardag); [Nattläger, ersättning, avgifter och begränsningar](../scientia-sueciae/pengar-och-farder.md#vägens-hushåll-och-kostnader) |
 | Gästspel | [Gemensam händelse och relationens ägare](../ars-ludendi/gemensam-bakgrund.md#omgång-2-första-gästspelet) |
@@ -262,7 +274,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Helig lund | [Platsens förbund och vård](../ars-sacra/traditioner.md#8-baltiska-områden) |
 | Hembygd | [Språk, lärande och regional utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#människornas-hembygder) |
 | Herde | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
-| Herem | [Betydelse och religiöst sammanhang](../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder) |
+| Herem | [Betydelse och religiöst sammanhang](../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder); [Prövning, rättelse och påföljder](../ars-sacra/judendom.md#förseelser-och-återvändande) |
 | Herre | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Hertig | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Himlavalv | [Världarnas läge och öppningarnas natur](../ars-magica/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
@@ -289,7 +301,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Uppslagsord | Här förklaras det |
 | --- | --- |
 | Illusion | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#skepnad-sken-och-fördold-närvaro); [Sinnen, avslöjande och handlingsekonomi](../ars-magica/fenomen.md#illusion-och-osynlighet) |
-| Imam | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader) |
+| Imam | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader); [Prövning, rättelse och påföljder](../ars-sacra/islam.md#från-anklagelse-till-följd) |
 | Inre konst | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#övning-av-den-egna-varelsen) |
 | Interdikt | [Betydelse och religiöst sammanhang](../ars-sacra/kristendom.md#rätt-överträdelser-och-påföljder) |
 | Invigd | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#om-lärjungar-anlag-och-samverkan) |
@@ -301,6 +313,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | --- | --- |
 | Jarl | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Johannesfest | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
+| Jom kippur | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Jordgumma | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#skrift-vård-och-andra-tjänster) |
 | Jordskiva | [Världarnas läge och öppningarnas natur](../ars-magica/tregrunden.md#om-himlavalvet-och-gudarnas-boningar) |
 | Jukurrpa | [Förfäders närvarande ordning i ökenlandskapet](../ars-sacra/traditioner.md#ytterligare-landskap); [Betydelse och religiöst sammanhang](../ars-sacra/soderlandets-traditioner.md#söderlandets-förfäderstraditioner) |
@@ -352,7 +365,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Laggare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Lagman | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Lagsaga | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land) |
-| Lama | [Ämbete, uppgift och regional användning](../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader) |
+| Lama | [Ämbete, uppgift och regional användning](../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/buddhism.md#vägar-till-ansvar) |
 | Landbo | [Ställning, skyldigheter, jord och rätt](../scientia-septentrionis/tro-och-sed.md#hushållet-jorden-och-äran); [Ställning, försörjning, egendom och beroende](../scientia-sueciae/manniskor-och-vardag.md#gården-som-arbete-och-skydd); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Landnam | [Bosättning och den äldre tingsordningen](../scientia-septentrionis/island.md#från-landnam-till-kungligt-välde) |
 | Ledung | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd) |
@@ -401,11 +414,14 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Mark | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
 | Mark penningar | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
 | Mark silver | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
+| Masbuta | [Upprepat dop i rinnande vatten](../ars-sacra/mandeism.md#dop-måltid-och-de-döda) |
+| Masiqta | [Själens uppstiganderit och de efterlevandes uppgifter](../ars-sacra/mandeism.md#dop-måltid-och-de-döda) |
+| Matsuri | [Helgedomsfestens förberedelse och deltagande](../ars-sacra/kami.md#besök-och-festår) |
 | Matsven | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Mattad glöd | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/eldsalamander.md#det-förunderliga) |
 | Medfödd gåva | [Vad kroppen medger och vad som kräver förmågeplats](../ars-ludendi/spela-ett-vasen.md#kropp-gåva-och-kunnande) |
 | Mikaelstid | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
-| Miko | [Ämbete, uppgift och regional användning](../ars-sacra/kami.md#människor-med-särställning) |
+| Miko | [Ämbete, uppgift och regional användning](../ars-sacra/kami.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/kami.md#tjänster-att-lära-och-ärva) |
 | Miljöfara | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Mirakel | [Metod, gudomlig vilja och regelmässig tillgång](../ars-magica/fenomen.md#gudagåvor-och-mirakel) |
 | Misslyckande | [Beräkning och utfallens gränser](../ars-ludendi/grundregler.md#slå-och-jämför) |
@@ -414,8 +430,8 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Motmagi | [Bärande samband, löften och upplösning](../ars-magica/ritualer-och-bindningar.md#föremål-löften-och-motmagi) |
 | Motstånd | [När och mot vad man slår](../ars-ludendi/grundregler.md#bestäm-vad-slaget-handlar-om); [Förhållandet mellan grundsvårighet och försvar](../ars-magica/magi-i-spel.md#bestäm-motståndet) |
 | Mu | [Betydelse och religiöst sammanhang](../ars-sacra/koreanska-andetraditioner.md#koreanska-andetraditioner) |
-| Mudang | [Ämbete, uppgift och regional användning](../ars-sacra/koreanska-andetraditioner.md#människor-med-särställning) |
-| Mufti | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder) |
+| Mudang | [Ämbete, uppgift och regional användning](../ars-sacra/koreanska-andetraditioner.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/koreanska-andetraditioner.md#att-bli-förrättare) |
+| Mufti | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder); [Utbildning, tjänst och auktoritet](../ars-sacra/islam.md#lärande-tjänst-och-auktoritet) |
 | Munk | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#mystiker-och-utövare-av-inre-konst); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Murare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Myntare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall); [Skillnad mellan myntherre och hantverkare](../scientia-sueciae/myntens-gestalt.md#främmande-mynt-och-växlarens-prov) |
@@ -440,10 +456,11 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Nat | [Betydelse och religiöst sammanhang](../ars-sacra/sydostasiatiska-platskulter.md#sydostasiatiska-plats--och-förfäderskulter) |
 | Nattfärd | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica/vasensformagor.md#nattfärd) |
 | Natttryck | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica/vasensformagor.md#natttryck) |
+| Nattvard | [Förberedelse och mottagande vid gudstjänst och sjukdom](../ars-sacra/kristendom.md#året-och-livets-övergångar) |
 | Naturabetalning | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala) |
 | Naturgud | [Kraftens tillflöde och gudens fördelning](../ars-magica/tregrunden.md#om-tillbedjans-kraft-och-gudarnas-gåvor) |
 | Nunna | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#mystiker-och-utövare-av-inre-konst); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
-| Nåjd | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#nåjder-och-andra-andefarare); [Ämbete, uppgift och regional användning](../ars-sacra/samisk-tro.md#människor-med-särställning) |
+| Nåjd | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#nåjder-och-andra-andefarare); [Ämbete, uppgift och regional användning](../ars-sacra/samisk-tro.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/samisk-tro.md#erkänd-kunskap) |
 | Nämndeman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Närstrid | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 
@@ -465,12 +482,13 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Uppslagsord | Här förklaras det |
 | --- | --- |
 | Pant | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala) |
-| Patriark | [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
+| Patriark | [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
 | Penning | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala); [Mynt, räkneenhet eller silvervikt; vad som lämnas vid betalning](../scientia-sueciae/myntens-gestalt.md#myntet-och-räkningen) |
 | Personliga fakta | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är) |
+| Pesach | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Phi | [Betydelse och religiöst sammanhang](../ars-sacra/sydostasiatiska-platskulter.md#sydostasiatiska-plats--och-förfäderskulter) |
 | Piga | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
-| Pir | [Ämbete, uppgift och regional användning](../ars-sacra/yezidiska-forbund.md#människor-med-särställning) |
+| Pir | [Ämbete, uppgift och regional användning](../ars-sacra/yezidiska-forbund.md#människor-med-särställning); [Vardagsplikter och undantag](../ars-sacra/yezidiska-forbund.md#ett-hushålls-regel-kring-lalish) |
 | Platsens ordning | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#väder-växtlighet-och-platsens-ordning) |
 | Platsens vittne | [Förmågans tillåtelse, verkan och begränsningar](../ars-magica/vasensformagor.md#platsens-vittne) |
 | Prebenda | [Försörjning för en kyrklig tjänst](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
@@ -478,8 +496,9 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Priorinna | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Pris | [De tre förutsättningarna för stor magi](../ars-magica/ritualer-och-bindningar.md#villkor-och-priser) |
 | Projekt | [Mål, nivåer, motstånd och förberedelser](../ars-magica/magi-i-spel.md#omfattning-utan-formelräkning); [De tre förutsättningarna för stor magi](../ars-magica/ritualer-och-bindningar.md#villkor-och-priser) |
-| Präst | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#präster-ritförrättare-och-gåvornas-bärare); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
-| Puja | [Betydelse och religiöst sammanhang](../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader) |
+| Präst | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#präster-ritförrättare-och-gåvornas-bärare); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Prövning, rättelse och påföljder](../ars-sacra/kristendom.md#hur-en-förseelse-prövas); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
+| Puja | [Betydelse och religiöst sammanhang](../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader); [Hushållspujans steg och deltagande](../ars-sacra/hinduism.md#puja-högtider-och-liv) |
+| Purim | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Påfyllning | [Avgränsade undantag, startbudget och extra förmågor](../ars-ludendi/grundregler.md#välj-tre-specialförmågor); [Spår, antal rutor, konsekvensplatser och spelmötets poäng](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning) |
 | Påsk | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
 | Påve | [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader) |
@@ -489,16 +508,19 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Qadi | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder) |
+| Qadi | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder); [Utbildning, tjänst och auktoritet](../ars-sacra/islam.md#lärande-tjänst-och-auktoritet) |
 
 (termer-r)=
 ## R
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Rabbin | [Ämbete, uppgift och regional användning](../ars-sacra/judendom.md#ämbeten-och-regionala-skillnader) |
+| Rabbin | [Ämbete, uppgift och regional användning](../ars-sacra/judendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/judendom.md#att-vinna-ansvar) |
+| Ramadan | [Fastedagens gränser och villkor för undantag](../ars-sacra/islam.md#plikterna-genom-dagen-och-året) |
 | Razana | [Betydelse och religiöst sammanhang](../ars-sacra/madagaskars-tro.md#madagaskars-förfäderstro) |
 | Relation | [Rollpersonens fem platser för fakta](../ars-ludendi/grundregler.md#beskriv-vem-du-är); [Gemensam händelse och relationens ägare](../ars-ludendi/gemensam-bakgrund.md#omgång-2-första-gästspelet) |
+| Religiös förpliktelse | [Personlig minneslista över tillhörighet, plikter och auktoriteter](../ars-sacra/inledning.md#att-leva-inom-en-tro); [Resa, lokala villkor och antagna löften](../ars-sacra/inledning.md#när-en-skyldighet-blir-svår-att-hålla) |
+| Religiös överträdelse | [Regel, avsikt, bevis, domsrätt och återinträde](../ars-sacra/inledning.md#att-pröva-en-överträdelse-vid-spelbordet) |
 | Relik | [Kvarlevor, förböner och heliga förbindelser](../ars-sacra/traditioner.md#1-latinkristna-miljöer-i-västra-europa) |
 | Remsnidare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
 | Repslagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
@@ -512,6 +534,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Rollformulär | [Vad som skickas runt och vad varje spelare behåller](../ars-ludendi/gemensam-bakgrund.md#förbered-ett-historiekort-var); [Fält för fakta, färdigheter och resurser](../ars-ludendi/rollformular.md#rollformulär) |
 | Rollperson | [Deltagarnas roller och ansvar](../ars-ludendi/borja-har.md#att-spela-fornvyr) |
 | Rorsman | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
+| Rosh hashana | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Runda | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Runor | [Skrift och villkor för verksam ristning](../ars-sacra/traditioner.md#2-nordiska-samhällen-och-isländska-berättare) |
 | Runristare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#ristare-och-sångkunniga) |
@@ -527,13 +550,16 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
+| Sabbat | [Förberedelse, avstående och undantag för livräddning](../ars-sacra/judendom.md#hushållets-minneslista) |
+| Sabbatsvila | [Förberedelse, avstående och undantag för livräddning](../ars-sacra/judendom.md#hushållets-minneslista) |
 | Sadelmakare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#kläder-skinn-och-vardagens-ting) |
 | Sakrament | [Kyrkans anspråk och äldre kultbruk](../scientia-septentrionis/tro-och-sed.md#kyrkans-land-och-de-äldre-makterna) |
 | Scen | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Sejte | [Betydelse och religiöst sammanhang](../ars-sacra/samisk-tro.md#samisk-tro) |
 | Sharia | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder) |
-| Shaykh | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader) |
-| Shejk | [Ämbete, uppgift och regional användning](../ars-sacra/yezidiska-forbund.md#människor-med-särställning) |
+| Shavuot | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
+| Shaykh | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/islam.md#lärande-tjänst-och-auktoritet) |
+| Shejk | [Ämbete, uppgift och regional användning](../ars-sacra/yezidiska-forbund.md#människor-med-särställning); [Vardagsplikter och undantag](../ars-sacra/yezidiska-forbund.md#ett-hushålls-regel-kring-lalish); [Utbildning, tjänst och auktoritet](../ars-sacra/yezidiska-forbund.md#ärvt-ansvar-och-inlärd-kunskap) |
 | Siare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#siare-teckentydare-och-drömmens-kunniga) |
 | Sieidi | [Betydelse och religiöst sammanhang](../ars-sacra/samisk-tro.md#samisk-tro) |
 | Själ | [Fortlevande vilja, gudsförbindelse och själens färd](../ars-magica/tregrunden.md#om-döden-och-själens-färd); [Vad världens samband betyder vid spelbordet](../ars-magica/magi.md#hur-magins-samband-blir-regler) |
@@ -592,6 +618,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Stämning | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Ständig egenskap | [Aktivering, förmågeplats och upprätthållande](../ars-magica/formagor.md#egen-natur-och-ständiga-egenskaper) |
 | Stöld | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
+| Sukkot | [Högtidens innebörd och hushållets handlingar](../ars-sacra/judendom.md#vecka-år-och-liv) |
 | Svarvare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Sven i vapentjänst | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
 | Svår konsekvens | [Skadevärden och delade konsekvensplatser](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning); [Behandlingsmotstånd och läkningstid](../ars-ludendi/grundregler.md#återhämtning) |
@@ -611,7 +638,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Talismanmakare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#alkemister-smeder-och-föremålens-mästare) |
 | Tankebud | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#sinne-sömn-och-vetskap); [Avgränsad fråga, sann information och förbindelse](../ars-magica/fenomen.md#spådom-och-kunskap) |
 | Tapu | [Betydelse och religiöst sammanhang](../ars-sacra/polynesisk-tro.md#levnadsregler-och-förpliktelser) |
-| Tarmida | [Ämbete, uppgift och regional användning](../ars-sacra/mandeism.md#människor-med-särställning) |
+| Tarmida | [Ämbete, uppgift och regional användning](../ars-sacra/mandeism.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/mandeism.md#vägen-till-prästerligt-ansvar) |
 | Teckentydare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#siare-teckentydare-och-drömmens-kunniga) |
 | Tegelslagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Tillbedjan | [Kraftens tillflöde och gudens fördelning](../ars-magica/tregrunden.md#om-tillbedjans-kraft-och-gudarnas-gåvor); [Betydelse och religiöst sammanhang](../ars-sacra/inledning.md#tillbedjan-vördnad-och-bistånd) |
@@ -623,7 +650,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Tirthankara | [Betydelse och religiöst sammanhang](../ars-sacra/jainism.md#parshvanatha) |
 | Tjukurpa | [Betydelse och religiöst sammanhang](../ars-sacra/soderlandets-traditioner.md#söderlandets-förfäderstraditioner) |
 | Tjärbrännare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
-| Tohunga | [Ämbete, uppgift och regional användning](../ars-sacra/polynesisk-tro.md#människor-med-särställning) |
+| Tohunga | [Ämbete, uppgift och regional användning](../ars-sacra/polynesisk-tro.md#människor-med-särställning); [Prövning, rättelse och påföljder](../ars-sacra/polynesisk-tro.md#tapu-och-återställande); [Utbildning, tjänst och auktoritet](../ars-sacra/polynesisk-tro.md#kunnande-och-släktskap) |
 | Treenigheten | [Betydelse och religiöst sammanhang](../ars-sacra/kristendom.md#gud-och-treenigheten) |
 | Trollkarl | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#besvärjare-skriftlärda-och-namnens-uttolkare) |
 | Trollkunnig | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#besvärjare-skriftlärda-och-namnens-uttolkare) |
@@ -642,12 +669,12 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Ulama | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader) |
+| Ulama | [Ämbete, uppgift och regional användning](../ars-sacra/islam.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/islam.md#lärande-tjänst-och-auktoritet) |
 | Uncialt M | [Präglingens kännetecken med bilder](../scientia-sueciae/myntens-gestalt.md#magnus-penningar-i-svearnas-land) |
 | Undersöka | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Uppbörd | [Tjänst, försörjning och gränser för organisationen](../scientia-sueciae/makt-och-ratt.md#rustning-ledung-och-uppbörd) |
 | Upprätthållen effekt | [Varaktighet, två effekter och hur verkan upphör](../ars-magica/ritualer-och-bindningar.md#det-som-blir-kvar) |
-| Uqqal | [Ämbete, uppgift och regional användning](../ars-sacra/drusisk-tro.md#människor-med-särställning) |
+| Uqqal | [Ämbete, uppgift och regional användning](../ars-sacra/drusisk-tro.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/drusisk-tro.md#att-bli-en-av-de-invigda) |
 | Utkik | [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Utmaning | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
 | Utslagen | [Absorption, förlust och förhandlad reträtt](../ars-ludendi/grundregler.md#ta-skada-eller-lämna-konflikten) |
@@ -671,7 +698,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Vildmark | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Vilja | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Villkor | [Deklaration och avgörande](../ars-magica/magi-i-spel.md#gör-ett-magiskt-försök-i-fem-steg) |
-| Vinaya | [Betydelse och religiöst sammanhang](../ars-sacra/buddhism.md#rätt-överträdelser-och-påföljder) |
+| Vinaya | [Betydelse och religiöst sammanhang](../ars-sacra/buddhism.md#rätt-överträdelser-och-påföljder); [Prövning, rättelse och påföljder](../ars-sacra/buddhism.md#bedöm-handlingen-efter-ställning) |
 | Vittne | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Våldsgästning | [Gästskydd, missbruk och återhållsamhet](../scientia-septentrionis/tro-och-sed.md#gästning-fred-och-vardag) |
 | Vägvisare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
@@ -704,8 +731,8 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 
 | Uppslagsord | Här förklaras det |
 | --- | --- |
-| Yang | [Förmedlingsordning respektive samverkande förändringar](../ars-sacra/traditioner.md#20-kinesiska-daoistiska-och-närliggande-miljöer); [Betydelse och religiöst sammanhang](../ars-sacra/daoism.md#världens-uppkomst) |
-| Yin | [Förmedlingsordning respektive samverkande förändringar](../ars-sacra/traditioner.md#20-kinesiska-daoistiska-och-närliggande-miljöer); [Betydelse och religiöst sammanhang](../ars-sacra/daoism.md#världens-uppkomst) |
+| Yang | [Förmedlingsordning respektive samverkande förändringar](../ars-sacra/traditioner.md#20-kinesiska-daoistiska-och-närliggande-miljöer); [Betydelse och religiöst sammanhang](../ars-sacra/daoism.md#världens-uppkomst); [Skapelseberättelse att återge](../ars-sacra/daoism.md#berättelsen-om-hur-formerna-framträder) |
+| Yin | [Förmedlingsordning respektive samverkande förändringar](../ars-sacra/traditioner.md#20-kinesiska-daoistiska-och-närliggande-miljöer); [Betydelse och religiöst sammanhang](../ars-sacra/daoism.md#världens-uppkomst); [Skapelseberättelse att återge](../ars-sacra/daoism.md#berättelsen-om-hur-formerna-framträder) |
 
 (termer-z)=
 ## Z
