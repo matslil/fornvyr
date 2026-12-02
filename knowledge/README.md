@@ -37,6 +37,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Vilka mänskliga magiutövare finns och hur skiljer sig deras värv? | [Inventering av yrken, ämbeten, konster och gåvor](manskliga-magiutovare.md) |
 | Hur blir De Naturas samband begripliga spelregler i De Usu? | [Pedagogisk omarbetning, regelspårning och gränsfallsgranskning](de-usu-pedagogik.md) |
 | Hur beskrivs verkliga djur, vilka belägg finns och hur fungerar porträttmallen? | [Varelseporträtt: källor, design och granskning](varelseportratt.md) |
+| Vilka ytterligare djur kan hota människor år 1280? | [24 nya djur: källor, tidsavgränsning, bilder och mötesregler](farliga-djur-1280.md) |
 | Vilka sägendjur finns i De Creaturis och hur avgränsas deras gåvor? | [Sägnernas djur: belägg, Mundorval och granskning](sagnernas-djur.md) |
 | Vilka väsen kan bli rollpersoner och hur bedöms senare traditioner? | [Spelbara väsen: inventering, källstatus, regler och granskning](spelbara-vasen.md) |
 | Vad har kontrollerats och vad behöver provspelas? | [Granskning av spelmaterialet](granskning.md) |

@@ -77,6 +77,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bindning | [Förhållandet mellan grundsvårighet och försvar](../ars-magica/magi-i-spel.md#bestäm-motståndet) |
 | Bindningens upplösare | [Förmågans handling, medel och gräns](../ars-magica/formagor.md#förmågor-att-börja-med) |
 | Bindningslösare | [Värv, lärande och skillnad mot andra konster](../ars-magica/manskliga-utovare.md#bindare-fördrivare-och-väktare) |
+| Bisamhälle | [Störda bin som miljöfara: område, attack och hur faran upphör](../scientia-creaturarum/honungsbi.md#kännetecken-och-lynne) |
 | Biskop | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster); [Ämbete, uppgift och regional användning](../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader); [Utbildning, tjänst och auktoritet](../ars-sacra/kristendom.md#vägar-till-tjänst-och-lydnad) |
 | Bistånd | [De fyra ursprungens åtskillnad](../ars-magica/verkningssatt.md#om-de-fyra-ursprungen-till-en-verkan); [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#om-bistånd-förbund-och-tvång) |
 | Bitecken | [Präglingens kännetecken med bilder](../scientia-sueciae/myntens-gestalt.md#magnus-penningar-i-svearnas-land) |
@@ -88,6 +89,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Borgare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#ting-stad-och-arbete) |
 | Borgen | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom) |
 | Borgens hövitsman | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
+| Bortdriven från stigen | [Visentens övertag: motstånd och varaktighet](../scientia-creaturarum/visent.md#kännetecken-och-lynne) |
 | Bot | [Rättens gång, bevisning och fullgörande](../scientia-sueciae/makt-och-ratt.md#från-klagomål-till-dom); [Religiös bot, gottgörelse och behörig kyrklig rätt](../ars-sacra/kristendom.md#hur-en-förseelse-prövas) |
 | Botgöring | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Brahman | [Betydelse och religiöst sammanhang](../ars-sacra/hinduism.md#brahma) |
@@ -101,6 +103,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Bunden verkan | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#om-det-som-binds-och-blir-kvar) |
 | Byggmästare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Båtbyggare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
+| Båten kränger | [Valrossens försök att rubba en liten båt](../scientia-creaturarum/valross.md#kännetecken-och-lynne) |
 | Båtsman | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd); [Ställning, uppdrag, rätt och skyldighet ombord](../scientia-sueciae/titlar-och-ambeten.md#befäl-och-tjänster-ombord) |
 | Bära bort sjukdom | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/caladrius.md#det-förunderliga) |
 | Bärande ankare | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#om-det-som-binds-och-blir-kvar) |
@@ -173,6 +176,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Fasta | [Gästskydd, missbruk och återhållsamhet](../scientia-septentrionis/tro-och-sed.md#gästning-fred-och-vardag); [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten); [Latinsk lekmannafasta och undantag](../ars-sacra/kristendom.md#den-döptes-vardag); [Ramadanfastans tid, innehåll och undantag](../ars-sacra/islam.md#plikterna-genom-dagen-och-året); [Skillnaden mellan fem och åtta övningsregler](../ars-sacra/buddhism.md#löften-som-går-att-minnas) |
 | Fiqh | [Betydelse och religiöst sammanhang](../ars-sacra/islam.md#rätt-överträdelser-och-påföljder) |
 | Fiskare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
+| Flyende hjord | [Bisonhjord som miljöfara, utan dubbla individattacker](../scientia-creaturarum/bison.md#kännetecken-och-lynne) |
 | Flygande bärare | [Varelsens egen förmåga och dess villkor](../ars-magica-de-creaturis/grip.md#det-förunderliga) |
 | Fogde | [Ämbete, rättsområde och väg till mottagaren](../scientia-sueciae/makt-och-ratt.md#krona-kyrka-och-land); [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Forbonde | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
@@ -422,7 +426,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Medfödd gåva | [Vad kroppen medger och vad som kräver förmågeplats](../ars-ludendi/spela-ett-vasen.md#kropp-gåva-och-kunnande) |
 | Mikaelstid | [Årstid, kyrkoår och hushållens samvaro](../scientia-sueciae/tro-och-umgange.md#årets-fester-och-arbeten) |
 | Miko | [Ämbete, uppgift och regional användning](../ars-sacra/kami.md#människor-med-särställning); [Utbildning, tjänst och auktoritet](../ars-sacra/kami.md#tjänster-att-lära-och-ärva) |
-| Miljöfara | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker) |
+| Miljöfara | [Spelförlopp, handlingsekonomi och miljöangrepp](../ars-ludendi/grundregler.md#när-ett-slag-inte-räcker); [Tillämpning: angripande bisamhälle](../scientia-creaturarum/honungsbi.md#kännetecken-och-lynne); [Tillämpning: flyende bisonhjord](../scientia-creaturarum/bison.md#kännetecken-och-lynne) |
 | Mirakel | [Metod, gudomlig vilja och regelmässig tillgång](../ars-magica/fenomen.md#gudagåvor-och-mirakel) |
 | Misslyckande | [Beräkning och utfallens gränser](../ars-ludendi/grundregler.md#slå-och-jämför) |
 | Mjölnare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
@@ -473,6 +477,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Omfattning | [Deklaration och avgörande](../ars-magica/magi-i-spel.md#gör-ett-magiskt-försök-i-fem-steg); [Mål, nivåer, motstånd och förberedelser](../ars-magica/magi-i-spel.md#omfattning-utan-formelräkning) |
 | Omlastning | [Villkor, hållpunkter, last och tidsintervall](../scientia-sueciae/pengar-och-farder.md#resans-mått) |
 | Omslag | [Kostnad, användning, komplikation och poängöverföring](../ars-ludendi/grundregler.md#fakta-och-ödespoäng); [Första förklaringen av bonus eller nytt kast](../ars-ludendi/fakta.md#låt-ett-faktum-hjälpa-ett-försök) |
+| Omslingrad | [Nätpytonens grepp, följande attack och möjlighet att bryta det](../scientia-creaturarum/natpyton.md#kännetecken-och-lynne) |
 | Orisha | [Betydelse och religiöst sammanhang](../ars-sacra/yorubiska-orishakulter.md#yorubiska-orishakulter) |
 | Osynlighet | [Verkningssätt och gränser i världen](../ars-magica/verkningssatt.md#skepnad-sken-och-fördold-närvaro); [Sinnen, avslöjande och handlingsekonomi](../ars-magica/fenomen.md#illusion-och-osynlighet) |
 

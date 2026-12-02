@@ -1,5 +1,7 @@
 # Varelseporträtt: verkliga djur
 
+Detta underlag avser de ursprungliga tolv djuren. [Utökningen för 1280](farliga-djur-1280.md) redovisar ytterligare 24 porträtt, så att Scientia Creaturarum nu omfattar 36 djur.
+
 ## Uppdrag och avgränsning
 
 Efter merge av PR #21 beställde användaren två staplade PR:er: först verkliga djur i Scientia Creaturarum och en återanvändbar mall, därefter sägnernas djur i De Creaturis. Bas för första delen: `bf226fa4ded4ff16b3c7c5cc534c36114d4a2014`. Urvalet omfattar tolv djur från flera världsdelar, inte en fullständig fauna eller alla djur som kunde fruktas.
