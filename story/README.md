@@ -6,4 +6,4 @@ Fornvyrs speltext består av [regler](bocker/ars-ludendi/grundregler.md), [Mundo
 
 Reglerna prioriterar begriplighet, samarbete och handlingsutrymme. Världens mysterier får vara osäkra för rollpersonerna; spelaren ska kunna förstå vad ett försök kostar och vad ett tärningsslag kan avgöra.
 
-Lär känna världens [kulturer och traditioner](bocker/scientia-religionum/traditioner.md), och använd [magireglerna](bocker/ars-magica/magi.md) när rollpersonerna möter dess krafter.
+Lär känna världens [kulturer och traditioner](bocker/ars-sacra/traditioner.md), och använd [magireglerna](bocker/ars-magica/magi.md) när rollpersonerna möter dess krafter.

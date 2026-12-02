@@ -70,3 +70,9 @@ Ingen mänsklig typografisk granskning, historisk expertgranskning, provspelning
 Den tidigare begränsningen med enbart GitHub-länkar ersätts på användarens beställning av bok- och sidangivelser. `pdfinfo -dests` ger destinationernas faktiska sidor; Make/Jinja samordnar serien i upprepade pass tills sidkartan är stabil. Originalets kapitelordning förblir `index.rst`. Ett enda Sphinx-anrop per pass levererar de tolv bokdokumenten; ingen separat kapitellista eller egen Sphinx-plugin tillkommer.
 
 Omslaget fyller nu A4: bildens generella maxhöjd upphävs för omslaget, och `object-fit: cover` bevarar proportionerna med centrerad beskärning. Nytt beroende är Popplers `pdfinfo`. Separata bokmål bygger också hela serien, eftersom korshänvisningarna behöver samma utgåvas målsidor. [Revisionsunderlaget](../../knowledge/bokrevision-och-tryckutgavor.md) redovisar aktuell kontroll; de tretton äldre böckernas sidantal ovan är historik.
+
+## Ars Sacra efter PR #31
+
+Religionsboken gav i det första fulla provet en PDF på 315 965 071 byte, eftersom den installerade WeasyPrint 70.0 omvandlar WebP till PNG. Detta verifierades i `weasyprint/images.py` (formatvalet i `RasterImage`) och med `pdfimages -list`. Make exporterar därför just denna boks bilder och omslag till härledda JPEG-filer med ImageMagick 7, kvalitet 88. Inga bildoriginal eller speluppgifter ändras av exporten. PDF-mallen väljer dessa filer och visar bara religionsbokens kapitel i innehållsförteckningen; underrubrikerna finns kvar som bokmärken. Inget nytt programverktyg införs.
+
+Bokbytets omslagslänk under `assets/_images` följer det nya originalet. Den första PDF-körningen hittade den saknade omslagsresursen och stoppade, varefter länken rättades. Slutlig filstorlek, sidantal och kontroller för den nya samordnade utgåvan redovisas i [religionsunderlaget](../../knowledge/religioner.md#granskning).

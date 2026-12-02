@@ -1,5 +1,8 @@
 # Förteckning över Mundors länder och folk
 
+Religionernas läror, heliga gestalter, riter och rätt behandlas i [Ars Sacra](../ars-sacra/inledning.md). [Landingången](../ars-sacra/religioner.md#från-land-till-religion) leder från varje atlaspost till rätt religionskapitel.
+
+
 Jag har här ordnat de land som upptas på världskartans sextiosju blad. Ett blad är inte alltid ett konungarike: somliga omfattar många furstar, andra folk som inte lyder någon gemensam herre. Landets namn säger därför mindre om en resande än hans språk, hembygd, trosgemenskap och ställning i hushållet.
 
 I förteckningen anges de större gemenskaperna och de seder som en främling först behöver känna. Köpmannen och bonden, änkan och riddaren, prästen och tjänstekvinnan lever inte under samma villkor ens där de delar språk och dop. Vad lagen bjuder är inte heller alltid vad den mäktige gör.

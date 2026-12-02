@@ -2,6 +2,8 @@
 
 Datum: 2026-11-28. Basrevision: `5a0f32cd35e2`, main efter merge av atlas- och årtals-PR:erna. Användaren beställde latinska boktitlar, en bedömning av indelningen och därefter en katalog per bok med befintligt spelmaterial flyttat till rätt plats. [Bokindexet](https://github.com/matslil/fornvyr/blob/main/story/bocker/README.md) är läsarens ingång; [processinstruktionen](../skills/referenser/bokindelning.md) styr fortsatt författande och granskning.
 
+Aktuell ändring efter PR #31: **Ars Sacra** ersätter Scientia Religionum; dess äldre text bevaras. [Religionsunderlaget](religioner.md) redovisar titelval och full religionskartläggning. De daterade avsnitten nedan beskriver tidigare beslut, inte den nuvarande bokens omfattning.
+
 ## Beslut och tillämpning
 
 Användaren har valt Scientia Mundi, Scientia Gentium och Scientia Religionum och tidigare gillat Ars-titlarna för spel, magi och berättande. Magins två undertitlar förkortas till De Natura och De Usu. Den senaste preciseringen delar varelserna i **Ars Magica — De Creaturis** för magiska eller övernaturliga väsen och **Scientia Creaturarum** för mundana varelser. Det senare namnförslaget är grammatiskt möjligt och används i genomförandet.
@@ -30,7 +32,7 @@ Alla nedanstående destinationer ligger under `story/bocker/`. Tabellen och gran
 | `story/regler/magi.md` | Spelreglerna i `ars-magica/magi.md`. Avsnittet ”Tre saker att förstå” flyttat till `ars-magica/tregrunden.md`, med hänvisning från magireglerna. |
 | `story/aventyr/klockan-under-vadstallet.md` | `ars-narrandi/aventyr/klockan-under-vadstallet.md`. Väktarens befintliga personblad finns i `ars-magica-de-creaturis/vadstallets-vaktare.md`, med länkar åt båda håll. Äventyrets hemlighet, scener och övriga personer ligger kvar tillsammans. |
 | `story/varld/mundor.md` | Kart- och världsintroduktionen i `scientia-mundi/mundor.md`. ”Verkliga under och osäkra förklaringar” finns i `ars-narrandi/moten-och-mystik.md`. ”Historien efter första spelmötet” finns i `ars-narrandi/kampanjens-historia.md`. ”Världens folk och färdvägar” samt ”Magi i vardagen” finns i `scientia-gentium/folk-och-vardag.md`. |
-| `story/varld/kulturer.md` | `scientia-religionum/traditioner.md`: filens faktiska tyngdpunkt är heliga traditioner och relationer. De 25 numrerade avsnitten och tre ytterligare områdena behålls med samma kunskapskoppling. Avsnittet ”Möten i spel” finns i Ars Narrandis ”Möten och mystik”. |
+| `story/varld/kulturer.md` | `ars-sacra/traditioner.md`: filens faktiska tyngdpunkt är heliga traditioner och relationer. De 25 numrerade avsnitten och tre ytterligare områdena behålls med samma kunskapskoppling. Avsnittet ”Möten i spel” finns i Ars Narrandis ”Möten och mystik”. |
 | `story/varld/landatlas.md` och `story/varld/kartor/` | Samma filnamn under `scientia-mundi/`. Alla tre SVG-original är flyttade utan innehållsändring. `mundor-atlas-1280.svg` är fortsatt gällande; rundkartan förblir arkivmaterial. |
 | Inga befintliga fristående artbeskrivningar för mundana varelser | `scientia-creaturarum/README.md` ger boken en ingång och länkar till landskapen. Ingen ny fauna har fabricerats för att fylla katalogen. |
 

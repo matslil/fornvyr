@@ -1,0 +1,3862 @@
+[
+  {
+    "word": "Afrikanska skogs- och jordförbund",
+    "label": "Afrikanska skogs- och jordförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Afrikanska skogs- och jordförbund",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#afrikanska-skogs--och-jordförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Afrikanska skogs- och jordförbund (religion eller tradition)"
+  },
+  {
+    "word": "Platsens förfäder och skogsmakter",
+    "label": "Platsens förfäder och skogsmakter (religiöst namn)",
+    "register": "namn",
+    "file": "afrikanska-skogsforbund.md",
+    "heading": "Platsens förfäder och skogsmakter",
+    "link": "../ars-sacra/afrikanska-skogsforbund.md#platsens-förfäder-och-skogsmakter",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Platsens förfäder och skogsmakter (religiöst namn)"
+  },
+  {
+    "word": "Amazonas flod- och skogsförbund",
+    "label": "Amazonas flod- och skogsförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "amazonas-forbund.md",
+    "heading": "Amazonas flod- och skogsförbund",
+    "link": "../ars-sacra/amazonas-forbund.md#amazonas-flod--och-skogsförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Amazonas flod- och skogsförbund (religion eller tradition)"
+  },
+  {
+    "word": "Flodmodern",
+    "label": "Flodmodern (religiöst namn)",
+    "register": "namn",
+    "file": "amazonas-forbund.md",
+    "heading": "Flodmodern",
+    "link": "../ars-sacra/amazonas-forbund.md#flodmodern",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Flodmodern (religiöst namn)"
+  },
+  {
+    "word": "Andinska huacakulter",
+    "label": "Andinska huacakulter (religion eller tradition)",
+    "register": "namn",
+    "file": "andinska-kulter.md",
+    "heading": "Andinska huacakulter",
+    "link": "../ars-sacra/andinska-kulter.md#andinska-huacakulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Andinska huacakulter (religion eller tradition)"
+  },
+  {
+    "word": "Huacans närvaro",
+    "label": "Huacans närvaro (religiöst namn)",
+    "register": "namn",
+    "file": "andinska-kulter.md",
+    "heading": "Huacans närvaro",
+    "link": "../ars-sacra/andinska-kulter.md#huacans-närvaro",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Huacans närvaro (religiöst namn)"
+  },
+  {
+    "word": "Annwns och sídhöjdernas förbund",
+    "label": "Annwns och sídhöjdernas förbund (religion eller tradition)",
+    "register": "namn",
+    "file": "annwn-och-sid.md",
+    "heading": "Annwns och sídhöjdernas förbund",
+    "link": "../ars-sacra/annwn-och-sid.md#annwns-och-sídhöjdernas-förbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Annwns och sídhöjdernas förbund (religion eller tradition)"
+  },
+  {
+    "word": "Arawn",
+    "label": "Arawn (religiöst namn)",
+    "register": "namn",
+    "file": "annwn-och-sid.md",
+    "heading": "Arawn",
+    "link": "../ars-sacra/annwn-och-sid.md#arawn",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Arawn (religiöst namn)"
+  },
+  {
+    "word": "Sídhöjdernas härskare",
+    "label": "Sídhöjdernas härskare (religiöst namn)",
+    "register": "namn",
+    "file": "annwn-och-sid.md",
+    "heading": "Sídhöjdernas härskare",
+    "link": "../ars-sacra/annwn-och-sid.md#sídhöjdernas-härskare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sídhöjdernas härskare (religiöst namn)"
+  },
+  {
+    "word": "Baltisk tro",
+    "label": "Baltisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Baltisk tro",
+    "link": "../ars-sacra/baltisk-tro.md#baltisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Baltisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Perkunas",
+    "label": "Perkunas (religiöst namn)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Perkunas",
+    "link": "../ars-sacra/baltisk-tro.md#perkunas",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Perkunas (religiöst namn)"
+  },
+  {
+    "word": "Saule",
+    "label": "Saule (religiöst namn)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Saule",
+    "link": "../ars-sacra/baltisk-tro.md#saule",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Saule (religiöst namn)"
+  },
+  {
+    "word": "Buddhism",
+    "label": "Buddhism (religion eller tradition)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Buddhism (religion)"
+  },
+  {
+    "word": "Buddha Shakyamuni",
+    "label": "Buddha Shakyamuni (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddha Shakyamuni",
+    "link": "../ars-sacra/buddhism.md#buddha-shakyamuni",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Buddha Shakyamuni (religiöst namn)"
+  },
+  {
+    "word": "Avalokiteshvara",
+    "label": "Avalokiteshvara (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Avalokiteshvara",
+    "link": "../ars-sacra/buddhism.md#avalokiteshvara",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Avalokiteshvara (religiöst namn)"
+  },
+  {
+    "word": "Amitabha",
+    "label": "Amitabha (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Amitabha",
+    "link": "../ars-sacra/buddhism.md#amitabha",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Amitabha (religiöst namn)"
+  },
+  {
+    "word": "Tara",
+    "label": "Tara (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Tara",
+    "link": "../ars-sacra/buddhism.md#tara",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tara (religiöst namn)"
+  },
+  {
+    "word": "Maitreya och lokala väktare",
+    "label": "Maitreya och lokala väktare (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Maitreya och lokala väktare",
+    "link": "../ars-sacra/buddhism.md#maitreya-och-lokala-väktare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Maitreya och lokala väktare (religiöst namn)"
+  },
+  {
+    "word": "Bön",
+    "label": "Bön (religion eller tradition)",
+    "register": "namn",
+    "file": "bon.md",
+    "heading": "Bön",
+    "link": "../ars-sacra/bon.md#bön",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Bön (religion eller tradition)"
+  },
+  {
+    "word": "Tönpa Shenrab",
+    "label": "Tönpa Shenrab (religiöst namn)",
+    "register": "namn",
+    "file": "bon.md",
+    "heading": "Tönpa Shenrab",
+    "link": "../ars-sacra/bon.md#tönpa-shenrab",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tönpa Shenrab (religiöst namn)"
+  },
+  {
+    "word": "Chimús månkult",
+    "label": "Chimús månkult (religion eller tradition)",
+    "register": "namn",
+    "file": "chimu.md",
+    "heading": "Chimús månkult",
+    "link": "../ars-sacra/chimu.md#chimús-månkult",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Chimús månkult (religion eller tradition)"
+  },
+  {
+    "word": "Si",
+    "label": "Si (religiöst namn)",
+    "register": "namn",
+    "file": "chimu.md",
+    "heading": "Si",
+    "link": "../ars-sacra/chimu.md#si",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Si (religiöst namn)"
+  },
+  {
+    "word": "Daoism",
+    "label": "Daoism (religion eller tradition)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Daoism",
+    "link": "../ars-sacra/daoism.md#daoism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Daoism (tradition)"
+  },
+  {
+    "word": "Laozi",
+    "label": "Laozi (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Laozi",
+    "link": "../ars-sacra/daoism.md#laozi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Laozi (religiöst namn)"
+  },
+  {
+    "word": "Jadekejsaren",
+    "label": "Jadekejsaren (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Jadekejsaren",
+    "link": "../ars-sacra/daoism.md#jadekejsaren",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Jadekejsaren (religiöst namn)"
+  },
+  {
+    "word": "Drusisk tro",
+    "label": "Drusisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "drusisk-tro.md",
+    "heading": "Drusisk tro",
+    "link": "../ars-sacra/drusisk-tro.md#drusisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Drusisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Den ende inom tawhid",
+    "label": "Den ende inom tawhid (religiöst namn)",
+    "register": "namn",
+    "file": "drusisk-tro.md",
+    "heading": "Den ende inom tawhid",
+    "link": "../ars-sacra/drusisk-tro.md#den-ende-inom-tawhid",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Den ende inom tawhid (religiöst namn)"
+  },
+  {
+    "word": "Finsk-karelsk tro",
+    "label": "Finsk-karelsk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Finsk-karelsk tro",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#finsk-karelsk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Finsk-karelsk tro (religion eller tradition)"
+  },
+  {
+    "word": "Ukko",
+    "label": "Ukko (religiöst namn)",
+    "register": "namn",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Ukko",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#ukko",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ukko (gud)"
+  },
+  {
+    "word": "Tapio",
+    "label": "Tapio (religiöst namn)",
+    "register": "namn",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Tapio",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#tapio",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tapio (gud)"
+  },
+  {
+    "word": "Mielikki",
+    "label": "Mielikki (religiöst namn)",
+    "register": "namn",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Mielikki",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#mielikki",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mielikki (religiöst namn)"
+  },
+  {
+    "word": "Hinduism",
+    "label": "Hinduism (religion eller tradition)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Hinduism",
+    "link": "../ars-sacra/hinduism.md#hinduism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Hinduism (religion)"
+  },
+  {
+    "word": "Shiva",
+    "label": "Shiva (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Shiva",
+    "link": "../ars-sacra/hinduism.md#shiva",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Shiva (gud)"
+  },
+  {
+    "word": "Vishnu",
+    "label": "Vishnu (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Vishnu",
+    "link": "../ars-sacra/hinduism.md#vishnu",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Vishnu (gud)"
+  },
+  {
+    "word": "Devi, Parvati, Durga och Kali",
+    "label": "Devi, Parvati, Durga och Kali (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Devi, Parvati, Durga och Kali",
+    "link": "../ars-sacra/hinduism.md#devi-parvati-durga-och-kali",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Devi, Parvati, Durga och Kali (religiöst namn)"
+  },
+  {
+    "word": "Ganesha och Skanda",
+    "label": "Ganesha och Skanda (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Ganesha och Skanda",
+    "link": "../ars-sacra/hinduism.md#ganesha-och-skanda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ganesha och Skanda (religiöst namn)"
+  },
+  {
+    "word": "Lakshmi och Sarasvati",
+    "label": "Lakshmi och Sarasvati (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Lakshmi och Sarasvati",
+    "link": "../ars-sacra/hinduism.md#lakshmi-och-sarasvati",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Lakshmi och Sarasvati (religiöst namn)"
+  },
+  {
+    "word": "Brahma",
+    "label": "Brahma (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Brahma",
+    "link": "../ars-sacra/hinduism.md#brahma",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Brahma (religiöst namn)"
+  },
+  {
+    "word": "Krishna, Rama och Hanuman",
+    "label": "Krishna, Rama och Hanuman (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Krishna, Rama och Hanuman",
+    "link": "../ars-sacra/hinduism.md#krishna-rama-och-hanuman",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Krishna, Rama och Hanuman (religiöst namn)"
+  },
+  {
+    "word": "Surya och lokala gudomar",
+    "label": "Surya och lokala gudomar (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Surya och lokala gudomar",
+    "link": "../ars-sacra/hinduism.md#surya-och-lokala-gudomar",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Surya och lokala gudomar (religiöst namn)"
+  },
+  {
+    "word": "Igbojordens förbund",
+    "label": "Igbojordens förbund (religion eller tradition)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Igbojordens förbund",
+    "link": "../ars-sacra/igbo-jordforbund.md#igbojordens-förbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Igbojordens förbund (religion eller tradition)"
+  },
+  {
+    "word": "Ala",
+    "label": "Ala (religiöst namn)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Ala",
+    "link": "../ars-sacra/igbo-jordforbund.md#ala",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ala (religiöst namn)"
+  },
+  {
+    "word": "Inuitisk tro",
+    "label": "Inuitisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "inuitisk-tro.md",
+    "heading": "Inuitisk tro",
+    "link": "../ars-sacra/inuitisk-tro.md#inuitisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Inuitisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Havets härskarinna",
+    "label": "Havets härskarinna (religiöst namn)",
+    "register": "namn",
+    "file": "inuitisk-tro.md",
+    "heading": "Havets härskarinna",
+    "link": "../ars-sacra/inuitisk-tro.md#havets-härskarinna",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Havets härskarinna (gud)"
+  },
+  {
+    "word": "Islam",
+    "label": "Islam (religion eller tradition)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Islam",
+    "link": "../ars-sacra/islam.md#islam",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Islam (religion)"
+  },
+  {
+    "word": "Allah",
+    "label": "Allah (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Allah",
+    "link": "../ars-sacra/islam.md#allah",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Allah (religiöst namn)"
+  },
+  {
+    "word": "Jainism",
+    "label": "Jainism (religion eller tradition)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Jainism (religion)"
+  },
+  {
+    "word": "Mahavira",
+    "label": "Mahavira (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Mahavira",
+    "link": "../ars-sacra/jainism.md#mahavira",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mahavira (religiöst namn)"
+  },
+  {
+    "word": "Parshvanatha",
+    "label": "Parshvanatha (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Parshvanatha",
+    "link": "../ars-sacra/jainism.md#parshvanatha",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Parshvanatha (religiöst namn)"
+  },
+  {
+    "word": "Judendom",
+    "label": "Judendom (religion eller tradition)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Judendom (religion)"
+  },
+  {
+    "word": "Israels Gud",
+    "label": "Israels Gud (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Israels Gud",
+    "link": "../ars-sacra/judendom.md#israels-gud",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Israels Gud (religiöst namn)"
+  },
+  {
+    "word": "Kamidyrkan",
+    "label": "Kamidyrkan (religion eller tradition)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Kamidyrkan",
+    "link": "../ars-sacra/kami.md#kamidyrkan",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Kamidyrkan (religion eller tradition)"
+  },
+  {
+    "word": "Amaterasu",
+    "label": "Amaterasu (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Amaterasu",
+    "link": "../ars-sacra/kami.md#amaterasu",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Amaterasu (religiöst namn)"
+  },
+  {
+    "word": "Hachiman",
+    "label": "Hachiman (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Hachiman",
+    "link": "../ars-sacra/kami.md#hachiman",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Hachiman (religiöst namn)"
+  },
+  {
+    "word": "Inari",
+    "label": "Inari (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Inari",
+    "link": "../ars-sacra/kami.md#inari",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Inari (religiöst namn)"
+  },
+  {
+    "word": "Kinesiska hushålls- och ortskulter",
+    "label": "Kinesiska hushålls- och ortskulter (religion eller tradition)",
+    "register": "namn",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Kinesiska hushålls- och ortskulter",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#kinesiska-hushålls--och-ortskulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Kinesiska hushålls- och ortskulter (religion eller tradition)"
+  },
+  {
+    "word": "Husets förfäder",
+    "label": "Husets förfäder (religiöst namn)",
+    "register": "namn",
+    "file": "kinesiska-hushallskulter.md",
+    "heading": "Husets förfäder",
+    "link": "../ars-sacra/kinesiska-hushallskulter.md#husets-förfäder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Husets förfäder (religiöst namn)"
+  },
+  {
+    "word": "Konfuciansk rit och himmelsvördnad",
+    "label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)",
+    "register": "namn",
+    "file": "konfuciansk-rit.md",
+    "heading": "Konfuciansk rit och himmelsvördnad",
+    "link": "../ars-sacra/konfuciansk-rit.md#konfuciansk-rit-och-himmelsvördnad",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Konfuciansk rit och himmelsvördnad (religion eller tradition)"
+  },
+  {
+    "word": "Konfucius",
+    "label": "Konfucius (religiöst namn)",
+    "register": "namn",
+    "file": "konfuciansk-rit.md",
+    "heading": "Konfucius",
+    "link": "../ars-sacra/konfuciansk-rit.md#konfucius",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Konfucius (religiöst namn)"
+  },
+  {
+    "word": "Koreanska andetraditioner",
+    "label": "Koreanska andetraditioner (religion eller tradition)",
+    "register": "namn",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Koreanska andetraditioner",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#koreanska-andetraditioner",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Koreanska andetraditioner (religion eller tradition)"
+  },
+  {
+    "word": "Sansin",
+    "label": "Sansin (religiöst namn)",
+    "register": "namn",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Sansin",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#sansin",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sansin (religiöst namn)"
+  },
+  {
+    "word": "Kristendom",
+    "label": "Kristendom (religion eller tradition)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Kristendom (religion)"
+  },
+  {
+    "word": "Gud och Treenigheten",
+    "label": "Gud och Treenigheten (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Gud och Treenigheten",
+    "link": "../ars-sacra/kristendom.md#gud-och-treenigheten",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Gud och Treenigheten (religiöst namn)"
+  },
+  {
+    "word": "Jesus Kristus",
+    "label": "Jesus Kristus (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Jesus Kristus",
+    "link": "../ars-sacra/kristendom.md#jesus-kristus",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Jesus Kristus (religiöst namn)"
+  },
+  {
+    "word": "Maria",
+    "label": "Maria (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Maria",
+    "link": "../ars-sacra/kristendom.md#maria",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Maria (helgon)"
+  },
+  {
+    "word": "Mikael och de andra änglarna",
+    "label": "Mikael och de andra änglarna (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Mikael och de andra änglarna",
+    "link": "../ars-sacra/kristendom.md#mikael-och-de-andra-änglarna",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mikael och de andra änglarna (religiöst namn)"
+  },
+  {
+    "word": "Olav",
+    "label": "Olav (helgon)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Olav",
+    "link": "../ars-sacra/kristendom.md#olav",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Olav (helgon)"
+  },
+  {
+    "word": "Erik",
+    "label": "Erik (helgon)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Erik",
+    "link": "../ars-sacra/kristendom.md#erik",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Erik (helgon)"
+  },
+  {
+    "word": "Knut",
+    "label": "Knut (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Knut",
+    "link": "../ars-sacra/kristendom.md#knut",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Knut (helgon)"
+  },
+  {
+    "word": "Þorlákur",
+    "label": "Þorlákur (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Þorlákur",
+    "link": "../ars-sacra/kristendom.md#þorlákur",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Þorlákur (helgon)"
+  },
+  {
+    "word": "Madagaskars förfäderstro",
+    "label": "Madagaskars förfäderstro (religion eller tradition)",
+    "register": "namn",
+    "file": "madagaskars-tro.md",
+    "heading": "Madagaskars förfäderstro",
+    "link": "../ars-sacra/madagaskars-tro.md#madagaskars-förfäderstro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Madagaskars förfäderstro (religion eller tradition)"
+  },
+  {
+    "word": "Zanahary och förfädernas förbindelse",
+    "label": "Zanahary och förfädernas förbindelse (religiöst namn)",
+    "register": "namn",
+    "file": "madagaskars-tro.md",
+    "heading": "Zanahary och förfädernas förbindelse",
+    "link": "../ars-sacra/madagaskars-tro.md#zanahary-och-förfädernas-förbindelse",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Zanahary och förfädernas förbindelse (religiöst namn)"
+  },
+  {
+    "word": "Mandeism",
+    "label": "Mandeism (religion eller tradition)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Mandeism",
+    "link": "../ars-sacra/mandeism.md#mandeism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mandeism (religion eller tradition)"
+  },
+  {
+    "word": "Det stora Livet och Manda d-Haiyi",
+    "label": "Det stora Livet och Manda d-Haiyi (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Det stora Livet och Manda d-Haiyi",
+    "link": "../ars-sacra/mandeism.md#det-stora-livet-och-manda-d-haiyi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Det stora Livet och Manda d-Haiyi (religiöst namn)"
+  },
+  {
+    "word": "Mandes förfädersförbund",
+    "label": "Mandes förfädersförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "mande-forbund.md",
+    "heading": "Mandes förfädersförbund",
+    "link": "../ars-sacra/mande-forbund.md#mandes-förfädersförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mandes förfädersförbund (religion eller tradition)"
+  },
+  {
+    "word": "Släktens förfäder",
+    "label": "Släktens förfäder (religiöst namn)",
+    "register": "namn",
+    "file": "mande-forbund.md",
+    "heading": "Släktens förfäder",
+    "link": "../ars-sacra/mande-forbund.md#släktens-förfäder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Släktens förfäder (religiöst namn)"
+  },
+  {
+    "word": "Manikeism",
+    "label": "Manikeism (religion eller tradition)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Manikeism",
+    "link": "../ars-sacra/manikeism.md#manikeism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Manikeism (religion eller tradition)"
+  },
+  {
+    "word": "Storhetens Fader och Mani",
+    "label": "Storhetens Fader och Mani (religiöst namn)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Storhetens Fader och Mani",
+    "link": "../ars-sacra/manikeism.md#storhetens-fader-och-mani",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Storhetens Fader och Mani (religiöst namn)"
+  },
+  {
+    "word": "Mayatro",
+    "label": "Mayatro (religion eller tradition)",
+    "register": "namn",
+    "file": "mayatro.md",
+    "heading": "Mayatro",
+    "link": "../ars-sacra/mayatro.md#mayatro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mayatro (religion eller tradition)"
+  },
+  {
+    "word": "Chac",
+    "label": "Chac (religiöst namn)",
+    "register": "namn",
+    "file": "mayatro.md",
+    "heading": "Chac",
+    "link": "../ars-sacra/mayatro.md#chac",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Chac (religiöst namn)"
+  },
+  {
+    "word": "Itzamna",
+    "label": "Itzamna (religiöst namn)",
+    "register": "namn",
+    "file": "mayatro.md",
+    "heading": "Itzamna",
+    "link": "../ars-sacra/mayatro.md#itzamna",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Itzamna (religiöst namn)"
+  },
+  {
+    "word": "Mesoamerikanska höglandskulter",
+    "label": "Mesoamerikanska höglandskulter (religion eller tradition)",
+    "register": "namn",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Mesoamerikanska höglandskulter",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#mesoamerikanska-höglandskulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mesoamerikanska höglandskulter (religion eller tradition)"
+  },
+  {
+    "word": "Quetzalcoatl",
+    "label": "Quetzalcoatl (religiöst namn)",
+    "register": "namn",
+    "file": "mesoamerikanska-hoglandskulter.md",
+    "heading": "Quetzalcoatl",
+    "link": "../ars-sacra/mesoamerikanska-hoglandskulter.md#quetzalcoatl",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Quetzalcoatl (religiöst namn)"
+  },
+  {
+    "word": "Mississippiska traditioner",
+    "label": "Mississippiska traditioner (religion eller tradition)",
+    "register": "namn",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Mississippiska traditioner",
+    "link": "../ars-sacra/mississippiska-traditioner.md#mississippiska-traditioner",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mississippiska traditioner (religion eller tradition)"
+  },
+  {
+    "word": "Himmels- och jordmakterna vid Cahokia",
+    "label": "Himmels- och jordmakterna vid Cahokia (religiöst namn)",
+    "register": "namn",
+    "file": "mississippiska-traditioner.md",
+    "heading": "Himmels- och jordmakterna vid Cahokia",
+    "link": "../ars-sacra/mississippiska-traditioner.md#himmels--och-jordmakterna-vid-cahokia",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Himmels- och jordmakterna vid Cahokia (religiöst namn)"
+  },
+  {
+    "word": "Nordisk tro",
+    "label": "Nordisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Nordisk tro",
+    "link": "../ars-sacra/nordisk-tro.md#nordisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Nordisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Oden",
+    "label": "Oden (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Oden",
+    "link": "../ars-sacra/nordisk-tro.md#oden",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Oden (gud)"
+  },
+  {
+    "word": "Tor",
+    "label": "Tor (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tor",
+    "link": "../ars-sacra/nordisk-tro.md#tor",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tor (gud)"
+  },
+  {
+    "word": "Frej",
+    "label": "Frej (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Frej",
+    "link": "../ars-sacra/nordisk-tro.md#frej",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Frej (gud)"
+  },
+  {
+    "word": "Freja",
+    "label": "Freja (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Freja",
+    "link": "../ars-sacra/nordisk-tro.md#freja",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Freja (religiöst namn)"
+  },
+  {
+    "word": "Frigg",
+    "label": "Frigg (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Frigg",
+    "link": "../ars-sacra/nordisk-tro.md#frigg",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Frigg (religiöst namn)"
+  },
+  {
+    "word": "Njord",
+    "label": "Njord (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Njord",
+    "link": "../ars-sacra/nordisk-tro.md#njord",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Njord (religiöst namn)"
+  },
+  {
+    "word": "Tyr",
+    "label": "Tyr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tyr",
+    "link": "../ars-sacra/nordisk-tro.md#tyr",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tyr (religiöst namn)"
+  },
+  {
+    "word": "Balder",
+    "label": "Balder (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Balder",
+    "link": "../ars-sacra/nordisk-tro.md#balder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Balder (religiöst namn)"
+  },
+  {
+    "word": "Heimdall",
+    "label": "Heimdall (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Heimdall",
+    "link": "../ars-sacra/nordisk-tro.md#heimdall",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Heimdall (religiöst namn)"
+  },
+  {
+    "word": "Loke",
+    "label": "Loke (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Loke",
+    "link": "../ars-sacra/nordisk-tro.md#loke",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Loke (religiöst namn)"
+  },
+  {
+    "word": "Hel",
+    "label": "Hel (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Hel",
+    "link": "../ars-sacra/nordisk-tro.md#hel",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Hel (religiöst namn)"
+  },
+  {
+    "word": "Skade, Ull och Idun",
+    "label": "Skade, Ull och Idun (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Skade, Ull och Idun (religiöst namn)"
+  },
+  {
+    "word": "Nordvästkustens husförbund",
+    "label": "Nordvästkustens husförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Nordvästkustens husförbund",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#nordvästkustens-husförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Nordvästkustens husförbund (religion eller tradition)"
+  },
+  {
+    "word": "Korpen i kustens berättelser",
+    "label": "Korpen i kustens berättelser (religiöst namn)",
+    "register": "namn",
+    "file": "nordvastkustens-forbund.md",
+    "heading": "Korpen i kustens berättelser",
+    "link": "../ars-sacra/nordvastkustens-forbund.md#korpen-i-kustens-berättelser",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Korpen i kustens berättelser (religiöst namn)"
+  },
+  {
+    "word": "Polynesisk tro",
+    "label": "Polynesisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Polynesisk tro",
+    "link": "../ars-sacra/polynesisk-tro.md#polynesisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Polynesisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Ranginui och Papatūānuku",
+    "label": "Ranginui och Papatūānuku (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Ranginui och Papatūānuku",
+    "link": "../ars-sacra/polynesisk-tro.md#ranginui-och-papatūānuku",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ranginui och Papatūānuku (religiöst namn)"
+  },
+  {
+    "word": "Tane",
+    "label": "Tane (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tane",
+    "link": "../ars-sacra/polynesisk-tro.md#tane",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tane (religiöst namn)"
+  },
+  {
+    "word": "Tangaroa",
+    "label": "Tangaroa (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tangaroa",
+    "link": "../ars-sacra/polynesisk-tro.md#tangaroa",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tangaroa (religiöst namn)"
+  },
+  {
+    "word": "Släktens förfäder",
+    "label": "Släktens förfäder (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Släktens förfäder",
+    "link": "../ars-sacra/polynesisk-tro.md#släktens-förfäder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Släktens förfäder (religiöst namn)"
+  },
+  {
+    "word": "Pueblotraditioner",
+    "label": "Pueblotraditioner (religion eller tradition)",
+    "register": "namn",
+    "file": "pueblotraditioner.md",
+    "heading": "Pueblotraditioner",
+    "link": "../ars-sacra/pueblotraditioner.md#pueblotraditioner",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Pueblotraditioner (religion eller tradition)"
+  },
+  {
+    "word": "Regnets och förfädernas beskydd",
+    "label": "Regnets och förfädernas beskydd (religiöst namn)",
+    "register": "namn",
+    "file": "pueblotraditioner.md",
+    "heading": "Regnets och förfädernas beskydd",
+    "link": "../ars-sacra/pueblotraditioner.md#regnets-och-förfädernas-beskydd",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Regnets och förfädernas beskydd (religiöst namn)"
+  },
+  {
+    "word": "Samisk tro",
+    "label": "Samisk tro (religion eller tradition)",
+    "register": "namn",
+    "file": "samisk-tro.md",
+    "heading": "Samisk tro",
+    "link": "../ars-sacra/samisk-tro.md#samisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Samisk tro (religion eller tradition)"
+  },
+  {
+    "word": "Beaivi",
+    "label": "Beaivi (religiöst namn)",
+    "register": "namn",
+    "file": "samisk-tro.md",
+    "heading": "Beaivi",
+    "link": "../ars-sacra/samisk-tro.md#beaivi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Beaivi (religiöst namn)"
+  },
+  {
+    "word": "Sarakka",
+    "label": "Sarakka (religiöst namn)",
+    "register": "namn",
+    "file": "samisk-tro.md",
+    "heading": "Sarakka",
+    "link": "../ars-sacra/samisk-tro.md#sarakka",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sarakka (religiöst namn)"
+  },
+  {
+    "word": "Slaviska plats- och förfäderskulter",
+    "label": "Slaviska plats- och förfäderskulter (religion eller tradition)",
+    "register": "namn",
+    "file": "slaviska-platskulter.md",
+    "heading": "Slaviska plats- och förfäderskulter",
+    "link": "../ars-sacra/slaviska-platskulter.md#slaviska-plats--och-förfäderskulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Slaviska plats- och förfäderskulter (religion eller tradition)"
+  },
+  {
+    "word": "Perun",
+    "label": "Perun (religiöst namn)",
+    "register": "namn",
+    "file": "slaviska-platskulter.md",
+    "heading": "Perun",
+    "link": "../ars-sacra/slaviska-platskulter.md#perun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Perun (religiöst namn)"
+  },
+  {
+    "word": "Veles",
+    "label": "Veles (religiöst namn)",
+    "register": "namn",
+    "file": "slaviska-platskulter.md",
+    "heading": "Veles",
+    "link": "../ars-sacra/slaviska-platskulter.md#veles",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Veles (religiöst namn)"
+  },
+  {
+    "word": "Sydliga bergs- och gräslandsförbund",
+    "label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Sydliga bergs- och gräslandsförbund",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#sydliga-bergs--och-gräslandsförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sydliga bergs- och gräslandsförbund (religion eller tradition)"
+  },
+  {
+    "word": "Traktens väktare",
+    "label": "Traktens väktare (religiöst namn)",
+    "register": "namn",
+    "file": "sydliga-bergsforbund.md",
+    "heading": "Traktens väktare",
+    "link": "../ars-sacra/sydliga-bergsforbund.md#traktens-väktare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Traktens väktare (religiöst namn)"
+  },
+  {
+    "word": "Sydostasiatiska plats- och förfäderskulter",
+    "label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)",
+    "register": "namn",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Sydostasiatiska plats- och förfäderskulter",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#sydostasiatiska-plats--och-förfäderskulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sydostasiatiska plats- och förfäderskulter (religion eller tradition)"
+  },
+  {
+    "word": "Vattnets och platsens väktare",
+    "label": "Vattnets och platsens väktare (religiöst namn)",
+    "register": "namn",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Vattnets och platsens väktare",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#vattnets-och-platsens-väktare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Vattnets och platsens väktare (religiöst namn)"
+  },
+  {
+    "word": "Söderlandets förfäderstraditioner",
+    "label": "Söderlandets förfäderstraditioner (religion eller tradition)",
+    "register": "namn",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Söderlandets förfäderstraditioner",
+    "link": "../ars-sacra/soderlandets-traditioner.md#söderlandets-förfäderstraditioner",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Söderlandets förfäderstraditioner (religion eller tradition)"
+  },
+  {
+    "word": "Förfädersvarelserna i landskapet",
+    "label": "Förfädersvarelserna i landskapet (religiöst namn)",
+    "register": "namn",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Förfädersvarelserna i landskapet",
+    "link": "../ars-sacra/soderlandets-traditioner.md#förfädersvarelserna-i-landskapet",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Förfädersvarelserna i landskapet (religiöst namn)"
+  },
+  {
+    "word": "Södra Afrikas förfäders- och regnförbund",
+    "label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Södra Afrikas förfäders- och regnförbund",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#södra-afrikas-förfäders--och-regnförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Södra Afrikas förfäders- och regnförbund (religion eller tradition)"
+  },
+  {
+    "word": "Regnets och härskarminnets makter",
+    "label": "Regnets och härskarminnets makter (religiöst namn)",
+    "register": "namn",
+    "file": "sodra-afrikas-forbund.md",
+    "heading": "Regnets och härskarminnets makter",
+    "link": "../ars-sacra/sodra-afrikas-forbund.md#regnets-och-härskarminnets-makter",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Regnets och härskarminnets makter (religiöst namn)"
+  },
+  {
+    "word": "Tengritro",
+    "label": "Tengritro (religion eller tradition)",
+    "register": "namn",
+    "file": "tengri.md",
+    "heading": "Tengritro",
+    "link": "../ars-sacra/tengri.md#tengritro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Tengritro (religion eller tradition)"
+  },
+  {
+    "word": "Tengri",
+    "label": "Tengri (religiöst namn)",
+    "register": "namn",
+    "file": "tengri.md",
+    "heading": "Tengri",
+    "link": "../ars-sacra/tengri.md#tengri",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tengri (religiöst namn)"
+  },
+  {
+    "word": "Yezidiska förbund kring Lalish",
+    "label": "Yezidiska förbund kring Lalish (religion eller tradition)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Yezidiska förbund kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#yezidiska-förbund-kring-lalish",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Yezidiska förbund kring Lalish (religion eller tradition)"
+  },
+  {
+    "word": "Tawus Melek",
+    "label": "Tawus Melek (religiöst namn)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Tawus Melek",
+    "link": "../ars-sacra/yezidiska-forbund.md#tawus-melek",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tawus Melek (religiöst namn)"
+  },
+  {
+    "word": "Yorubiska orishakulter",
+    "label": "Yorubiska orishakulter (religion eller tradition)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Yorubiska orishakulter",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#yorubiska-orishakulter",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Yorubiska orishakulter (religion eller tradition)"
+  },
+  {
+    "word": "Olodumare",
+    "label": "Olodumare (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Olodumare",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#olodumare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Olodumare (religiöst namn)"
+  },
+  {
+    "word": "Orunmila",
+    "label": "Orunmila (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Orunmila",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#orunmila",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Orunmila (religiöst namn)"
+  },
+  {
+    "word": "Ogun",
+    "label": "Ogun (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Ogun",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#ogun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ogun (religiöst namn)"
+  },
+  {
+    "word": "Obatala",
+    "label": "Obatala (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Obatala",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#obatala",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Obatala (religiöst namn)"
+  },
+  {
+    "word": "Oduduwa",
+    "label": "Oduduwa (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Oduduwa",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#oduduwa",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Oduduwa (religiöst namn)"
+  },
+  {
+    "word": "Zoroastrism",
+    "label": "Zoroastrism (religion eller tradition)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Zoroastrism",
+    "link": "../ars-sacra/zoroastrism.md#zoroastrism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Zoroastrism (religion)"
+  },
+  {
+    "word": "Ahura Mazda",
+    "label": "Ahura Mazda (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Ahura Mazda",
+    "link": "../ars-sacra/zoroastrism.md#ahura-mazda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ahura Mazda (religiöst namn)"
+  },
+  {
+    "word": "Mithra",
+    "label": "Mithra (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Mithra",
+    "link": "../ars-sacra/zoroastrism.md#mithra",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mithra (religiöst namn)"
+  },
+  {
+    "word": "Anahita",
+    "label": "Anahita (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Anahita",
+    "link": "../ars-sacra/zoroastrism.md#anahita",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Anahita (religiöst namn)"
+  },
+  {
+    "word": "Öhavets lokala förbund",
+    "label": "Öhavets lokala förbund (religion eller tradition)",
+    "register": "namn",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Öhavets lokala förbund",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#öhavets-lokala-förbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Öhavets lokala förbund (religion eller tradition)"
+  },
+  {
+    "word": "Öarnas grundarnärvaro",
+    "label": "Öarnas grundarnärvaro (religiöst namn)",
+    "register": "namn",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Öarnas grundarnärvaro",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#öarnas-grundarnärvaro",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Öarnas grundarnärvaro (religiöst namn)"
+  },
+  {
+    "word": "Öarnas förfäder",
+    "label": "Öarnas förfäder (religiöst namn)",
+    "register": "namn",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Öarnas förfäder",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#öarnas-förfäder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Öarnas förfäder (religiöst namn)"
+  },
+  {
+    "word": "Revets väktare",
+    "label": "Revets väktare (religiöst namn)",
+    "register": "namn",
+    "file": "ohavets-lokala-forbund.md",
+    "heading": "Revets väktare",
+    "link": "../ars-sacra/ohavets-lokala-forbund.md#revets-väktare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Revets väktare (religiöst namn)"
+  },
+  {
+    "word": "Östafrikanska platsförbund",
+    "label": "Östafrikanska platsförbund (religion eller tradition)",
+    "register": "namn",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Östafrikanska platsförbund",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#östafrikanska-platsförbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Östafrikanska platsförbund (religion eller tradition)"
+  },
+  {
+    "word": "Landets och släktens givare",
+    "label": "Landets och släktens givare (religiöst namn)",
+    "register": "namn",
+    "file": "ostafrikanska-platsforbund.md",
+    "heading": "Landets och släktens givare",
+    "link": "../ars-sacra/ostafrikanska-platsforbund.md#landets-och-släktens-givare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Landets och släktens givare (religiöst namn)"
+  },
+  {
+    "word": "Perkūnas",
+    "label": "Perkūnas (religiöst namn)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Perkunas",
+    "link": "../ars-sacra/baltisk-tro.md#perkunas",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Perkūnas (religiöst namn)"
+  },
+  {
+    "word": "Pērkons",
+    "label": "Pērkons (religiöst namn)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Perkunas",
+    "link": "../ars-sacra/baltisk-tro.md#perkunas",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Pērkons (religiöst namn)"
+  },
+  {
+    "word": "Saulė",
+    "label": "Saulė (religiöst namn)",
+    "register": "namn",
+    "file": "baltisk-tro.md",
+    "heading": "Saule",
+    "link": "../ars-sacra/baltisk-tro.md#saule",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Saulė (religiöst namn)"
+  },
+  {
+    "word": "Bönpo",
+    "label": "Bönpo (religiöst namn)",
+    "register": "namn",
+    "file": "bon.md",
+    "heading": "Bön",
+    "link": "../ars-sacra/bon.md#bön",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Bönpo (religiöst namn)"
+  },
+  {
+    "word": "Shakyamuni",
+    "label": "Shakyamuni (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddha Shakyamuni",
+    "link": "../ars-sacra/buddhism.md#buddha-shakyamuni",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Shakyamuni (religiöst namn)"
+  },
+  {
+    "word": "Siddhartha Gautama",
+    "label": "Siddhartha Gautama (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddha Shakyamuni",
+    "link": "../ars-sacra/buddhism.md#buddha-shakyamuni",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Siddhartha Gautama (religiöst namn)"
+  },
+  {
+    "word": "Guanyin",
+    "label": "Guanyin (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Avalokiteshvara",
+    "link": "../ars-sacra/buddhism.md#avalokiteshvara",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Guanyin (religiöst namn)"
+  },
+  {
+    "word": "Kannon",
+    "label": "Kannon (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Avalokiteshvara",
+    "link": "../ars-sacra/buddhism.md#avalokiteshvara",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kannon (religiöst namn)"
+  },
+  {
+    "word": "Chenrezig",
+    "label": "Chenrezig (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Avalokiteshvara",
+    "link": "../ars-sacra/buddhism.md#avalokiteshvara",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Chenrezig (religiöst namn)"
+  },
+  {
+    "word": "Amituofo",
+    "label": "Amituofo (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Amitabha",
+    "link": "../ars-sacra/buddhism.md#amitabha",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Amituofo (religiöst namn)"
+  },
+  {
+    "word": "Amida",
+    "label": "Amida (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Amitabha",
+    "link": "../ars-sacra/buddhism.md#amitabha",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Amida (religiöst namn)"
+  },
+  {
+    "word": "Miroku",
+    "label": "Miroku (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Maitreya och lokala väktare",
+    "link": "../ars-sacra/buddhism.md#maitreya-och-lokala-väktare",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Miroku (religiöst namn)"
+  },
+  {
+    "word": "Theravada",
+    "label": "Theravada (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Theravada (religion)"
+  },
+  {
+    "word": "Mahayana",
+    "label": "Mahayana (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mahayana (religiöst namn)"
+  },
+  {
+    "word": "Vajrayana",
+    "label": "Vajrayana (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Vajrayana (religiöst namn)"
+  },
+  {
+    "word": "Chan",
+    "label": "Chan (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Chan (religiöst namn)"
+  },
+  {
+    "word": "Zen",
+    "label": "Zen (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Zen (religiöst namn)"
+  },
+  {
+    "word": "Sakya",
+    "label": "Sakya (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sakya (religiöst namn)"
+  },
+  {
+    "word": "Kagyu",
+    "label": "Kagyu (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kagyu (religiöst namn)"
+  },
+  {
+    "word": "Nyingma",
+    "label": "Nyingma (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Nyingma (religiöst namn)"
+  },
+  {
+    "word": "Kadam",
+    "label": "Kadam (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kadam (religiöst namn)"
+  },
+  {
+    "word": "Taoism",
+    "label": "Taoism (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Daoism",
+    "link": "../ars-sacra/daoism.md#daoism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Taoism (religiöst namn)"
+  },
+  {
+    "word": "Zhengyi",
+    "label": "Zhengyi (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Daoism",
+    "link": "../ars-sacra/daoism.md#daoism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Zhengyi (religiöst namn)"
+  },
+  {
+    "word": "Quanzhen",
+    "label": "Quanzhen (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Daoism",
+    "link": "../ars-sacra/daoism.md#daoism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Quanzhen (religiöst namn)"
+  },
+  {
+    "word": "Taishang Laojun",
+    "label": "Taishang Laojun (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Laozi",
+    "link": "../ars-sacra/daoism.md#laozi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Taishang Laojun (religiöst namn)"
+  },
+  {
+    "word": "Yuhuang",
+    "label": "Yuhuang (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Jadekejsaren",
+    "link": "../ars-sacra/daoism.md#jadekejsaren",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Yuhuang (religiöst namn)"
+  },
+  {
+    "word": "Tawhid",
+    "label": "Tawhid (religiöst namn)",
+    "register": "namn",
+    "file": "drusisk-tro.md",
+    "heading": "Drusisk tro",
+    "link": "../ars-sacra/drusisk-tro.md#drusisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Tawhid (religiöst namn)"
+  },
+  {
+    "word": "Muwahhidun",
+    "label": "Muwahhidun (religiöst namn)",
+    "register": "namn",
+    "file": "drusisk-tro.md",
+    "heading": "Drusisk tro",
+    "link": "../ars-sacra/drusisk-tro.md#drusisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Muwahhidun (religiöst namn)"
+  },
+  {
+    "word": "Al-Hakim",
+    "label": "Al-Hakim (religiöst namn)",
+    "register": "namn",
+    "file": "drusisk-tro.md",
+    "heading": "Den ende inom tawhid",
+    "link": "../ars-sacra/drusisk-tro.md#den-ende-inom-tawhid",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Al-Hakim (religiöst namn)"
+  },
+  {
+    "word": "Shaivism",
+    "label": "Shaivism (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Hinduism",
+    "link": "../ars-sacra/hinduism.md#hinduism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Shaivism (religion)"
+  },
+  {
+    "word": "Vaishnavism",
+    "label": "Vaishnavism (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Hinduism",
+    "link": "../ars-sacra/hinduism.md#hinduism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Vaishnavism (religion)"
+  },
+  {
+    "word": "Shaktism",
+    "label": "Shaktism (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Hinduism",
+    "link": "../ars-sacra/hinduism.md#hinduism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Shaktism (religiöst namn)"
+  },
+  {
+    "word": "Parvati",
+    "label": "Parvati (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Shiva",
+    "link": "../ars-sacra/hinduism.md#shiva",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Parvati (religiöst namn)"
+  },
+  {
+    "word": "Durga",
+    "label": "Durga (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Devi, Parvati, Durga och Kali",
+    "link": "../ars-sacra/hinduism.md#devi-parvati-durga-och-kali",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Durga (religiöst namn)"
+  },
+  {
+    "word": "Kali",
+    "label": "Kali (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Devi, Parvati, Durga och Kali",
+    "link": "../ars-sacra/hinduism.md#devi-parvati-durga-och-kali",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kali (religiöst namn)"
+  },
+  {
+    "word": "Karttikeya",
+    "label": "Karttikeya (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Ganesha och Skanda",
+    "link": "../ars-sacra/hinduism.md#ganesha-och-skanda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Karttikeya (religiöst namn)"
+  },
+  {
+    "word": "Murugan",
+    "label": "Murugan (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Ganesha och Skanda",
+    "link": "../ars-sacra/hinduism.md#ganesha-och-skanda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Murugan (religiöst namn)"
+  },
+  {
+    "word": "Rama",
+    "label": "Rama (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Krishna, Rama och Hanuman",
+    "link": "../ars-sacra/hinduism.md#krishna-rama-och-hanuman",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Rama (religiöst namn)"
+  },
+  {
+    "word": "Sita",
+    "label": "Sita (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Krishna, Rama och Hanuman",
+    "link": "../ars-sacra/hinduism.md#krishna-rama-och-hanuman",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sita (religiöst namn)"
+  },
+  {
+    "word": "Lakshmi",
+    "label": "Lakshmi (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Vishnu",
+    "link": "../ars-sacra/hinduism.md#vishnu",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Lakshmi (religiöst namn)"
+  },
+  {
+    "word": "Sarasvati",
+    "label": "Sarasvati (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Lakshmi och Sarasvati",
+    "link": "../ars-sacra/hinduism.md#lakshmi-och-sarasvati",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sarasvati (religiöst namn)"
+  },
+  {
+    "word": "Odinani",
+    "label": "Odinani (religiöst namn)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Igbojordens förbund",
+    "link": "../ars-sacra/igbo-jordforbund.md#igbojordens-förbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Odinani (religiöst namn)"
+  },
+  {
+    "word": "Omenala",
+    "label": "Omenala (religiöst namn)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Igbojordens förbund",
+    "link": "../ars-sacra/igbo-jordforbund.md#igbojordens-förbund",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Omenala (religiöst namn)"
+  },
+  {
+    "word": "Ana",
+    "label": "Ana (religiöst namn)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Ala",
+    "link": "../ars-sacra/igbo-jordforbund.md#ala",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ana (religiöst namn)"
+  },
+  {
+    "word": "Chukwu",
+    "label": "Chukwu (religiöst namn)",
+    "register": "namn",
+    "file": "igbo-jordforbund.md",
+    "heading": "Ala",
+    "link": "../ars-sacra/igbo-jordforbund.md#ala",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Chukwu (religiöst namn)"
+  },
+  {
+    "word": "Sedna",
+    "label": "Sedna (religiöst namn)",
+    "register": "namn",
+    "file": "inuitisk-tro.md",
+    "heading": "Inuitisk tro",
+    "link": "../ars-sacra/inuitisk-tro.md#inuitisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sedna (religiöst namn)"
+  },
+  {
+    "word": "Nuliajuk",
+    "label": "Nuliajuk (religiöst namn)",
+    "register": "namn",
+    "file": "inuitisk-tro.md",
+    "heading": "Inuitisk tro",
+    "link": "../ars-sacra/inuitisk-tro.md#inuitisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Nuliajuk (religiöst namn)"
+  },
+  {
+    "word": "Adam",
+    "label": "Adam (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/islam.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Adam (religiöst namn)"
+  },
+  {
+    "word": "Sunnitisk islam",
+    "label": "Sunnitisk islam (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Islam",
+    "link": "../ars-sacra/islam.md#islam",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sunnitisk islam (religion)"
+  },
+  {
+    "word": "Shiitisk islam",
+    "label": "Shiitisk islam (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Islam",
+    "link": "../ars-sacra/islam.md#islam",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Shiitisk islam (religion)"
+  },
+  {
+    "word": "Ibadisk islam",
+    "label": "Ibadisk islam (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Islam",
+    "link": "../ars-sacra/islam.md#islam",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Ibadisk islam (religion)"
+  },
+  {
+    "word": "Muhammed",
+    "label": "Muhammed (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Allah",
+    "link": "../ars-sacra/islam.md#allah",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Muhammed (religiöst namn)"
+  },
+  {
+    "word": "Digambara",
+    "label": "Digambara (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Digambara (religiöst namn)"
+  },
+  {
+    "word": "Shvetambara",
+    "label": "Shvetambara (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Shvetambara (religiöst namn)"
+  },
+  {
+    "word": "Parshva",
+    "label": "Parshva (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Parshvanatha",
+    "link": "../ars-sacra/jainism.md#parshvanatha",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Parshva (religiöst namn)"
+  },
+  {
+    "word": "Abraham",
+    "label": "Abraham (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/judendom.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Abraham (religiöst namn)"
+  },
+  {
+    "word": "Mose",
+    "label": "Mose (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/judendom.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mose (religiöst namn)"
+  },
+  {
+    "word": "Israels lära",
+    "label": "Israels lära (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Israels lära (religiöst namn)"
+  },
+  {
+    "word": "Adonaj",
+    "label": "Adonaj (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Israels Gud",
+    "link": "../ars-sacra/judendom.md#israels-gud",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Adonaj (religiöst namn)"
+  },
+  {
+    "word": "Ha-Shem",
+    "label": "Ha-Shem (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Israels Gud",
+    "link": "../ars-sacra/judendom.md#israels-gud",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ha-Shem (religiöst namn)"
+  },
+  {
+    "word": "Karaiter",
+    "label": "Karaiter (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Karaiter (religiöst namn)"
+  },
+  {
+    "word": "Rabbanitiska",
+    "label": "Rabbanitiska (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Rabbanitiska (religiöst namn)"
+  },
+  {
+    "word": "Ashkenaziska",
+    "label": "Ashkenaziska (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Ashkenaziska (religiöst namn)"
+  },
+  {
+    "word": "Sefardiska",
+    "label": "Sefardiska (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sefardiska (religiöst namn)"
+  },
+  {
+    "word": "Shintō",
+    "label": "Shintō (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Kamidyrkan",
+    "link": "../ars-sacra/kami.md#kamidyrkan",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Shintō (religiöst namn)"
+  },
+  {
+    "word": "Kami-vägen",
+    "label": "Kami-vägen (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Kamidyrkan",
+    "link": "../ars-sacra/kami.md#kamidyrkan",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Kami-vägen (religiöst namn)"
+  },
+  {
+    "word": "Susanoo",
+    "label": "Susanoo (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Amaterasu",
+    "link": "../ars-sacra/kami.md#amaterasu",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Susanoo (religiöst namn)"
+  },
+  {
+    "word": "Izanagi",
+    "label": "Izanagi (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/kami.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Izanagi (religiöst namn)"
+  },
+  {
+    "word": "Izanami",
+    "label": "Izanami (religiöst namn)",
+    "register": "namn",
+    "file": "kami.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/kami.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Izanami (religiöst namn)"
+  },
+  {
+    "word": "Kongzi",
+    "label": "Kongzi (religiöst namn)",
+    "register": "namn",
+    "file": "konfuciansk-rit.md",
+    "heading": "Konfucius",
+    "link": "../ars-sacra/konfuciansk-rit.md#konfucius",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kongzi (religiöst namn)"
+  },
+  {
+    "word": "Tian",
+    "label": "Tian (religiöst namn)",
+    "register": "namn",
+    "file": "konfuciansk-rit.md",
+    "heading": "Konfucius",
+    "link": "../ars-sacra/konfuciansk-rit.md#konfucius",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tian (religiöst namn)"
+  },
+  {
+    "word": "Ru",
+    "label": "Ru (religiöst namn)",
+    "register": "namn",
+    "file": "konfuciansk-rit.md",
+    "heading": "Konfuciansk rit och himmelsvördnad",
+    "link": "../ars-sacra/konfuciansk-rit.md#konfuciansk-rit-och-himmelsvördnad",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Ru (religiöst namn)"
+  },
+  {
+    "word": "Kristen tro",
+    "label": "Kristen tro (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Kristen tro (religiöst namn)"
+  },
+  {
+    "word": "Gud",
+    "label": "Gud (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Gud (gud)"
+  },
+  {
+    "word": "Guds moder",
+    "label": "Guds moder (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Maria",
+    "link": "../ars-sacra/kristendom.md#maria",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Guds moder (religiöst namn)"
+  },
+  {
+    "word": "Mikael",
+    "label": "Mikael (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Mikael och de andra änglarna",
+    "link": "../ars-sacra/kristendom.md#mikael-och-de-andra-änglarna",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mikael (religiöst namn)"
+  },
+  {
+    "word": "Olav den helige",
+    "label": "Olav den helige (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Olav",
+    "link": "../ars-sacra/kristendom.md#olav",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Olav den helige (religiöst namn)"
+  },
+  {
+    "word": "Erik den helige",
+    "label": "Erik den helige (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Erik",
+    "link": "../ars-sacra/kristendom.md#erik",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Erik den helige (religiöst namn)"
+  },
+  {
+    "word": "Knut den helige",
+    "label": "Knut den helige (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Knut",
+    "link": "../ars-sacra/kristendom.md#knut",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Knut den helige (historisk person)"
+  },
+  {
+    "word": "Thorlak",
+    "label": "Thorlak (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Þorlákur",
+    "link": "../ars-sacra/kristendom.md#þorlákur",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Thorlak (religiöst namn)"
+  },
+  {
+    "word": "Latinsk kristendom",
+    "label": "Latinsk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Latinsk kristendom (religion)"
+  },
+  {
+    "word": "Grekisk kristendom",
+    "label": "Grekisk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Grekisk kristendom (religion)"
+  },
+  {
+    "word": "Armenisk kristendom",
+    "label": "Armenisk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Armenisk kristendom (religiöst namn)"
+  },
+  {
+    "word": "Koptisk kristendom",
+    "label": "Koptisk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Koptisk kristendom (religion)"
+  },
+  {
+    "word": "Etiopisk kristendom",
+    "label": "Etiopisk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Etiopisk kristendom (religion)"
+  },
+  {
+    "word": "Syrisk kristendom",
+    "label": "Syrisk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Syrisk kristendom (religiöst namn)"
+  },
+  {
+    "word": "Östsyriansk kristendom",
+    "label": "Östsyriansk kristendom (religiöst namn)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Kristendom",
+    "link": "../ars-sacra/kristendom.md#kristendom",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Östsyriansk kristendom (religiöst namn)"
+  },
+  {
+    "word": "Zanahary",
+    "label": "Zanahary (religiöst namn)",
+    "register": "namn",
+    "file": "madagaskars-tro.md",
+    "heading": "Zanahary och förfädernas förbindelse",
+    "link": "../ars-sacra/madagaskars-tro.md#zanahary-och-förfädernas-förbindelse",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Zanahary (religiöst namn)"
+  },
+  {
+    "word": "Nasoréer",
+    "label": "Nasoréer (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Mandeism",
+    "link": "../ars-sacra/mandeism.md#mandeism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Nasoréer (religiöst namn)"
+  },
+  {
+    "word": "Sabier",
+    "label": "Sabier (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Mandeism",
+    "link": "../ars-sacra/mandeism.md#mandeism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Sabier (religiöst namn)"
+  },
+  {
+    "word": "Hayyi Rabbi",
+    "label": "Hayyi Rabbi (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Det stora Livet och Manda d-Haiyi",
+    "link": "../ars-sacra/mandeism.md#det-stora-livet-och-manda-d-haiyi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Hayyi Rabbi (religiöst namn)"
+  },
+  {
+    "word": "Manda d-Haiyi",
+    "label": "Manda d-Haiyi (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Det stora Livet och Manda d-Haiyi",
+    "link": "../ars-sacra/mandeism.md#det-stora-livet-och-manda-d-haiyi",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Manda d-Haiyi (religiöst namn)"
+  },
+  {
+    "word": "Johannes döparen",
+    "label": "Johannes döparen (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Mandeism",
+    "link": "../ars-sacra/mandeism.md#mandeism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Johannes döparen (religiöst namn)"
+  },
+  {
+    "word": "Mani",
+    "label": "Mani (religiöst namn)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Storhetens Fader och Mani",
+    "link": "../ars-sacra/manikeism.md#storhetens-fader-och-mani",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mani (religiöst namn)"
+  },
+  {
+    "word": "Storhetens Fader",
+    "label": "Storhetens Fader (religiöst namn)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Storhetens Fader och Mani",
+    "link": "../ars-sacra/manikeism.md#storhetens-fader-och-mani",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Storhetens Fader (religiöst namn)"
+  },
+  {
+    "word": "Chaak",
+    "label": "Chaak (religiöst namn)",
+    "register": "namn",
+    "file": "mayatro.md",
+    "heading": "Mayatro",
+    "link": "../ars-sacra/mayatro.md#mayatro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Chaak (religiöst namn)"
+  },
+  {
+    "word": "Brage",
+    "label": "Brage (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Brage (religiöst namn)"
+  },
+  {
+    "word": "Siv",
+    "label": "Siv (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Siv (religiöst namn)"
+  },
+  {
+    "word": "Fenrisulven",
+    "label": "Fenrisulven (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tyr",
+    "link": "../ars-sacra/nordisk-tro.md#tyr",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Fenrisulven (religiöst namn)"
+  },
+  {
+    "word": "Valhall",
+    "label": "Valhall (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Oden",
+    "link": "../ars-sacra/nordisk-tro.md#oden",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Valhall (annan värld)"
+  },
+  {
+    "word": "Forn sed",
+    "label": "Forn sed (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Nordisk tro",
+    "link": "../ars-sacra/nordisk-tro.md#nordisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Forn sed (religiöst namn)"
+  },
+  {
+    "word": "Asar",
+    "label": "Asar (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Nordisk tro",
+    "link": "../ars-sacra/nordisk-tro.md#nordisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Asar (religiöst namn)"
+  },
+  {
+    "word": "Vaner",
+    "label": "Vaner (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Nordisk tro",
+    "link": "../ars-sacra/nordisk-tro.md#nordisk-tro",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Vaner (religiöst namn)"
+  },
+  {
+    "word": "Óðinn",
+    "label": "Óðinn (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Oden",
+    "link": "../ars-sacra/nordisk-tro.md#oden",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Óðinn (religiöst namn)"
+  },
+  {
+    "word": "Þórr",
+    "label": "Þórr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tor",
+    "link": "../ars-sacra/nordisk-tro.md#tor",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Þórr (religiöst namn)"
+  },
+  {
+    "word": "Freyr",
+    "label": "Freyr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Frej",
+    "link": "../ars-sacra/nordisk-tro.md#frej",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Freyr (religiöst namn)"
+  },
+  {
+    "word": "Freyja",
+    "label": "Freyja (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Freja",
+    "link": "../ars-sacra/nordisk-tro.md#freja",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Freyja (religiöst namn)"
+  },
+  {
+    "word": "Njörðr",
+    "label": "Njörðr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Njord",
+    "link": "../ars-sacra/nordisk-tro.md#njord",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Njörðr (religiöst namn)"
+  },
+  {
+    "word": "Týr",
+    "label": "Týr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tyr",
+    "link": "../ars-sacra/nordisk-tro.md#tyr",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Týr (religiöst namn)"
+  },
+  {
+    "word": "Baldr",
+    "label": "Baldr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Balder",
+    "link": "../ars-sacra/nordisk-tro.md#balder",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Baldr (religiöst namn)"
+  },
+  {
+    "word": "Heimdallr",
+    "label": "Heimdallr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Heimdall",
+    "link": "../ars-sacra/nordisk-tro.md#heimdall",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Heimdallr (religiöst namn)"
+  },
+  {
+    "word": "Loki",
+    "label": "Loki (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Loke",
+    "link": "../ars-sacra/nordisk-tro.md#loke",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Loki (religiöst namn)"
+  },
+  {
+    "word": "Skaði",
+    "label": "Skaði (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Skaði (religiöst namn)"
+  },
+  {
+    "word": "Ullr",
+    "label": "Ullr (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ullr (religiöst namn)"
+  },
+  {
+    "word": "Iðunn",
+    "label": "Iðunn (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Iðunn (religiöst namn)"
+  },
+  {
+    "word": "Mjölner",
+    "label": "Mjölner (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Tor",
+    "link": "../ars-sacra/nordisk-tro.md#tor",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mjölner (religiöst namn)"
+  },
+  {
+    "word": "Brisingamen",
+    "label": "Brisingamen (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Freja",
+    "link": "../ars-sacra/nordisk-tro.md#freja",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Brisingamen (religiöst namn)"
+  },
+  {
+    "word": "Folkvang",
+    "label": "Folkvang (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Freja",
+    "link": "../ars-sacra/nordisk-tro.md#freja",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Folkvang (religiöst namn)"
+  },
+  {
+    "word": "Ymer",
+    "label": "Ymer (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/nordisk-tro.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ymer (religiöst namn)"
+  },
+  {
+    "word": "Yggdrasil",
+    "label": "Yggdrasil (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/nordisk-tro.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Yggdrasil (religiöst namn)"
+  },
+  {
+    "word": "Ragnarök",
+    "label": "Ragnarök (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/nordisk-tro.md#världens-uppkomst",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ragnarök (religiöst namn)"
+  },
+  {
+    "word": "Skade",
+    "label": "Skade (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Njord",
+    "link": "../ars-sacra/nordisk-tro.md#njord",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Skade (religiöst namn)"
+  },
+  {
+    "word": "Ull",
+    "label": "Ull (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ull (religiöst namn)"
+  },
+  {
+    "word": "Idun",
+    "label": "Idun (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Skade, Ull och Idun",
+    "link": "../ars-sacra/nordisk-tro.md#skade-ull-och-idun",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Idun (religiöst namn)"
+  },
+  {
+    "word": "Ranginui",
+    "label": "Ranginui (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Ranginui och Papatūānuku",
+    "link": "../ars-sacra/polynesisk-tro.md#ranginui-och-papatūānuku",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ranginui (religiöst namn)"
+  },
+  {
+    "word": "Papatūānuku",
+    "label": "Papatūānuku (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Ranginui och Papatūānuku",
+    "link": "../ars-sacra/polynesisk-tro.md#ranginui-och-papatūānuku",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Papatūānuku (religiöst namn)"
+  },
+  {
+    "word": "Tāne",
+    "label": "Tāne (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tane",
+    "link": "../ars-sacra/polynesisk-tro.md#tane",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tāne (religiöst namn)"
+  },
+  {
+    "word": "Kāne",
+    "label": "Kāne (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tane",
+    "link": "../ars-sacra/polynesisk-tro.md#tane",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Kāne (religiöst namn)"
+  },
+  {
+    "word": "Tagaloa",
+    "label": "Tagaloa (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tangaroa",
+    "link": "../ars-sacra/polynesisk-tro.md#tangaroa",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Tagaloa (religiöst namn)"
+  },
+  {
+    "word": "Taʻaroa",
+    "label": "Taʻaroa (religiöst namn)",
+    "register": "namn",
+    "file": "polynesisk-tro.md",
+    "heading": "Tangaroa",
+    "link": "../ars-sacra/polynesisk-tro.md#tangaroa",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Taʻaroa (religiöst namn)"
+  },
+  {
+    "word": "Sáráhkká",
+    "label": "Sáráhkká (religiöst namn)",
+    "register": "namn",
+    "file": "samisk-tro.md",
+    "heading": "Sarakka",
+    "link": "../ars-sacra/samisk-tro.md#sarakka",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Sáráhkká (religiöst namn)"
+  },
+  {
+    "word": "Volos",
+    "label": "Volos (religiöst namn)",
+    "register": "namn",
+    "file": "slaviska-platskulter.md",
+    "heading": "Veles",
+    "link": "../ars-sacra/slaviska-platskulter.md#veles",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Volos (religiöst namn)"
+  },
+  {
+    "word": "Ezidiska",
+    "label": "Ezidiska (religiöst namn)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Yezidiska förbund kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#yezidiska-förbund-kring-lalish",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Ezidiska (religiöst namn)"
+  },
+  {
+    "word": "Dasini",
+    "label": "Dasini (religiöst namn)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Yezidiska förbund kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#yezidiska-förbund-kring-lalish",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Dasini (religiöst namn)"
+  },
+  {
+    "word": "Lalish",
+    "label": "Lalish (religiöst namn)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Yezidiska förbund kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#yezidiska-förbund-kring-lalish",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Lalish (religiöst namn)"
+  },
+  {
+    "word": "Adi",
+    "label": "Adi (religiöst namn)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Yezidiska förbund kring Lalish",
+    "link": "../ars-sacra/yezidiska-forbund.md#yezidiska-förbund-kring-lalish",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Adi (religiöst namn)"
+  },
+  {
+    "word": "Orishanla",
+    "label": "Orishanla (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Obatala",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#obatala",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Orishanla (religiöst namn)"
+  },
+  {
+    "word": "Ifa",
+    "label": "Ifa (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Orunmila",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#orunmila",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ifa (religiöst namn)"
+  },
+  {
+    "word": "Ohrmazd",
+    "label": "Ohrmazd (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Ahura Mazda",
+    "link": "../ars-sacra/zoroastrism.md#ahura-mazda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ohrmazd (religiöst namn)"
+  },
+  {
+    "word": "Mihr",
+    "label": "Mihr (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Mithra",
+    "link": "../ars-sacra/zoroastrism.md#mithra",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Mihr (religiöst namn)"
+  },
+  {
+    "word": "Angra Mainyu",
+    "label": "Angra Mainyu (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Ahura Mazda",
+    "link": "../ars-sacra/zoroastrism.md#ahura-mazda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Angra Mainyu (religiöst namn)"
+  },
+  {
+    "word": "Ahriman",
+    "label": "Ahriman (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Ahura Mazda",
+    "link": "../ars-sacra/zoroastrism.md#ahura-mazda",
+    "description": "Gestalt, betydelse och religiöst sammanhang",
+    "actual_label": "Ahriman (religiöst namn)"
+  },
+  {
+    "word": "Zarathustra",
+    "label": "Zarathustra (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Zoroastrism",
+    "link": "../ars-sacra/zoroastrism.md#zoroastrism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Zarathustra (religiöst namn)"
+  },
+  {
+    "word": "Mazdadyrkan",
+    "label": "Mazdadyrkan (religiöst namn)",
+    "register": "namn",
+    "file": "zoroastrism.md",
+    "heading": "Zoroastrism",
+    "link": "../ars-sacra/zoroastrism.md#zoroastrism",
+    "description": "Namnbruk, lära, riter och regionala skillnader",
+    "actual_label": "Mazdadyrkan (religiöst namn)"
+  },
+  {
+    "word": "Tillbedjan",
+    "label": "Tillbedjan",
+    "register": "termer",
+    "file": "inledning.md",
+    "heading": "Tillbedjan, vördnad och bistånd",
+    "link": "../ars-sacra/inledning.md#tillbedjan-vördnad-och-bistånd",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Tillbedjan"
+  },
+  {
+    "word": "Vördnad",
+    "label": "Vördnad",
+    "register": "termer",
+    "file": "inledning.md",
+    "heading": "Tillbedjan, vördnad och bistånd",
+    "link": "../ars-sacra/inledning.md#tillbedjan-vördnad-och-bistånd",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Vördnad"
+  },
+  {
+    "word": "Vinaya",
+    "label": "Vinaya",
+    "register": "termer",
+    "file": "buddhism.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/buddhism.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Vinaya"
+  },
+  {
+    "word": "Bhikkhu",
+    "label": "Bhikkhu",
+    "register": "termer",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Bhikkhu"
+  },
+  {
+    "word": "Bhikshu",
+    "label": "Bhikshu",
+    "register": "termer",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Bhikshu"
+  },
+  {
+    "word": "Lama",
+    "label": "Lama",
+    "register": "termer",
+    "file": "buddhism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/buddhism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Lama"
+  },
+  {
+    "word": "Bodhisattva",
+    "label": "Bodhisattva",
+    "register": "termer",
+    "file": "buddhism.md",
+    "heading": "Avalokiteshvara",
+    "link": "../ars-sacra/buddhism.md#avalokiteshvara",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Bodhisattva"
+  },
+  {
+    "word": "Dharma",
+    "label": "Dharma",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Levnadsregler och förpliktelser",
+    "link": "../ars-sacra/hinduism.md#levnadsregler-och-förpliktelser",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Dharma"
+  },
+  {
+    "word": "Avatar",
+    "label": "Avatar",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Vishnu",
+    "link": "../ars-sacra/hinduism.md#vishnu",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Avatar"
+  },
+  {
+    "word": "Linga",
+    "label": "Linga",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Shiva",
+    "link": "../ars-sacra/hinduism.md#shiva",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Linga"
+  },
+  {
+    "word": "Brahman",
+    "label": "Brahman",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Brahma",
+    "link": "../ars-sacra/hinduism.md#brahma",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Brahman"
+  },
+  {
+    "word": "Puja",
+    "label": "Puja",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Puja"
+  },
+  {
+    "word": "Darshan",
+    "label": "Darshan",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Darshan"
+  },
+  {
+    "word": "Guru",
+    "label": "Guru",
+    "register": "termer",
+    "file": "hinduism.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/hinduism.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Guru"
+  },
+  {
+    "word": "Tirthankara",
+    "label": "Tirthankara",
+    "register": "termer",
+    "file": "jainism.md",
+    "heading": "Parshvanatha",
+    "link": "../ars-sacra/jainism.md#parshvanatha",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Tirthankara"
+  },
+  {
+    "word": "Sharia",
+    "label": "Sharia",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/islam.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Sharia"
+  },
+  {
+    "word": "Fiqh",
+    "label": "Fiqh",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/islam.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Fiqh"
+  },
+  {
+    "word": "Qadi",
+    "label": "Qadi",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/islam.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Qadi"
+  },
+  {
+    "word": "Mufti",
+    "label": "Mufti",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/islam.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Mufti"
+  },
+  {
+    "word": "Imam",
+    "label": "Imam",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/islam.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Imam"
+  },
+  {
+    "word": "Ulama",
+    "label": "Ulama",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/islam.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Ulama"
+  },
+  {
+    "word": "Shaykh",
+    "label": "Shaykh",
+    "register": "termer",
+    "file": "islam.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/islam.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Shaykh"
+  },
+  {
+    "word": "Halakha",
+    "label": "Halakha",
+    "register": "termer",
+    "file": "judendom.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Halakha"
+  },
+  {
+    "word": "Bet din",
+    "label": "Bet din",
+    "register": "termer",
+    "file": "judendom.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Bet din"
+  },
+  {
+    "word": "Herem",
+    "label": "Herem",
+    "register": "termer",
+    "file": "judendom.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Herem"
+  },
+  {
+    "word": "Rabbin",
+    "label": "Rabbin",
+    "register": "termer",
+    "file": "judendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/judendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Rabbin"
+  },
+  {
+    "word": "Kantor",
+    "label": "Kantor",
+    "register": "termer",
+    "file": "judendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/judendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Kantor"
+  },
+  {
+    "word": "Treenigheten",
+    "label": "Treenigheten",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Gud och Treenigheten",
+    "link": "../ars-sacra/kristendom.md#gud-och-treenigheten",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Treenigheten"
+  },
+  {
+    "word": "Bannlysning",
+    "label": "Bannlysning",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/kristendom.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Bannlysning"
+  },
+  {
+    "word": "Interdikt",
+    "label": "Interdikt",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Rätt, överträdelser och påföljder",
+    "link": "../ars-sacra/kristendom.md#rätt-överträdelser-och-påföljder",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Interdikt"
+  },
+  {
+    "word": "Diakon",
+    "label": "Diakon",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Diakon"
+  },
+  {
+    "word": "Präst",
+    "label": "Präst",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Präst"
+  },
+  {
+    "word": "Biskop",
+    "label": "Biskop",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Biskop"
+  },
+  {
+    "word": "Abbot",
+    "label": "Abbot",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Abbot"
+  },
+  {
+    "word": "Abbedissa",
+    "label": "Abbedissa",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Abbedissa"
+  },
+  {
+    "word": "Påve",
+    "label": "Påve",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Påve"
+  },
+  {
+    "word": "Patriark",
+    "label": "Patriark",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Patriark"
+  },
+  {
+    "word": "Dao",
+    "label": "Dao",
+    "register": "termer",
+    "file": "daoism.md",
+    "heading": "Daoism",
+    "link": "../ars-sacra/daoism.md#daoism",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Dao"
+  },
+  {
+    "word": "Yin",
+    "label": "Yin",
+    "register": "termer",
+    "file": "daoism.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/daoism.md#världens-uppkomst",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Yin"
+  },
+  {
+    "word": "Yang",
+    "label": "Yang",
+    "register": "termer",
+    "file": "daoism.md",
+    "heading": "Världens uppkomst",
+    "link": "../ars-sacra/daoism.md#världens-uppkomst",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Yang"
+  },
+  {
+    "word": "Daoshi",
+    "label": "Daoshi",
+    "register": "termer",
+    "file": "daoism.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/daoism.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Daoshi"
+  },
+  {
+    "word": "Uqqal",
+    "label": "Uqqal",
+    "register": "termer",
+    "file": "drusisk-tro.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/drusisk-tro.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Uqqal"
+  },
+  {
+    "word": "Sejte",
+    "label": "Sejte",
+    "register": "termer",
+    "file": "samisk-tro.md",
+    "heading": "Samisk tro",
+    "link": "../ars-sacra/samisk-tro.md#samisk-tro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Sejte"
+  },
+  {
+    "word": "Sieidi",
+    "label": "Sieidi",
+    "register": "termer",
+    "file": "samisk-tro.md",
+    "heading": "Samisk tro",
+    "link": "../ars-sacra/samisk-tro.md#samisk-tro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Sieidi"
+  },
+  {
+    "word": "Nåjd",
+    "label": "Nåjd",
+    "register": "termer",
+    "file": "samisk-tro.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/samisk-tro.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Nåjd"
+  },
+  {
+    "word": "Angakkuq",
+    "label": "Angakkuq",
+    "register": "termer",
+    "file": "inuitisk-tro.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/inuitisk-tro.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Angakkuq"
+  },
+  {
+    "word": "Huaca",
+    "label": "Huaca",
+    "register": "termer",
+    "file": "andinska-kulter.md",
+    "heading": "Andinska huacakulter",
+    "link": "../ars-sacra/andinska-kulter.md#andinska-huacakulter",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Huaca"
+  },
+  {
+    "word": "Wak’a",
+    "label": "Wak’a",
+    "register": "termer",
+    "file": "andinska-kulter.md",
+    "heading": "Andinska huacakulter",
+    "link": "../ars-sacra/andinska-kulter.md#andinska-huacakulter",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Wak’a"
+  },
+  {
+    "word": "Mudang",
+    "label": "Mudang",
+    "register": "termer",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Mudang"
+  },
+  {
+    "word": "Mu",
+    "label": "Mu",
+    "register": "termer",
+    "file": "koreanska-andetraditioner.md",
+    "heading": "Koreanska andetraditioner",
+    "link": "../ars-sacra/koreanska-andetraditioner.md#koreanska-andetraditioner",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Mu"
+  },
+  {
+    "word": "Razana",
+    "label": "Razana",
+    "register": "termer",
+    "file": "madagaskars-tro.md",
+    "heading": "Madagaskars förfäderstro",
+    "link": "../ars-sacra/madagaskars-tro.md#madagaskars-förfäderstro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Razana"
+  },
+  {
+    "word": "Fady",
+    "label": "Fady",
+    "register": "termer",
+    "file": "madagaskars-tro.md",
+    "heading": "Madagaskars förfäderstro",
+    "link": "../ars-sacra/madagaskars-tro.md#madagaskars-förfäderstro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Fady"
+  },
+  {
+    "word": "Tarmida",
+    "label": "Tarmida",
+    "register": "termer",
+    "file": "mandeism.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/mandeism.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Tarmida"
+  },
+  {
+    "word": "Utvalda",
+    "label": "Utvalda",
+    "register": "termer",
+    "file": "manikeism.md",
+    "heading": "Manikeism",
+    "link": "../ars-sacra/manikeism.md#manikeism",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Utvalda"
+  },
+  {
+    "word": "Hörare",
+    "label": "Hörare",
+    "register": "termer",
+    "file": "manikeism.md",
+    "heading": "Manikeism",
+    "link": "../ars-sacra/manikeism.md#manikeism",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Hörare"
+  },
+  {
+    "word": "Blot",
+    "label": "Blot",
+    "register": "termer",
+    "file": "nordisk-tro.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Blot"
+  },
+  {
+    "word": "Gode",
+    "label": "Gode",
+    "register": "termer",
+    "file": "nordisk-tro.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Gode"
+  },
+  {
+    "word": "Gydja",
+    "label": "Gydja",
+    "register": "termer",
+    "file": "nordisk-tro.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Gydja"
+  },
+  {
+    "word": "Völva",
+    "label": "Völva",
+    "register": "termer",
+    "file": "nordisk-tro.md",
+    "heading": "Riter, ämbeten och regionala skillnader",
+    "link": "../ars-sacra/nordisk-tro.md#riter-ämbeten-och-regionala-skillnader",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Völva"
+  },
+  {
+    "word": "Atua",
+    "label": "Atua",
+    "register": "termer",
+    "file": "polynesisk-tro.md",
+    "heading": "Polynesisk tro",
+    "link": "../ars-sacra/polynesisk-tro.md#polynesisk-tro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Atua"
+  },
+  {
+    "word": "Whakapapa",
+    "label": "Whakapapa",
+    "register": "termer",
+    "file": "polynesisk-tro.md",
+    "heading": "Polynesisk tro",
+    "link": "../ars-sacra/polynesisk-tro.md#polynesisk-tro",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Whakapapa"
+  },
+  {
+    "word": "Tapu",
+    "label": "Tapu",
+    "register": "termer",
+    "file": "polynesisk-tro.md",
+    "heading": "Levnadsregler och förpliktelser",
+    "link": "../ars-sacra/polynesisk-tro.md#levnadsregler-och-förpliktelser",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Tapu"
+  },
+  {
+    "word": "Mana",
+    "label": "Mana",
+    "register": "termer",
+    "file": "polynesisk-tro.md",
+    "heading": "Levnadsregler och förpliktelser",
+    "link": "../ars-sacra/polynesisk-tro.md#levnadsregler-och-förpliktelser",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Mana"
+  },
+  {
+    "word": "Tohunga",
+    "label": "Tohunga",
+    "register": "termer",
+    "file": "polynesisk-tro.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/polynesisk-tro.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Tohunga"
+  },
+  {
+    "word": "Jukurrpa",
+    "label": "Jukurrpa",
+    "register": "termer",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Söderlandets förfäderstraditioner",
+    "link": "../ars-sacra/soderlandets-traditioner.md#söderlandets-förfäderstraditioner",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Jukurrpa"
+  },
+  {
+    "word": "Tjukurpa",
+    "label": "Tjukurpa",
+    "register": "termer",
+    "file": "soderlandets-traditioner.md",
+    "heading": "Söderlandets förfäderstraditioner",
+    "link": "../ars-sacra/soderlandets-traditioner.md#söderlandets-förfäderstraditioner",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Tjukurpa"
+  },
+  {
+    "word": "Nat",
+    "label": "Nat",
+    "register": "termer",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Sydostasiatiska plats- och förfäderskulter",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#sydostasiatiska-plats--och-förfäderskulter",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Nat"
+  },
+  {
+    "word": "Phi",
+    "label": "Phi",
+    "register": "termer",
+    "file": "sydostasiatiska-platskulter.md",
+    "heading": "Sydostasiatiska plats- och förfäderskulter",
+    "link": "../ars-sacra/sydostasiatiska-platskulter.md#sydostasiatiska-plats--och-förfäderskulter",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Phi"
+  },
+  {
+    "word": "Kami",
+    "label": "Kami",
+    "register": "termer",
+    "file": "kami.md",
+    "heading": "Kamidyrkan",
+    "link": "../ars-sacra/kami.md#kamidyrkan",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Kami"
+  },
+  {
+    "word": "Miko",
+    "label": "Miko",
+    "register": "termer",
+    "file": "kami.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/kami.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Miko"
+  },
+  {
+    "word": "Orisha",
+    "label": "Orisha",
+    "register": "termer",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Yorubiska orishakulter",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#yorubiska-orishakulter",
+    "description": "Betydelse och religiöst sammanhang",
+    "actual_label": "Orisha"
+  },
+  {
+    "word": "Babalawo",
+    "label": "Babalawo",
+    "register": "termer",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Babalawo"
+  },
+  {
+    "word": "Shejk",
+    "label": "Shejk",
+    "register": "termer",
+    "file": "yezidiska-forbund.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/yezidiska-forbund.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Shejk"
+  },
+  {
+    "word": "Pir",
+    "label": "Pir",
+    "register": "termer",
+    "file": "yezidiska-forbund.md",
+    "heading": "Människor med särställning",
+    "link": "../ars-sacra/yezidiska-forbund.md#människor-med-särställning",
+    "description": "Ämbete, uppgift och regional användning",
+    "actual_label": "Pir"
+  },
+  {
+    "word": "Gud",
+    "label": "Gud (religiöst namn)",
+    "actual_label": "Gud (gud)",
+    "register": "namn",
+    "file": "yezidiska-forbund.md",
+    "heading": "Heliga gestalter",
+    "link": "../ars-sacra/yezidiska-forbund.md#heliga-gestalter",
+    "description": "Skapare och heliga förmedlare i yezidiska förbund"
+  },
+  {
+    "word": "Ahti",
+    "label": "Ahti (gud)",
+    "actual_label": "Ahti (gud)",
+    "register": "namn",
+    "file": "finsk-karelsk-tro.md",
+    "heading": "Ahti",
+    "link": "../ars-sacra/finsk-karelsk-tro.md#ahti",
+    "description": "Gestalt, historia och religiös roll"
+  },
+  {
+    "word": "Henrik",
+    "label": "Henrik (helgon)",
+    "actual_label": "Henrik (helgon)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Henrik",
+    "link": "../ars-sacra/kristendom.md#henrik",
+    "description": "Gestalt, historia och religiös roll"
+  },
+  {
+    "word": "Armeniska kyrkan",
+    "label": "Armeniska kyrkan (religion)",
+    "actual_label": "Armeniska kyrkan (religion)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Kyrkogemenskap och regionala skillnader"
+  },
+  {
+    "word": "Nubisk kristendom",
+    "label": "Nubisk kristendom (religion)",
+    "actual_label": "Nubisk kristendom (religion)",
+    "register": "namn",
+    "file": "kristendom.md",
+    "heading": "Ämbeten och regionala skillnader",
+    "link": "../ars-sacra/kristendom.md#ämbeten-och-regionala-skillnader",
+    "description": "Nilens kyrkor i den kristna världen"
+  },
+  {
+    "word": "Gudinnan",
+    "label": "Gudinnan (gud)",
+    "actual_label": "Gudinnan (gud)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Devi, Parvati, Durga och Kali",
+    "link": "../ars-sacra/hinduism.md#devi-parvati-durga-och-kali",
+    "description": "Devi och gudinnans former"
+  },
+  {
+    "word": "Maitreya",
+    "label": "Maitreya (religiöst namn)",
+    "actual_label": "Maitreya (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Maitreya och lokala väktare",
+    "link": "../ars-sacra/buddhism.md#maitreya-och-lokala-väktare",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Devi",
+    "label": "Devi (religiöst namn)",
+    "actual_label": "Devi (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Devi, Parvati, Durga och Kali",
+    "link": "../ars-sacra/hinduism.md#devi-parvati-durga-och-kali",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Ganesha",
+    "label": "Ganesha (religiöst namn)",
+    "actual_label": "Ganesha (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Ganesha och Skanda",
+    "link": "../ars-sacra/hinduism.md#ganesha-och-skanda",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Skanda",
+    "label": "Skanda (religiöst namn)",
+    "actual_label": "Skanda (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Ganesha och Skanda",
+    "link": "../ars-sacra/hinduism.md#ganesha-och-skanda",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Krishna",
+    "label": "Krishna (religiöst namn)",
+    "actual_label": "Krishna (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Krishna, Rama och Hanuman",
+    "link": "../ars-sacra/hinduism.md#krishna-rama-och-hanuman",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Hanuman",
+    "label": "Hanuman (religiöst namn)",
+    "actual_label": "Hanuman (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Krishna, Rama och Hanuman",
+    "link": "../ars-sacra/hinduism.md#krishna-rama-och-hanuman",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Surya",
+    "label": "Surya (religiöst namn)",
+    "actual_label": "Surya (religiöst namn)",
+    "register": "namn",
+    "file": "hinduism.md",
+    "heading": "Surya och lokala gudomar",
+    "link": "../ars-sacra/hinduism.md#surya-och-lokala-gudomar",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Det stora Livet",
+    "label": "Det stora Livet (religiöst namn)",
+    "actual_label": "Det stora Livet (religiöst namn)",
+    "register": "namn",
+    "file": "mandeism.md",
+    "heading": "Det stora Livet och Manda d-Haiyi",
+    "link": "../ars-sacra/mandeism.md#det-stora-livet-och-manda-d-haiyi",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "De tre rena",
+    "label": "De tre rena (religiöst namn)",
+    "actual_label": "De tre rena (religiöst namn)",
+    "register": "namn",
+    "file": "daoism.md",
+    "heading": "Laozi",
+    "link": "../ars-sacra/daoism.md#laozi",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Buddhas lära",
+    "label": "Buddhas lära (religiöst namn)",
+    "actual_label": "Buddhas lära (religiöst namn)",
+    "register": "namn",
+    "file": "buddhism.md",
+    "heading": "Buddhism",
+    "link": "../ars-sacra/buddhism.md#buddhism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Judisk tro",
+    "label": "Judisk tro (religiöst namn)",
+    "actual_label": "Judisk tro (religiöst namn)",
+    "register": "namn",
+    "file": "judendom.md",
+    "heading": "Judendom",
+    "link": "../ars-sacra/judendom.md#judendom",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Jainisk tro",
+    "label": "Jainisk tro (religiöst namn)",
+    "actual_label": "Jainisk tro (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Jainisk väg",
+    "label": "Jainisk väg (religiöst namn)",
+    "actual_label": "Jainisk väg (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Jinornas lära",
+    "label": "Jinornas lära (religiöst namn)",
+    "actual_label": "Jinornas lära (religiöst namn)",
+    "register": "namn",
+    "file": "jainism.md",
+    "heading": "Jainism",
+    "link": "../ars-sacra/jainism.md#jainism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "De gamla gudarnas sed",
+    "label": "De gamla gudarnas sed (religiöst namn)",
+    "actual_label": "De gamla gudarnas sed (religiöst namn)",
+    "register": "namn",
+    "file": "nordisk-tro.md",
+    "heading": "Nordisk tro",
+    "link": "../ars-sacra/nordisk-tro.md#nordisk-tro",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Sufiska vägar",
+    "label": "Sufiska vägar (religiöst namn)",
+    "actual_label": "Sufiska vägar (religiöst namn)",
+    "register": "namn",
+    "file": "islam.md",
+    "heading": "Islam",
+    "link": "../ars-sacra/islam.md#islam",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Manis lära",
+    "label": "Manis lära (religiöst namn)",
+    "actual_label": "Manis lära (religiöst namn)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Manikeism",
+    "link": "../ars-sacra/manikeism.md#manikeism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Ljusets lära",
+    "label": "Ljusets lära (religiöst namn)",
+    "actual_label": "Ljusets lära (religiöst namn)",
+    "register": "namn",
+    "file": "manikeism.md",
+    "heading": "Manikeism",
+    "link": "../ars-sacra/manikeism.md#manikeism",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Orishakulter",
+    "label": "Orishakulter (religiöst namn)",
+    "actual_label": "Orishakulter (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Yorubiska orishakulter",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#yorubiska-orishakulter",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Yorubisk tro",
+    "label": "Yorubisk tro (religiöst namn)",
+    "actual_label": "Yorubisk tro (religiöst namn)",
+    "register": "namn",
+    "file": "yorubiska-orishakulter.md",
+    "heading": "Yorubiska orishakulter",
+    "link": "../ars-sacra/yorubiska-orishakulter.md#yorubiska-orishakulter",
+    "description": "Namnbruk och religiös betydelse"
+  },
+  {
+    "word": "Helgon",
+    "label": "Helgon",
+    "actual_label": "Helgon",
+    "register": "termer",
+    "file": "kristendom.md",
+    "heading": "Helgonen",
+    "link": "../ars-sacra/kristendom.md#helgonen",
+    "description": "Vördnad, förbön och helgonens olika roller"
+  }
+]

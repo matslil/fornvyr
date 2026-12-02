@@ -61,6 +61,59 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/ars-magica-de-creaturis/djavulen
 
 .. toctree::
+   :caption: Ars Sacra
+   :maxdepth: 1
+
+   story/bocker/ars-sacra/inledning
+   story/bocker/ars-sacra/religioner
+   story/bocker/ars-sacra/afrikanska-skogsforbund
+   story/bocker/ars-sacra/amazonas-forbund
+   story/bocker/ars-sacra/andinska-kulter
+   story/bocker/ars-sacra/annwn-och-sid
+   story/bocker/ars-sacra/baltisk-tro
+   story/bocker/ars-sacra/buddhism
+   story/bocker/ars-sacra/bon
+   story/bocker/ars-sacra/chimu
+   story/bocker/ars-sacra/daoism
+   story/bocker/ars-sacra/drusisk-tro
+   story/bocker/ars-sacra/finsk-karelsk-tro
+   story/bocker/ars-sacra/hinduism
+   story/bocker/ars-sacra/igbo-jordforbund
+   story/bocker/ars-sacra/inuitisk-tro
+   story/bocker/ars-sacra/islam
+   story/bocker/ars-sacra/jainism
+   story/bocker/ars-sacra/judendom
+   story/bocker/ars-sacra/kami
+   story/bocker/ars-sacra/kinesiska-hushallskulter
+   story/bocker/ars-sacra/konfuciansk-rit
+   story/bocker/ars-sacra/koreanska-andetraditioner
+   story/bocker/ars-sacra/kristendom
+   story/bocker/ars-sacra/madagaskars-tro
+   story/bocker/ars-sacra/mandeism
+   story/bocker/ars-sacra/mande-forbund
+   story/bocker/ars-sacra/manikeism
+   story/bocker/ars-sacra/mayatro
+   story/bocker/ars-sacra/mesoamerikanska-hoglandskulter
+   story/bocker/ars-sacra/mississippiska-traditioner
+   story/bocker/ars-sacra/nordisk-tro
+   story/bocker/ars-sacra/nordvastkustens-forbund
+   story/bocker/ars-sacra/polynesisk-tro
+   story/bocker/ars-sacra/pueblotraditioner
+   story/bocker/ars-sacra/samisk-tro
+   story/bocker/ars-sacra/slaviska-platskulter
+   story/bocker/ars-sacra/sydliga-bergsforbund
+   story/bocker/ars-sacra/sydostasiatiska-platskulter
+   story/bocker/ars-sacra/soderlandets-traditioner
+   story/bocker/ars-sacra/sodra-afrikas-forbund
+   story/bocker/ars-sacra/tengri
+   story/bocker/ars-sacra/yezidiska-forbund
+   story/bocker/ars-sacra/yorubiska-orishakulter
+   story/bocker/ars-sacra/zoroastrism
+   story/bocker/ars-sacra/ohavets-lokala-forbund
+   story/bocker/ars-sacra/ostafrikanska-platsforbund
+   story/bocker/ars-sacra/traditioner
+
+.. toctree::
    :caption: Ars Narrandi
    :maxdepth: 1
 
@@ -196,12 +249,6 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/scientia-stirpium/valkyrior
    story/bocker/scientia-stirpium/demoner
    story/bocker/scientia-stirpium/djavlar
-
-.. toctree::
-   :caption: Scientia Religionum
-   :maxdepth: 1
-
-   story/bocker/scientia-religionum/traditioner
 
 .. toctree::
    :caption: Scientia Creaturarum

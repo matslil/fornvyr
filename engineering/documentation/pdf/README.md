@@ -12,7 +12,7 @@ Varje PDF innehåller omslag, titelblad, egen innehållsförteckning med sidnumm
 
 ## Miljö och installation
 
-Linux är den verifierade plattformen. Det behövs Python 3.14 med venv, GNU Make, Node.js med npm, `xmllint` och `jq`, Popplers `pdfinfo`, samt Pango/Fontconfig och Chromiums systembibliotek. Systemets Noto-typsnitt rekommenderas för tecken utanför Gentium Plus. På en ny Ubuntu-maskin finns XML-kommandot i `libxml2-utils`; följ [WeasyPrints installationsanvisning](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html) för systembiblioteken och [Playwrights anvisning](https://playwright.dev/docs/browsers#install-system-dependencies) för Chromium.
+Linux är den verifierade plattformen. Det behövs Python 3.14 med venv, GNU Make, Node.js med npm, `xmllint` och `jq`, Popplers `pdfinfo`, ImageMagick 7 (`magick`) för Ars Sacras bildexport, samt Pango/Fontconfig och Chromiums systembibliotek. Systemets Noto-typsnitt rekommenderas för tecken utanför Gentium Plus. På en ny Ubuntu-maskin finns XML-kommandot i `libxml2-utils`; följ [WeasyPrints installationsanvisning](https://doc.courtbouillon.org/weasyprint/stable/first_steps.html) för systembiblioteken och [Playwrights anvisning](https://playwright.dev/docs/browsers#install-system-dependencies) för Chromium.
 
 Första bygget installerar de låsta PDF-paketen i `.venv-pdf`, Playwright enligt `package-lock.json` och den tillhörande Chromium-versionen. Hämtningar och webbläsarcache ligger under repots `tmp/`; npm-moduler ligger i denna katalogs ignorerade `node_modules/`. Installation av systempaket ingår inte automatiskt. Efter installationen använder själva bokrenderingen endast lokala bilder och typsnitt.
 
@@ -22,7 +22,7 @@ PDF-byggen körs seriellt eftersom de delar Sphinx mellanformat och cache. Förs
 
 Layouten är ljus A4 med en spalt, 11 punkters Gentium Plus, gotiska kapitelrubriker, sidnummer och boktitel i sidhuvudet. Breda tabeller får mindre text, fasta kolumnbredder och upprepade tabellhuvuden. Omslagsbilden fyller hela A4-sidan utan marginal. Proportionerna bevaras med centrerad beskärning; bildens ytterkanter kan därför beskäras. Kapitel börjar på ny sida utan obligatoriska blanka vänstersidor. Det passar både skärmläsning och vanlig utskrift; det är inte en tryckerileverans med utfall, CMYK och bokbinderimarginaler.
 
-Innehållsförteckningen visar kapitel och närmaste underrubriker. De tre porträttböckerna visar endast kapitel/arter för att undvika mycket långa listor med upprepade porträttrubriker; underrubrikerna finns fortfarande som PDF-bokmärken.
+Innehållsförteckningen visar kapitel och närmaste underrubriker. De tre porträttböckerna och Ars Sacra visar endast kapitel/arter för att undvika mycket långa listor med upprepade porträttrubriker; underrubrikerna finns fortfarande som PDF-bokmärken.
 
 Hänvisningar till boktext får boktitel och sidnummer även i löptext och register, exempelvis ”Ars Magica, s. 12”. Sidnumren följer PDF-filens sidordning, inklusive omslaget. Inom samma bok finns också interna länkar. Mellan böcker öppnar klickbara länkar kapitlets källtext på GitHub, som tidigare. Tryckta bok- och sidangivelser kräver inga klick eller internet.
 
@@ -36,6 +36,7 @@ Länkar till SVG-kartans förstoring och externa webbplatser kräver fortfarande
 - Titlar, undertitlar och omslag hämtas från befintliga `templates/books.html`. Make hittar bokmålen från omslagsfilerna under `story/bocker/*/*.webp`. Vid ny bok måste dessa befintliga metadata, omslag och `index.rst` stämma överens.
 - `templates/page.html` är en Jinja-publiceringsmall. Den anpassar Sphinx 8.2.3:s dokumentgränser och lokala ankare. Vid Sphinx/MyST-uppgradering måste innehållsurval, alla ankare och korshänvisningar kontrolleras på nytt.
 - `static/pdf.css` styr sidformat, sidbrytningar och typografi. Det påverkar inte HTML-webbplatsens mörka tema.
+- Ars Sacras WebP-bilder exporteras till JPEG med kvalitet 88 i `_build/pdf-images/ars-sacra/` genom ImageMagicks standardkommando. WeasyPrint konverterar annars WebP till förlustfritt PNG, vilket gjorde religionsbokens första prov cirka 302 MiB stort. Webbens original ändras inte. Exporterna är härledda byggfiler och skall inte checkas in.
 - Kartbilderna i `_build/pdf-maps/` exporteras av Playwrights standardkommando från originalets namngivna SVG-vyer. `xmllint` hämtar respektive `viewBox`; inga utsnittskoordinater kopieras till PDF-mallen. Webbläsaren tillämpar också originalets lagerregler för lägesmarkeringar och kartnyckel. Exportbilderna skall aldrig redigeras eller checkas in.
 - Om ett nytt kartblad bäddas in i en bok, lägg dess vy-ID i `PDF_MAP_VIEWS` i `pdf.mk`. En saknad export, saknad bild eller trasig intern PDF-hänvisning skall ge byggfel, inte en tyst ofullständig PDF.
 

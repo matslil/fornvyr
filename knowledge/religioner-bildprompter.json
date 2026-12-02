@@ -1,0 +1,914 @@
+{
+  "tool": "image_gen.imagegen",
+  "mode": "built-in",
+  "date": "2026-12-02",
+  "style": "Use case: illustration-story. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+  "portraits": [
+    {
+      "file": "story/bocker/ars-sacra/bilder/gud.webp",
+      "name": "Gud",
+      "subject": "Symbolic aniconic representation of the transcendent one God: radiant white gold light beyond a dark star pierced medieval firmament above the earth, absolutely no human figure, face or body, no writing",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic aniconic representation of the transcendent one God: radiant white gold light beyond a dark star pierced medieval firmament above the earth, absolutely no human figure, face or body, no writing. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/kristus.webp",
+      "name": "Jesus Kristus",
+      "subject": "Jesus Christ as medieval Byzantine Pantocrator, bearded compassionate adult man with dark hair, simple red and blue robes, cross halo, holding a closed gospel and blessing, solemn painted devotional portrait",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Jesus Christ as medieval Byzantine Pantocrator, bearded compassionate adult man with dark hair, simple red and blue robes, cross halo, holding a closed gospel and blessing, solemn painted devotional portrait. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/maria.webp",
+      "name": "Maria",
+      "subject": "Virgin Mary as medieval Mother of God, seated with infant Jesus, deep blue mantle and red gown, restrained gold halos, maternal serious expression, medieval devotional painting",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Virgin Mary as medieval Mother of God, seated with infant Jesus, deep blue mantle and red gown, restrained gold halos, maternal serious expression, medieval devotional painting. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mikael.webp",
+      "name": "Mikael",
+      "subject": "Archangel Michael in medieval mail with wings, a sword lowered and balance scales, defending a threshold of light, no modern plate armor",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Archangel Michael in medieval mail with wings, a sword lowered and balance scales, defending a threshold of light, no modern plate armor. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/oden.webp",
+      "name": "Oden",
+      "subject": "Odin as old one eyed Norse wanderer, broad hat, dark blue cloak, wooden spear, two ravens, northern woodland, thoughtful unsettling gaze, no horned helmet",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Odin as old one eyed Norse wanderer, broad hat, dark blue cloak, wooden spear, two ravens, northern woodland, thoughtful unsettling gaze, no horned helmet. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tor.webp",
+      "name": "Tor",
+      "subject": "Thor as red bearded strong Norse protector, medieval wool tunic, small iron hammer in hand, thunderclouds and oak, resolute warm face, no superhero costume no horned helmet",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Thor as red bearded strong Norse protector, medieval wool tunic, small iron hammer in hand, thunderclouds and oak, resolute warm face, no superhero costume no horned helmet. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/frej.webp",
+      "name": "Frej",
+      "subject": "Freyr as dignified youthful Norse fertility god, simple wool mantle, golden boar beside him, ripe barley and peaceful Nordic farm, no horned helmet",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Freyr as dignified youthful Norse fertility god, simple wool mantle, golden boar beside him, ripe barley and peaceful Nordic farm, no horned helmet. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/freja.webp",
+      "name": "Freja",
+      "subject": "Freyja as self possessed Norse goddess wearing an ornate gold necklace and falcon feather cloak, two cats at her feet, northern meadow at dusk, dignified medieval clothing",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Freyja as self possessed Norse goddess wearing an ornate gold necklace and falcon feather cloak, two cats at her feet, northern meadow at dusk, dignified medieval clothing. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/shiva.webp",
+      "name": "Shiva",
+      "subject": "Shiva seated in mountain meditation, ash pale skin, matted hair with crescent moon, third eye, trident beside him, snake at neck, Indian medieval devotional painting, no text",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Shiva seated in mountain meditation, ash pale skin, matted hair with crescent moon, third eye, trident beside him, snake at neck, Indian medieval devotional painting, no text. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/vishnu.webp",
+      "name": "Vishnu",
+      "subject": "Vishnu as serene blue skinned crowned divine protector, exactly four arms holding conch discus mace lotus, frontal standing medieval Indian devotional portrait, rich gold ornaments",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Vishnu as serene blue skinned crowned divine protector, exactly four arms holding conch discus mace lotus, frontal standing medieval Indian devotional portrait, rich gold ornaments. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/devi.webp",
+      "name": "Devi",
+      "subject": "Durga as sovereign mother goddess with eight arms bearing weapons and a lotus, seated on a lion, dignified fierce protective face, medieval Indian devotional illustration, no blood",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Durga as sovereign mother goddess with eight arms bearing weapons and a lotus, seated on a lion, dignified fierce protective face, medieval Indian devotional illustration, no blood. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ganesha.webp",
+      "name": "Ganesha",
+      "subject": "Ganesha elephant headed generous god, pot belly, broken tusk, exactly four arms, bowl of sweets and lotus, small mouse beside him, medieval Indian devotional painting",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ganesha elephant headed generous god, pot belly, broken tusk, exactly four arms, bowl of sweets and lotus, small mouse beside him, medieval Indian devotional painting. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/buddha.webp",
+      "name": "Buddha Shakyamuni",
+      "subject": "Buddha Shakyamuni seated beneath bodhi tree, saffron monastic robe, curled hair ushnisha elongated earlobes, right hand touches earth, serene medieval Buddhist devotional portrait",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Buddha Shakyamuni seated beneath bodhi tree, saffron monastic robe, curled hair ushnisha elongated earlobes, right hand touches earth, serene medieval Buddhist devotional portrait. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/avalokiteshvara.webp",
+      "name": "Avalokiteshvara",
+      "subject": "Avalokiteshvara bodhisattva of compassion, medieval Nepalese devotional style, graceful crowned figure exactly two arms, white lotus in hand, compassionate gaze, jeweled ornaments",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Avalokiteshvara bodhisattva of compassion, medieval Nepalese devotional style, graceful crowned figure exactly two arms, white lotus in hand, compassionate gaze, jeweled ornaments. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/amitabha.webp",
+      "name": "Amitabha",
+      "subject": "Amitabha Buddha, ruby red body, simple monastic robe, seated meditation on lotus in a tranquil luminous western paradise, medieval Tibetan Buddhist painted style",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Amitabha Buddha, ruby red body, simple monastic robe, seated meditation on lotus in a tranquil luminous western paradise, medieval Tibetan Buddhist painted style. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tara.webp",
+      "name": "Tara",
+      "subject": "Green Tara, graceful green skinned female bodhisattva seated on lotus with right foot lowered, exactly two arms and blue lotus at shoulder, compassionate alert face, medieval Tibetan devotional painting",
+      "batch": "1",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Green Tara, graceful green skinned female bodhisattva seated on lotus with right foot lowered, exactly two arms and blue lotus at shoulder, compassionate alert face, medieval Tibetan devotional painting. One finished portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. Square format. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/maitreya.webp",
+      "name": "Maitreya",
+      "subject": "Maitreya as a calm crowned bodhisattva with small stupa in crown, seated waiting to teach, early medieval Buddhist devotional portrait",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Maitreya as a calm crowned bodhisattva with small stupa in crown, seated waiting to teach, early medieval Buddhist devotional portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/skanda.webp",
+      "name": "Skanda",
+      "subject": "Skanda Murugan as youthful South Indian divine warrior with a spear and peacock, dignified medieval temple inspired portrait",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Skanda Murugan as youthful South Indian divine warrior with a spear and peacock, dignified medieval temple inspired portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/lakshmi.webp",
+      "name": "Lakshmi",
+      "subject": "Lakshmi seated on lotus, exactly four arms, two lotus blossoms and hands bestowing gifts, medieval Indian painting",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Lakshmi seated on lotus, exactly four arms, two lotus blossoms and hands bestowing gifts, medieval Indian painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sarasvati.webp",
+      "name": "Sarasvati",
+      "subject": "Sarasvati wearing white, holding a veena string instrument and book, exactly four arms, swan beside her, medieval Indian sacred painting",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sarasvati wearing white, holding a veena string instrument and book, exactly four arms, swan beside her, medieval Indian sacred painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/brahma.webp",
+      "name": "Brahma",
+      "subject": "Brahma with four heads with white beards, three visible and one behind, seated on lotus, sacred book and water pot, medieval Indian painting",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Brahma with four heads with white beards, three visible and one behind, seated on lotus, sacred book and water pot, medieval Indian painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/krishna.webp",
+      "name": "Krishna",
+      "subject": "Krishna blue skinned playing flute in leafy Indian grove, peacock feather in hair and yellow robe, calm cattle in distance",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Krishna blue skinned playing flute in leafy Indian grove, peacock feather in hair and yellow robe, calm cattle in distance. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/rama-sita.webp",
+      "name": "Rama och Sita",
+      "subject": "Rama and Sita standing side by side as an Indian royal couple, Rama holds a long bow, Sita in elegant red sari, medieval devotional illustration",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Rama and Sita standing side by side as an Indian royal couple, Rama holds a long bow, Sita in elegant red sari, medieval devotional illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/hanuman.webp",
+      "name": "Hanuman",
+      "subject": "Hanuman monkey faced divine hero kneeling in devotion, strong body simple golden ornaments, mace laid beside him, medieval Indian portrait",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Hanuman monkey faced divine hero kneeling in devotion, strong body simple golden ornaments, mace laid beside him, medieval Indian portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/surya.webp",
+      "name": "Surya",
+      "subject": "Surya sun deity crowned with radiance holding two lotuses riding a chariot drawn by seven white horses, medieval Indian illustration",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Surya sun deity crowned with radiance holding two lotuses riding a chariot drawn by seven white horses, medieval Indian illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mahavira.webp",
+      "name": "Mahavira",
+      "subject": "Jain tirthankara Mahavira seated in calm meditation, unadorned ascetic statue with legs covering lap, tiny lion emblem on pedestal, medieval Indian sculpture interpreted as painting",
+      "batch": "2",
+      "status": "rejected-output",
+      "full_prompt": "Use case: illustration-story. Subject: Jain tirthankara Mahavira seated in calm meditation, unadorned ascetic statue with legs covering lap, tiny lion emblem on pedestal, medieval Indian sculpture interpreted as painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/parshvanatha.webp",
+      "name": "Parshvanatha",
+      "subject": "Jain tirthankara Parshvanatha seated meditation beneath a protective seven headed cobra hood, dignified simple statue on stone pedestal",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Jain tirthankara Parshvanatha seated meditation beneath a protective seven headed cobra hood, dignified simple statue on stone pedestal. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/laozi.webp",
+      "name": "Laozi",
+      "subject": "Laozi old Chinese sage with narrow white beard and topknot, flowing robe, seated on an ox at a mountain pass, medieval Chinese ink and color painting",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Laozi old Chinese sage with narrow white beard and topknot, flowing robe, seated on an ox at a mountain pass, medieval Chinese ink and color painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/jadekejsaren.webp",
+      "name": "Jadekejsaren",
+      "subject": "Jade Emperor seated as Chinese celestial ruler in ornate early Yuan imperial robes and hanging bead crown, holding tablet, solemn bureaucratic celestial hall",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Jade Emperor seated as Chinese celestial ruler in ornate early Yuan imperial robes and hanging bead crown, holding tablet, solemn bureaucratic celestial hall. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/amaterasu.webp",
+      "name": "Amaterasu",
+      "subject": "Amaterasu Japanese sun kami as dignified noble woman in layered medieval robes standing by sacred mirror at cave mouth, golden radiance, no modern fantasy armor",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Amaterasu Japanese sun kami as dignified noble woman in layered medieval robes standing by sacred mirror at cave mouth, golden radiance, no modern fantasy armor. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/hachiman.webp",
+      "name": "Hachiman",
+      "subject": "Hachiman Japanese protective kami depicted as calm Buddhist monk holding staff seated before shrine, medieval Japanese scroll aesthetic",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Hachiman Japanese protective kami depicted as calm Buddhist monk holding staff seated before shrine, medieval Japanese scroll aesthetic. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/inari.webp",
+      "name": "Inari",
+      "subject": "Inari Japanese rice kami as elderly robed figure carrying rice sheaves, two white fox messengers beside a modest medieval shrine",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Inari Japanese rice kami as elderly robed figure carrying rice sheaves, two white fox messengers beside a modest medieval shrine. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tengri.webp",
+      "name": "Tengri",
+      "subject": "Aniconic sacred eternal blue sky above Mongolian steppe with distant mountains, great light and wind, no human deity, no face, no modern symbols",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Aniconic sacred eternal blue sky above Mongolian steppe with distant mountains, great light and wind, no human deity, no face, no modern symbols. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ahura-mazda.webp",
+      "name": "Ahura Mazda",
+      "subject": "Symbolic sacred pure light above a carefully tended ancient Iranian fire altar, no anthropomorphic deity or winged logo, warm fire within dark stone chamber",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic sacred pure light above a carefully tended ancient Iranian fire altar, no anthropomorphic deity or winged logo, warm fire within dark stone chamber. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mithra.webp",
+      "name": "Mithra",
+      "subject": "Iranian Mithra guardian of covenants as radiant watchful rider in ancient Iranian clothing overlooking open land at dawn, no Roman bull killing imagery",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Iranian Mithra guardian of covenants as radiant watchful rider in ancient Iranian clothing overlooking open land at dawn, no Roman bull killing imagery. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/anahita.webp",
+      "name": "Anahita",
+      "subject": "Anahita Iranian sacred water lady in dignified long robe and crown, clean flowing river and water vessel, protective serene expression",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Anahita Iranian sacred water lady in dignified long robe and crown, clean flowing river and water vessel, protective serene expression. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/perkunas.webp",
+      "name": "Perkunas",
+      "subject": "Baltic thunder deity Perkunas strong bearded man in medieval Baltic wool and linen carrying axe under oak tree and storm, no horned helmet",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Baltic thunder deity Perkunas strong bearded man in medieval Baltic wool and linen carrying axe under oak tree and storm, no horned helmet. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/saule.webp",
+      "name": "Saule",
+      "subject": "Baltic sun goddess Saule as radiant woman in woven golden mantle above summer meadow, maternal resolute expression, Baltic medieval textile motifs",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Baltic sun goddess Saule as radiant woman in woven golden mantle above summer meadow, maternal resolute expression, Baltic medieval textile motifs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ukko.webp",
+      "name": "Ukko",
+      "subject": "Finnic sky god Ukko as elderly strong bearded man holding a stone hammer amid rain clouds above a Finnish lake, medieval northern clothing",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Finnic sky god Ukko as elderly strong bearded man holding a stone hammer amid rain clouds above a Finnish lake, medieval northern clothing. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tapio.webp",
+      "name": "Tapio",
+      "subject": "Finnic forest lord Tapio tall old man in bark textured cloak with moss beard, spruce forest and elk tracks, protective forbidding presence",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Finnic forest lord Tapio tall old man in bark textured cloak with moss beard, spruce forest and elk tracks, protective forbidding presence. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/beaivi.webp",
+      "name": "Beaivi",
+      "subject": "Symbolic Sami sun presence as low bright sun over northern mountains and spring reindeer land, no human figure, no copied sacred drum designs",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic Sami sun presence as low bright sun over northern mountains and spring reindeer land, no human figure, no copied sacred drum designs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sarakka.webp",
+      "name": "Sarakka",
+      "subject": "Sarakka as maternal protective presence represented by a warmly glowing hearth inside a northern Sami dwelling, no invented anthropomorphic deity, no text",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sarakka as maternal protective presence represented by a warmly glowing hearth inside a northern Sami dwelling, no invented anthropomorphic deity, no text. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sedna.webp",
+      "name": "Havets härskarinna",
+      "subject": "Inuit sea woman with long dark flowing hair underwater, dignified face, seals and walrus near her, hands concealed in flowing hair, no mermaid glamour, traditional story illustration",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Inuit sea woman with long dark flowing hair underwater, dignified face, seals and walrus near her, hands concealed in flowing hair, no mermaid glamour, traditional story illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/quetzalcoatl.webp",
+      "name": "Quetzalcoatl",
+      "subject": "Quetzalcoatl as magnificent feathered serpent with green quetzal plumes curling around ancient Cholula temple stone, Mesoamerican painted manuscript inspired",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Quetzalcoatl as magnificent feathered serpent with green quetzal plumes curling around ancient Cholula temple stone, Mesoamerican painted manuscript inspired. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/chac.webp",
+      "name": "Chac",
+      "subject": "Maya rain deity Chaac with long curved nose holding a lightning axe and water vessel, dignified ancient Maya codex inspired painted deity portrait",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Maya rain deity Chaac with long curved nose holding a lightning axe and water vessel, dignified ancient Maya codex inspired painted deity portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/itzamna.webp",
+      "name": "Itzamna",
+      "subject": "Itzamna Maya creator and learned elder deity with ancient Maya head ornament, aged wise face seated holding a writing brush, precolonial Maya illustration",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Itzamna Maya creator and learned elder deity with ancient Maya head ornament, aged wise face seated holding a writing brush, precolonial Maya illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tane.webp",
+      "name": "Tane",
+      "subject": "Tane as mighty forest ancestor represented by a towering living tree lifting a dark sky above rich earth, Polynesian story illustration without copying sacred carving designs",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Tane as mighty forest ancestor represented by a towering living tree lifting a dark sky above rich earth, Polynesian story illustration without copying sacred carving designs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tangaroa.webp",
+      "name": "Tangaroa",
+      "subject": "Tangaroa as powerful ocean presence in human form emerging gently among Pacific waves with fish and distant canoe, Polynesian story illustration, dignified",
+      "batch": "2",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Tangaroa as powerful ocean presence in human form emerging gently among Pacific waves with fish and distant canoe, Polynesian story illustration, dignified. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/frigg.webp",
+      "name": "Frigg",
+      "subject": "Frigg dignified Norse goddess in medieval woven gown seated with a spindle beside a high seat, thoughtful expression",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Frigg dignified Norse goddess in medieval woven gown seated with a spindle beside a high seat, thoughtful expression. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/njord.webp",
+      "name": "Njord",
+      "subject": "Njord mature Norse god in rich wool cloak standing at calm shore with wooden sailing ship, benevolent face",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Njord mature Norse god in rich wool cloak standing at calm shore with wooden sailing ship, benevolent face. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tyr.webp",
+      "name": "Tyr",
+      "subject": "Tyr stern Norse god in simple mail and wool, missing right hand, sword sheathed, solemn vow keeper",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Tyr stern Norse god in simple mail and wool, missing right hand, sword sheathed, solemn vow keeper. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/balder.webp",
+      "name": "Balder",
+      "subject": "Balder youthful gentle Norse god in luminous white wool garments, pale golden daylight, mournful peaceful expression",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Balder youthful gentle Norse god in luminous white wool garments, pale golden daylight, mournful peaceful expression. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/heimdall.webp",
+      "name": "Heimdall",
+      "subject": "Heimdall vigilant Norse guardian with great horn standing at a luminous bridge under stars, simple early medieval mail",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Heimdall vigilant Norse guardian with great horn standing at a luminous bridge under stars, simple early medieval mail. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/loke.webp",
+      "name": "Loke",
+      "subject": "Loki Norse shape shifter as slender clever smiling man in medieval woven cloak, firelight and ambiguous shadow",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Loki Norse shape shifter as slender clever smiling man in medieval woven cloak, firelight and ambiguous shadow. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/hel.webp",
+      "name": "Hel",
+      "subject": "Hel Norse ruler of dead, dignified woman one half of face living warm tone other half pale blue dark tone, seated in austere subterranean hall, no gore",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Hel Norse ruler of dead, dignified woman one half of face living warm tone other half pale blue dark tone, seated in austere subterranean hall, no gore. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/skade.webp",
+      "name": "Skade",
+      "subject": "Skadi strong Norse mountain huntress with wooden skis and bow in snow, fur trimmed medieval wool clothing",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Skadi strong Norse mountain huntress with wooden skis and bow in snow, fur trimmed medieval wool clothing. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ull.webp",
+      "name": "Ull",
+      "subject": "Ullr Norse winter god with bow and wooden skis on snowy hillside, calm skilled hunter, medieval wool clothing",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ullr Norse winter god with bow and wooden skis on snowy hillside, calm skilled hunter, medieval wool clothing. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/idun.webp",
+      "name": "Idun",
+      "subject": "Idunn Norse goddess carefully holding basket of golden apples in an orchard, youthful but watchful, medieval linen gown",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Idunn Norse goddess carefully holding basket of golden apples in an orchard, youthful but watchful, medieval linen gown. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/shenrab.webp",
+      "name": "Tönpa Shenrab",
+      "subject": "Tonpa Shenrab Bon enlightened teacher in dignified Tibetan sacred portrait, seated in robes with gentle wise expression, medieval Himalayan painting",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Tonpa Shenrab Bon enlightened teacher in dignified Tibetan sacred portrait, seated in robes with gentle wise expression, medieval Himalayan painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mahavira.webp",
+      "name": "Mahavira",
+      "subject": "Head and shoulders portrait of a medieval Jain stone sculpture of Mahavira, serene face elongated ears and curled hair, cropped at shoulders, no body visible, fine painted book illustration",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Head and shoulders portrait of a medieval Jain stone sculpture of Mahavira, serene face elongated ears and curled hair, cropped at shoulders, no body visible, fine painted book illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mielikki.webp",
+      "name": "Mielikki",
+      "subject": "Mielikki Finnic forest mistress in green medieval gown and moss cloak, holding a small ring of keys, gentle authoritative face, birch forest",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Mielikki Finnic forest mistress in green medieval gown and moss cloak, holding a small ring of keys, gentle authoritative face, birch forest. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/perun.webp",
+      "name": "Perun",
+      "subject": "Perun Slavic thunder god bearded warrior with axe beneath oak, early medieval Slavic clothing, storm over river",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Perun Slavic thunder god bearded warrior with axe beneath oak, early medieval Slavic clothing, storm over river. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/veles.webp",
+      "name": "Veles",
+      "subject": "Veles Slavic god as enigmatic bearded traveler in thick cloak beside cattle at a dark river bank, earthly rich colors",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Veles Slavic god as enigmatic bearded traveler in thick cloak beside cattle at a dark river bank, earthly rich colors. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/olodumare.webp",
+      "name": "Olodumare",
+      "subject": "Symbolic radiant vast sky above West African forest clearing, no human deity, spiritual presence only, no modern religious symbols",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic radiant vast sky above West African forest clearing, no human deity, spiritual presence only, no modern religious symbols. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/orunmila.webp",
+      "name": "Orunmila",
+      "subject": "Orunmila Yoruba divinity of wisdom depicted as calm elder beside divination tray and palm nuts, medieval West African cloth and bead adornment",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Orunmila Yoruba divinity of wisdom depicted as calm elder beside divination tray and palm nuts, medieval West African cloth and bead adornment. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ogun.webp",
+      "name": "Ogun",
+      "subject": "Ogun Yoruba iron divinity as powerful blacksmith holding iron tool by a forge in West African forest clearing, medieval regional clothing",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ogun Yoruba iron divinity as powerful blacksmith holding iron tool by a forge in West African forest clearing, medieval regional clothing. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ala.webp",
+      "name": "Ala",
+      "subject": "Ala Igbo earth mother represented as dignified seated West African woman holding a bowl of soil, lush earth and village distant, maternal stern face",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ala Igbo earth mother represented as dignified seated West African woman holding a bowl of soil, lush earth and village distant, maternal stern face. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/forfader-afrika.webp",
+      "name": "Förfäder i skogslanden",
+      "subject": "Ancestral presences as a small group of dignified African elders seen in warm translucent light near a village grove, cloth dress, no generic tribal masks",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ancestral presences as a small group of dignified African elders seen in warm translucent light near a village grove, cloth dress, no generic tribal masks. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/regn-zimbabwe.webp",
+      "name": "Regnets närvaro",
+      "subject": "Symbolic rain bearing clouds over stone walls of Great Zimbabwe and grazing cattle, sacred ancestral presence suggested through light, no personified invented ancient deity",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic rain bearing clouds over stone walls of Great Zimbabwe and grazing cattle, sacred ancestral presence suggested through light, no personified invented ancient deity. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/zanahary.webp",
+      "name": "Zanahary",
+      "subject": "Symbolic creator presence as golden sky over Madagascar highlands, terraced earth and ancestral stone tomb, no anthropomorphic deity",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Symbolic creator presence as golden sky over Madagascar highlands, terraced earth and ancestral stone tomb, no anthropomorphic deity. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/flodmoder.webp",
+      "name": "Flodmodern",
+      "subject": "A majestic river spirit as an adult woman with dark hair and river green mantle beside an Amazonian river, fish and roots, indigenous South American inspired fantasy without copied sacred designs",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: A majestic river spirit as an adult woman with dark hair and river green mantle beside an Amazonian river, fish and roots, indigenous South American inspired fantasy without copied sacred designs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/huaca.webp",
+      "name": "Huacans närvaro",
+      "subject": "Sacred Andean rock mountain huaca with woven offering and small water channel, dawn light, no humanoid god, precolonial Andes",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred Andean rock mountain huaca with woven offering and small water channel, dawn light, no humanoid god, precolonial Andes. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/maan-chimu.webp",
+      "name": "Chimús månmakt",
+      "subject": "Full silver moon above adobe Chan Chan walls and Pacific ocean, sacred lunar presence, precolonial Andean coastal scene, no human deity",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Full silver moon above adobe Chan Chan walls and Pacific ocean, sacred lunar presence, precolonial Andean coastal scene, no human deity. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ravnen.webp",
+      "name": "Korpens gestalt",
+      "subject": "Raven trickster of Pacific Northwest coast as large intelligent black raven carrying a glowing small light over cedar coast, no copied indigenous artwork",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Raven trickster of Pacific Northwest coast as large intelligent black raven carrying a glowing small light over cedar coast, no copied indigenous artwork. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/pueblo-regn.webp",
+      "name": "Regnets beskydd",
+      "subject": "Sacred rain cloud over precolonial Pueblo adobe village and maize field, rain water pooling in stone, no restricted ceremonial masks or ritual designs",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred rain cloud over precolonial Pueblo adobe village and maize field, rain water pooling in stone, no restricted ceremonial masks or ritual designs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/cahokia.webp",
+      "name": "Himmels- och jordmakter",
+      "subject": "Sacred dawn over Cahokia earthen mound and wooden circle with maize fields, bird soaring above, symbolic cosmic order no invented named deity",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred dawn over Cahokia earthen mound and wooden circle with maize fields, bird soaring above, symbolic cosmic order no invented named deity. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/jukurrpa.webp",
+      "name": "Förfäderslandskap",
+      "subject": "Australian desert ancestral landscape at dawn, rock ridge waterhole and winding path, sacred presence suggested by light, no copied Aboriginal dot paintings or restricted symbols",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Australian desert ancestral landscape at dawn, rock ridge waterhole and winding path, sacred presence suggested by light, no copied Aboriginal dot paintings or restricted symbols. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ranginui-papa.webp",
+      "name": "Ranginui och Papatūānuku",
+      "subject": "Polynesian creation allegory: starry sky father above earth mother seen as immense subtle faces in clouds and forested earth, separated by light and trees, dignified no copied sacred patterns",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Polynesian creation allegory: starry sky father above earth mother seen as immense subtle faces in clouds and forested earth, separated by light and trees, dignified no copied sacred patterns. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/maori-forfader.webp",
+      "name": "Förfädernas närvaro",
+      "subject": "Ancestral presence near early Polynesian ocean canoe on Aotearoa shore, dignified elder in simple woven cloak looking over new settlement, no copied sacred tattoos",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ancestral presence near early Polynesian ocean canoe on Aotearoa shore, dignified elder in simple woven cloak looking over new settlement, no copied sacred tattoos. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/hav-ande.webp",
+      "name": "Havets och revets väktare",
+      "subject": "Oceanic island sacred reef guardian as giant shimmering fish beneath clear Pacific water near a small island canoe, no named deity, warm painted illustration",
+      "batch": "3",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Oceanic island sacred reef guardian as giant shimmering fish beneath clear Pacific water near a small island canoe, no named deity, warm painted illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sydlig-vaktare.webp",
+      "name": "Traktens väktare",
+      "subject": "Sacred mountain presence as large condor soaring over southern Andes foothills and open grasslands, no human deity, painted medieval fantasy natural scene",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred mountain presence as large condor soaring over southern Andes foothills and open grasslands, no human deity, painted medieval fantasy natural scene. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sansin.webp",
+      "name": "Sansin",
+      "subject": "Korean mountain spirit Sansin as dignified old Korean man with long white beard under pine beside tiger, traditional painted devotional illustration",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Korean mountain spirit Sansin as dignified old Korean man with long white beard under pine beside tiger, traditional painted devotional illustration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/konfucius.webp",
+      "name": "Konfucius",
+      "subject": "Confucius as elderly Chinese teacher in simple long robes holding a scroll, respectful restrained medieval Chinese portrait",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Confucius as elderly Chinese teacher in simple long robes holding a scroll, respectful restrained medieval Chinese portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/kinesiska-forfader.webp",
+      "name": "Förfäder i Cathay",
+      "subject": "Chinese ancestral ritual tablets on a household altar with incense and offerings, early Yuan period domestic interior, no legible text",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Chinese ancestral ritual tablets on a household altar with incense and offerings, early Yuan period domestic interior, no legible text. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/arawn.webp",
+      "name": "Arawn",
+      "subject": "Arawn lord of Annwn as dignified medieval Welsh huntsman with crown and dark cloak, white hound with red ears, mysterious green woodland",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Arawn lord of Annwn as dignified medieval Welsh huntsman with crown and dark cloak, white hound with red ears, mysterious green woodland. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sidfurste.webp",
+      "name": "Sídhöjdernas härskare",
+      "subject": "Otherworld Irish sid mound ruler as dignified medieval Gaelic noble in green mantle with bronze brooch beside ancient mound entrance, regal mysterious expression",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Otherworld Irish sid mound ruler as dignified medieval Gaelic noble in green mantle with bronze brooch beside ancient mound entrance, regal mysterious expression. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/manda-d-haiyi.webp",
+      "name": "Manda d-Haiyi",
+      "subject": "Mandaean messenger of life as symbolic white radiant robed figure with face obscured by gentle light above flowing river, no Christian cross, dignified sacred painting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Mandaean messenger of life as symbolic white radiant robed figure with face obscured by gentle light above flowing river, no Christian cross, dignified sacred painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mani.webp",
+      "name": "Mani",
+      "subject": "Mani ancient Iranian religious teacher as bearded man in white robe holding a painted scroll, quiet solemn compassionate expression, late antique Iranian visual inspiration",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Mani ancient Iranian religious teacher as bearded man in white robe holding a painted scroll, quiet solemn compassionate expression, late antique Iranian visual inspiration. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/tawus.webp",
+      "name": "Tawus Melek",
+      "subject": "Tawus Melek represented symbolically by a radiant peacock with elaborate blue green golden tail in a sacred garden, no devil imagery, reverent painted devotional portrait",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Tawus Melek represented symbolically by a radiant peacock with elaborate blue green golden tail in a sacred garden, no devil imagery, reverent painted devotional portrait. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/sydostasiatisk-plats.webp",
+      "name": "Vattnets väktare",
+      "subject": "Sacred naga as great green serpent with multiple cobra heads sheltering a spring near ancient Khmer stone temple, no Buddha figure, dignified protective mood",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred naga as great green serpent with multiple cobra heads sheltering a spring near ancient Khmer stone temple, no Buddha figure, dignified protective mood. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/mikronesisk-sten.webp",
+      "name": "Öarnas grundarnärvaro",
+      "subject": "Sacred basalt islets and stone walls of Nan Madol at dawn with a simple seagoing canoe, ancestral presence suggested through light, no human deity",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Sacred basalt islets and stone walls of Nan Madol at dawn with a simple seagoing canoe, ancestral presence suggested through light, no human deity. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/melanesisk-forfader.webp",
+      "name": "Öarnas förfäder",
+      "subject": "Dignified ancestral elder of a Melanesian island in simple woven natural clothing beside village grove and ocean, solemn warm expression, no copied sacred body designs",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Dignified ancestral elder of a Melanesian island in simple woven natural clothing beside village grove and ocean, solemn warm expression, no copied sacred body designs. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/obatala.webp",
+      "name": "Obatala",
+      "subject": "Obatala Yoruba creator divinity as serene elderly West African man dressed in pure white cloth and simple white beads, walking staff, patient compassionate face",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Obatala Yoruba creator divinity as serene elderly West African man dressed in pure white cloth and simple white beads, walking staff, patient compassionate face. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/oduduwa.webp",
+      "name": "Oduduwa",
+      "subject": "Oduduwa Yoruba primordial ruler as dignified West African crowned figure in woven cloth at sacred earth clearing in Ife, medieval West African setting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Oduduwa Yoruba primordial ruler as dignified West African crowned figure in woven cloth at sacred earth clearing in Ife, medieval West African setting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/konung-olav.webp",
+      "name": "Olav",
+      "subject": "Saint Olaf as medieval Scandinavian crowned king holding axe and orb, halo, 13th century church devotional painting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Saint Olaf as medieval Scandinavian crowned king holding axe and orb, halo, 13th century church devotional painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/konung-erik.webp",
+      "name": "Erik",
+      "subject": "Saint Erik as medieval Swedish crowned king with sword and orb, halo, rich red and blue robes, 13th century church devotional painting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Saint Erik as medieval Swedish crowned king with sword and orb, halo, rich red and blue robes, 13th century church devotional painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/konung-knut.webp",
+      "name": "Knut",
+      "subject": "Saint Canute as medieval Danish crowned king with spear and palm of martyrdom, halo, solemn devotional painting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Saint Canute as medieval Danish crowned king with spear and palm of martyrdom, halo, solemn devotional painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/thorlakur.webp",
+      "name": "Þorlákur",
+      "subject": "Saint Thorlakur as medieval Icelandic bishop in mitre holding crozier and closed book, halo, dignified humble face, 13th century devotional painting",
+      "batch": "4",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Saint Thorlakur as medieval Icelandic bishop in mitre holding crozier and closed book, halo, dignified humble face, 13th century devotional painting. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/ahti.webp",
+      "name": "Ahti",
+      "subject": "Ahti, Finnish lord of lakes and fishing waters, an elderly bearded northern water deity rising beside a quiet Finnish lake among reeds, water green wool robes, dignified thoughtful expression, fish and birch forest, no trident, no text",
+      "batch": "5",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Ahti, Finnish lord of lakes and fishing waters, an elderly bearded northern water deity rising beside a quiet Finnish lake among reeds, water green wool robes, dignified thoughtful expression, fish and birch forest, no trident, no text. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    },
+    {
+      "file": "story/bocker/ars-sacra/bilder/henrik.webp",
+      "name": "Henrik",
+      "subject": "Saint Henry, medieval bishop venerated in southwest Finland, adult man in a simple thirteenth century bishop mitre and vestments holding a wooden crozier and closed book, small wooden church and Finnish lake behind, grave compassionate expression, understated halo, no modern dress, no text",
+      "batch": "5",
+      "status": "saved",
+      "full_prompt": "Use case: illustration-story. Subject: Saint Henry, medieval bishop venerated in southwest Finland, adult man in a simple thirteenth century bishop mitre and vestments holding a wooden crozier and closed book, small wooden church and Finnish lake behind, grave compassionate expression, understated halo, no modern dress, no text. One finished square portrait illustration for Ars Sacra, medieval fantasy world Mundor circa 1280. Detailed painted book illustration with aged parchment margins, warm umber and muted mineral pigment colors, dignified sacred mood, single coherent image. No labels, lettering, watermark, collage or panels.",
+      "transparent_background": false
+    }
+  ],
+  "cover": {
+    "file": "story/bocker/ars-sacra/ars-sacra.webp",
+    "title": "ARS SACRA",
+    "subtitle": "Mundors religioner",
+    "prompt": "Use case: illustration-story. Create a richly illustrated medieval fantasy book cover, vertical 2:3, for the Swedish roleplaying world Mundor circa 1280. Exact large gold Gothic title at upper center: \"ARS SACRA\". Smaller subtitle below: \"Mundors religioner\". Beautiful aged dark leather and illuminated parchment border, a learned scribe's open folio in foreground, distant temple roofs, sacred grove and star pierced firmament in one harmonious allegorical composition. Deep warm umber, antique gold, muted lapis. Elegant detailed painted illumination, solemn mystery, no modern objects, no collage of modern religious logos. Lettering fully inside generous margins. This is a new image. Save the generated cover as a project asset if a file is produced."
+  }
+}

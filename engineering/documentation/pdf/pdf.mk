@@ -10,6 +10,21 @@ PDF_MAP_FILES := $(addprefix _build/pdf-maps/,$(addsuffix .png,$(PDF_MAP_VIEWS))
 PDF_ATLAS := story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg
 PDF_BROWSER_CACHE := $(CURDIR)/tmp/pdf-browsers
 PDF_PLAYWRIGHT := $(PDF_CONFIG)/node_modules/.bin/playwright
+PDF_SACRA_PORTRAITS := $(patsubst story/bocker/ars-sacra/bilder/%.webp,_build/pdf-images/ars-sacra/%.jpg,$(wildcard story/bocker/ars-sacra/bilder/*.webp))
+PDF_SACRA_IMAGES := $(PDF_SACRA_PORTRAITS) _build/pdf-images/ars-sacra/ars-sacra.jpg
+
+# WeasyPrint embeds WebP as lossless PNG. Derived JPEGs keep this illustrated
+# volume practical to download while the WebP originals remain unchanged.
+.PHONY: docs-pdf-images
+docs-pdf-images: $(PDF_SACRA_IMAGES)
+
+_build/pdf-images/ars-sacra/%.jpg: story/bocker/ars-sacra/bilder/%.webp $(PDF_CONFIG)/pdf.mk
+	mkdir -p $(@D)
+	TMPDIR=$(CURDIR)/tmp magick $< -strip -quality 88 $@
+
+_build/pdf-images/ars-sacra/ars-sacra.jpg: story/bocker/ars-sacra/ars-sacra.webp $(PDF_CONFIG)/pdf.mk
+	mkdir -p $(@D)
+	TMPDIR=$(CURDIR)/tmp magick $< -strip -quality 88 $@
 
 .PHONY: docs-pdf docs-pdf-install docs-pdf-maps $(addprefix pdf-,$(PDF_BOOKS))
 
@@ -50,7 +65,7 @@ _build/pdf-maps/%.png: $(PDF_ATLAS) tmp/pdf-browsers/.installed $(PDF_CONFIG)/pd
 
 docs-pdf $(addprefix pdf-,$(PDF_BOOKS)): pdf-edition
 
-pdf-edition: docs-pdf-maps
+pdf-edition: docs-pdf-maps docs-pdf-images
 	mkdir -p _build/pdf _build/pdf-html _build/pdf-logs _build/pdf-refs _build/pdf-stage
 	printf '%s\n' '{% set reference_pages = {} %}' > _build/pdf-refs/references.html
 	printf '%s\n' '{}' > _build/pdf-refs/pages.json

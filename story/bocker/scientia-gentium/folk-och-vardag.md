@@ -4,7 +4,7 @@
 
 Den som färdas långt möter samhällen med egna traditioner, förbund och kunskaper. Ingen resande känner hela Mundor. Det främmande landets människor känner sina vatten, sin rätt och sina grannar bättre än den som just har stigit i land.
 
-[Kulturkretsarnas förbindelser](kulturkretsar.md) följer språk, tro och färdvägar över landgränserna. [Länder och kulturkretsar](lander-och-kulturkretsar.md) beskriver hur gemenskaperna möts i varje land. Gudar, heliga platser och religiösa förbund behandlas i [Scientia Religionum](../scientia-religionum/traditioner.md).
+[Kulturkretsarnas förbindelser](kulturkretsar.md) följer språk, tro och färdvägar över landgränserna. [Länder och kulturkretsar](lander-och-kulturkretsar.md) beskriver hur gemenskaperna möts i varje land. Gudar, heliga platser och religiösa förbund behandlas i [Ars Sacra](../ars-sacra/traditioner.md).
 
 ## Magi i vardagen
 

@@ -1,0 +1,575 @@
+[
+  {
+    "land": "Svear och götar",
+    "chapters": [
+      "kristendom",
+      "nordisk-tro"
+    ],
+    "existing_religions": "Latinska kyrkan, helgon och socknar; äldre makter får ännu enskildas gåvor."
+  },
+  {
+    "land": "Gotland",
+    "chapters": [
+      "kristendom",
+      "nordisk-tro"
+    ],
+    "existing_religions": "Latinsk kristendom, sockenkyrkor, kloster och sjöfararnas helgon."
+  },
+  {
+    "land": "Norge",
+    "chapters": [
+      "kristendom",
+      "samisk-tro",
+      "nordisk-tro"
+    ],
+    "existing_religions": "Latinska kyrkan och Olavskulten; samiska platsbundna traditioner."
+  },
+  {
+    "land": "Danmark och Skåne",
+    "chapters": [
+      "kristendom",
+      "nordisk-tro"
+    ],
+    "existing_religions": "Latinska kyrkan med Lund som ärkesäte; lokala helgon och kloster."
+  },
+  {
+    "land": "Finlands kust och sjöland",
+    "chapters": [
+      "kristendom",
+      "finsk-karelsk-tro"
+    ],
+    "existing_religions": "Latinsk kyrka i väster; östlig kristendom och lokala heliga bruk i öster och inland."
+  },
+  {
+    "land": "Sápmi",
+    "chapters": [
+      "samisk-tro",
+      "kristendom"
+    ],
+    "existing_religions": "Heliga platser, förfäder och nåjders förbindelser; kristna kontakter längs handelslederna."
+  },
+  {
+    "land": "Island",
+    "chapters": [
+      "kristendom",
+      "nordisk-tro"
+    ],
+    "existing_religions": "Latinska kyrkan; helgon och kyrkogårdar, äldre gudaberättelser i kväden."
+  },
+  {
+    "land": "Grönlands bygder",
+    "chapters": [
+      "kristendom",
+      "inuitisk-tro"
+    ],
+    "existing_religions": "Latinsk kyrka i gårdsbygderna; fångstfolkens egna band till djur och osynliga makter."
+  },
+  {
+    "land": "England",
+    "chapters": [
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Latinsk kristendom och judendom, under mycket olika rättsvillkor."
+  },
+  {
+    "land": "Wales",
+    "chapters": [
+      "kristendom",
+      "annwn-och-sid"
+    ],
+    "existing_religions": "Latinska kyrkan och lokala helgon; berättelser om Annwns herrar."
+  },
+  {
+    "land": "Skottland",
+    "chapters": [
+      "kristendom",
+      "annwn-och-sid"
+    ],
+    "existing_religions": "Latinska kyrkan, kloster och lokala helgon."
+  },
+  {
+    "land": "Irland",
+    "chapters": [
+      "kristendom",
+      "annwn-och-sid"
+    ],
+    "existing_religions": "Latinsk kristendom med starka lokala helgonband."
+  },
+  {
+    "land": "Frankrike",
+    "chapters": [
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Latinska kyrkan, kloster, tiggarmunkar och judendom; kyrklig förföljelse av avvikande läror."
+  },
+  {
+    "land": "Romerska riket",
+    "chapters": [
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Latinsk kristendom och judiska församlingar."
+  },
+  {
+    "land": "Italiens städer och kyrkoland",
+    "chapters": [
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Latinska kyrkan, judendom och grekiska församlingar på vissa orter."
+  },
+  {
+    "land": "Sicilien",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "islam"
+    ],
+    "existing_religions": "Latinsk och grekisk kristendom, judendom; muslimska grupper under hårt tryck, bland annat i Lucera på fastlandet."
+  },
+  {
+    "land": "Navarra",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "islam"
+    ],
+    "existing_religions": "Latinsk kristendom, judendom och mindre muslimska gemenskaper."
+  },
+  {
+    "land": "Kastilien och León",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "islam"
+    ],
+    "existing_religions": "Latinsk kristendom, judendom och islam."
+  },
+  {
+    "land": "Aragonien och Katalonien",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "islam"
+    ],
+    "existing_religions": "Latinsk kristendom, judendom och islam."
+  },
+  {
+    "land": "Granada",
+    "chapters": [
+      "islam",
+      "judendom"
+    ],
+    "existing_religions": "Islam, främst sunnitisk rättstradition, samt judendom."
+  },
+  {
+    "land": "Portugal",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "islam"
+    ],
+    "existing_religions": "Latinska kyrkan, judendom och islam."
+  },
+  {
+    "land": "Polens furstendömen",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "slaviska-platskulter"
+    ],
+    "existing_religions": "Latinsk kristendom och judendom."
+  },
+  {
+    "land": "Ungern",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "tengri"
+    ],
+    "existing_religions": "Latinsk och östlig kristendom, judendom; äldre bruk bland delar av kumansk befolkning."
+  },
+  {
+    "land": "Balkans riken",
+    "chapters": [
+      "kristendom",
+      "judendom",
+      "slaviska-platskulter"
+    ],
+    "existing_religions": "Östlig och latinsk kristendom; Bosniens egna kyrkliga förhållanden; judiska grupper."
+  },
+  {
+    "land": "Romarnas rike och grekiska land",
+    "chapters": [
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Grekisk kristendom; latinska kyrkor och judendom. Kyrkornas förening bestrids."
+  },
+  {
+    "land": "Livland och Estland",
+    "chapters": [
+      "kristendom",
+      "baltisk-tro",
+      "finsk-karelsk-tro"
+    ],
+    "existing_religions": "Latinska kyrkan överlagrar äldre plats- och förfädersbruk."
+  },
+  {
+    "land": "Litauen",
+    "chapters": [
+      "baltisk-tro",
+      "kristendom"
+    ],
+    "existing_religions": "Offentlig dyrkan av äldre makter i kärnlandet; östlig kristendom i andra bygder."
+  },
+  {
+    "land": "Rus länder",
+    "chapters": [
+      "kristendom",
+      "slaviska-platskulter",
+      "finsk-karelsk-tro"
+    ],
+    "existing_religions": "Östlig kristendom och lokala äldre traditioner."
+  },
+  {
+    "land": "Anatoliens riken",
+    "chapters": [
+      "islam",
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Islam, grekisk och armenisk kristendom; judiska gemenskaper."
+  },
+  {
+    "land": "Armenien och Georgien",
+    "chapters": [
+      "kristendom",
+      "islam"
+    ],
+    "existing_religions": "Armeniska kyrkan och georgisk östlig kristendom; muslimska grannar och undersåtar."
+  },
+  {
+    "land": "Levanten och Heliga landet",
+    "chapters": [
+      "islam",
+      "kristendom",
+      "judendom",
+      "drusisk-tro"
+    ],
+    "existing_religions": "Islam, flera kristna kyrkor och judendom; drusiska och andra lokala gemenskaper."
+  },
+  {
+    "land": "Mesopotamien",
+    "chapters": [
+      "islam",
+      "kristendom",
+      "judendom",
+      "mandeism",
+      "yezidiska-forbund"
+    ],
+    "existing_religions": "Sunnitisk och shiitisk islam, östliga kyrkor och judendom."
+  },
+  {
+    "land": "Persien",
+    "chapters": [
+      "islam",
+      "zoroastrism",
+      "judendom",
+      "kristendom",
+      "buddhism",
+      "mandeism"
+    ],
+    "existing_religions": "Islam, zoroastriska gemenskaper, judendom och kristendom; buddhister vid delar av hovet."
+  },
+  {
+    "land": "Transoxanien och oasvägarna",
+    "chapters": [
+      "islam",
+      "buddhism",
+      "kristendom",
+      "manikeism",
+      "tengri"
+    ],
+    "existing_religions": "Islam i många städer; buddhistiska, kristna och andra gemenskaper längs vägarna."
+  },
+  {
+    "land": "Tartariet och stäpprikena",
+    "chapters": [
+      "tengri",
+      "islam",
+      "buddhism",
+      "kristendom"
+    ],
+    "existing_religions": "Himmels- och förfädersbruk, islam, buddhism och kristendom i olika följen."
+  },
+  {
+    "land": "Cathay och södra Kina",
+    "chapters": [
+      "buddhism",
+      "daoism",
+      "kinesiska-hushallskulter",
+      "konfuciansk-rit",
+      "islam",
+      "kristendom",
+      "manikeism"
+    ],
+    "existing_religions": "Buddhistiska och daoistiska läror, förfädersriter och konfuciansk lärdom; islam och kristna gemenskaper."
+  },
+  {
+    "land": "Tibet",
+    "chapters": [
+      "buddhism",
+      "bon"
+    ],
+    "existing_religions": "Flera buddhistiska lärarlinjer, böntraditioner och lokala bergsmakter."
+  },
+  {
+    "land": "Nepals dalar",
+    "chapters": [
+      "hinduism",
+      "buddhism"
+    ],
+    "existing_religions": "Shaiviska, vaishnaviska och buddhistiska traditioner samt lokala kulter."
+  },
+  {
+    "land": "Indiens riken",
+    "chapters": [
+      "hinduism",
+      "jainism",
+      "islam",
+      "buddhism",
+      "kristendom",
+      "judendom",
+      "zoroastrism"
+    ],
+    "existing_religions": "Shiva, Vishnu, gudinnan och lokala gudar; jainism, islam och regionalt buddhism; kristna och judiska kustgemenskaper."
+  },
+  {
+    "land": "Lanka, Taprobane",
+    "chapters": [
+      "buddhism",
+      "hinduism"
+    ],
+    "existing_religions": "Buddhistiska kloster, hinduiska tempel och lokala skyddsgudar."
+  },
+  {
+    "land": "Khmerernas land",
+    "chapters": [
+      "hinduism",
+      "buddhism",
+      "sydostasiatiska-platskulter"
+    ],
+    "existing_religions": "Shaiviska och buddhistiska traditioner; theravadalärare vinner anhängare; vatten- och förfädersmakter."
+  },
+  {
+    "land": "Pagan, Đại Việt och fastlandets riken",
+    "chapters": [
+      "buddhism",
+      "hinduism",
+      "konfuciansk-rit",
+      "kinesiska-hushallskulter",
+      "sydostasiatiska-platskulter"
+    ],
+    "existing_religions": "Theravada i Pagan och tai-bygder; buddhism och förfädersriter i Đại Việt; hinduiska och lokala kulter i Champa."
+  },
+  {
+    "land": "Japans öar",
+    "chapters": [
+      "buddhism",
+      "kami"
+    ],
+    "existing_religions": "Flera buddhistiska riktningar och kamihelgedomar, ofta sammanbundna."
+  },
+  {
+    "land": "Goryeo",
+    "chapters": [
+      "buddhism",
+      "konfuciansk-rit",
+      "koreanska-andetraditioner"
+    ],
+    "existing_religions": "Buddhism, konfuciansk ämbetslärdom, förfädersriter och lokala andetraditioner."
+  },
+  {
+    "land": "Java och sundets öar",
+    "chapters": [
+      "hinduism",
+      "buddhism",
+      "sydostasiatiska-platskulter",
+      "islam"
+    ],
+    "existing_religions": "Shaivisk och buddhistisk hovkult, lokala förfädersbruk; muslimska handelsgemenskaper vid vissa hamnar."
+  },
+  {
+    "land": "Arabien",
+    "chapters": [
+      "islam",
+      "judendom"
+    ],
+    "existing_religions": "Sunnitisk, shiitisk och ibadisk islam; judiska samhällen, bland annat i Jemen."
+  },
+  {
+    "land": "Egypten",
+    "chapters": [
+      "islam",
+      "kristendom",
+      "judendom"
+    ],
+    "existing_religions": "Islam, koptisk kristendom, andra kyrkor och judendom."
+  },
+  {
+    "land": "Nubiens riken",
+    "chapters": [
+      "kristendom",
+      "islam",
+      "ostafrikanska-platsforbund"
+    ],
+    "existing_religions": "Nubisk kristendom, islamiska kontakter och lokala traditioner."
+  },
+  {
+    "land": "Etiopiens högland",
+    "chapters": [
+      "kristendom",
+      "islam",
+      "ostafrikanska-platsforbund"
+    ],
+    "existing_religions": "Etiopisk kristendom, islam och lokala heliga ordningar."
+  },
+  {
+    "land": "Maghrebs riken",
+    "chapters": [
+      "islam",
+      "judendom"
+    ],
+    "existing_religions": "Islam med rättslärda och lokala heliga män; judendom."
+  },
+  {
+    "land": "Mande och Sahels handelsland",
+    "chapters": [
+      "islam",
+      "mande-forbund"
+    ],
+    "existing_religions": "Islam vid hov och handelsstäder i växlande omfattning; lokala heliga och förfädersbundna traditioner."
+  },
+  {
+    "land": "Östafrikas kust och inland",
+    "chapters": [
+      "islam",
+      "ostafrikanska-platsforbund"
+    ],
+    "existing_religions": "Islam i kuststäderna; lokala religioner och förfädersbruk i inlandet."
+  },
+  {
+    "land": "Södra Afrikas land",
+    "chapters": [
+      "sodra-afrikas-forbund"
+    ],
+    "existing_religions": "Förfädersrelationer och platsbundna makter, med skilda rituella ämbeten."
+  },
+  {
+    "land": "Guineakusten och skogslanden",
+    "chapters": [
+      "yorubiska-orishakulter",
+      "igbo-jordforbund",
+      "afrikanska-skogsforbund"
+    ],
+    "existing_religions": "Lokala gudomar, förfäder och heliga härskarämbeten; ingen gemensam lära för hela kusten."
+  },
+  {
+    "land": "De stora skogslanden",
+    "chapters": [
+      "afrikanska-skogsforbund"
+    ],
+    "existing_religions": "Förfäder, platsmakter och lokala läkande traditioner."
+  },
+  {
+    "land": "Madagaskar",
+    "chapters": [
+      "madagaskars-tro",
+      "islam"
+    ],
+    "existing_religions": "Förfäders- och platsriter; islamiska förbindelser vid delar av kusten."
+  },
+  {
+    "land": "Västerlandens flodriken",
+    "chapters": [
+      "mississippiska-traditioner"
+    ],
+    "existing_religions": "Ceremoniplatser, himmelsordning, förfäder och orternas heliga föremål."
+  },
+  {
+    "land": "Pueblolanden",
+    "chapters": [
+      "pueblotraditioner"
+    ],
+    "existing_religions": "Regn-, växt- och förfädersriter knutna till byarnas egna rum och platser."
+  },
+  {
+    "land": "Mayalanden",
+    "chapters": [
+      "mayatro"
+    ],
+    "existing_religions": "Kalenderkunnande, gudar, heliga vatten och förfädersband."
+  },
+  {
+    "land": "Anáhuac och Mexikos högland",
+    "chapters": [
+      "mesoamerikanska-hoglandskulter"
+    ],
+    "existing_religions": "Många gudakulter, kalendertraditioner och heliga härstamningar."
+  },
+  {
+    "land": "Chimú och Andernas land",
+    "chapters": [
+      "chimu",
+      "andinska-kulter"
+    ],
+    "existing_religions": "Huacas, förfäder och himmelsmakter med lokala prästerskap."
+  },
+  {
+    "land": "Amazonas flodland",
+    "chapters": [
+      "amazonas-forbund"
+    ],
+    "existing_religions": "Lokala förfäders-, djur- och platsrelationer; specialister för läkande och andekontakt."
+  },
+  {
+    "land": "Söderns berg och gräsland",
+    "chapters": [
+      "sydliga-bergsforbund"
+    ],
+    "existing_religions": "Ortbundna förfäders- och andetraditioner; olika ritualkunniga i olika bygder."
+  },
+  {
+    "land": "Västerlandens nordkuster",
+    "chapters": [
+      "inuitisk-tro",
+      "nordvastkustens-forbund"
+    ],
+    "existing_religions": "Djur- och förfädersrelationer med skilda berättelser, rättigheter och riter."
+  },
+  {
+    "land": "Öhavet",
+    "chapters": [
+      "polynesisk-tro",
+      "ohavets-lokala-forbund"
+    ],
+    "existing_religions": "Förfäder, gudomliga härstamningar, havs- och platsmakter; olika rituella ämbeten."
+  },
+  {
+    "land": "Aotearoa",
+    "chapters": [
+      "polynesisk-tro"
+    ],
+    "existing_religions": "Förfäder, heliga förbud och band mellan människor, land och gudomliga makter."
+  },
+  {
+    "land": "Söderlandet",
+    "chapters": [
+      "soderlandets-traditioner"
+    ],
+    "existing_religions": "Förfädernas närvarande handlingar, landskapets lagar och lokala ceremonier."
+  }
+]
