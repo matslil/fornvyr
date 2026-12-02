@@ -5,6 +5,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 | Fråga | Underlag |
 | --- | --- |
 | Vilka religioner har Mundor och vad bygger Ars Sacra på? | [Religionskartläggning, källstatus, bilder och granskning](religioner.md) |
+| Hur har religionerna fördjupats för rollpersonens vardag, riter och ansvar? | [Spelbar fördjupning av samtliga 45 religionskapitel](religioner-spelbar-fordjupning.md) |
 | Hur har spelböckernas grammatik och ordval granskats? | [Språkgranskning av alla tretton böcker](sprakgranskning-spelbocker.md) |
 | Hur beskrivs världen, Norden och Sverige, och hur hålls kartorna samstämmiga? | [Landsböcker: mall, källor och granskning](landsbocker-mundor-norden-sverige.md) |
 | Vad visar Sveriges miljö- och myntbilder, och hur avgränsas titlar och yrken 1280? | [Bilder, titlar och yrken](sverige-bilder-titlar-yrken.md) |

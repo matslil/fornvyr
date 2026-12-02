@@ -86,6 +86,12 @@ Freja, **Freyja**, bär det lysande smycket **Brisingamen** och förknippas med 
 
 Berättarna talar om urklyftan, om kyla och hetta och om urjätten **Ymer**. Ur hans kropp ordnas världen när Oden och hans bröder dödar honom. Människor får liv och sinnen av gudarna. Världsträdet **Yggdrasil** förbinder skilda boningar. **Ragnarök** skall bryta den nuvarande ordningen, men berättelserna rymmer också återkomst och förnyelse. Dessa utsagor är gudasagornas förklaring; jordskivans synliga form avgör inte hela deras sanning.
 
+### Berättelsen kring elden
+
+En berättare börjar med urklyftan mellan hetta och köld. När frosten mötte värmen uppstod Ymer, och urtidens ko gav näring och slickade fram gudasläktens stamfader ur salta stenar. Oden och hans bröder dräpte Ymer: köttet blev jord, blodet vatten, benen berg och skallen himlavalv. Av två trädstycken på stranden formades de första människorna, Ask och Embla, och fick liv, sinne och gestalt. Gudarna ordnade världen men är själva födda och bundna av öde.
+
+Världsträdet binder boningarna samman. När Ragnarök kommer bryts eder och gränser, makter möts och många gudar faller. Ändå stiger en grön jord fram och liv fortsätter. Berättaren kan betona gudarnas mod eller den skuld som redan världens ordnande bär. Han skall inte lova att alla går till Valhall: dödssätt, gudaband och gudarnas egna beslut skiljer de dödas vägar.
+
 ## Andra religioner
 
 En äldre kult kan erkänna främmande gudar utan att överlämna sin egen lund. Kristnandet har förändrat makten: kyrkan fördömer bloten, medan vissa hushåll förenar kyrkobesök med äldre gåvor. Den som räddar ett barn genom Tors hjälp får inte därmed sockenprästens välsignelse. Samiska och finska grannar har egna makter och riter; liknande åska gör inte gudarnas namn utbytbara.
@@ -94,12 +100,51 @@ En äldre kult kan erkänna främmande gudar utan att överlämna sin egen lund.
 
 Gästfrihet, trohet mot gåvolöften, mod och hänsyn till släkt och plats väger tungt. Eder har bestämda mottagare och vittnen. En skuld kan kräva återgäldning även efter många år. Det finns ingen enda trosbok som fördelar samma plikter över varje anhängare; hushållets och helgedomens förbund måste läras.
 
+### Hushållets förbund
+
+Den som följer äldre sed behöver känna sin gårds huvudsakliga makt, den heliga platsen, årets gåvor och vem som bevittnat löftena. Här är vanlig grundsed för ett sådant hushåll; privata eder kan lägga till mer.
+
+| Situation | Förpliktelse |
+| --- | --- |
+| Gäst vid dörren | Ge skäligt skydd, vatten och mat efter tillgång; fråga efter ärende utan att förnedra. Gästen respekterar husfred och värdens förråd. |
+| Skörd, fångst eller trygg återkomst | Avsätt utlovad gåva innan överskottet förbrukas. Fattigdom kan kräva nytt avtal, men gåvan får inte i hemlighet tas tillbaka. |
+| Ed eller handslag | Tala om vad som lovas, till vem och när. Vittnen minns villkoren; ett berusat storord kan fortfarande skapa farlig skuld. |
+| Helig lund, grav eller källa | Fråga vårdaren om tillträde, ved, jakt och gåvor. Stör inte en grav för att få ett användbart föremål. |
+| Släktfejd och våld | Skydda hushållet men respektera avtalad fred och fristad. Hämnd är ingen plikt att döda varje förolämpare; förlikning kan bevara både ära och liv. |
+| Gudomlig begäran | Pröva vem som talar och vilket förbund som åberopas. En främlings påstående om Oden upphäver inte ett tidigare löfte till Tyr. |
+
+Mod är att bära en känd risk för ett försvarbart ändamål, inte att slösa bort dem som anförtrotts dig. Det finns ingen allmän klosterfasta eller veckodag då alla anhängare måste upphöra att arbeta.
+
 ## Rätt och påföljder
 
 Helgedomsbrott, stulna offer och mened kräver gottgörelse och kan utesluta gärningsmannen från gemenskapens riter och skydd. Ett hushåll kan avvisa en löftesbrytare; ett ting eller en världslig domstol prövar skada och fredsbrott enligt landets rätt. Den gamla gudens missnöje är en annan följd än domarens böter. År 1280 riskerar den öppne blotsförrättaren dessutom straff enligt den kristna ordningen.
+
+### Brott mot fred och gåva
+
+| Handling | Första åtgärd och vanlig följd |
+| --- | --- |
+| Glömd mindre gåva utan skada | Erkänn inför hushållets vårdare, lämna gåvan vid nästa möjliga tillfälle och förnya åtagandet. |
+| Stulen offergåva eller fällt förbjudet träd | Återställ värdet och bekosta den berörda platsens försoning. Tillträdet kan dras in tills vårdaren och de skadade godtar rättelsen. |
+| Mened som skadat någon | Vittnen hörs om löftets ord och omständigheter; skadan ersätts och offentligt förtroende kan förloras. Den gudomlige mottagaren kan dessutom vägra bistånd. |
+| Våld under helig fred | Avväpning och avvisning om det går, därefter förhandling eller världslig rätt. Dödsfall är inte en liten gåvoskuld. |
+| Medvetet upprepat svek | Hushållet eller kultgemenskapen kan utesluta den skyldige från måltid och gemensamt skydd. Återinträde kräver vittnad gottgörelse och nytt förtroende. |
+
+Den som räddar ett barn ur en helig källa bedöms inte som den som plundrar den. Gudarnas gensvar kan gestaltas genom ett brutet band, men varje sjukdom är inte ett bevis på skuld. Kyrkans och landets straff för otillåtet blot är en separat risk: den äldre kultledaren har år 1280 sällan offentlig domsmakt.
 
 ## Riter, ämbeten och regionala skillnader
 
 **Blot** är offer och gemensam måltid i ett förbund med makterna. Skålar, årsriter, gåvor vid lundar och vård av förfädersgravar varierar. En **gode** eller **gydja** kan vara en kultledare där äldre sed bevaras; Islands politiska godeställning skall inte därmed antas vara ett levande hedniskt prästämbete. **Völvor** och sejdkunniga har särskild kunskap men behöver inte leda hushållets alla offer.
 
 Gamla gudanamn lever olika starkt i svenska, danska, norska och isländska miljöer. Isländska berättare bevarar omfattande gudasagor i ett kristet samhälle. Dvärgar, alver och andra talande släkten kan ha egna förbund med samma makter; deras natur gör dem inte automatiskt till anhängare av Oden.
+
+### Offer, årstid och liv
+
+Inför ett hushållsblot städas platsen, gåvan avskiljs och deltagarna får veta vilken makt som åkallas. Förrättaren hälsar makten, uttalar tack och ett avgränsat önskemål och ger gåvan på platsens tillåtna sätt. Vid måltiden lyfts skålar för fred, årsväxt eller trygg färd; rester och avsatta delar hanteras enligt förbundet, inte som fritt rov. Djur ges endast där den lokala seden kräver det och kunnig slakt kan ordnas; bröd, dryck och andra gåvor är vanliga hushållsmedel.
+
+Vintertid samlas förfädersminne och önskan om årsväxt; när odling, fiske eller färd börjar söks välsignelse; efter skörd eller hemkomst återgäldas hjälpen. En kustgårds år följer inte fjällets jaktår. Vid födsel upptas barnet i hushållets namn och skydd. Vid förening av hushåll bevittnas löften och gåvor. Vid död vårdas kroppen och graven, och en minnesmåltid klargör också skulder och arv. I kristna bygder kan äldre gåvor ske enskilt samtidigt som begravningen lyder kyrkan.
+
+### Vem kan föra förbundet vidare?
+
+Ett barn eller en nykomling börjar med att hjälpa en erfaren hushållsvårdare och lära platser, ord och skyldigheter. Den som länge håller förbund kan få leda måltid och offer med gemenskapens erkännande. En gode eller gydja i en bevarad kult behöver detta förtroende; titeln är inte en allnordisk examen. En völvas eller sejdkunnigs väg kräver lärare och särskild övning men ger inte automatiskt hushållens lydnad.
+
+Följ värden i husfred, platsvårdaren vid helgedomen och den kunnige i den rit han eller hon faktiskt leder. Släktäldsten kan medla utan att kunna sejd. En makts personliga gunst ger inga obegränsade rättigheter över andra anhängare.

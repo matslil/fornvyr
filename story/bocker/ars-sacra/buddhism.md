@@ -38,6 +38,12 @@
 
 Världar uppkommer och upplöses genom villkor och följder; ingen första skaparguds beslut behövs för lärans väg. Återfödelsen binds till handling, begär och okunnighet. Det som fortsätter är inte ett självständigt, oföränderligt jag. Olika lärda beskriver tillvarons nivåer och tidsåldrar olika. Att känna kosmos är värdefullt endast i den mån kunskapen hjälper till att minska okunnighet och lidande.
 
+### Berättelsen att föra vidare
+
+En lärare kan säga: Världen har inte blivit till för att en evig härskare en gång ville ha tjänare. Världar formas, består, bryts ned och formas åter när deras villkor finns. Varelser föds i dem genom handlingarnas följder. I en berättelse om denna värld var de första varelserna lysande och levde lätt. När de började smaka jordens föda tilltog begär, kroppslig tyngd och skillnader. Ägande, stöld och strid växte; människorna utsåg någon att upprätthålla ordning. Härskarmaktens uppgift blev därför att tygla skada, inte att bevisa en gudomlig släkt.
+
+Berättelsen förklarar hur begär gör en värld tung att leva i. Den troende behöver inte avgöra dess första ögonblick för att öva. Elden i en lampa kan tända nästa utan att samma låga vandrar som ett oföränderligt ting: så kan återfödelse förklaras utan en evig själ. Buddha visade lidandet, dess uppkomst genom begär, dess upphörande och vägen dit. Skapelsefrågan leder därmed tillbaka till handlingen här och nu.
+
 ## Andra religioner
 
 Lokala gudar kan erkännas som verkliga men ännu bundna till tillvarons villkor. I Nepal och Sydostasien finns gemensamma platser och överlappande hushållsriter med hinduiska traditioner. I Kina möts buddhister, daoister och konfucianska lärda i både samarbete och konkurrens. Japanska kami kan förstås genom buddhistiska gestalter utan att helgedomarnas egna band försvinner. Religiösa härskare kan beskydda vissa linjer och missgynna andra; medkänslans ideal hindrar inte institutionella strider.
@@ -46,12 +52,46 @@ Lokala gudar kan erkännas som verkliga men ännu bundna till tillvarons villkor
 
 Lekfolk söker avstå från dödande, stöld, sexuellt missbruk, lögn och berusning. Gåvor, meditation och studium utvecklar förtjänst och insikt. Munkar och nunnor följer mer omfattande ordensregler. En tantrisk invigning medför särskilda löften; den är inte en genväg som gör vanliga övergrepp heliga. En krigare och en munk kan därför inte åberopa samma levnadsregel för allt de gör.
 
+### Löften som går att minnas
+
+Lekmannens fem övningsregler är att avstå från att döda levande varelser, ta det som inte givits, sexuellt missbruk, lögn och berusning som gör sinnet vårdslöst. Att beställa ett dödande är inte en utväg ur den första regeln. Håll därtill försörjningen så fri från skada som möjligt, ge utan att ruinera dem du försörjer och avsätt dagligen en stund för recitation, meditation eller den övning läraren gett.
+
+På särskilda observansdagar kan en lekman anta åtta regler för ett dygn. Då gäller full sexuell avhållsamhet, ingen föda efter middag, avstående från nöjen och prydnader samt enkla viloplatser, utöver de grundläggande förbuden. Den som inte antagit dessa extra löften bryter inte mot dem genom en vanlig kvällsmåltid. Ordinerade följer sin vinaya fortlöpande. Invigda övningar kan medföra ytterligare löften som läraren måste förklara före antagandet.
+
+En krigare som följer läran lever med en verklig konflikt kring dödande; krig gör det inte religiöst betydelselöst. Den som inte kan hålla ett antaget löfte skall erkänna detta och söka förändring, inte kalla sitt våld upplysning.
+
 ## Rätt, överträdelser och påföljder
 
 **Vinaya** ordnar klostergemenskapens disciplin. Mindre överträdelser kan kräva bekännelse och rättelse. Grova ordensbrott, däribland vissa handlingar av dödande, stöld, sexuellt umgänge eller falskt anspråk på uppnådd andlig förmåga, kan utesluta den ordinerade från ordensställningen. Ordensreglerna är inte hela rikets strafflag. En lekman som stjäl kan behöva återlämna det stulna och möta härskarens domstol; karma är inte en bot som abboten inkasserar.
+
+### Bedöm handlingen efter ställning
+
+| Handling | Lekfolk | Ordinerade |
+| --- | --- | --- |
+| Hård lögn, berusning eller försummad övning | Erkänn, upphör och återuppta träningen; ersätt skada. | Bekännelse och den egna ordensregelns rättelse; återfall kan kräva övervakad bot. |
+| Stöld | Återlämnande och världslig prövning kan följa. | Kvalificerad stöld enligt vinayas villkor kan förverka ordensställningen. |
+| Sexuell handling | Samtycke och befintliga förpliktelser avgör överträdelsen. | Fullt sexuellt umgänge förverkar celibatordens ställning enligt vinaya. |
+| Avsiktligt dödande | Allvarligt brott mot första övningsregeln; världslig rätt tillkommer. | Avsiktligt dödande av människa, även genom anstiftan, hör till de förverkande brotten. Oavsiktlig skada bedöms annorlunda. |
+| Falskt anspråk på uppnådd övermänsklig insikt | Bedrägeri och förlorat förtroende; rättelse krävs. | Ett medvetet falskt sådant anspråk kan förverka ordensställningen. |
+
+Behöriga ordensmedlemmar utreder med den anklagades svar och tillämplig regel; abbotens ogillande är inte ensamt en fällande dom. En person som förlorar ordensställningen kan fortfarande söka läran som lekman. Karma är handlingens följd, inte tillstånd för andra att plåga den skyldige.
 
 ## Riter, ämbeten och regionala skillnader
 
 Offer av lampor, blommor och rökelse, recitation, vandring kring stupor, meditation, begravningsriter och gåvor till ordinerade är vanliga. En **bhikkhu** eller **bhikshu** är munk; motsvarande kvinnliga ordenslinjer har olika ställning och fortlevnad. Abboter leder kloster. En **lama** är en lärare i tibetansk tradition och behöver inte vara en världslig furste.
 
 Theravadakloster präglar Lanka och Pagan samt vinner anhängare bland tai- och khmersamhällen. Kina, Goryeo och Đại Việt rymmer flera mahayanavägar; Japan har både äldre tempeltraditioner och nya former av zen, Amidadyrkan och Lotuslärans förkunnelse. Tibet rymmer bland annat Sakya, Kagyu, Nyingma och Kadam; Sakya har särskilt starka mongoliska förbindelser. Nepal och Java har egna lärda och rituella ordningar. Ingen enda ranglista över alla dessa lärare finns.
+
+### Övningens kalender
+
+På morgonen kan den troende buga inför en bild, uttala sin tillflykt till Buddha, läran och gemenskapen och minnas dagens löften. Lampor, vatten, blommor eller rökelse ges efter tillgång; dyr gåva är inget krav på den fattige. På kvällen rannsakas dagens handlingar och goda handlingars förtjänst tillägnas andra.
+
+I theravadamiljöer ger månens observansdagar tillfälle till undervisning, extra löften och gåvor; ordinerades gemensamma regelrecitation har sin särskilda ordning. Regntidens vistelse samlar klostret och följs av gåvor till ordensfolket. Buddhas födelse, uppvaknande och bortgång firas enligt den lokala kalendern, ibland tillsammans och ibland åtskilda. En Amidaanhängare lägger tyngd vid namnåkallan, en zenutövare vid sin linjes meditation och arbete. Tibetanska invigningsövningar utförs efter lärarens överföring; en främmande resenär får inte alla rättigheter genom att se ritualen.
+
+Vid sjukdom ges vård och lugn recitation. Vid död hjälper de närmaste den döende till ro, söker den egna traditionens förrättare och ordnar begravning och gåvor. En befrielsehandling ersätter inte mat eller läkekunnig hjälp.
+
+### Vägar till ansvar
+
+Lekfolk kan bli tempelförvaltare, recitatörer och kunniga understödjare. Den som vill lämna hushållslivet söker en lärare och prövotid; novisens löften föregår full ordination där sådan linje finns. Ordination kräver behörig gemenskap, inte endast den egna viljan. En erfaren ordinerad kan bli undervisare eller abbot genom klostrets ordning. En lama vinner rätt att undervisa genom utbildning och erkänd överföring; alla lamor är inte munkar.
+
+Följ abboten i klostrets hushåll, ordensgemenskapen i disciplin och den behöriga läraren i överenskommen övning. Ingen enda rangtrappa förbinder alla buddhistiska skolor. Kvinnors ordination och lärarvägar skiljer sig mellan regioner; lägg fast den egna linjens möjligheter före ett karriärval.

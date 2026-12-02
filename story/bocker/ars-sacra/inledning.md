@@ -31,3 +31,38 @@ De angivna påföljderna är vanliga handlingssätt i de beskrivna gemenskaperna
 Gudar och väsen finns även bortom den egna byns löften. Somliga religioner kallar andra makter villfarande andar, andra räknar dem som grannar eller lokala namn på större sammanhang. Sådana omdömen är lärornas egna. Ett folk är inte en trosbekännelse: människor, alver, dvärgar, jinner och andra talande släkten kan tillhöra samma religion eller tvista inom den. Släktens natur ger ingen gemensam kyrka åt alla dess medlemmar.
 
 För äldre lokala exempel på heliga förbindelser finns [Religioner och traditioner i Mundor](traditioner.md). För hur mirakel och ritualer genomförs vid spelbordet används [Ars Magica](../ars-magica/magi.md).
+
+## Att leva inom en tro
+
+En religion bärs alltid på en plats och i en ställning. En latinsk sockenbo, en munk och en östlig församlingspräst delar mycket men har olika plikter. På samma sätt är en invigd sångbärare och en vanlig hushållare inte bundna av samma kunskapsansvar. Där ett kapitel samlar många självständiga traditioner beskrivs ett bestämt lokalt förbund närmare. Dess ordning kan användas direkt för en rollperson från den bygden; den blir inte lag för alla grannfolk.
+
+Före den första färden behöver den troende kunna svara på följande. Anteckningarna är en minneshjälp, inte en ny uppsättning plikter utöver kapitlets.
+
+| Fråga | Vad som skall vara bestämt |
+| --- | --- |
+| Vem hör jag till? | Religion, hembygd, församling eller förbund samt lekman, lärjunge, invigd eller ämbetsbärare. |
+| Vad berättar jag om början? | Kapitlets skapelseberättelse och, där dessa skiljs åt, den egna platsens grundning. Den som bara känner den offentliga läran säger det. |
+| Vad gör jag en vanlig dag? | Bön, rening, föda, omsorg och arbete; ange även när ingen särskild daglig rit krävs. |
+| Vad kommer under året? | Veckodagar, fasta, högtider, säsongsarbete och gåvor, med den egna gemenskapens kalender eller tydliga årstidstecken. |
+| Vad har just jag lovat? | Mottagare, handling, mängd eller arbetsandel, förfallotid, villkor för uppskov och vem som får ändra löftet. Utan särskilt antaget löfte tillkommer ingen dold personlig plikt. |
+| Vem får jag lyssna på? | Lärare, ritförrättare, hushållsföreståndare och domare med varsitt befogenhetsområde. Ange vem som kan pröva deras beslut. |
+| Vad händer när livet ändras? | Vem som tillkallas vid födsel, vigsel, sjukdom och död samt vem som sköter plikterna under resa. |
+| Vad kan jag bli? | Första medhjälpartjänst, behövd undervisning, invigning eller tillsättning samt kända hinder genom härkomst, ställning eller kön. |
+
+Den troende behöver kunna förklara skapelsen med egna ord: vad som fanns först, vad som förändrades, hur människan fick sin plats och vilket ansvar detta ger henne. En berättelse om en källas grundande får avslutas med att hela världens första uppkomst tillhör en annan undervisning. Okunskap om en hemlig lära är inte samma sak som avfall.
+
+## När en skyldighet blir svår att hålla
+
+Kapitlens vardagsordning gäller när inget särskilt löfte eller ämbete lägger till något. Ett tillägg måste förklaras när det antas: vad som krävs, när, av vem och hur ett hinder hanteras. En rollperson som redan är invigd skall känna sina egna villkor även om andra rollpersoner inte får höra den hemliga undervisningen. Spelaren och spelledaren behöver alltså känna pliktens praktiska gräns; själva heliga orden kan förbli outtalade i berättelsen.
+
+Inför resa ordnas ersättare där plikten går att överlåta. Personlig fasta, bön eller bot kan inte utan vidare köpas bort genom en annans arbete. Sjukdom, svält och akut fara hanteras enligt kapitlets undantag. När kapitlet hänvisar till en lokal sed väljs den före situationen: den egna prästens fastedagar, vattenturens ordning eller en helig plats stängda tid. Ett okänt lokalt förbud kan upptäckas genom mötet med värden; det skall då skiljas från ett bud som den infödde rimligen redan känner.
+
+Vid en rit behöver deltagaren veta tillfälle, förberedelse, förrättare, sin egen handling och hur riten avslutas. Kapitlen beskriver det öppna deltagandet. Att hjälpa till, stå bland åskådarna och själv leda riten är tre olika roller. Den som vill lära en ny förrättning söker den undervisning och behörighet som kapitlet anger.
+
+## Att pröva en överträdelse vid spelbordet
+
+Spelledaren börjar med den handling som faktiskt utförts och den regel som binder rollpersonen. Pröva därefter kännedom, avsikt, nödtvång, skada och bevisning. Bestäm vem som har rätt att ingripa innan påföljden väljs. Samma handling kan medföra både återbetalning, religiös bot och världslig dom, men dessa är skilda beslut.
+
+Kapitlets angivna rättelse är utgångspunkten. En missad gåva kan lämnas senare; en stulen gåva kräver också att den skadade får sitt tillbaka. Upprepat avsiktligt svek kan kosta tillträde, tjänst eller förtroende. När texten anger att ett svårt straff *kan* följa avgör behörig domare det efter sakens omständigheter; formuleringen är ingen automatisk straffutlösare. Där landets lag behövs används den aktuella landsbeskrivningen och dess jurisdiktion.
+
+Fastställ också slutpunkten: när är skadan ersatt, vem godtar försoningen och vad krävs för återinträde? En varaktig förlust av ett ämbete behöver inte innebära förlust av religionstillhörighet. Gudens gensvar är ytterligare en fråga. Ett brutet förbund kan få övernaturliga följder i Mundor, men en olycka är inte ensam bevisning för vilken människa som brutit det.

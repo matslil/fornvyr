@@ -68,6 +68,12 @@ Helgon är avlidna människor vars liv och närhet till Gud gör dem till föreb
 
 Gud skapade världen genom sin vilja och sitt ord. Människan fick ansvar för skapelsen men vände sig genom synd bort från Gud. Frälsningshistorien löper genom förbund, profeter och Kristi verk mot uppståndelse och dom. Det onda är inte en nödvändig jämbördig skaparmakt. Skapelsens godhet ger skäl att vårda kroppen och jorden även när asketer avstår deras njutningar.
 
+### Berättelsen att föra vidare
+
+Den kristne kan berätta: Före himmel och jord fanns Gud. Genom sitt ord skilde han ljus från mörker, vatten från land och gav världen växter, himlaljus, djur och människor. Mannen och kvinnan fick bära hans avbild och vårda det skapade. På den sjunde dagen vilade Gud; världen var god, inte ett misstag av en ond skapare. I lustgården bröt människorna det bud de fått, lockade av ormens tal. Skam, möda och död kom att prägla deras liv. Gud övergav dem inte: genom förbund och profeter förbereddes den frälsning som Kristus fullbordar.
+
+Berättelsen har tre led att hålla samman: skapelsen är god, människan är ansvarig och återlösningen är Guds gåva. En olycka bevisar därför inte att den drabbade är ond. Kyrkorna delar dessa grunddrag även när de förklarar syndens arv och frälsningen olika.
+
 ## Andra religioner
 
 Kyrkorna gör anspråk på den fulla sanningen i Kristus. Judar och muslimer kan erkännas som dyrkare av en Gud samtidigt som deras lära avvisas. Förhållandena sträcker sig från handel och skyddad samlevnad till tvång, förföljelse och krig. Äldre gudar betraktas av många präster som avgudar eller farliga andar, men hushåll kan bevara äldre bruk. Kyrkornas inbördes motsättningar är också starka; gemensam Kristustro innebär inte gemensam nattvard eller lydnad.
@@ -76,16 +82,61 @@ Kyrkorna gör anspråk på den fulla sanningen i Kristus. Judar och muslimer kan
 
 Den kristne skall be, ge allmosor, tala sant, avstå mord och stöld och hålla sina löften. Äktenskap, sexualitet, fasta och helgdagar regleras av kyrkans lära. I den latinska kyrkan skall den vuxne bekänna sina synder åtminstone årligen och ta emot nattvard vid påsk. Tionde och andra avgifter beror även på landets ordning. Klosterlöften om lydnad, fattigdom och kyskhet binder den som avlagt dem, inte varje bonde.
 
+### Den döptes vardag
+
+| När eller inför vilket val | Vad som förväntas |
+| --- | --- |
+| Morgon, kväll och måltid | Be med de ord du kan, gör korstecknet enligt din kyrkas bruk och tacka för födan. Fader vår och trosbekännelsens innehåll hör till den grundläggande undervisningen. |
+| Söndag och påbjuden helgdag | Sök kyrkans gudstjänst och avstå onödigt arbete. Vård av sjuka, djur och människor i fara får inte försummas för vilans skull. |
+| Mat och fasta | I latinsk sed avstå kött på fredagar och föreskrivna abstinensdagar; under fastetiden begränsas även måltiderna. Prästen anger lokala regler för fisk, ägg och mjölk. Barn, sjuka och den som saknar föda behandlas annorlunda än en frisk välförsedd vuxen. |
+| Pengar, arbete och hushåll | Betala skyldiga kyrkoavgifter, ge efter förmåga åt behövande, använd rätt mått och återlämna det som stulits. Allmosor köper inte rätt att behålla rov. |
+| Tal, våld och samliv | Undvik mened, förtal, mord och äktenskapsbrott. Sök försoning, håll äktenskapslöftet och vårda barn, gamla och sjuka. Krigstjänst befriar inte från ansvar för plundring eller övergrepp. |
+| Särskilt löfte | Anteckna mottagare, handling och tid för ett pilgrimslöfte eller annat heligt löfte. Sök prästens råd om det blivit omöjligt; byt inte självmant ut det mot något bekvämare. |
+
+En lekman äger normalt sin egendom och kan gifta sig. Klosterfolk avstår sådant enligt sin regel. Latinska präster har andra krav på samliv än gifta östliga församlingspräster. Börja därför med att känna din kyrka, socken och ställning; ingen behöver följa alla kyrkors fastor samtidigt.
+
 ## Rätt, överträdelser och påföljder
 
 Kyrkliga domstolar prövar bland annat äktenskap, prästers disciplin och vissa eds- och trosbrott. Bot kan bestå av bön, fasta, återbetalning eller pilgrimsfärd. **Bannlysning** utestänger från kyrkans gemenskap och sakrament; **interdikt** begränsar kyrkliga handlingar för ett område eller en gemenskap. En präst som säljer heliga tjänster kan avsättas. Kätteri och avfall kan medföra beslag, fängelse och, där världslig lag föreskriver det, dödsstraff genom härskarens makt. Varje lärotvist leder inte till detta; domstol, vittnesmål, återtagande och skyddsherrar spelar roll.
 
+### Hur en förseelse prövas
+
+| Handling | Vem ingriper och vad händer normalt? |
+| --- | --- |
+| Försummad bön, bruten fasta eller gräl | Bikt och råd hos prästen; en genomförbar bot och rättelse. Sjukdom eller nödtvång kan innebära att ingen synd begåtts. |
+| Stöld, förtal eller mened | Den skadade skall gottgöras. Prästen kan kräva återlämnande eller offentlig rättelse; världslig domstol kan dessutom döma för skadan. |
+| Vägran att fullgöra en erkänd skyldighet | Förmaning och möjlighet att svara föregår kyrkligt tvång. Fortsatt trots kan föras till biskopens rätt och leda till bann. |
+| Otillåtet äktenskap eller övergivet äktenskapslöfte | Kyrklig rätt utreder samtycke, släktskap och tidigare band. Tillfällig separation, rättelse eller ogiltigförklaring beror på vad som faktiskt visats. |
+| Präst säljer ämbete eller missbrukar sakrament | Biskopen utreder; suspension, förlust av tjänst eller avsättning kan följa. En sockenbo kan anklaga men viger inte själv en ersättare. |
+| Avsiktligt och ihärdigt förkastande av kyrkans lära | Behörig kyrklig myndighet prövar lära, avsikt och återtagande. Allvarliga följder enligt föregående avsnitt kräver detta förfarande och, för världsligt straff, världslig makt. |
+
+Biktens förlåtelse och domstolens ersättningskrav är olika saker. Bann upphävs genom försoning med behörig kyrklig myndighet, inte genom ett nytt dop. Ett ont rykte eller en främmande bön är inte ensamt bevis för kätteri.
+
 ## Riter och seder
 
 Dopet upptar människan i kyrkan. Mässa eller liturgi samlar bön, läsning och nattvard. Bikten, de sjukas smörjelse, vigsel och begravning ordnar livets övergångar. Jul, påsk, fastetider och helgondagar formar året. Processioner, relikbesök, ikoner och pilgrimslöften får skilda uttryck i olika kyrkor. Präster varnar för att behandla heliga föremål som redskap utan tro och ansvar.
+
+### Året och livets övergångar
+
+Till gudstjänsten kommer hushållet tvättat och ordentligt klätt efter förmåga. Man följer läsning, bön och predikan, står eller knäböjer enligt ortens bruk och ger sin gåva. Nattvard tas emot efter föreskriven förberedelse; att närvara betyder inte att alla kommunicerar varje gång.
+
+I latinsk sed går vägen genom adventens förberedelse, julens firande av födelsen, fastetidens återhållsamhet och påskens lidande, död och uppståndelse. Före påsk rannsakar den vuxne sina handlingar, biktar sig, får bot och försonas. Kristi himmelsfärd och pingst följer; helgonens dagar och kyrkans invigningsdag tillkommer lokalt. Prästen meddelar de rörliga dagarna. Östliga fastor och kalenderbruk skall hämtas hos den egna kyrkan.
+
+Vid födsel ordnas dop och faddrar; i omedelbar livsfara kan en lekman döpa med vatten och treenighetens namn. Vid vigsel måste tidigare band och hinder klarläggas. Vid svår sjukdom hämtas prästen för bikt, smörjelse och nattvard när detta är möjligt. Efter döden vakar de närmaste, ordnar begravning i kyrkans gemenskap och ber för den döde. Ett klosterlöfte avläggs efter prövotid; det är inte en tillfällig fested.
 
 ## Ämbeten och regionala skillnader
 
 Diakoner tjänar församlingen; präster leder dess gudstjänst; biskopar viger och vakar över stift. Abboter och abbedissor leder kloster. Påven gör anspråk på överhöghet i den latinska kyrkan; patriarker och andra kyrkoöverhuvuden leder östliga gemenskaper. Munkar, nunnor, eremiter och lärda kan vinna stort förtroende utan världsligt herravälde.
 
 Latinsk gudstjänst dominerar i väster och Norden. Grekiska kyrkor finns i Romarnas rike och präglar Rus; deras präster kan vara gifta före vigningen, medan biskopar hämtas ur det ogifta prästerskapet. Armeniska, koptiska och etiopiska kyrkor bevarar egna liturgier och auktoriteter. Östsyrianska kristna når genom Mesopotamien och handelsvägarna in i Asien. Nubiska kyrkor hör till Nilens kristna värld. I Indien lever kristna kustgemenskaper med östliga förbindelser. Ingen av dessa grenar får förväxlas med ett enda folks hela religion.
+
+### Vägar till tjänst och lydnad
+
+| Väg | Tillträde, arbete och närmaste auktoritet |
+| --- | --- |
+| Kyrktjänare, klockare eller sångare | Lär sig läsning, sång och praktisk tjänst hos sockenprästen; kan få ansvar för byggnad, ringning och undervisning utan prästvigning. |
+| Diakon och präst | Utbildning, lämplighet, föreskriven ålder och biskopens vigning krävs. Prästen tjänar församlingen men står under biskopens tillsyn. |
+| Munk eller nunna | En gemenskap tar emot kandidaten, prövar honom eller henne och antar löftena. Abbot eller abbedissa leder det dagliga livet; lydnaden gäller ordensregeln och legitima uppdrag. |
+| Abbot, abbedissa eller biskop | Val, erkännande och kyrklig tillsättning krävs; lärdom och förtroende räcker inte ensamma. En abbedissa leder sitt kloster men blir inte därmed sakramentsförrättande präst. |
+
+För en latinsk sockenbo är prästen den vanliga rådgivaren och biskopen den överordnade kyrkliga myndigheten. Påvens anspråk når hela den latinska kyrkan; en främmande patriark befaller inte automatiskt i socknen. En botfader kan råda samvetet utan att bestämma över jordtvister. Vid motstridiga order skall saken föras till den behöriga överordnade; ett ämbete gör inte en uppenbart orätt handling rätt.
