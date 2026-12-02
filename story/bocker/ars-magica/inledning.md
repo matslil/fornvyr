@@ -16,4 +16,4 @@ Regelkapitlen talar direkt till spelarna. Du kan börja med [Börja använda mag
 4. [Ritualer och bestående magi](ritualer-och-bindningar.md): samarbete, villkor, ankare och motmagi.
 5. [Andar, gudar och andra magiska fenomen](fenomen.md): särskilda tillämpningar.
 
-Magin använder [Ars Ludendis grundregler](../ars-ludendi/grundregler.md). Släktenas egna porträtt finns i [Scientia Stirpium](../scientia-stirpium/inledning.md), övriga övernaturliga mötesvarelser i [De Creaturis](../ars-magica-de-creaturis/inledning.md) och de religiösa traditionerna i [Scientia Religionum](../scientia-religionum/traditioner.md).
+Magin använder [Ars Ludendis grundregler](../ars-ludendi/grundregler.md). Släktenas egna porträtt finns i [Scientia Stirpium](../scientia-stirpium/inledning.md), övriga övernaturliga mötesvarelser i [De Creaturis](../ars-magica-de-creaturis/inledning.md) och de religiösa traditionerna i [Ars Sacra](../ars-sacra/traditioner.md).

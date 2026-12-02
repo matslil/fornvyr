@@ -10,4 +10,4 @@
 
 [Väsendenas språk](vasendenas-sprak.md) beskriver drakarnas tal, jinnhovets språk och jättarnas och bergtrollens gemensamma språk.
 
-För religioner och heliga traditioner, se [Scientia Religionum](../scientia-religionum/README.md). Platser och resvägar finns i [Scientia Mundi](../scientia-mundi/README.md).
+För religioner och heliga traditioner, se [Ars Sacra](../ars-sacra/README.md). Platser och resvägar finns i [Scientia Mundi](../scientia-mundi/README.md).

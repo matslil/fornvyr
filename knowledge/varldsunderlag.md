@@ -26,7 +26,7 @@ Herefordinspirationen bedöms som rimlig för bildspråket trots dateringen omkr
 
 ## Kulturer och övernaturliga traditioner
 
-[Kulturunderlaget](kulturunderlag.md) följer numreringen i [världens kulturavsnitt](../story/bocker/scientia-religionum/traditioner.md). Där finns belägg, referenser, dateringsgränser och tillagda världsval per kultur. [Källförteckningen](kallor.md) redovisar även hur källorna användes och vilka åtkomstbegränsningar som fanns.
+[Kulturunderlaget](kulturunderlag.md) följer numreringen i [världens kulturavsnitt](../story/bocker/ars-sacra/traditioner.md). Där finns belägg, referenser, dateringsgränser och tillagda världsval per kultur. [Källförteckningen](kallor.md) redovisar även hur källorna användes och vilka åtkomstbegränsningar som fanns.
 
 Kulturernas konkreta magiska funktioner är skapade för Mundor. Exempelvis är reliker som historiska föremål och föreställningen om helgonförbön belagda i underlaget; regeln att en viss relik läker utstötta är fiktion. Läkanderullar har senare bevarade belägg; deras fungerande närvaro i Mundor år 1280 är ett medvetet världsval. Samma skillnad gäller även när speltexten inte uttryckligen nämner ett namngivet föremål.
 

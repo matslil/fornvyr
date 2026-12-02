@@ -33,7 +33,7 @@ Alla nio bilder är genererade med det inbyggda bildverktyget `image_gen`. Ars L
 | [Ars Narrandi](../story/bocker/ars-narrandi/moten-och-mystik.md) | Berättare och lyssnare under ett träd |
 | [Scientia Mundi](../story/bocker/scientia-mundi/mundor.md) | Symboliskt världslandskap med berg, vatten och stad |
 | [Scientia Gentium](../story/bocker/scientia-gentium/folk-och-vardag.md) | Resenärer som möts vid en stadsport |
-| [Scientia Religionum](../story/bocker/scientia-religionum/traditioner.md) | Öppen bok, ljus och valvbåge |
+| [Scientia Religionum, arkiverat omslag](bokomslag/scientia-religionum.webp) | Öppen bok, ljus och valvbåge |
 | [Scientia Creaturarum](../story/bocker/scientia-creaturarum/inledning.md) | Hjort, räv och fåglar bland bladverk |
 
 Miniatyrerna är tematiska illustrationer, inga nya regler eller bestämningar av världens metafysik. Tärningarna på omslaget är dekorativa vanliga tärningar; spelets ödestärningar beskrivs i reglerna. Scientia Mundis omslagsbild ersätter inte den gällande atlasen och ska inte läsas som geografi. Religionernas bok får ett gemensamt handskriftsmotiv, inte ett påstående att alla Mundors religioner delar en rit eller en helig bok. Västerländsk bokkonst är seriens valda formram, inte en bild av all världens bokproduktion.

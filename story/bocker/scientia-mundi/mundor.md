@@ -20,7 +20,7 @@ Mundors jord är en skiva under himlavalvet. Stjärnorna är öppningar till and
 
 Att skåda en öppning är inte att kunna färdas genom den. Om dessa förbindelser, gudarnas kraft och själarnas färd handlar [Magins grundfundament](../ars-magica/tregrunden.md).
 
-Läs vidare om [folk och vardagsliv](../scientia-gentium/folk-och-vardag.md) och [religioner och traditioner](../scientia-religionum/traditioner.md).
+Läs vidare om [folk och vardagsliv](../scientia-gentium/folk-och-vardag.md) och [religioner och traditioner](../ars-sacra/traditioner.md).
 
 ## Bokens färd
 

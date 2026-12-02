@@ -1,19 +1,19 @@
 # Fornvyrs böcker
 
-Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och det övernaturliga. *Scientia* beskriver Mundors värld, folk, spelbara släkten, religioner och mundana varelser. Båda beskriver det som gäller i Mundor.
+Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och det övernaturliga. *Scientia* beskriver Mundors värld, folk, spelbara släkten och mundana varelser. Båda beskriver det som gäller i Mundor.
 
 | Bok | Svensk titel | Innehåll |
 | --- | --- | --- |
 | [Ars Ludendi](ars-ludendi/README.md) | Konsten att spela | Regler, rollpersoner, gemensam bakgrund och formulär |
 | [Ars Magica](ars-magica/README.md) | Magins konst | Magins natur, utövare, förmågor, ritualer och spelregler |
 | [Ars Magica — De Creaturis](ars-magica-de-creaturis/README.md) | Magins konst — Om varelserna | Övriga magiska och övernaturliga mötesvarelser |
+| [Ars Sacra](ars-sacra/README.md) | Mundors religioner | Gudar, heliga väsen, riter och religiösa gemenskaper |
 | [Ars Narrandi](ars-narrandi/README.md) | Konsten att berätta | Spelledarstöd, mystik, kampanjer och äventyr |
 | [Scientia Mundi](scientia-mundi/README.md) | Kunskapen om världen | Atlas, platser, naturmiljöer, klimat och historia |
 | [Scientia Septentrionis](scientia-septentrionis/README.md) | Kunskapen om Norden | Regionens samhällen, jämförelser, historia och färder |
 | [Scientia Sueciae](scientia-sueciae/README.md) | Kunskapen om Sverige | Land, vardag, rätt, tro, platser och resor år 1280 |
 | [Scientia Gentium](scientia-gentium/README.md) | Kunskapen om folken | Kulturer, samhällen, språk och relationer |
 | [Scientia Stirpium](scientia-stirpium/README.md) | Kunskapen om släktena | Spelbara arter, människan och regionala hembygder |
-| [Scientia Religionum](scientia-religionum/README.md) | Kunskapen om religionerna | Gudar, heliga väsen, riter och religiösa gemenskaper |
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
 | [Index Verborum](index-verborum/README.md) | Ordregistret | Termer och beskrivna namn med länkar till sina definitioner |
 

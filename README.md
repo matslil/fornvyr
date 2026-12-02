@@ -21,8 +21,9 @@ Söker du ett ord eller namn? [Index Verborum — Ordregistret](story/bocker/ind
 - [Mundors gällande världskarta i SVG](story/bocker/scientia-mundi/kartor/mundor-atlas-1280.svg): länder, vatten, terräng, platser och färdleder, med öster uppåt.
 - [Landsförteckning och landsutsnitt](story/bocker/scientia-mundi/landatlas.md): 67 länder och kartregioner med platser, vegetation och färdleder. Alla landsutsnitt använder världskartans gemensamma SVG-original.
 - [Karttecken i SVG](story/bocker/scientia-mundi/kartor/karttecken.svg): berg, markslag, skogar och landmärken i större skala.
-- [Kulturer och traditioner](story/bocker/scientia-religionum/traditioner.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
-- [Länder och kulturkretsar](story/bocker/scientia-gentium/lander-och-kulturkretsar.md): atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer, följda av ett [översikt över 36 kulturkretsar](story/bocker/scientia-gentium/kulturkretsar.md).
+- [Ars Sacra — Mundors religioner](story/bocker/ars-sacra/inledning.md): 45 alfabetiska kapitel med gudabilder, läror, riter, förpliktelser och regionala skillnader samt [ingångar från alla atlasens land](story/bocker/ars-sacra/religioner.md).
+- [Kulturer och traditioner](story/bocker/ars-sacra/traditioner.md): människor, heliga platser och övernaturliga krafter i världens olika delar.
+- [Länder och kulturkretsar](story/bocker/scientia-gentium/lander-och-kulturkretsar.md): atlasens samtliga 67 landsposter med kulturer, religioner och sociala normer, följda av en [översikt över 36 kulturkretsar](story/bocker/scientia-gentium/kulturkretsar.md).
 - [Scientia Septentrionis — Norden](story/bocker/scientia-septentrionis/inledning.md): jämförelse mellan grannländerna, gemensamma färder, historia, tro och vardag.
 - [Scientia Sueciae — Sverige](story/bocker/scientia-sueciae/inledning.md): atmosfär, hushåll, makt, lag, betalning, seder, detaljerade platser, resor och kungaföljd.
 - [Mallen för värld, region och land](skills/referenser/landsbeskrivning.md): innehållslista, kapitelordning och ansvar mellan böckerna.

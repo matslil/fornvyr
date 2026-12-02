@@ -66,7 +66,7 @@ Kulturförteckningen söker global bredd och redovisar källornas begränsningar
 | Anpassade och pedagogiska regler | [Grundregler](../story/bocker/ars-ludendi/grundregler.md), [snabbstart](../story/bocker/ars-ludendi/snabbstart.md), formulär | Regel- och räkneexempel; faktisk nybörjarprovspelning återstår |
 | Gemensamt rollpersonsskapande | [Bakgrundsprocess](../story/bocker/ars-ludendi/gemensam-bakgrund.md), [historiekort](../story/bocker/ars-ludendi/historiekort.md) | [Källjämförelse och genomgång](gemensam-bakgrund.md) av aspektägande, spelarantal och medgivande |
 | Väsen och skapade språk | [Förteckning och matchningar](vasen-och-sprak.md) | Källstödda egenskaper och förslag skiljs från användarens språkval; de beslutade relationerna finns i Scientia Gentium |
-| Kulturvis översikt | [Kulturer](../story/bocker/scientia-religionum/traditioner.md), [kulturunderlag](kulturunderlag.md), [källor](kallor.md) | Numrerade kulturavsnitt kopplar speltext till belägg och världsval |
+| Kulturvis översikt | [Kulturer](../story/bocker/ars-sacra/traditioner.md), [kulturunderlag](kulturunderlag.md), [källor](kallor.md) | Numrerade kulturavsnitt kopplar speltext till belägg och världsval |
 | Referensfri speltext | [Mundor](../story/bocker/scientia-mundi/mundor.md), regler och [världsunderlag](varldsunderlag.md) | Forskningsreferenser i knowledge; företeelserna gäller som sanna i speltexten |
 | Prövning av tregrunden | [Magins grund](magins-grund.md) | Fenomenmatris, motexempel och alternativ |
 | Användbar magi | [Magiregler](../story/bocker/ars-magica/magi.md), [startäventyr](../story/bocker/ars-narrandi/aventyr/klockan-under-vadstallet.md) | Deklaration, kostnad, motstånd, utfall och samarbete |
@@ -94,3 +94,7 @@ Användaren beställer stöd för en PDF per spelbok och ber om undersökning av
 ## Bokrevision och tryckutgåvor efter merge av PR #30
 
 Användaren beställer ett obligatoriskt granskningssteg för språkbruk, grammatik och konsekventa etablerade termer/namn; hopfällbart kunskapsunderlag som är stängt från början; genomgång av allt spelmaterials bokplacering; skalstock på kartorna; sammanslagning av De Natura och De Usu till **Ars Magica**; heltäckande PDF-omslag samt bok- och sidangivelser för tryckta hänvisningar. Serien har därefter tolv böcker. Den tidigare uppdelningen mellan lärd naturbeskrivning och direkt regeltext bevaras som skilda kapitel i samma bok. [Genomförande och kontroll](bokrevision-och-tryckutgavor.md) redovisar tillämpningen.
+
+## Religionsboken efter PR #31
+
+Användaren beställer en komplett kartläggning av Mundors religioner i en egen bok, föreslår Ars-serien och anger alfabetisk ordning, alternativnamn, bilder och beskrivningar av gudar och vördade väsen, skapelse, relationer till andra religioner, levnadsregler, religiös rätt och straff, riter, ämbeten och regionala skillnader. **Ars Sacra — Mundors religioner** är agentens titelval och ersätter Scientia Religionum med det äldre traditionskapitlet bevarat. Serien behåller tolv böcker. Kartläggningen täcker atlasens 67 land- och regionposter genom 45 kapitel om religioner och lokala traditionsfamiljer. [Underlaget](religioner.md) preciserar räckvidd, belägg, extrapolering, skapade delar och kontroller; titel och genomförande är inte ännu mänskligt granskade.

@@ -43,7 +43,7 @@
 		<link rel="stylesheet" href="{{ pathto('_static/pdf.css', 1) }}">
 </head>
 <body>
-		<div class="cover"><img src="{{ pathto('_images/' ~ book[0] ~ '.webp', 1) }}" alt="Omslag: {{ book[1] }}"></div>
+		<div class="cover"><img src="{{ '../pdf-images/ars-sacra/ars-sacra.jpg' if book[0] == 'ars-sacra' else pathto('_images/' ~ book[0] ~ '.webp', 1) }}" alt="Omslag: {{ book[1] }}"></div>
 		<div class="title-page">
 				<p class="series">Fornvyr · Mundor 1280</p>
 				<h1>{{ book[1] }}</h1><p class="subtitle">{{ book[2] }}</p>
@@ -60,7 +60,7 @@
 {% set text = item.split('"></span>', 1)[1] %}
 {% set heading = text.split('<h2', 1)[1].split('>', 1)[1].split('</h2>', 1)[0] | striptags %}
 <li><a href="#document-{{ doc }}">{{ heading }}</a>
-		{% if book[0] not in ['ars-magica-de-creaturis', 'scientia-creaturarum', 'scientia-stirpium'] %}
+		{% if book[0] not in ['ars-magica-de-creaturis', 'scientia-creaturarum', 'scientia-stirpium', 'ars-sacra'] %}
 		<ol class="toc-sections">
 		{% for section in text.split('<section id="')[1:] %}
 				{% set section_body = section.split('>', 1)[1] %}
@@ -90,6 +90,7 @@
 {% elif 'mundor-atlas-1280.svg#' in image.split('>', 1)[0] %}
 		{% set view = image.split('mundor-atlas-1280.svg#', 1)[1].split('"', 1)[0] %}
 		<img class="pdf-map" src="../pdf-maps/{{ view }}.png" alt="Kartblad: {{ view }}">{{ image.split('>', 1)[1] }}
+{% elif book[0] == 'ars-sacra' %}<img {{ image.replace('_images/', '../pdf-images/ars-sacra/', 1).replace('.webp"', '.jpg"', 1) }}
 {% else %}<img {{ image }}{% endif %}
 						{% endfor %}
 						</article>

@@ -98,3 +98,7 @@ Genomgången vid införandet av årtalsprincipen finns i [granskningen 2026-11-2
 Användaren beställer uttryckligen språk- och grammatikkontroll vid skapande av text, med konsekventa befintliga termer och namn. [Språkgranskningen](referenser/sprakgranskning.md) samlar steget; AGENTS, handle-request, develop-story, develop-rules och verify-output leder dit. En allmän prepositionsregel får inte ersätta kontext och etablerat språkbruk. Arbetsgången tillämpas även på rubriker, tabeller, kartetiketter och register.
 
 Användaren slår samtidigt ihop De Natura och De Usu till Ars Magica. Bokindelning och skrivinstruktioner skiljer nu perspektiven mellan natur- och regelkapitel, i stället för mellan två böcker. Kartunderhållet kräver en riktningstydlig skalstock och PDF-kontrollen omfattar bok- och sidreferenser från samma byggda utgåva. Detta genomför uttryckliga krav; instruktionernas formulering lämnas för mänsklig granskning i PR och ges inte status som mänskligt godkänd av agenten.
+
+## Religionsboken efter PR #31
+
+Användaren beställer en egen religionsbok och föreslår Ars-serien. Bokindelningen och landsmallens hänvisning ändras därför från Scientia Religionum till **Ars Sacra**. Titeln och 45-kapitelsindelningen är agentens genomförandeförslag; det äldre traditionskapitlet bevaras och antalet böcker förblir tolv. Forskningsunderlag ligger fortsatt i knowledge och magiregler i Ars Magica. Inga nya arbetsflöden eller programverktyg införs. Ändringen lämnas för mänsklig granskning i PR och ges inte status som mänskligt godkänd av agenten.
