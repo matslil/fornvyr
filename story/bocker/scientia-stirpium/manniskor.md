@@ -52,6 +52,8 @@ Människan bär livsvilja, kan knyta förbund och lära konst som verkar genom v
 
 ## Hem, språk och färder
 
+De [78 kulturvarianterna](manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning) har egna porträtt med bilder, utseende, klädsel, lokala särdrag och uppslag för rollpersoner. De är varianter inom människosläktet och delar dess regler. En person kan ha vuxit upp mellan flera hembygder; välj då de språk, seder och relationer som hör till hennes liv.
+
 De [regionala människobeskrivningarna](manniskornas-hembygder.md) följer landens försörjning, språk, tro och sociala ordningar. Samma människa kan tillhöra flera kretsar: en handelsfamilj, en trosgemenskap, en stad och ett färdfölje. Ingen av dem äger ensam hela personen.
 
 Den resande behöver veta vem som kan ge husrum, vilka löften som kräver vittne och vilka ord som gör en avsikt tydlig. En pilgrim, skeppsbyggare, förrymd lärling eller jordlös bonde kan vilja samma färd av helt skilda skäl. Ett nytt språk och en ny sed kan läras; den som återvänder hem är inte alltid densamma som den som gav sig av.

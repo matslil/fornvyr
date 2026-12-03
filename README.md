@@ -13,6 +13,8 @@ Fornvyr är ett svenskt bordsrollspel om människor som tillsammans förändrar 
 
 Vill du spela alv, älva, dvärg eller ett annat väsen? Välj bland [68 spelbara släkten i Scientia Stirpium](story/bocker/scientia-stirpium/inledning.md) och följ [Spela ett väsen](story/bocker/ars-ludendi/spela-ett-vasen.md), med tre kompletta exempelpersoner. Förteckningens historiska täckning och senare belägg redovisas i [underlaget](knowledge/scientia-stirpium.md).
 
+För mänskliga rollpersoner finns [78 kulturporträtt](story/bocker/scientia-stirpium/manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning) med egna bilder, utseende, klädsel och lokala särdrag.
+
 Söker du ett ord eller namn? [Index Verborum — Ordregistret](story/bocker/index-verborum/inledning.md) leder till definitioner och beskrivningar i alla spelböcker.
 
 ## Lär känna Mundor

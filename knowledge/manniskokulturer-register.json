@@ -1,0 +1,566 @@
+[
+  {
+    "name": "Nordiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/norden.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 1
+  },
+  {
+    "name": "Finska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/finska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 2
+  },
+  {
+    "name": "Karelska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/karelska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 2
+  },
+  {
+    "name": "Samiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/samiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 3
+  },
+  {
+    "name": "Inuitiska fångstbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/inuitiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 4
+  },
+  {
+    "name": "Engelska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/engelska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 5
+  },
+  {
+    "name": "Franska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/franska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 5
+  },
+  {
+    "name": "Tyska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/tyska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 5
+  },
+  {
+    "name": "Polska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/polska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 5
+  },
+  {
+    "name": "Ungerska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/ungerska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 5
+  },
+  {
+    "name": "Kymriska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/kymriska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 6
+  },
+  {
+    "name": "Gaeliska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/gaeliska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 6
+  },
+  {
+    "name": "Italienska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/italienska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 7
+  },
+  {
+    "name": "Iberiska kristna bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/iberiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 7
+  },
+  {
+    "name": "Grekiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/grekiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 8
+  },
+  {
+    "name": "Rus stads- och flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/rus-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 8
+  },
+  {
+    "name": "Sydslaviska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sydslaviska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 8
+  },
+  {
+    "name": "Baltiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/baltiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 9
+  },
+  {
+    "name": "Liviska och estniska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/liviska-estniska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 9
+  },
+  {
+    "name": "Andalusiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/andalusiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 10
+  },
+  {
+    "name": "Maghrebs kust och berg (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/maghreb.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 10
+  },
+  {
+    "name": "Egyptiska flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/egyptiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 10
+  },
+  {
+    "name": "Levantens städer och berg (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/levanten.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 10
+  },
+  {
+    "name": "Persiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/persiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 11
+  },
+  {
+    "name": "Mesopotamiens flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mesopotamien.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 11
+  },
+  {
+    "name": "Anatoliens bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/anatolien.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 11
+  },
+  {
+    "name": "Transoxaniens oasstäder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/transoxanien.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 11
+  },
+  {
+    "name": "Arabiens oaser och hamnar (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/arabien.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 12
+  },
+  {
+    "name": "Armeniska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/armeniska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 13
+  },
+  {
+    "name": "Georgiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/georgiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 13
+  },
+  {
+    "name": "Mongoliska tält och följen (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mongoliska-foljen.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 14
+  },
+  {
+    "name": "Turkiska betesland (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/turkiska-betesland.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 14
+  },
+  {
+    "name": "Kinesiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/kinesiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 15
+  },
+  {
+    "name": "Goryeos bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/goryeo.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 15
+  },
+  {
+    "name": "Đại Việts bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/dai-viet.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 15
+  },
+  {
+    "name": "Japanska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/japanska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 16
+  },
+  {
+    "name": "Ainus nordliga bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/ainu.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 16
+  },
+  {
+    "name": "Tibetanska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/tibetanska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 17
+  },
+  {
+    "name": "Nepals dalstäder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/nepals-dalar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 17
+  },
+  {
+    "name": "Nordindiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/nordindiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 18
+  },
+  {
+    "name": "Sydindiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sydindiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 18
+  },
+  {
+    "name": "Sinhalesiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sinhalesiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 19
+  },
+  {
+    "name": "Burmesiska och monspråkiga bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/burmesiska-mon-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 19
+  },
+  {
+    "name": "Tai-bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/tai-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 19
+  },
+  {
+    "name": "Khmerbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/khmerbygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 20
+  },
+  {
+    "name": "Cham-bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/cham-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 20
+  },
+  {
+    "name": "Javanska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/javanska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 20
+  },
+  {
+    "name": "Malajiska hamnbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/malajiska-hamnar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 20
+  },
+  {
+    "name": "Mande-bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mande-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 21
+  },
+  {
+    "name": "Songhay-bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/songhay-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 21
+  },
+  {
+    "name": "Kanems bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/kanem.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 21
+  },
+  {
+    "name": "Nubiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/nubiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 22
+  },
+  {
+    "name": "Etiopiens höglandsbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/etiopiska-hoglandet.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 22
+  },
+  {
+    "name": "Koptiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/koptiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 22
+  },
+  {
+    "name": "Swahilikustens bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/swahilibygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 23
+  },
+  {
+    "name": "Zimbabweområdets bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/zimbabwebygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 24
+  },
+  {
+    "name": "Södra Afrikas fångstbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sydafrikanska-fangstbygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 24
+  },
+  {
+    "name": "Ifes yorubiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/ife.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 25
+  },
+  {
+    "name": "Guineaskogens byförbund (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/guineaskogens-byar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 25
+  },
+  {
+    "name": "Kongobäckenets flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/kongobackenets-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 26
+  },
+  {
+    "name": "Madagaskars bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/madagaskar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 27
+  },
+  {
+    "name": "Mississippis hög- och flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mississippibygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 28
+  },
+  {
+    "name": "Pueblobygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/pueblobygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 29
+  },
+  {
+    "name": "Mayabygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mayabygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 30
+  },
+  {
+    "name": "Nahuabygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/nahuabygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 30
+  },
+  {
+    "name": "Mixtekiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mixtekiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 30
+  },
+  {
+    "name": "Zapotekiska bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/zapotekiska-bygder.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 30
+  },
+  {
+    "name": "Chimús kustbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/chimu.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 31
+  },
+  {
+    "name": "Andernas höglandsbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/andinska-hoglandet.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 31
+  },
+  {
+    "name": "Amazonas flodbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/amazonas.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 32
+  },
+  {
+    "name": "Söderns gräslandsbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sydliga-grasland.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 33
+  },
+  {
+    "name": "Söderns kanotkuster (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/sydliga-kanotkuster.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 33
+  },
+  {
+    "name": "Nordvästra skogskustens bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/nordvastra-skogskusten.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 34
+  },
+  {
+    "name": "Polynesiska öbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/polynesiska-oar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 35
+  },
+  {
+    "name": "Mikronesiska öbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/mikronesiska-oar.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 35
+  },
+  {
+    "name": "Fijis öbygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/fiji.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 35
+  },
+  {
+    "name": "Aotearoas unga bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/aotearoa.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 35
+  },
+  {
+    "name": "Söderlandets bygder (mänsklig kulturvariant)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskokulturer/soderlandet.md",
+    "aspect": "Utseende, dräkt, vardag och lokala skillnader",
+    "old_circle": 36
+  },
+  {
+    "name": "Kulturvariant",
+    "register": "termer",
+    "target": "../scientia-stirpium/manniskor.md#hem-språk-och-färder",
+    "aspect": "Bakgrund inom människosläktet och kombinerade hembygder"
+  },
+  {
+    "name": "Hembygd",
+    "register": "termer",
+    "target": "../scientia-stirpium/manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning",
+    "aspect": "Kulturvarianter med egna porträtt"
+  },
+  {
+    "name": "Människor (varelse)",
+    "register": "namn",
+    "target": "../scientia-stirpium/manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning",
+    "aspect": "78 kulturporträtt"
+  }
+]

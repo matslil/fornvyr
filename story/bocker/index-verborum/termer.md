@@ -276,7 +276,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Helgonlöfte | [Lokal religionsutövning och skyldigheter](../scientia-sueciae/tro-och-umgange.md#kyrka-hem-och-helig-plats) |
 | Helig bild | [Material, skydd och bildens förbindelse](../ars-sacra/traditioner.md#7-bysantinska-kristna-miljöer) |
 | Helig lund | [Platsens förbund och vård](../ars-sacra/traditioner.md#8-baltiska-områden) |
-| Hembygd | [Språk, lärande och regional utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#människornas-hembygder) |
+| Hembygd | [Språk, lärande och regional utgångspunkt](../scientia-stirpium/manniskornas-hembygder.md#människornas-hembygder); [Kulturvarianter med egna porträtt](../scientia-stirpium/manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning) |
 | Herde | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#jord-boskap-skog-och-vatten) |
 | Herem | [Betydelse och religiöst sammanhang](../ars-sacra/judendom.md#rätt-överträdelser-och-påföljder); [Prövning, rättelse och påföljder](../ars-sacra/judendom.md#förseelser-och-återvändande) |
 | Herre | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#vapenfolkets-ställningar) |
@@ -356,6 +356,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Kroppsstraff | [Typiska följder och lokal rättslig variation](../scientia-sueciae/makt-och-ratt.md#gärning-och-påföljd) |
 | Krukmakare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#trä-sten-och-lera) |
 | Kulturkrets | [Språk, tro och social ordning som indelningsgrund](../scientia-gentium/lander-och-kulturkretsar.md#hur-länderna-förs-samman) |
+| Kulturvariant | [Bakgrund inom människosläktet och kombinerade hembygder](../scientia-stirpium/manniskor.md#hem-språk-och-färder) |
 | Kung | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kronan-och-de-stora-hushållen) |
 | Kunnande | [Vad kroppen medger och vad som kräver förmågeplats](../ars-ludendi/spela-ett-vasen.md#kropp-gåva-och-kunnande) |
 | Kunskap | [De tre förutsättningarna för stor magi](../ars-magica/ritualer-och-bindningar.md#villkor-och-priser) |
