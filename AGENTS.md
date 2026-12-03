@@ -11,6 +11,7 @@
 5. Läs bara berört underlag via [knowledge](https://github.com/matslil/fornvyr/blob/main/knowledge/README.md). Granska resultat med [verify-output](skills/verify-output/SKILL.md). Vid processfrågor eller processändringar, läs [WoW-anpassningen](skills/anpassning.md).
 6. Vid ändringar av spelböckernas termer eller beskrivna namn, använd [maintain-index](skills/maintain-index/SKILL.md). Nya definitioner, fördjupningar, namnbyten, flyttar och borttagningar ska uppdatera Index Verborum i samma ändring. Validera därefter både täckning och hänvisningarnas innehåll samt byggda länkar.
 7. För värld, region och land används [landsmallen](skills/referenser/landsbeskrivning.md). Vid ändring av kartor eller geografiska uppgifter följs [kartunderhåll](skills/referenser/kartunderhall.md): gemensamt SVG-original, samordnade geodata, text och register samt kontroll av alla berörda skalor. Länder har skarpa gränser; verkligt omstridda områden lämnas utanför landspolygonerna.
+8. För byar, städer, hamnar och deras byggnader används [ortsmallen](skills/referenser/ortsbeskrivning.md): karta samstämmig med miljöbilden, vardagsliv, verksamheter, byggnadsplaner och personuppgifter med historiskt underlag i knowledge.
 
 Skills läses från repot via dessa länkar; de förutsätter ingen global installation. Deras existens innebär inte ett uppdrag att skapa ytterligare verktyg eller spelmaterial.
 

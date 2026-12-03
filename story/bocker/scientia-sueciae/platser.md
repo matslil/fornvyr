@@ -6,39 +6,31 @@ En stad erbjuder fler värdar än en ensam gård, men kräver också kännedom o
 
 <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige">Landskartan</a> visar lägena. <a href="../scientia-mundi/kartor/karttecken.svg">Naturens karttecken</a> och <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#kartnyckel-norden">tecknen för boplatser, gränser och leder</a> hjälper att läsa bladet. I de täta bygderna finns särskilda blad för <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-malardalen">Mälaren</a> och <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-gotaland">Götarnas land</a>; <a href="../scientia-mundi/kartor/mundor-atlas-1280.svg#sverige-nordliga-leder">det nordliga bladet</a> följer älvar och fångstland.
 
+De utförliga bladen finns under [byar, städer och hamnar](orter.md), [gårdar och arbetsplatser](gardar-och-arbetsplatser.md), [husens rum](byggnader.md) och [människorna i husen](manniskor-i-husen.md).
+
 ## De första knutpunkterna
 
 | Plats | Vad resanden möter och vem han söker |
 | --- | --- |
-| Uppsala | Ärkebiskopens nya säte vid Fyris, kyrkbygge, helgedom och köpenskap. Präster, byggfolk och leverantörer behöver varandra. Den som kommer med ett löfte till Erik börjar vid helgedomens folk. |
-| Skara | Biskopsstad och möte mellan slättens gårdar och färdvägar. Kyrkans hushåll behöver proviant och hantverk; lantmannens ärende kan i stället höra till tingets män. |
-| Skänninge | Köpstad på Östergötlands slätt, där marknad, kyrkoliv och genomfart möts. Den som söker varor frågar köpmännen, den som söker en förbindelse lyssnar till vilka som går i borgen för varandra. |
-| Kalmar | Hamn och stad vid sundet, med handel söderut och över till Öland. Skepparen behöver vind och lastfolk, köpmannen avtal och bevakad bod. Borgen vakar nära staden. |
-| Varnhem | Kloster med bygd, jord och gästning omkring sig. Förråd och arbete ordnas av hushållets ansvariga. Gästens möjlighet att stanna beror på ärende och husets tillgångar. |
-| Visby | Gutnisk hamnstad med köpmän från flera land och egen stadsordning. Sök lokal handelsvärd; stadens löfte ger inte fri rätt till öns beten och skogar. |
-| Lund | Ärkebiskopsstad i den danske kungens Skåne. Lärdom, kyrklig rätt och stora hushåll drar till sig människor. Sök rätt kyrkligt ämbete och blanda inte dess anspråk med kungens alla avgifter. |
+| [Uppsala](orter.md#uppsala) | Ärkebiskopens nya säte vid Fyris, kyrkbygge, helgedom och köpenskap. Präster, byggfolk och leverantörer behöver varandra. Den som kommer med ett löfte till Erik börjar vid helgedomens folk. |
+| [Skara](orter.md#skara) | Biskopsstad och möte mellan slättens gårdar och färdvägar. Kyrkans hushåll behöver proviant och hantverk; lantmannens ärende kan i stället höra till tingets män. |
+| [Skänninge](orter.md#skänninge) | Köpstad på Östergötlands slätt, där marknad, kyrkoliv och genomfart möts. Den som söker varor frågar köpmännen, den som söker en förbindelse lyssnar till vilka som går i borgen för varandra. |
+| [Kalmar](orter.md#kalmar) | Hamn och stad vid sundet, med handel söderut och över till Öland. Skepparen behöver vind och lastfolk, köpmannen avtal och bevakad bod. Borgen vakar nära staden. |
+| [Varnhem](orter.md#varnhem) | Kloster med bygd, jord och gästning omkring sig. Förråd och arbete ordnas av hushållets ansvariga. Gästens möjlighet att stanna beror på ärende och husets tillgångar. |
+| [Visby](orter.md#visby) | Gutnisk hamnstad med köpmän från flera land och egen stadsordning. Sök lokal handelsvärd; stadens löfte ger inte fri rätt till öns beten och skogar. |
+| [Lund](orter.md#lund) | Ärkebiskopsstad i den danske kungens Skåne. Lärdom, kyrklig rätt och stora hushåll drar till sig människor. Sök rätt kyrkligt ämbete och blanda inte dess anspråk med kungens alla avgifter. |
 
 ### Stockholm
 
+[Karta, vardagsliv och besöksmål](orter.md#stockholm).
+
 *Stad.* Stadens bryggor, broar och kungliga bevakning samlar Mälarens gods. Sök en köpman som kan hålla bod och svara för lasten; vid kungligt ärende behövs portfolk och skrivare. Vattenvägen är också en väg genom människors krav.
-
-```{figure} bilder/stockholm-1280.webp
-:alt: Bryggor, timmerhus och kunglig bevakning samlar godset vid Mälarens utlopp.
-:figclass: landsbild
-
-Bryggor, timmerhus och kunglig bevakning samlar godset vid Mälarens utlopp.
-```
 
 ### Sigtuna
 
+[Karta, vardagsliv och besöksmål](orter.md#sigtuna).
+
 *Stad.* Kyrkor, klosterfolk, handelsgårdar och bryggor längs Mälarens strand. Gamla förbindelser kan öppna hus, men främlingen behöver ändå en värd. Besökaren kan finna läskunnig hjälp och båtfärd vidare.
-
-```{figure} bilder/sigtuna-1280.webp
-:alt: Mellan kyrkorna och strandens handelsgårdar finner resanden bodar och båtförare.
-:figclass: landsbild
-
-Mellan kyrkorna och strandens handelsgårdar finner resanden bodar och båtförare.
-```
 
 ## Mälarbygderna
 
@@ -50,29 +42,30 @@ Mellan kyrkorna och strandens handelsgårdar finner resanden bodar och båtföra
 (sverige-strangnas)=
 ### Strängnäs
 
+[Karta, vardagsliv och besöksmål](orter.md#strängnäs).
+
 *Stad.* Biskopsstad vid Mälarens vatten. Sök kyrkans folk för brev och en lokal köpman för last; samma brygga för samman pilgrimsärenden och spannmål.
 
 (sverige-vasteras)=
 ### Västerås
+
+[Karta, vardagsliv och besöksmål](orter.md#västerås).
 
 *Stad.* Biskopsstad och möte mellan Mälarfärd och inlandets järn. Köpmannen behöver bod och bärare; järnets kvalitet och vikten vid överlämnandet kan ge tvist.
 
 (sverige-orebro)=
 ### Örebro
 
+[Karta, vardagsliv och besöksmål](orter.md#örebro).
+
 *Stad.* Köpplats vid Svartåns övergång och färden mot Hjälmaren. Fråga bygdens vägkunniga om bro, vatten och nästa nattläger innan tung last förs vidare.
 
 (sverige-alsno)=
 ### Alsnö
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#alsnö).
+
 *Kungsgård.* Kungsgård och hus på Adelsö vid Mälarleden. Hushållets tjänare avgör tillträdet; bud, proviant och båtfärd kan öppna en väg till kungens män.
-
-```{figure} bilder/alsno-1280.webp
-:alt: Kungens tegelhus och tjänarnas gårdsbyggnader vetter mot Mälarleden.
-:figclass: landsbild
-
-Kungens tegelhus och tjänarnas gårdsbyggnader vetter mot Mälarleden.
-```
 
 (sverige-birka)=
 ### Birka
@@ -82,14 +75,9 @@ Kungens tegelhus och tjänarnas gårdsbyggnader vetter mot Mälarleden.
 (sverige-gamla-uppsala)=
 ### Gamla Uppsala
 
+[Karta, vardagsliv och besöksmål](orter.md#gamla-uppsala).
+
 *By.* Gammal kyrkplats vid stora högar och kungliga minnen. Den nya ärkebiskopsstolen finns längre ned vid ån; prästen och gårdarna här bevarar egna band till platsen.
-
-```{figure} bilder/gamla-uppsala-1280.webp
-:alt: Gårdarnas arbete fortgår vid kyrkan och de gamla kungshögarna.
-:figclass: landsbild
-
-Gårdarnas arbete fortgår vid kyrkan och de gamla kungshögarna.
-```
 
 (sverige-helgo)=
 ### Helgö
@@ -108,37 +96,42 @@ Barrskog, älvar och sjöar bär både jordbruk, järnets arbete och fångst. No
 (sverige-torsang)=
 ### Torsång
 
+[Karta, vardagsliv och besöksmål](orter.md#torsång).
+
 *By.* Kyrkby vid vattenvägarnas möte i Dalbygden. Här söker man båt, föda och den som känner färden mot kopparberget; en försenad last binder flera hushålls arbete.
-
-```{figure} bilder/torsang-1280.webp
-:alt: Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsarbete.
-:figclass: landsbild
-
-Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsarbete.
-```
 
 (sverige-kopparberget)=
 ### Kopparberget
+
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#kopparberget).
 
 *Gruva, även kallad Falu gruva.* Malm bryts och förädlas nära Tiskasjöberget. Rök, kol, ved och matlass präglar arbetet; avtala med dem som driver brytning och hytta, inte med en tänkt ensam herre över hela berget.
 
 (sverige-norberg)=
 ### Norberg
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#norberg).
+
 *Gruvbygd.* Järnets bergsbygd med gårdar, brytning och vägar till hyttorna. Malm ensam ger ingen färdig handelsvara; kol, vatten, arbetsfolk och transporter måste förenas.
 
 (sverige-lapphyttan)=
 ### Lapphyttan
+
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#lapphyttan).
 
 *Hytta.* En verksam utmarkshytta där vatten och kol hjälper järnets arbete. De ansvariga behöver bränsle och proviant. En störd vattenföring kan stanna arbetet och väcka osämja med grannarna.
 
 (sverige-njurunda)=
 ### Njurunda
 
+[Karta, vardagsliv och besöksmål](orter.md#njurunda).
+
 *By.* Kyrkbygd nära Ljungans nedre lopp och kustfärden. Fiske, jordbruk och resande möts; anlita en lokalkunnig innan älven följs inåt land.
 
 (norge-froson)=
 ### Frösön
+
+[Karta, vardagsliv och besöksmål](orter.md#frösön).
 
 *By.* Jämtländsk mötes- och kyrkbygd vid Storsjön under Norges kung. Hit söker resanden hjälp inför fjällfärd; kyrkans band går samtidigt mot Uppsala.
 
@@ -152,20 +145,28 @@ Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsa
 (sverige-soderkoping)=
 ### Söderköping
 
+[Karta, vardagsliv och besöksmål](orter.md#söderköping).
+
 *Hamn.* Stad och hamn där sjöhandeln möter den östgötska jordbruksbygden. Köpmannens värd ordnar bod och kontakter; tung last måste planeras för den fortsatta landfärden.
 
 (sverige-linkoping)=
 ### Linköping
+
+[Karta, vardagsliv och besöksmål](orter.md#linköping).
 
 *Stad.* Biskopens stad på slätten, med kyrkbygge, gårdar och marknad. Lärda, hantverkare och proviantleverantörer söker olika dörrar till samma stora hushåll.
 
 (sverige-vreta)=
 ### Vreta
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#vreta).
+
 *Kloster.* Kloster och kyrka i odlingsbygd. Föreståndarens folk råder över gästens tillträde; gåvor och jordförbindelser ger ärenden som når långt utanför klostermuren.
 
 (sverige-alvastra)=
 ### Alvastra
+
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#alvastra).
 
 *Kloster.* Kloster vid Omberg och Vättern. Böner, jordbruk och förvaltning håller huset; sök gästmästaren, och lova inte bort arbete som redan tillhör din jordherre.
 
@@ -177,68 +178,56 @@ Vid vattenvägarnas möte lastas förråd för färden mellan gårdar och bergsa
 (sverige-nas)=
 ### Näs
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#näs).
+
 *Borg.* Kunglig borg på Visingsös sydände, vänd mot Vätterns färder. Båtförare och borgfolk behövs för last och bud; överfarten kan fördröjas även när stränderna syns väl.
-
-```{figure} bilder/nas-1280.webp
-:alt: Vid Visingsös sydände tar borgens folk emot bud och proviant från sjön.
-:figclass: landsbild
-
-Vid Visingsös sydände tar borgens folk emot bud och proviant från sjön.
-```
 
 (sverige-jonkoping)=
 ### Jönköping
+
+[Karta, vardagsliv och besöksmål](orter.md#jönköping).
 
 *Köpbygd.* Köp- och vägbygd vid Vätterns södra ände. Resanden byter mellan sjöfärd och leder mot skogslanden; här behövs dragdjur, mat och nya lokala besked.
 
 (sverige-lodose)=
 ### Lödöse
 
+[Karta, vardagsliv och besöksmål](orter.md#lödöse).
+
 *Hamn.* Svensk handelsstad vid Göta älv med hantverk, mynt och skepp. Köpmän och kungens folk delar intresset för godset; uppströms väntar fall och omlastning.
-
-```{figure} bilder/lodose-1280.webp
-:alt: Skepp, verkstäder och köpmän möts vid älven; utan kunniga händer blir ingen last färdig för färd.
-:figclass: landsbild
-
-Skepp, verkstäder och köpmän möts vid älven; utan kunniga händer blir ingen last färdig för färd.
-```
 
 (sverige-nydala)=
 ### Nydala
+
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#nydala).
 
 *Kloster.* Kloster vid sjö- och skogsbygd. Vägen söderut kräver proviant och besked om sank mark; gästen söker gästmästaren och följer husets tider.
 
 (sverige-vaxjo)=
 ### Växjö
 
+[Karta, vardagsliv och besöksmål](orter.md#växjö).
+
 *Stad.* Biskopsbygd i Värend där vägar, handel och kyrkliga ärenden möts. Den som kommer med brev kan söka skrivkunnig hjälp, men färden till kusten kräver annan kunskap.
 
 (sverige-kalmarborg)=
 ### Kalmar borg
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#kalmar-borg).
+
 *Borg.* Borgen håller vakt över hamn och sund nära danskt land. Kungens folk behöver proviant, skeppare och trovärdiga bud; en främmande last kan bli föremål för noggranna frågor.
-
-```{figure} bilder/kalmarborg-1280.webp
-:alt: Murar, torn och förråd håller kungens vakt vid sundet.
-:figclass: landsbild
-
-Murar, torn och förråd håller kungens vakt vid sundet.
-```
 
 (sverige-borgholm)=
 ### Borgholm
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#borgholm).
+
 *Borg.* Borg på Ölands västra höjd, synlig från färden genom sundet. Gårdarna omkring försörjer människor och djur; borgens port är inte samma sak som en öppen hamnbod.
-
-```{figure} bilder/borgholm-1280.webp
-:alt: Den runda kastalen och ringmuren reser sig över Ölands västra kust.
-:figclass: landsbild
-
-Den runda kastalen och ringmuren reser sig över Ölands västra kust.
-```
 
 (sverige-kopingsvik)=
 ### Köpingsvik
+
+[Karta, vardagsliv och besöksmål](orter.md#köpingsvik).
 
 *Köpbygd.* Kyrka, gårdar och äldre handelsläge vid Ölands strand. Fiskare och bofasta känner landstigningen; säkra deras hjälp innan lasten läggs på stranden.
 
@@ -259,63 +248,58 @@ Skåne, Halland och Blekinge lyder under Danmark; Älvsyssel vid älvens västra
 (danmark-helsingborg)=
 ### Helsingborg
 
+[Karta, vardagsliv och besöksmål](orter.md#helsingborg).
+
 *Borgstad.* Dansk borg- och köpstad vid sundets smala del. Vakter, båtar och resande ger många ärenden; kungens rätt och den lokala färjförbindelsen behöver vara kända var för sig.
-
-```{figure} bilder/helsingborg-1280.webp
-:alt: Den danske kungens borg vakar ovanför köpstaden och sundets överfart.
-:figclass: landsbild
-
-Den danske kungens borg vakar ovanför köpstaden och sundets överfart.
-```
 
 (danmark-ahus)=
 ### Åhus
+
+[Karta, vardagsliv och besöksmål](orter.md#åhus).
 
 *Hamn.* Skånsk hamn med starka band till Lunds ärkebiskop. Varor från inlandet möter skepp, men kung och biskop är inte samma mottagare av alla skyldigheter.
 
 (danmark-laholm)=
 ### Laholm
 
+[Karta, vardagsliv och besöksmål](orter.md#laholm).
+
 *Köpbygd.* Dansk köpbygd vid Lagan. Vatten, väg och laxfiske ger försörjning; den som vill använda fiske eller färja frågar vem som håller rätten.
 
 (danmark-falsterbo)=
 ### Falsterbo
+
+[Karta, vardagsliv och besöksmål](orter.md#falsterbo).
 
 *Hamn.* Sillhandelns strand med bodar, tunnor, salt och många främmande tungor. Under säsongen kan nattläger och arbete vinnas, men trängsel och oklara leveransavtal väcker gräl.
 
 (danmark-ronneby)=
 ### Ronneby
 
+[Karta, vardagsliv och besöksmål](orter.md#ronneby).
+
 *Köpbygd.* Blekingesk köp- och färdbygd vid ån i den danske kungens land. Kustens handel möter skogens varor; lokala värdar behövs för färden mellan strand och inland.
 
 (danmark-bjaresjo)=
 ### Bjäresjö
 
+[Karta, vardagsliv och besöksmål](orter.md#bjäresjö).
+
 *By.* Skånsk kyrkby bland åkrar, gårdar och beten. Husfolk, präst och jordägare har skilda uppgifter; gästning kräver överenskommelse också när ladorna ser välfyllda ut.
-
-```{figure} bilder/bjaresjo-1280.webp
-:alt: Kyrka, gårdar och åkertegar håller bygdens människor nära varandra.
-:figclass: landsbild
-
-Kyrka, gårdar och åkertegar håller bygdens människor nära varandra.
-```
 
 (norge-kungahalla)=
 ### Kungahälla
+
+[Karta, vardagsliv och besöksmål](orter.md#kungahälla).
 
 *Hamn.* Norsk stad vid älvens västra gren. Handelsfolk och kungens män möter sjöleden; räkna med frågor om varifrån lasten kommer och vem som svarar för den.
 
 (norge-ragnhildsholmen)=
 ### Ragnhildsholmen
 
+[Karta, vardagsliv och besöksmål](gardar-och-arbetsplatser.md#ragnhildsholmen).
+
 *Borg.* Verksam norsk borg vid Kungahällas farled, med stenmur, träbyggnader och vakter. Börja hos portens män och ange ditt ärende; hovets band till grannrikena kan göra en gäst intressant eller misstänkt.
-
-```{figure} bilder/ragnhildsholmen-1280.webp
-:alt: Norska borgmän vakar över den öppna älvfåran vid Kungahälla.
-:figclass: landsbild
-
-Norska borgmän vakar över den öppna älvfåran vid Kungahälla.
-```
 
 ## Skogar, vatten och utmarker
 

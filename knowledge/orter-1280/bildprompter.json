@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ragnhildsholmen",
+    "prompt": "Use case: precise-object-edit. Edit the supplied medieval painted illustration of Ragnhildsholmen, Sweden/Norway in 1280. Change ONLY the tall tower at the right: it must have a clearly SQUARE rectangular floor plan with two visible flat masonry faces meeting at a sharp vertical corner, a square timber upper storey and a four-sided pyramidal wooden roof. It must not be circular, oval, octagonal or cylindrical. Preserve its position, size, stone material and overall height. Preserve every other building, wall, gate, river channel, background village, boat, person, landscape, framing, parchment border and painted colour palette exactly. No labels or new elements.",
+    "input": "story/bocker/scientia-sueciae/bilder/ragnhildsholmen-1280.webp",
+    "output": "story/bocker/scientia-sueciae/bilder/ragnhildsholmen-1280-rattad.webp",
+    "output_sha256": "5b35e119279b9d1fae8361ced6d11c10064406c9c59910ea9684042aa740efc7"
+  },
+  {
+    "id": "gamla-uppsala",
+    "prompt": "Use case: precise-object-edit. Edit the supplied painted medieval village illustration of Gamla Uppsala in 1280. Change ONLY the stone church inside the existing churchyard at the right. Replace the generic single rectangular chapel with the historically reduced old cathedral: a broad, squat SQUARE former crossing tower at the church's left/west end, noticeably taller than the adjoining low rectangular choir to its right/east, ending in a small semicircular eastern apse at the far right. The squat tower has a simple steep wooden gabled roof, not a spire; its old large west and side arches are blocked with masonry and a modest entrance remains. The low choir has a simple timber shingle gabled roof; no Gothic stepped gables, no Renaissance additions, no tall bell tower. Keep roughly the same footprint and preserve the churchyard, surrounding houses, all three burial mounds, paths, fences, people, animals, field, framing and parchment painting style. This is the reduced church after the archbishop moved in 1273, not the complete earlier cruciform cathedral. No text or labels.",
+    "input": "story/bocker/scientia-sueciae/bilder/gamla-uppsala-1280.webp",
+    "output": "story/bocker/scientia-sueciae/bilder/gamla-uppsala-1280-rattad.webp",
+    "output_sha256": "6b77651699d2ded0db7e750b1fc1337653073e807aef78b800cc780dadb2998c"
+  }
+]

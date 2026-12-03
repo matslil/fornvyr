@@ -16,3 +16,7 @@
 Disposition och nivåer följer [landsmallen](../../../skills/referenser/landsbeskrivning.md). [Underlaget](../../../knowledge/landsbocker-mundor-norden-sverige.md) redovisar källor, extrapolering och granskning.
 
 [Bild-, mynt- och yrkesunderlaget](../../../knowledge/sverige-bilder-titlar-yrken.md) redovisar tilläggens källor, bildursprung och kontroller.
+
+[Ortsblad och kartor](orter.md) · [Gårdar och arbetsplatser](gardar-och-arbetsplatser.md) · [Byggnadsplaner](byggnader.md) · [Människorna i husen](manniskor-i-husen.md).
+
+[Ortsunderlaget](../../../knowledge/orter-1280/underlag.md) redovisar omfattning, källor och rimlig utfyllnad.

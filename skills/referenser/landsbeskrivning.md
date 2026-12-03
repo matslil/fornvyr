@@ -43,6 +43,8 @@ Landsbokens läsordning: ankomst och karta → land och år → människor och v
 
 ## Plats- och färdledsmall
 
+Utförliga by-, stads- och hamnkapitel följer [ortsmallen](ortsbeskrivning.md), inklusive kartor, vardagsliv, byggnadsblad och personuppgifter. Denna övergripande mall anger fortfarande hur orterna förhåller sig till land och region.
+
 Varje plats får namn, typ och läge, tillhörighet, utseende, försörjning, makthavare eller ansvarigt ämbete, möjlig ingång för främlingar, ett konkret intresse eller en spänning samt förbindelser till andra platser. Ange vad som faktiskt finns 1280: dagens ruin kan vara en verksam borg då; en övergiven trästad behöver visa jordvallar och husgrunder, inte höga stenmurar.
 
 Varje färdled får ändpunkter, mellanplatser, färdsätt, årstidsvillkor, färjor/pass/drag/omlastning, proviant och nattläger, lokal tillåtelse och avgift, faror och ett alternativ. Restid är ett intervall under angivna villkor, inte en garanti eller en beräkning ur den förvrängda världskartans pappersavstånd. Undvik att kalla ett helt avsnitt körväg när det kräver färja eller klövjning.

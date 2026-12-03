@@ -23,4 +23,6 @@ Processförändringar lämnas för mänsklig granskning i PR. Agenten får färd
 
 För geografiska böcker används [världs-, regions- och landsmallen](referenser/landsbeskrivning.md), med [kartunderhåll](referenser/kartunderhall.md) för alla berörda skalor och textberoenden.
 
+För enskilda byar, städer och hamnar används [ortsmallen](referenser/ortsbeskrivning.md), med byggnadsplaner, bildöverensstämmelse och personuppgifter.
+
 Vid all skapad eller ändrad text ingår [språkgranskning](referenser/sprakgranskning.md), med kontroll av etablerade termer och namn. Steget används av skrivflödena och verify-output.

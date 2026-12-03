@@ -16,6 +16,8 @@ PDF-utgåvorna använder automatiska rasterexporter enligt [PDF-anvisningen](htt
 
 ## Skalstockar
 
+Lokala ortsblad och byggnadsplaner enligt [ortsmallen](ortsbeskrivning.md) kan ligga som egna vyer utanför världsvyns koordinatyta i samma SVG-original. Deras lokala koordinater anger samband inom bladet och får inte tolkas genom världens latitud- och longitudprojektion. Den geografiska kopplingen är ortens befintliga plats-ID och överordnade kartblad. Dokumentera vy, inbäddning, bildens hus och planens underlag. Markera schematiska blad med `typ: schematisk` i skalmanifestet och utan påhittad kilometerskala. PDF exporterar samma vy ur originalet.
+
 Varje geografisk vy i originalet ska ha en synlig skalstock längst ner. Anpassa längd och enhet till utsnittet; använd km eller uttryckligen mil om 10 km, inte en odefinierad historisk mil. Uppdatera `knowledge/atlas/skalor.json` tillsammans med SVG. Kartnyckeln är ingen avståndskarta.
 
 Atlasens horisontella axel följer latitud. Skalstocken gäller därför nord–syd; öst–västlig skala varierar med breddgrad och får inte framställas som konstant. Vid ändrad projektion måste skalornas beräkning omprövas. Vid ändrat utsnitt ska skalstocken flyttas och läsbarheten kontrolleras. Kontrollera direkt SVG, inbäddad HTML och exporterad PDF; bara den aktuella vyns skalstock ska visas. Arkiverade, schematiska kartor får ingen påhittad exakt skala.

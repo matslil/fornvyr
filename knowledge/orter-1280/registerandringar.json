@@ -1,0 +1,992 @@
+[
+  {
+    "name": "Stockholm",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#stockholm",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Sigtuna",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#sigtuna",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Bjäresjö",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#bjäresjö",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Gamla Uppsala",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#gamla-uppsala",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Torsång",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#torsång",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Strängnäs",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#strängnäs",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Västerås",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#västerås",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Örebro",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#örebro",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Njurunda",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#njurunda",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Frösön",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#frösön",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Söderköping",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#söderköping",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Linköping",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#linköping",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Jönköping",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#jönköping",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Lödöse",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#lödöse",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Växjö",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#växjö",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Köpingsvik",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#köpingsvik",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Helsingborg",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#helsingborg",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Åhus",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#åhus",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Laholm",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#laholm",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Falsterbo",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#falsterbo",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Ronneby",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#ronneby",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Kungahälla",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#kungahälla",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Uppsala",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#uppsala",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Skara",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#skara",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Skänninge",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#skänninge",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Kalmar",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#kalmar",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Varnhem",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#varnhem",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Visby",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#visby",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Roma",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#roma",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd på Gotland"
+  },
+  {
+    "name": "Lund",
+    "kind": "plats",
+    "url": "../scientia-sueciae/orter.md#lund",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Alsnö",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#alsnö",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Vreta",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#vreta",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Alvastra",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#alvastra",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Nydala",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#nydala",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Näs",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#näs",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Kalmar borg",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#kalmar-borg",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Borgholm",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#borgholm",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Ragnhildsholmen",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#ragnhildsholmen",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Kopparberget",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#kopparberget",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Norberg",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#norberg",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Lapphyttan",
+    "kind": "plats",
+    "url": "../scientia-sueciae/gardar-och-arbetsplatser.md#lapphyttan",
+    "aspect": "Ortskarta, vardagsliv, besöksmål och vidare färd"
+  },
+  {
+    "name": "Palatset i Alsnö",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#alsnö--palatset",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Adelsö kyrka i Alsnö",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#alsnö--adelsö-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klosterkyrkan i Alvastra",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#alvastra--klosterkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klausuren i Alvastra",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#alvastra--klausuren",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Bjäresjö kyrka i Bjäresjö",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#bjäresjö--bjäresjö-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kastalen i Borgholm",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#borgholm--kastalen",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkplatsen i Falsterbo",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#falsterbo--kyrkplatsen",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Frösö kyrka i Frösön",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#frösön--frösö-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Gamla Uppsala kyrka i Gamla Uppsala",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#gamla-uppsala--gamla-uppsala-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Strandkyrkan i Helsingborg",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#helsingborg--strandkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Borgen i Helsingborg",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#helsingborg--borgen",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Jönköping",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#jönköping--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Stadskyrkan i Kalmar",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#kalmar--stadskyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Borghuset i Kalmar borg",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#kalmar-borg--borghuset",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Kungahälla",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#kungahälla--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Köpingsvik",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#köpingsvik--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Laholm",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#laholm--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkan i Linköping",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#linköping--domkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Biskopens gård i Linköping",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#linköping--biskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkan i Lund",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#lund--domkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Ärkebiskopens gård i Lund",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#lund--ärkebiskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Olofs kyrka i Lödöse",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#lödöse--sankt-olofs-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Njurunda",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#njurunda--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klosterkyrkan i Nydala",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#nydala--klosterkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klausuren i Nydala",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#nydala--klausuren",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Stenhuset och tornet i Näs",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#näs--stenhuset-och-tornet",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Fyrkantiga tornet i Ragnhildsholmen",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#ragnhildsholmen--fyrkantiga-tornet",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klosterkyrkan i Roma",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#roma--klosterkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klausuren i Roma",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#roma--klausuren",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Heliga Kors kyrka i Ronneby",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#ronneby--heliga-kors-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Pers kyrka i Sigtuna",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#sigtuna--sankt-pers-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Olofs kyrka i Sigtuna",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#sigtuna--sankt-olofs-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Mariakyrkan i Sigtuna",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#sigtuna--mariakyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkan i Skara",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#skara--domkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Biskopens gård i Skara",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#skara--biskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Allhelgonakyrkan i Skänninge",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#skänninge--allhelgonakyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Predikarbrödernas hus i Skänninge",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#skänninge--predikarbrödernas-hus",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Stadskyrkan i Stockholm",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#stockholm--stadskyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kungsgårdens borg i Stockholm",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#stockholm--kungsgårdens-borg",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Strandkapellet i Stockholm",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#stockholm--strandkapellet",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkobygget i Strängnäs",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#strängnäs--domkyrkobygget",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Biskopens gård i Strängnäs",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#strängnäs--biskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Laurentii kyrka i Söderköping",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#söderköping--sankt-laurentii-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Träkyrkan i Torsång",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#torsång--träkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkobygget och Eriks helgedom i Uppsala",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#uppsala--domkyrkobygget-och-eriks-helgedom",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Ärkebiskopens gård i Uppsala",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#uppsala--ärkebiskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klosterkyrkan i Varnhem",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#varnhem--klosterkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klausuren i Varnhem",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#varnhem--klausuren",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankta Maria i Visby",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#visby--sankta-maria",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Lars i Visby",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#visby--sankt-lars",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankt Drotten i Visby",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#visby--sankt-drotten",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klosterkyrkan i Vreta",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#vreta--klosterkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Klausuren i Vreta",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#vreta--klausuren",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkan i Västerås",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#västerås--domkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Biskopens gård i Västerås",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#västerås--biskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Domkyrkan i Växjö",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#växjö--domkyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Biskopens gård i Växjö",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#växjö--biskopens-gård",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Sankta Maria kyrka i Åhus",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#åhus--sankta-maria-kyrka",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Ärkebiskopens borg i Åhus",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#åhus--ärkebiskopens-borg",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Kyrkan i Örebro",
+    "kind": "byggnad",
+    "url": "../scientia-sueciae/byggnader.md#örebro--kyrkan",
+    "aspect": "Plan, rum, arbete, tillträde och personanknytningar"
+  },
+  {
+    "name": "Anund Jonsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#anund-jonsson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Asker",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Bengt Birgersson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#bengt-birgersson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Birger Magnusson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-magnusson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Birger jarl",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Brynolf Algotsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#brynolf-algotsson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Carolus",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#carolus",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Erik Valdemarsson, barnet i Sigtuna",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#erik-valdemarsson-barnet-i-sigtuna",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Håkon den yngre",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-den-yngre",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Håkon Håkonsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-håkonsson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Helvig av Holstein",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#helvig-av-holstein",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Henrik",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#henrik",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Jakob Israelsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#jakob-israelsson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Jarler",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#jarler",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Jens Dros",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#jens-dros",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Magnus Birgersson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#magnus-birgersson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Sofia Eriksdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Tomas, den tidigare biskopen i Finland",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#tomas-den-tidigare-biskopen-i-finland",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Valdemar Birgersson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#valdemar-birgersson",
+    "aspect": "Ställning 1280, familj och anknytning till husen"
+  },
+  {
+    "name": "Håkon den unge",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-den-yngre",
+    "aspect": "Alternativ namnform och ämbetsanknytning"
+  },
+  {
+    "name": "Karl, biskop i Västerås",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#carolus",
+    "aspect": "Alternativ namnform och ämbetsanknytning"
+  },
+  {
+    "name": "Ascerus",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Alternativ namnform och ämbetsanknytning"
+  },
+  {
+    "name": "Jacobus Israelis",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#jakob-israelsson",
+    "aspect": "Alternativ namnform och ämbetsanknytning"
+  },
+  {
+    "name": "Knutsgillet i Lund",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#lund",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Knutsgillet i Visby",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#visby",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Sankt Pers gille i Sigtuna",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#sigtuna",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Sankt Knuts gille i Sigtuna",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#sigtuna",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Heliga korsets gille i Sigtuna",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#sigtuna",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Heliga gravens gille i Sigtuna",
+    "kind": "gille",
+    "url": "../scientia-sueciae/orter.md#sigtuna",
+    "aspect": "Gemenskap och kontaktväg"
+  },
+  {
+    "name": "Ingeborg Eriksdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#magnus-birgersson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Ingeborg Magnusdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#magnus-birgersson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Erik Magnusson, död som barn",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#magnus-birgersson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Gerhard av Holstein",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#helvig-av-holstein",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Elisabet av Mecklenburg",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#helvig-av-holstein",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Magnus Minnesköld",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Ingrid Ylva",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Mechtild av Holstein",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Gregers Birgersson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Rikissa Birgersdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Katarina Birgersdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Erik Birgersson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#birger-jarl",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Algot Brynolfsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#brynolf-algotsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Margareta Pedersdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#brynolf-algotsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Margrete Skulesdatter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-den-yngre",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Sverre Magnus",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-den-yngre",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Inga från Varteig",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-håkonsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Kanga",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-håkonsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Kristin Håkonsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-håkonsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Magnus Håkonsson",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#håkon-håkonsson",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Erik Plogpenning",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Jutta av Sachsen",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Ingeborg Valdemarsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Erik Valdemarsson, den yngre",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Rikissa Valdemarsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Marina Valdemarsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Katarina Valdemarsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Margareta Valdemarsdotter",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#sofia-eriksdotter",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Lucia i rannsakan mot Asker",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Ingegerd i rannsakan mot Asker",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Cecilia i rannsakan mot Asker",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Ingrid i rannsakan mot Asker",
+    "kind": "historisk person",
+    "url": "../scientia-sueciae/manniskor-i-husen.md#asker",
+    "aspect": "Familjeanknytning eller nämnd förbindelse"
+  },
+  {
+    "name": "Klausur",
+    "kind": "term",
+    "url": "../scientia-sueciae/byggnader.md#vreta--klausuren",
+    "aspect": "Klostrets avskilda rum och tillträde"
+  },
+  {
+    "name": "Kor",
+    "kind": "term",
+    "url": "../scientia-sueciae/byggnader.md#bjäresjö--bjäresjö-kyrka",
+    "aspect": "Kyrkans östra rum, bruk och tillträde"
+  },
+  {
+    "name": "Kastal",
+    "kind": "term",
+    "url": "../scientia-sueciae/byggnader.md#borgholm--kastalen",
+    "aspect": "Runt borgtorn med förråd, vakt och skydd"
+  }
+]

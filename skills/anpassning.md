@@ -102,3 +102,7 @@ Användaren slår samtidigt ihop De Natura och De Usu till Ars Magica. Bokindeln
 ## Religionsboken efter PR #31
 
 Användaren beställer en egen religionsbok och föreslår Ars-serien. Bokindelningen och landsmallens hänvisning ändras därför från Scientia Religionum till **Ars Sacra**. Titeln och 45-kapitelsindelningen är agentens genomförandeförslag; det äldre traditionskapitlet bevaras och antalet böcker förblir tolv. Forskningsunderlag ligger fortsatt i knowledge och magiregler i Ars Magica. Inga nya arbetsflöden eller programverktyg införs. Ändringen lämnas för mänsklig granskning i PR och ges inte status som mänskligt godkänd av agenten.
+
+## Ortsblad efter PR #35
+
+Användaren beställer en gemensam ortsmall, kartor som motsvarar bilderna, vardagsliv, byggnadsplaner och personuppgifter. [Ortsmallen](referenser/ortsbeskrivning.md) kopplas från AGENTS, landsmallen och develop-story. Kartunderhållet skiljer nu schematiska lokala blad från världskartans geografiska projektion; båda använder samma SVG-original och publiceringskedja. Underlagets personfält redovisar även luckor. Formuleringarna är ett genomförandeförslag för mänsklig PR-granskning, inte ett självregistrerat mänskligt godkännande. Tillfälliga rit- och granskningsskript under tmp är inga nya programverktyg i projektet.

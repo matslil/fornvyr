@@ -850,6 +850,1117 @@
 			"avstand_km": 2000,
 			"langd_svg": 2518.097018,
 			"enhet": "mil"
+		},
+		"ort-stockholm": {
+			"viewBox": [
+				31000,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-sigtuna": {
+			"viewBox": [
+				32300,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-bjaresjo": {
+			"viewBox": [
+				33600,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-gamla-uppsala": {
+			"viewBox": [
+				34900,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-torsang": {
+			"viewBox": [
+				36200,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-strangnas": {
+			"viewBox": [
+				37500,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-vasteras": {
+			"viewBox": [
+				38800,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-orebro": {
+			"viewBox": [
+				40100,
+				0,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-njurunda": {
+			"viewBox": [
+				31000,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-froson": {
+			"viewBox": [
+				32300,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-soderkoping": {
+			"viewBox": [
+				33600,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-linkoping": {
+			"viewBox": [
+				34900,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-jonkoping": {
+			"viewBox": [
+				36200,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-lodose": {
+			"viewBox": [
+				37500,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-vaxjo": {
+			"viewBox": [
+				38800,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-kopingsvik": {
+			"viewBox": [
+				40100,
+				1000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-helsingborg": {
+			"viewBox": [
+				31000,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-ahus": {
+			"viewBox": [
+				32300,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-laholm": {
+			"viewBox": [
+				33600,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-falsterbo": {
+			"viewBox": [
+				34900,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-ronneby": {
+			"viewBox": [
+				36200,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-kungahalla": {
+			"viewBox": [
+				37500,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-uppsala": {
+			"viewBox": [
+				38800,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-skara": {
+			"viewBox": [
+				40100,
+				2000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-skanninge": {
+			"viewBox": [
+				31000,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-kalmar": {
+			"viewBox": [
+				32300,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-varnhem": {
+			"viewBox": [
+				33600,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-visby": {
+			"viewBox": [
+				34900,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-roma": {
+			"viewBox": [
+				36200,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-lund": {
+			"viewBox": [
+				37500,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-alsno": {
+			"viewBox": [
+				38800,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-vreta": {
+			"viewBox": [
+				40100,
+				3000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-alvastra": {
+			"viewBox": [
+				31000,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-nydala": {
+			"viewBox": [
+				32300,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-nas": {
+			"viewBox": [
+				33600,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-kalmarborg": {
+			"viewBox": [
+				34900,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-borgholm": {
+			"viewBox": [
+				36200,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-ragnhildsholmen": {
+			"viewBox": [
+				37500,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-kopparberget": {
+			"viewBox": [
+				38800,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-norberg": {
+			"viewBox": [
+				40100,
+				4000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"ort-lapphyttan": {
+			"viewBox": [
+				31000,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-alsno-2": {
+			"viewBox": [
+				32300,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-alsno-6": {
+			"viewBox": [
+				33600,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-alvastra-2": {
+			"viewBox": [
+				34900,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-alvastra-3": {
+			"viewBox": [
+				36200,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-bjaresjo-2": {
+			"viewBox": [
+				37500,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-borgholm-3": {
+			"viewBox": [
+				38800,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-falsterbo-3": {
+			"viewBox": [
+				40100,
+				5000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-froson-3": {
+			"viewBox": [
+				31000,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-gamla-uppsala-2": {
+			"viewBox": [
+				32300,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-helsingborg-3": {
+			"viewBox": [
+				33600,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-helsingborg-4": {
+			"viewBox": [
+				34900,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-jonkoping-3": {
+			"viewBox": [
+				36200,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-kalmar-3": {
+			"viewBox": [
+				37500,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-kalmarborg-3": {
+			"viewBox": [
+				38800,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-kungahalla-3": {
+			"viewBox": [
+				40100,
+				6000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-kopingsvik-3": {
+			"viewBox": [
+				31000,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-laholm-3": {
+			"viewBox": [
+				32300,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-linkoping-3": {
+			"viewBox": [
+				33600,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-linkoping-4": {
+			"viewBox": [
+				34900,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-lund-3": {
+			"viewBox": [
+				36200,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-lund-4": {
+			"viewBox": [
+				37500,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-lodose-3": {
+			"viewBox": [
+				38800,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-njurunda-2": {
+			"viewBox": [
+				40100,
+				7000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-nydala-2": {
+			"viewBox": [
+				31000,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-nydala-3": {
+			"viewBox": [
+				32300,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-nas-3": {
+			"viewBox": [
+				33600,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-ragnhildsholmen-4": {
+			"viewBox": [
+				34900,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-roma-2": {
+			"viewBox": [
+				36200,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-roma-3": {
+			"viewBox": [
+				37500,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-ronneby-3": {
+			"viewBox": [
+				38800,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-sigtuna-3": {
+			"viewBox": [
+				40100,
+				8000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-sigtuna-4": {
+			"viewBox": [
+				31000,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-sigtuna-5": {
+			"viewBox": [
+				32300,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-skara-3": {
+			"viewBox": [
+				33600,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-skara-4": {
+			"viewBox": [
+				34900,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-skanninge-3": {
+			"viewBox": [
+				36200,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-skanninge-4": {
+			"viewBox": [
+				37500,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-stockholm-3": {
+			"viewBox": [
+				38800,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-stockholm-4": {
+			"viewBox": [
+				40100,
+				9000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-stockholm-5": {
+			"viewBox": [
+				31000,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-strangnas-3": {
+			"viewBox": [
+				32300,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-strangnas-4": {
+			"viewBox": [
+				33600,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-soderkoping-3": {
+			"viewBox": [
+				34900,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-torsang-2": {
+			"viewBox": [
+				36200,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-uppsala-3": {
+			"viewBox": [
+				37500,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-uppsala-4": {
+			"viewBox": [
+				38800,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-varnhem-2": {
+			"viewBox": [
+				40100,
+				10000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-varnhem-3": {
+			"viewBox": [
+				31000,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-visby-3": {
+			"viewBox": [
+				32300,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-visby-4": {
+			"viewBox": [
+				33600,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-visby-5": {
+			"viewBox": [
+				34900,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vreta-2": {
+			"viewBox": [
+				36200,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vreta-3": {
+			"viewBox": [
+				37500,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vasteras-3": {
+			"viewBox": [
+				38800,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vasteras-4": {
+			"viewBox": [
+				40100,
+				11000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vaxjo-3": {
+			"viewBox": [
+				31000,
+				12000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-vaxjo-4": {
+			"viewBox": [
+				32300,
+				12000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-ahus-3": {
+			"viewBox": [
+				33600,
+				12000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-ahus-4": {
+			"viewBox": [
+				34900,
+				12000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
+		},
+		"plan-orebro-3": {
+			"viewBox": [
+				36200,
+				12000,
+				1200,
+				900
+			],
+			"typ": "schematisk",
+			"enhet": null,
+			"kommentar": "Lokalt funktionsblad; ingen mätbar geografisk skala."
 		}
 	}
 }

@@ -339,6 +339,8 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Kantor | [Ämbete, uppgift och regional användning](../ars-sacra/judendom.md#ämbeten-och-regionala-skillnader) |
 | Kaplan | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Kartregion | [Språk, tro och social ordning som indelningsgrund](../scientia-gentium/lander-och-kulturkretsar.md#hur-länderna-förs-samman) |
+| Kastal | [Runt borgtorn med förråd, vakt och skydd](../scientia-sueciae/byggnader.md#borgholm--kastalen) |
+| Klausur | [Klostrets avskilda rum och tillträde](../scientia-sueciae/byggnader.md#vreta--klausuren) |
 | Klockare | [Innehavare, tillträde, rätt och skyldighet i Sverige](../scientia-sueciae/titlar-och-ambeten.md#kyrkans-värdigheter-och-tjänster) |
 | Klockgjutare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
 | Knivsmed | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
@@ -350,6 +352,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Kontakter | [Färdighetens användningsområde](../ars-ludendi/grundregler.md#välj-vad-du-kan) |
 | Kontaktslag | [Skilda mål för kontakt, hjälp, tvång och fördrivning](../ars-magica/fenomen.md#kontakt-förhandling-och-tvång) |
 | Kopparslagare | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#berg-eld-och-metall) |
+| Kor | [Kyrkans östra rum, bruk och tillträde](../scientia-sueciae/byggnader.md#bjäresjö--bjäresjö-kyrka) |
 | Kredit | [Räkneenheter, myntområden, betalningsmedel och avtal](../scientia-sueciae/pengar-och-farder.md#att-räkna-och-betala) |
 | Kroppslig egenskap | [Vad kroppen medger och vad som kräver förmågeplats](../ars-ludendi/spela-ett-vasen.md#kropp-gåva-och-kunnande); [Aktivering, förmågeplats och upprätthållande](../ars-magica/formagor.md#egen-natur-och-ständiga-egenskaper) |
 | Kroppslig stress | [Spår, antal rutor, konsekvensplatser och spelmötets poäng](../ars-ludendi/grundregler.md#markera-tålighet-och-utrustning) |
@@ -363,6 +366,7 @@ Här finns begrepp, regelord, förmågor och benämningar på värv. Länkarna a
 | Köpman | [Arbete och organisation i Sverige](../scientia-sueciae/yrken-och-arbete.md#mat-handel-och-färd) |
 
 (termer-l)=
+
 ## L
 
 | Uppslagsord | Här förklaras det |
