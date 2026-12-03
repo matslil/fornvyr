@@ -58,6 +58,612 @@
 			24100,
 			1700,
 			2200
+		],
+		"ort-stockholm": [
+			31000,
+			0,
+			1200,
+			900
+		],
+		"ort-sigtuna": [
+			32300,
+			0,
+			1200,
+			900
+		],
+		"ort-bjaresjo": [
+			33600,
+			0,
+			1200,
+			900
+		],
+		"ort-gamla-uppsala": [
+			34900,
+			0,
+			1200,
+			900
+		],
+		"ort-torsang": [
+			36200,
+			0,
+			1200,
+			900
+		],
+		"ort-strangnas": [
+			37500,
+			0,
+			1200,
+			900
+		],
+		"ort-vasteras": [
+			38800,
+			0,
+			1200,
+			900
+		],
+		"ort-orebro": [
+			40100,
+			0,
+			1200,
+			900
+		],
+		"ort-njurunda": [
+			31000,
+			1000,
+			1200,
+			900
+		],
+		"ort-froson": [
+			32300,
+			1000,
+			1200,
+			900
+		],
+		"ort-soderkoping": [
+			33600,
+			1000,
+			1200,
+			900
+		],
+		"ort-linkoping": [
+			34900,
+			1000,
+			1200,
+			900
+		],
+		"ort-jonkoping": [
+			36200,
+			1000,
+			1200,
+			900
+		],
+		"ort-lodose": [
+			37500,
+			1000,
+			1200,
+			900
+		],
+		"ort-vaxjo": [
+			38800,
+			1000,
+			1200,
+			900
+		],
+		"ort-kopingsvik": [
+			40100,
+			1000,
+			1200,
+			900
+		],
+		"ort-helsingborg": [
+			31000,
+			2000,
+			1200,
+			900
+		],
+		"ort-ahus": [
+			32300,
+			2000,
+			1200,
+			900
+		],
+		"ort-laholm": [
+			33600,
+			2000,
+			1200,
+			900
+		],
+		"ort-falsterbo": [
+			34900,
+			2000,
+			1200,
+			900
+		],
+		"ort-ronneby": [
+			36200,
+			2000,
+			1200,
+			900
+		],
+		"ort-kungahalla": [
+			37500,
+			2000,
+			1200,
+			900
+		],
+		"ort-uppsala": [
+			38800,
+			2000,
+			1200,
+			900
+		],
+		"ort-skara": [
+			40100,
+			2000,
+			1200,
+			900
+		],
+		"ort-skanninge": [
+			31000,
+			3000,
+			1200,
+			900
+		],
+		"ort-kalmar": [
+			32300,
+			3000,
+			1200,
+			900
+		],
+		"ort-varnhem": [
+			33600,
+			3000,
+			1200,
+			900
+		],
+		"ort-visby": [
+			34900,
+			3000,
+			1200,
+			900
+		],
+		"ort-roma": [
+			36200,
+			3000,
+			1200,
+			900
+		],
+		"ort-lund": [
+			37500,
+			3000,
+			1200,
+			900
+		],
+		"ort-alsno": [
+			38800,
+			3000,
+			1200,
+			900
+		],
+		"ort-vreta": [
+			40100,
+			3000,
+			1200,
+			900
+		],
+		"ort-alvastra": [
+			31000,
+			4000,
+			1200,
+			900
+		],
+		"ort-nydala": [
+			32300,
+			4000,
+			1200,
+			900
+		],
+		"ort-nas": [
+			33600,
+			4000,
+			1200,
+			900
+		],
+		"ort-kalmarborg": [
+			34900,
+			4000,
+			1200,
+			900
+		],
+		"ort-borgholm": [
+			36200,
+			4000,
+			1200,
+			900
+		],
+		"ort-ragnhildsholmen": [
+			37500,
+			4000,
+			1200,
+			900
+		],
+		"ort-kopparberget": [
+			38800,
+			4000,
+			1200,
+			900
+		],
+		"ort-norberg": [
+			40100,
+			4000,
+			1200,
+			900
+		],
+		"ort-lapphyttan": [
+			31000,
+			5000,
+			1200,
+			900
+		],
+		"plan-alsno-2": [
+			32300,
+			5000,
+			1200,
+			900
+		],
+		"plan-alsno-6": [
+			33600,
+			5000,
+			1200,
+			900
+		],
+		"plan-alvastra-2": [
+			34900,
+			5000,
+			1200,
+			900
+		],
+		"plan-alvastra-3": [
+			36200,
+			5000,
+			1200,
+			900
+		],
+		"plan-bjaresjo-2": [
+			37500,
+			5000,
+			1200,
+			900
+		],
+		"plan-borgholm-3": [
+			38800,
+			5000,
+			1200,
+			900
+		],
+		"plan-falsterbo-3": [
+			40100,
+			5000,
+			1200,
+			900
+		],
+		"plan-froson-3": [
+			31000,
+			6000,
+			1200,
+			900
+		],
+		"plan-gamla-uppsala-2": [
+			32300,
+			6000,
+			1200,
+			900
+		],
+		"plan-helsingborg-3": [
+			33600,
+			6000,
+			1200,
+			900
+		],
+		"plan-helsingborg-4": [
+			34900,
+			6000,
+			1200,
+			900
+		],
+		"plan-jonkoping-3": [
+			36200,
+			6000,
+			1200,
+			900
+		],
+		"plan-kalmar-3": [
+			37500,
+			6000,
+			1200,
+			900
+		],
+		"plan-kalmarborg-3": [
+			38800,
+			6000,
+			1200,
+			900
+		],
+		"plan-kungahalla-3": [
+			40100,
+			6000,
+			1200,
+			900
+		],
+		"plan-kopingsvik-3": [
+			31000,
+			7000,
+			1200,
+			900
+		],
+		"plan-laholm-3": [
+			32300,
+			7000,
+			1200,
+			900
+		],
+		"plan-linkoping-3": [
+			33600,
+			7000,
+			1200,
+			900
+		],
+		"plan-linkoping-4": [
+			34900,
+			7000,
+			1200,
+			900
+		],
+		"plan-lund-3": [
+			36200,
+			7000,
+			1200,
+			900
+		],
+		"plan-lund-4": [
+			37500,
+			7000,
+			1200,
+			900
+		],
+		"plan-lodose-3": [
+			38800,
+			7000,
+			1200,
+			900
+		],
+		"plan-njurunda-2": [
+			40100,
+			7000,
+			1200,
+			900
+		],
+		"plan-nydala-2": [
+			31000,
+			8000,
+			1200,
+			900
+		],
+		"plan-nydala-3": [
+			32300,
+			8000,
+			1200,
+			900
+		],
+		"plan-nas-3": [
+			33600,
+			8000,
+			1200,
+			900
+		],
+		"plan-ragnhildsholmen-4": [
+			34900,
+			8000,
+			1200,
+			900
+		],
+		"plan-roma-2": [
+			36200,
+			8000,
+			1200,
+			900
+		],
+		"plan-roma-3": [
+			37500,
+			8000,
+			1200,
+			900
+		],
+		"plan-ronneby-3": [
+			38800,
+			8000,
+			1200,
+			900
+		],
+		"plan-sigtuna-3": [
+			40100,
+			8000,
+			1200,
+			900
+		],
+		"plan-sigtuna-4": [
+			31000,
+			9000,
+			1200,
+			900
+		],
+		"plan-sigtuna-5": [
+			32300,
+			9000,
+			1200,
+			900
+		],
+		"plan-skara-3": [
+			33600,
+			9000,
+			1200,
+			900
+		],
+		"plan-skara-4": [
+			34900,
+			9000,
+			1200,
+			900
+		],
+		"plan-skanninge-3": [
+			36200,
+			9000,
+			1200,
+			900
+		],
+		"plan-skanninge-4": [
+			37500,
+			9000,
+			1200,
+			900
+		],
+		"plan-stockholm-3": [
+			38800,
+			9000,
+			1200,
+			900
+		],
+		"plan-stockholm-4": [
+			40100,
+			9000,
+			1200,
+			900
+		],
+		"plan-stockholm-5": [
+			31000,
+			10000,
+			1200,
+			900
+		],
+		"plan-strangnas-3": [
+			32300,
+			10000,
+			1200,
+			900
+		],
+		"plan-strangnas-4": [
+			33600,
+			10000,
+			1200,
+			900
+		],
+		"plan-soderkoping-3": [
+			34900,
+			10000,
+			1200,
+			900
+		],
+		"plan-torsang-2": [
+			36200,
+			10000,
+			1200,
+			900
+		],
+		"plan-uppsala-3": [
+			37500,
+			10000,
+			1200,
+			900
+		],
+		"plan-uppsala-4": [
+			38800,
+			10000,
+			1200,
+			900
+		],
+		"plan-varnhem-2": [
+			40100,
+			10000,
+			1200,
+			900
+		],
+		"plan-varnhem-3": [
+			31000,
+			11000,
+			1200,
+			900
+		],
+		"plan-visby-3": [
+			32300,
+			11000,
+			1200,
+			900
+		],
+		"plan-visby-4": [
+			33600,
+			11000,
+			1200,
+			900
+		],
+		"plan-visby-5": [
+			34900,
+			11000,
+			1200,
+			900
+		],
+		"plan-vreta-2": [
+			36200,
+			11000,
+			1200,
+			900
+		],
+		"plan-vreta-3": [
+			37500,
+			11000,
+			1200,
+			900
+		],
+		"plan-vasteras-3": [
+			38800,
+			11000,
+			1200,
+			900
+		],
+		"plan-vasteras-4": [
+			40100,
+			11000,
+			1200,
+			900
+		],
+		"plan-vaxjo-3": [
+			31000,
+			12000,
+			1200,
+			900
+		],
+		"plan-vaxjo-4": [
+			32300,
+			12000,
+			1200,
+			900
+		],
+		"plan-ahus-3": [
+			33600,
+			12000,
+			1200,
+			900
+		],
+		"plan-ahus-4": [
+			34900,
+			12000,
+			1200,
+			900
+		],
+		"plan-orebro-3": [
+			36200,
+			12000,
+			1200,
+			900
 		]
 	},
 	"kapitel": {
@@ -114,8 +720,413 @@
 		{
 			"kapitel": "story/bocker/scientia-sueciae/platser.md",
 			"vy": "sverige-gotaland"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-stockholm"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-sigtuna"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-bjaresjo"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-gamla-uppsala"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-torsang"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-strangnas"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-vasteras"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-orebro"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-njurunda"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-froson"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-soderkoping"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-linkoping"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-jonkoping"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-lodose"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-vaxjo"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-kopingsvik"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-helsingborg"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-ahus"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-laholm"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-falsterbo"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-ronneby"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-kungahalla"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-uppsala"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-skara"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-skanninge"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-kalmar"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-varnhem"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-visby"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-roma"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/orter.md",
+			"vy": "ort-lund"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-alsno"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-vreta"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-alvastra"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-nydala"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-nas"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-kalmarborg"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-borgholm"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-ragnhildsholmen"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-kopparberget"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-norberg"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/gardar-och-arbetsplatser.md",
+			"vy": "ort-lapphyttan"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-stockholm-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-stockholm-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-stockholm-5"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-sigtuna-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-sigtuna-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-sigtuna-5"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-bjaresjo-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-gamla-uppsala-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-torsang-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-strangnas-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-strangnas-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vasteras-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vasteras-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-orebro-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-njurunda-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-froson-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-soderkoping-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-linkoping-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-linkoping-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-jonkoping-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-lodose-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vaxjo-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vaxjo-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-kopingsvik-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-helsingborg-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-helsingborg-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-ahus-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-ahus-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-laholm-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-falsterbo-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-ronneby-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-kungahalla-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-uppsala-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-uppsala-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-skara-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-skara-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-skanninge-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-skanninge-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-kalmar-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-varnhem-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-varnhem-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-visby-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-visby-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-visby-5"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-roma-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-roma-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-lund-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-lund-4"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-alsno-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-alsno-6"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vreta-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-vreta-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-alvastra-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-alvastra-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-nydala-2"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-nydala-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-nas-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-kalmarborg-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-borgholm-3"
+		},
+		{
+			"kapitel": "story/bocker/scientia-sueciae/byggnader.md",
+			"vy": "plan-ragnhildsholmen-4"
 		}
 	],
 	"visning": "Separata figure/img-element med SVG-fragment och aspect-ratio från vybredd/vyhöjd; ett gemensamt original med vyberoende skalstock. PDF använder härledda rasterexporter.",
-	"skalor": "knowledge/atlas/skalor.json"
+	"skalor": "knowledge/atlas/skalor.json",
+	"ortsblad": "Schematiska lokala blad utanför världsvyn, med separata lokala koordinater. Ingen km-projektion eller geografisk skalstock tillämpas på dessa."
 }

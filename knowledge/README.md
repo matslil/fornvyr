@@ -4,6 +4,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 
 | Fråga | Underlag |
 | --- | --- |
+| Hur beskrivs orter, kartor, hus och deras människor omkring 1280? | [Omfattning och källor](orter-1280/underlag.md), [personfält](orter-1280/personfalt.md), [bildjämförelse](orter-1280/bildjamforelse.md) och [granskning](orter-1280/granskning.md) |
 | Vilka religioner har Mundor och vad bygger Ars Sacra på? | [Religionskartläggning, källstatus, bilder och granskning](religioner.md) |
 | Hur har religionerna fördjupats för rollpersonens vardag, riter och ansvar? | [Spelbar fördjupning av samtliga 45 religionskapitel](religioner-spelbar-fordjupning.md) |
 | Hur har spelböckernas grammatik och ordval granskats? | [Språkgranskning av alla tretton böcker](sprakgranskning-spelbocker.md) |

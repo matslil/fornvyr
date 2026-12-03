@@ -7,6 +7,8 @@ description: Skapa eller revidera Mundors värld, kulturer och äventyr med spel
 
 För världsbok, regionbok och landsbok, börja med [landsmallen](../../../skills/referenser/landsbeskrivning.md). Tillämpa [kartunderhåll](../../../skills/referenser/kartunderhall.md) även när en geografisk ändring börjar i löptext; samordna världskarta, region, land, detaljutsnitt, platsregister och Index Verborum i samma ändring.
 
+För byar, städer, hamnar och deras byggnader används [ortsmallen](../../../skills/referenser/ortsbeskrivning.md). Den omfattar översiktskarta som stämmer med miljöbilden, vardag och sinnesintryck, lokala verksamheter, byggnadsplaner och personernas anknytning och familjer omkring 1280.
+
 Placera innehållet enligt [bokindelningen](../../../skills/referenser/bokindelning.md). Etablerade varelsetyper i världen får ett huvudsakligt hem, regional förekomst och lokala varianter; kultur, dyrkan och spelvärden hålls samman genom hänvisningar mellan berörda böcker. Väsen som bara hör till ett visst äventyr beskrivs lokalt där, inte i världens varelseböcker. Använd [mallen för varelseporträtt](../../../skills/referenser/varelseportratt.md) för djur och väsen i varelseböckerna.
 
 Läs [projektdefinitionen](../../../knowledge/projekt.md), [AI-användning](../../../AI-USAGE.md), berörda spelkapitel och [forskningsunderlag och speltext](../../../skills/referenser/forskning-och-speltext.md). Använd [develop-rules](../develop-rules/SKILL.md) om uppgiften ändrar spelmekanik.

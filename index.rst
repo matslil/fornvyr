@@ -163,6 +163,10 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    story/bocker/scientia-sueciae/pengar-och-farder
    story/bocker/scientia-sueciae/myntens-gestalt
    story/bocker/scientia-sueciae/platser
+   story/bocker/scientia-sueciae/orter
+   story/bocker/scientia-sueciae/gardar-och-arbetsplatser
+   story/bocker/scientia-sueciae/byggnader
+   story/bocker/scientia-sueciae/manniskor-i-husen
    story/bocker/scientia-sueciae/historia
    story/bocker/scientia-sueciae/regenter
 

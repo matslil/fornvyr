@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "alsno-2",
+    "ort": "alsno",
+    "ortnamn": "Alsnö",
+    "number": 2,
+    "name": "Palatset",
+    "kind": "palace",
+    "view": "plan-alsno-2",
+    "underlag": "Hansson 2020: 30 × 15 m, två nedre rum, västlig källare; trappor och bruk skapade",
+    "personer": [
+      "magnus",
+      "helvig",
+      "bengt",
+      "birger"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Västra rummet och källaren",
+      "Arbetsrum",
+      "Övre salen",
+      "Salens enskilda ände",
+      "Trappor"
+    ]
+  },
+  {
+    "id": "alsno-6",
+    "ort": "alsno",
+    "ortnamn": "Alsnö",
+    "number": 6,
+    "name": "Adelsö kyrka",
+    "kind": "church",
+    "view": "plan-alsno-6",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "alvastra-2",
+    "ort": "alvastra",
+    "ortnamn": "Alvastra",
+    "number": 2,
+    "name": "Klosterkyrkan",
+    "kind": "church",
+    "view": "plan-alvastra-2",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "alvastra-3",
+    "ort": "alvastra",
+    "ortnamn": "Alvastra",
+    "number": 3,
+    "name": "Klausuren",
+    "kind": "cloister",
+    "view": "plan-alvastra-3",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "bjaresjo-2",
+    "ort": "bjaresjo",
+    "ortnamn": "Bjäresjö",
+    "number": 2,
+    "name": "Bjäresjö kyrka",
+    "kind": "church",
+    "view": "plan-bjaresjo-2",
+    "underlag": "Lokal inventering och 1852 års plan, med senare tillbyggnader borttagna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "borgholm-3",
+    "ort": "borgholm",
+    "ortnamn": "Borgholm",
+    "number": 3,
+    "name": "Kastalen",
+    "kind": "castle",
+    "view": "plan-borgholm-3",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "falsterbo-3",
+    "ort": "falsterbo",
+    "ortnamn": "Falsterbo",
+    "number": 3,
+    "name": "Kyrkplatsen",
+    "kind": "church",
+    "view": "plan-falsterbo-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "froson-3",
+    "ort": "froson",
+    "ortnamn": "Frösön",
+    "number": 3,
+    "name": "Frösö kyrka",
+    "kind": "church",
+    "view": "plan-froson-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "gamla-uppsala-2",
+    "ort": "gamla-uppsala",
+    "ortnamn": "Gamla Uppsala",
+    "number": 2,
+    "name": "Gamla Uppsala kyrka",
+    "kind": "church",
+    "view": "plan-gamla-uppsala-2",
+    "underlag": "RAÄ:s lokala byggnadsfaser efter 1273",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "helsingborg-3",
+    "ort": "helsingborg",
+    "ortnamn": "Helsingborg",
+    "number": 3,
+    "name": "Strandkyrkan",
+    "kind": "church",
+    "view": "plan-helsingborg-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "helsingborg-4",
+    "ort": "helsingborg",
+    "ortnamn": "Helsingborg",
+    "number": 4,
+    "name": "Borgen",
+    "kind": "castle",
+    "view": "plan-helsingborg-4",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "jonkoping-3",
+    "ort": "jonkoping",
+    "ortnamn": "Jönköping",
+    "number": 3,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-jonkoping-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "kalmar-3",
+    "ort": "kalmar",
+    "ortnamn": "Kalmar",
+    "number": 3,
+    "name": "Stadskyrkan",
+    "kind": "church",
+    "view": "plan-kalmar-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "kalmarborg-3",
+    "ort": "kalmarborg",
+    "ortnamn": "Kalmar borg",
+    "number": 3,
+    "name": "Borghuset",
+    "kind": "castle",
+    "view": "plan-kalmarborg-3",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "kungahalla-3",
+    "ort": "kungahalla",
+    "ortnamn": "Kungahälla",
+    "number": 3,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-kungahalla-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "kopingsvik-3",
+    "ort": "kopingsvik",
+    "ortnamn": "Köpingsvik",
+    "number": 3,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-kopingsvik-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "laholm-3",
+    "ort": "laholm",
+    "ortnamn": "Laholm",
+    "number": 3,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-laholm-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "linkoping-3",
+    "ort": "linkoping",
+    "ortnamn": "Linköping",
+    "number": 3,
+    "name": "Domkyrkan",
+    "kind": "church",
+    "view": "plan-linkoping-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "henrik",
+      "bengt"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "linkoping-4",
+    "ort": "linkoping",
+    "ortnamn": "Linköping",
+    "number": 4,
+    "name": "Biskopens gård",
+    "kind": "house",
+    "view": "plan-linkoping-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "henrik",
+      "bengt"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "lund-3",
+    "ort": "lund",
+    "ortnamn": "Lund",
+    "number": 3,
+    "name": "Domkyrkan",
+    "kind": "church",
+    "view": "plan-lund-3",
+    "underlag": "Lokalt belagda korsarmar, romansk absid och krypta; förenklad pelar- och rumsordning",
+    "personer": [
+      "jens"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor och krypta",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "lund-4",
+    "ort": "lund",
+    "ortnamn": "Lund",
+    "number": 4,
+    "name": "Ärkebiskopens gård",
+    "kind": "house",
+    "view": "plan-lund-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "jens"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "lodose-3",
+    "ort": "lodose",
+    "ortnamn": "Lödöse",
+    "number": 3,
+    "name": "Sankt Olofs kyrka",
+    "kind": "church",
+    "view": "plan-lodose-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "njurunda-2",
+    "ort": "njurunda",
+    "ortnamn": "Njurunda",
+    "number": 2,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-njurunda-2",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "nydala-2",
+    "ort": "nydala",
+    "ortnamn": "Nydala",
+    "number": 2,
+    "name": "Klosterkyrkan",
+    "kind": "church",
+    "view": "plan-nydala-2",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "nydala-3",
+    "ort": "nydala",
+    "ortnamn": "Nydala",
+    "number": 3,
+    "name": "Klausuren",
+    "kind": "cloister",
+    "view": "plan-nydala-3",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "nas-3",
+    "ort": "nas",
+    "ortnamn": "Näs",
+    "number": 3,
+    "name": "Stenhuset och tornet",
+    "kind": "castle",
+    "view": "plan-nas-3",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "ragnhildsholmen-4",
+    "ort": "ragnhildsholmen",
+    "ortnamn": "Ragnhildsholmen",
+    "number": 4,
+    "name": "Fyrkantiga tornet",
+    "kind": "castle",
+    "view": "plan-ragnhildsholmen-4",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [
+      "hakon-aldre",
+      "hakon-yngre",
+      "valdemar",
+      "sofia"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappa och yttre avträde"
+    ]
+  },
+  {
+    "id": "roma-2",
+    "ort": "roma",
+    "ortnamn": "Roma",
+    "number": 2,
+    "name": "Klosterkyrkan",
+    "kind": "church",
+    "view": "plan-roma-2",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "roma-3",
+    "ort": "roma",
+    "ortnamn": "Roma",
+    "number": 3,
+    "name": "Klausuren",
+    "kind": "cloister",
+    "view": "plan-roma-3",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "ronneby-3",
+    "ort": "ronneby",
+    "ortnamn": "Ronneby",
+    "number": 3,
+    "name": "Heliga Kors kyrka",
+    "kind": "church",
+    "view": "plan-ronneby-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "sigtuna-3",
+    "ort": "sigtuna",
+    "ortnamn": "Sigtuna",
+    "number": 3,
+    "name": "Sankt Pers kyrka",
+    "kind": "church",
+    "view": "plan-sigtuna-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [
+      "jarler",
+      "tomas",
+      "erik-valdemarsson"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "sigtuna-4",
+    "ort": "sigtuna",
+    "ortnamn": "Sigtuna",
+    "number": 4,
+    "name": "Sankt Olofs kyrka",
+    "kind": "church",
+    "view": "plan-sigtuna-4",
+    "underlag": "Sigtuna museum, MORR 60 s. 10 fig. 4: kort långhus, norra ingången, centraltorn, korsarmar och treskeppigt kor; möblering skapad",
+    "personer": [
+      "jarler",
+      "tomas",
+      "erik-valdemarsson"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Norra ingången",
+      "Kort långhus och korsmitt",
+      "Treskeppigt kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "sigtuna-5",
+    "ort": "sigtuna",
+    "ortnamn": "Sigtuna",
+    "number": 5,
+    "name": "Mariakyrkan",
+    "kind": "church",
+    "view": "plan-sigtuna-5",
+    "underlag": "RAÄ:s lokala treskeppiga form med rakt kor",
+    "personer": [
+      "jarler",
+      "tomas",
+      "erik-valdemarsson"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "skara-3",
+    "ort": "skara",
+    "ortnamn": "Skara",
+    "number": 3,
+    "name": "Domkyrkan",
+    "kind": "church",
+    "view": "plan-skara-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "brynolf"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "skara-4",
+    "ort": "skara",
+    "ortnamn": "Skara",
+    "number": 4,
+    "name": "Biskopens gård",
+    "kind": "house",
+    "view": "plan-skara-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "brynolf"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "skanninge-3",
+    "ort": "skanninge",
+    "ortnamn": "Skänninge",
+    "number": 3,
+    "name": "Allhelgonakyrkan",
+    "kind": "church",
+    "view": "plan-skanninge-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "skanninge-4",
+    "ort": "skanninge",
+    "ortnamn": "Skänninge",
+    "number": 4,
+    "name": "Predikarbrödernas hus",
+    "kind": "cloister",
+    "view": "plan-skanninge-4",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "stockholm-3",
+    "ort": "stockholm",
+    "ortnamn": "Stockholm",
+    "number": 3,
+    "name": "Stadskyrkan",
+    "kind": "church",
+    "view": "plan-stockholm-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "stockholm-4",
+    "ort": "stockholm",
+    "ortnamn": "Stockholm",
+    "number": 4,
+    "name": "Kungsgårdens borg",
+    "kind": "castle",
+    "view": "plan-stockholm-4",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [
+      "magnus",
+      "bengt"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "stockholm-5",
+    "ort": "stockholm",
+    "ortnamn": "Stockholm",
+    "number": 5,
+    "name": "Strandkapellet",
+    "kind": "chapel",
+    "view": "plan-stockholm-5",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "strangnas-3",
+    "ort": "strangnas",
+    "ortnamn": "Strängnäs",
+    "number": 3,
+    "name": "Domkyrkobygget",
+    "kind": "church",
+    "view": "plan-strangnas-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "anund"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "strangnas-4",
+    "ort": "strangnas",
+    "ortnamn": "Strängnäs",
+    "number": 4,
+    "name": "Biskopens gård",
+    "kind": "house",
+    "view": "plan-strangnas-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "anund"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "soderkoping-3",
+    "ort": "soderkoping",
+    "ortnamn": "Söderköping",
+    "number": 3,
+    "name": "Sankt Laurentii kyrka",
+    "kind": "church",
+    "view": "plan-soderkoping-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "torsang-2",
+    "ort": "torsang",
+    "ortnamn": "Torsång",
+    "number": 2,
+    "name": "Träkyrkan",
+    "kind": "church",
+    "view": "plan-torsang-2",
+    "underlag": "Romansk långhus–kor-ordning överförd till trä; den tidigare bildens timmerkyrka",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "uppsala-3",
+    "ort": "uppsala",
+    "ortnamn": "Uppsala",
+    "number": 3,
+    "name": "Domkyrkobygget och Eriks helgedom",
+    "kind": "church",
+    "view": "plan-uppsala-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "jakob"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "uppsala-4",
+    "ort": "uppsala",
+    "ortnamn": "Uppsala",
+    "number": 4,
+    "name": "Ärkebiskopens gård",
+    "kind": "house",
+    "view": "plan-uppsala-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "jakob"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "varnhem-2",
+    "ort": "varnhem",
+    "ortnamn": "Varnhem",
+    "number": 2,
+    "name": "Klosterkyrkan",
+    "kind": "church",
+    "view": "plan-varnhem-2",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "birger-jarl"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "varnhem-3",
+    "ort": "varnhem",
+    "ortnamn": "Varnhem",
+    "number": 3,
+    "name": "Klausuren",
+    "kind": "cloister",
+    "view": "plan-varnhem-3",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [
+      "birger-jarl"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "visby-3",
+    "ort": "visby",
+    "ortnamn": "Visby",
+    "number": 3,
+    "name": "Sankta Maria",
+    "kind": "church",
+    "view": "plan-visby-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "visby-4",
+    "ort": "visby",
+    "ortnamn": "Visby",
+    "number": 4,
+    "name": "Sankt Lars",
+    "kind": "church",
+    "view": "plan-visby-4",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "visby-5",
+    "ort": "visby",
+    "ortnamn": "Visby",
+    "number": 5,
+    "name": "Sankt Drotten",
+    "kind": "church",
+    "view": "plan-visby-5",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "vreta-2",
+    "ort": "vreta",
+    "ortnamn": "Vreta",
+    "number": 2,
+    "name": "Klosterkyrkan",
+    "kind": "church",
+    "view": "plan-vreta-2",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "vreta-3",
+    "ort": "vreta",
+    "ortnamn": "Vreta",
+    "number": 3,
+    "name": "Klausuren",
+    "kind": "cloister",
+    "view": "plan-vreta-3",
+    "underlag": "Alvastras funktionsordning, med lokalt skapade dörrar och proportioner",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Port och gästgräns",
+      "Kyrkans sida",
+      "Kapitelsal och arbete",
+      "Matsal och köksände",
+      "Lekfolkets arbetsdel",
+      "Trappa till sovlänga"
+    ]
+  },
+  {
+    "id": "vasteras-3",
+    "ort": "vasteras",
+    "ortnamn": "Västerås",
+    "number": 3,
+    "name": "Domkyrkan",
+    "kind": "church",
+    "view": "plan-vasteras-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "carolus"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "vasteras-4",
+    "ort": "vasteras",
+    "ortnamn": "Västerås",
+    "number": 4,
+    "name": "Biskopens gård",
+    "kind": "house",
+    "view": "plan-vasteras-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "carolus"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "vaxjo-3",
+    "ort": "vaxjo",
+    "ortnamn": "Växjö",
+    "number": 3,
+    "name": "Domkyrkan",
+    "kind": "church",
+    "view": "plan-vaxjo-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "asker"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "vaxjo-4",
+    "ort": "vaxjo",
+    "ortnamn": "Växjö",
+    "number": 4,
+    "name": "Biskopens gård",
+    "kind": "house",
+    "view": "plan-vaxjo-4",
+    "underlag": "Alsnös hallhus som funktionsanalogi; rumsindelning och dörrar skapade",
+    "personer": [
+      "asker"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "ahus-3",
+    "ort": "ahus",
+    "ortnamn": "Åhus",
+    "number": 3,
+    "name": "Sankta Maria kyrka",
+    "kind": "church",
+    "view": "plan-ahus-3",
+    "underlag": "Mariakyrkans treskeppiga form; Alvastras kyrkliga rumsordning",
+    "personer": [
+      "jens"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  },
+  {
+    "id": "ahus-4",
+    "ort": "ahus",
+    "ortnamn": "Åhus",
+    "number": 4,
+    "name": "Ärkebiskopens borg",
+    "kind": "castle",
+    "view": "plan-ahus-4",
+    "underlag": "Ortens tidigare borgbild och belagda tornform; interiör enligt hallhus och vaktfunktion",
+    "personer": [
+      "jens"
+    ],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång och mottagning",
+      "Nedre förråd",
+      "Arbetsrum",
+      "Hall eller vaktplan",
+      "Kammare eller skydd",
+      "Trappförbindelse"
+    ]
+  },
+  {
+    "id": "orebro-3",
+    "ort": "orebro",
+    "ortnamn": "Örebro",
+    "number": 3,
+    "name": "Kyrkan",
+    "kind": "church",
+    "view": "plan-orebro-3",
+    "underlag": "Bjäresjös romanska kyrkokärna",
+    "personer": [],
+    "skapad_utfyllnad": "Dörrar, trappor, möblering, de flesta innerväggar och exakta proportioner. Schematisk spelplan, inte uppmätning.",
+    "rooms": [
+      "Ingång",
+      "Skepp",
+      "Kor",
+      "Altare",
+      "Kyrkogård",
+      "Förvaring"
+    ]
+  }
+]

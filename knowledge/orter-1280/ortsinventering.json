@@ -1,0 +1,4203 @@
+[
+  {
+    "id": "stockholm",
+    "name": "Stockholm",
+    "chapter": "orter.md",
+    "view": "ort-stockholm",
+    "image": "bilder/stockholm-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-stockholm-hus-1",
+        "x": 255,
+        "y": 325
+      },
+      {
+        "id": "ort-stockholm-hus-2",
+        "x": 325,
+        "y": 320
+      },
+      {
+        "id": "ort-stockholm-hus-3",
+        "x": 470,
+        "y": 300
+      },
+      {
+        "id": "ort-stockholm-hus-4",
+        "x": 540,
+        "y": 310
+      },
+      {
+        "id": "ort-stockholm-hus-5",
+        "x": 265,
+        "y": 405
+      },
+      {
+        "id": "ort-stockholm-hus-6",
+        "x": 285,
+        "y": 490
+      },
+      {
+        "id": "ort-stockholm-hus-7",
+        "x": 490,
+        "y": 510
+      },
+      {
+        "id": "ort-stockholm-hus-8",
+        "x": 570,
+        "y": 520
+      },
+      {
+        "id": "ort-stockholm-hus-9",
+        "x": 590,
+        "y": 610
+      },
+      {
+        "id": "ort-stockholm-hus-10",
+        "x": 390,
+        "y": 565
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Bryggan",
+        "x": 310,
+        "y": 625,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 400,
+        "y": 415,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Stadskyrkan",
+        "x": 330,
+        "y": 215,
+        "building": "stockholm-3"
+      },
+      {
+        "number": 4,
+        "name": "Kungsgårdens borg",
+        "x": 560,
+        "y": 210,
+        "building": "stockholm-4"
+      },
+      {
+        "number": 5,
+        "name": "Strandkapellet",
+        "x": 645,
+        "y": 420,
+        "building": "stockholm-5"
+      },
+      {
+        "number": 6,
+        "name": "Båtlagarens skjul",
+        "x": 160,
+        "y": 600,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-stockholm"
+  },
+  {
+    "id": "sigtuna",
+    "name": "Sigtuna",
+    "chapter": "orter.md",
+    "view": "ort-sigtuna",
+    "image": "bilder/sigtuna-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-sigtuna-hus-1",
+        "x": 245,
+        "y": 310
+      },
+      {
+        "id": "ort-sigtuna-hus-2",
+        "x": 300,
+        "y": 380
+      },
+      {
+        "id": "ort-sigtuna-hus-3",
+        "x": 385,
+        "y": 345
+      },
+      {
+        "id": "ort-sigtuna-hus-4",
+        "x": 520,
+        "y": 330
+      },
+      {
+        "id": "ort-sigtuna-hus-5",
+        "x": 610,
+        "y": 335
+      },
+      {
+        "id": "ort-sigtuna-hus-6",
+        "x": 620,
+        "y": 435
+      },
+      {
+        "id": "ort-sigtuna-hus-7",
+        "x": 395,
+        "y": 585
+      },
+      {
+        "id": "ort-sigtuna-hus-8",
+        "x": 280,
+        "y": 555
+      },
+      {
+        "id": "ort-sigtuna-hus-9",
+        "x": 680,
+        "y": 530
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Strandbryggan",
+        "x": 165,
+        "y": 620,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bodgatan och gillenas värdar",
+        "x": 340,
+        "y": 480,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Sankt Pers kyrka",
+        "x": 260,
+        "y": 200,
+        "building": "sigtuna-3"
+      },
+      {
+        "number": 4,
+        "name": "Sankt Olofs kyrka",
+        "x": 455,
+        "y": 235,
+        "building": "sigtuna-4"
+      },
+      {
+        "number": 5,
+        "name": "Mariakyrkan",
+        "x": 665,
+        "y": 190,
+        "building": "sigtuna-5"
+      },
+      {
+        "number": 6,
+        "name": "Fiskgården",
+        "x": 550,
+        "y": 565,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-sigtuna"
+  },
+  {
+    "id": "bjaresjo",
+    "name": "Bjäresjö",
+    "chapter": "orter.md",
+    "view": "ort-bjaresjo",
+    "image": "bilder/bjaresjo-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-bjaresjo-hus-3",
+        "x": 380,
+        "y": 410
+      },
+      {
+        "id": "ort-bjaresjo-hus-4",
+        "x": 255,
+        "y": 295
+      },
+      {
+        "id": "ort-bjaresjo-hus-5",
+        "x": 475,
+        "y": 265
+      },
+      {
+        "id": "ort-bjaresjo-hus-6",
+        "x": 295,
+        "y": 200
+      },
+      {
+        "id": "ort-bjaresjo-hus-7",
+        "x": 510,
+        "y": 515
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Byvägen",
+        "x": 400,
+        "y": 620,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bjäresjö kyrka",
+        "x": 605,
+        "y": 240,
+        "building": "bjaresjo-2"
+      },
+      {
+        "number": 3,
+        "name": "Brunnen",
+        "x": 445,
+        "y": 405,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Smedjans gård",
+        "x": 190,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Logen",
+        "x": 615,
+        "y": 570,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Bakgården",
+        "x": 180,
+        "y": 590,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-bjaresjo"
+  },
+  {
+    "id": "gamla-uppsala",
+    "name": "Gamla Uppsala",
+    "chapter": "orter.md",
+    "view": "ort-gamla-uppsala",
+    "image": "bilder/gamla-uppsala-1280-rattad.webp",
+    "private_houses": [
+      {
+        "id": "ort-gamla-uppsala-hus-1",
+        "x": 160,
+        "y": 320
+      },
+      {
+        "id": "ort-gamla-uppsala-hus-2",
+        "x": 250,
+        "y": 335
+      },
+      {
+        "id": "ort-gamla-uppsala-hus-4",
+        "x": 290,
+        "y": 475
+      },
+      {
+        "id": "ort-gamla-uppsala-hus-6",
+        "x": 420,
+        "y": 310
+      },
+      {
+        "id": "ort-gamla-uppsala-hus-7",
+        "x": 710,
+        "y": 255
+      },
+      {
+        "id": "ort-gamla-uppsala-hus-8",
+        "x": 685,
+        "y": 390
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Byvägen",
+        "x": 350,
+        "y": 630,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Gamla Uppsala kyrka",
+        "x": 620,
+        "y": 300,
+        "building": "gamla-uppsala-2"
+      },
+      {
+        "number": 3,
+        "name": "Kyrkogårdsporten",
+        "x": 540,
+        "y": 370,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Kungshögarna",
+        "x": 375,
+        "y": 185,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Sädesgården",
+        "x": 195,
+        "y": 415,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 205,
+        "y": 570,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-gamla-uppsala"
+  },
+  {
+    "id": "torsang",
+    "name": "Torsång",
+    "chapter": "orter.md",
+    "view": "ort-torsang",
+    "image": "bilder/torsang-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-torsang-hus-2",
+        "x": 290,
+        "y": 250
+      },
+      {
+        "id": "ort-torsang-hus-3",
+        "x": 210,
+        "y": 340
+      },
+      {
+        "id": "ort-torsang-hus-4",
+        "x": 350,
+        "y": 400
+      },
+      {
+        "id": "ort-torsang-hus-5",
+        "x": 225,
+        "y": 500
+      },
+      {
+        "id": "ort-torsang-hus-6",
+        "x": 465,
+        "y": 225
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Lastbryggan",
+        "x": 530,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Träkyrkan",
+        "x": 590,
+        "y": 235,
+        "building": "torsang-2"
+      },
+      {
+        "number": 3,
+        "name": "Kolskjulet",
+        "x": 230,
+        "y": 545,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Båtbyggarens gård",
+        "x": 270,
+        "y": 385,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Bybrunnen",
+        "x": 380,
+        "y": 330,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gäststugan",
+        "x": 235,
+        "y": 210,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-torsang"
+  },
+  {
+    "id": "strangnas",
+    "name": "Strängnäs",
+    "chapter": "orter.md",
+    "view": "ort-strangnas",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-strangnas-hus-1",
+        "x": 137,
+        "y": 189
+      },
+      {
+        "id": "ort-strangnas-hus-2",
+        "x": 129,
+        "y": 439
+      },
+      {
+        "id": "ort-strangnas-hus-3",
+        "x": 221,
+        "y": 184
+      },
+      {
+        "id": "ort-strangnas-hus-4",
+        "x": 522,
+        "y": 186
+      },
+      {
+        "id": "ort-strangnas-hus-5",
+        "x": 505,
+        "y": 299
+      },
+      {
+        "id": "ort-strangnas-hus-6",
+        "x": 496,
+        "y": 424
+      },
+      {
+        "id": "ort-strangnas-hus-7",
+        "x": 586,
+        "y": 562
+      },
+      {
+        "id": "ort-strangnas-hus-8",
+        "x": 699,
+        "y": 295
+      },
+      {
+        "id": "ort-strangnas-hus-9",
+        "x": 718,
+        "y": 429
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Strandläget",
+        "x": 540,
+        "y": 630,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 395,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkobygget",
+        "x": 395,
+        "y": 230,
+        "building": "strangnas-3"
+      },
+      {
+        "number": 4,
+        "name": "Biskopens gård",
+        "x": 200,
+        "y": 350,
+        "building": "strangnas-4"
+      },
+      {
+        "number": 5,
+        "name": "Stenhuggarens gård",
+        "x": 590,
+        "y": 370,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Härbärgesgården",
+        "x": 225,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-strangnas"
+  },
+  {
+    "id": "vasteras",
+    "name": "Västerås",
+    "chapter": "orter.md",
+    "view": "ort-vasteras",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-vasteras-hus-1",
+        "x": 113,
+        "y": 198
+      },
+      {
+        "id": "ort-vasteras-hus-2",
+        "x": 124,
+        "y": 423
+      },
+      {
+        "id": "ort-vasteras-hus-3",
+        "x": 219,
+        "y": 202
+      },
+      {
+        "id": "ort-vasteras-hus-4",
+        "x": 232,
+        "y": 422
+      },
+      {
+        "id": "ort-vasteras-hus-5",
+        "x": 218,
+        "y": 664
+      },
+      {
+        "id": "ort-vasteras-hus-6",
+        "x": 300,
+        "y": 299
+      },
+      {
+        "id": "ort-vasteras-hus-7",
+        "x": 315,
+        "y": 422
+      },
+      {
+        "id": "ort-vasteras-hus-8",
+        "x": 507,
+        "y": 423
+      },
+      {
+        "id": "ort-vasteras-hus-9",
+        "x": 510,
+        "y": 561
+      },
+      {
+        "id": "ort-vasteras-hus-10",
+        "x": 519,
+        "y": 660
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Åmynningens bryggor",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Vågboden",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkan",
+        "x": 360,
+        "y": 210,
+        "building": "vasteras-3"
+      },
+      {
+        "number": 4,
+        "name": "Biskopens gård",
+        "x": 200,
+        "y": 310,
+        "building": "vasteras-4"
+      },
+      {
+        "number": 5,
+        "name": "Smedgården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Köpmanshärbärget",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-vasteras"
+  },
+  {
+    "id": "orebro",
+    "name": "Örebro",
+    "chapter": "orter.md",
+    "view": "ort-orebro",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-orebro-hus-1",
+        "x": 124,
+        "y": 200
+      },
+      {
+        "id": "ort-orebro-hus-2",
+        "x": 117,
+        "y": 569
+      },
+      {
+        "id": "ort-orebro-hus-3",
+        "x": 234,
+        "y": 322
+      },
+      {
+        "id": "ort-orebro-hus-4",
+        "x": 317,
+        "y": 664
+      },
+      {
+        "id": "ort-orebro-hus-5",
+        "x": 501,
+        "y": 317
+      },
+      {
+        "id": "ort-orebro-hus-6",
+        "x": 505,
+        "y": 570
+      },
+      {
+        "id": "ort-orebro-hus-7",
+        "x": 506,
+        "y": 688
+      },
+      {
+        "id": "ort-orebro-hus-8",
+        "x": 587,
+        "y": 179
+      },
+      {
+        "id": "ort-orebro-hus-9",
+        "x": 721,
+        "y": 560
+      },
+      {
+        "id": "ort-orebro-hus-10",
+        "x": 696,
+        "y": 682
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Bron",
+        "x": 440,
+        "y": 460,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 280,
+        "y": 530,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkan",
+        "x": 240,
+        "y": 235,
+        "building": "orebro-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 610,
+        "y": 535,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Värdshushållet",
+        "x": 230,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Åstranden",
+        "x": 640,
+        "y": 370,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-orebro"
+  },
+  {
+    "id": "njurunda",
+    "name": "Njurunda",
+    "chapter": "orter.md",
+    "view": "ort-njurunda",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-njurunda-hus-1",
+        "x": 114,
+        "y": 203
+      },
+      {
+        "id": "ort-njurunda-hus-2",
+        "x": 119,
+        "y": 434
+      },
+      {
+        "id": "ort-njurunda-hus-3",
+        "x": 115,
+        "y": 687
+      },
+      {
+        "id": "ort-njurunda-hus-4",
+        "x": 209,
+        "y": 661
+      },
+      {
+        "id": "ort-njurunda-hus-5",
+        "x": 299,
+        "y": 303
+      },
+      {
+        "id": "ort-njurunda-hus-6",
+        "x": 292,
+        "y": 433
+      },
+      {
+        "id": "ort-njurunda-hus-7",
+        "x": 306,
+        "y": 678
+      },
+      {
+        "id": "ort-njurunda-hus-8",
+        "x": 507,
+        "y": 188
+      },
+      {
+        "id": "ort-njurunda-hus-9",
+        "x": 515,
+        "y": 426
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Kyrkan",
+        "x": 420,
+        "y": 465,
+        "building": "njurunda-2"
+      },
+      {
+        "number": 3,
+        "name": "Fiskgården",
+        "x": 360,
+        "y": 210,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Bytesplatsen",
+        "x": 200,
+        "y": 310,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Båtskjulet",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-njurunda"
+  },
+  {
+    "id": "froson",
+    "name": "Frösön",
+    "chapter": "orter.md",
+    "view": "ort-froson",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-froson-hus-1",
+        "x": 222,
+        "y": 440
+      },
+      {
+        "id": "ort-froson-hus-2",
+        "x": 227,
+        "y": 683
+      },
+      {
+        "id": "ort-froson-hus-3",
+        "x": 306,
+        "y": 304
+      },
+      {
+        "id": "ort-froson-hus-4",
+        "x": 296,
+        "y": 562
+      },
+      {
+        "id": "ort-froson-hus-5",
+        "x": 297,
+        "y": 688
+      },
+      {
+        "id": "ort-froson-hus-6",
+        "x": 512,
+        "y": 425
+      },
+      {
+        "id": "ort-froson-hus-7",
+        "x": 520,
+        "y": 580
+      },
+      {
+        "id": "ort-froson-hus-8",
+        "x": 601,
+        "y": 189
+      },
+      {
+        "id": "ort-froson-hus-9",
+        "x": 600,
+        "y": 439
+      },
+      {
+        "id": "ort-froson-hus-10",
+        "x": 602,
+        "y": 583
+      },
+      {
+        "id": "ort-froson-hus-11",
+        "x": 593,
+        "y": 668
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Båtstranden",
+        "x": 400,
+        "y": 660,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Mötesvallen",
+        "x": 395,
+        "y": 450,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Frösö kyrka",
+        "x": 420,
+        "y": 230,
+        "building": "froson-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 365,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Förrådsgården",
+        "x": 600,
+        "y": 365,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 210,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "norge-froson"
+  },
+  {
+    "id": "soderkoping",
+    "name": "Söderköping",
+    "chapter": "orter.md",
+    "view": "ort-soderkoping",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-soderkoping-hus-1",
+        "x": 131,
+        "y": 183
+      },
+      {
+        "id": "ort-soderkoping-hus-2",
+        "x": 126,
+        "y": 559
+      },
+      {
+        "id": "ort-soderkoping-hus-3",
+        "x": 133,
+        "y": 687
+      },
+      {
+        "id": "ort-soderkoping-hus-4",
+        "x": 231,
+        "y": 180
+      },
+      {
+        "id": "ort-soderkoping-hus-5",
+        "x": 228,
+        "y": 434
+      },
+      {
+        "id": "ort-soderkoping-hus-6",
+        "x": 312,
+        "y": 421
+      },
+      {
+        "id": "ort-soderkoping-hus-7",
+        "x": 312,
+        "y": 666
+      },
+      {
+        "id": "ort-soderkoping-hus-8",
+        "x": 520,
+        "y": 179
+      },
+      {
+        "id": "ort-soderkoping-hus-9",
+        "x": 522,
+        "y": 585
+      },
+      {
+        "id": "ort-soderkoping-hus-10",
+        "x": 498,
+        "y": 662
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Hamnläget",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Sankt Laurentii kyrka",
+        "x": 360,
+        "y": 210,
+        "building": "soderkoping-3"
+      },
+      {
+        "number": 4,
+        "name": "Båtreparatörens gård",
+        "x": 200,
+        "y": 310,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Köpmansgården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Lastvallen",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-soderkoping"
+  },
+  {
+    "id": "linkoping",
+    "name": "Linköping",
+    "chapter": "orter.md",
+    "view": "ort-linkoping",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-linkoping-hus-1",
+        "x": 112,
+        "y": 194
+      },
+      {
+        "id": "ort-linkoping-hus-2",
+        "x": 126,
+        "y": 667
+      },
+      {
+        "id": "ort-linkoping-hus-3",
+        "x": 226,
+        "y": 205
+      },
+      {
+        "id": "ort-linkoping-hus-4",
+        "x": 232,
+        "y": 312
+      },
+      {
+        "id": "ort-linkoping-hus-5",
+        "x": 227,
+        "y": 681
+      },
+      {
+        "id": "ort-linkoping-hus-6",
+        "x": 312,
+        "y": 413
+      },
+      {
+        "id": "ort-linkoping-hus-7",
+        "x": 297,
+        "y": 677
+      },
+      {
+        "id": "ort-linkoping-hus-8",
+        "x": 500,
+        "y": 190
+      },
+      {
+        "id": "ort-linkoping-hus-9",
+        "x": 501,
+        "y": 301
+      },
+      {
+        "id": "ort-linkoping-hus-10",
+        "x": 508,
+        "y": 418
+      },
+      {
+        "id": "ort-linkoping-hus-11",
+        "x": 524,
+        "y": 555
+      },
+      {
+        "id": "ort-linkoping-hus-12",
+        "x": 524,
+        "y": 679
+      },
+      {
+        "id": "ort-linkoping-hus-13",
+        "x": 600,
+        "y": 182
+      },
+      {
+        "id": "ort-linkoping-hus-14",
+        "x": 596,
+        "y": 429
+      },
+      {
+        "id": "ort-linkoping-hus-15",
+        "x": 609,
+        "y": 577
+      },
+      {
+        "id": "ort-linkoping-hus-16",
+        "x": 587,
+        "y": 687
+      },
+      {
+        "id": "ort-linkoping-hus-17",
+        "x": 700,
+        "y": 414
+      },
+      {
+        "id": "ort-linkoping-hus-18",
+        "x": 711,
+        "y": 662
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Infartsgatan",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 415,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkan",
+        "x": 390,
+        "y": 225,
+        "building": "linkoping-3"
+      },
+      {
+        "number": 4,
+        "name": "Biskopens gård",
+        "x": 625,
+        "y": 285,
+        "building": "linkoping-4"
+      },
+      {
+        "number": 5,
+        "name": "Stenhuggargården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-linkoping"
+  },
+  {
+    "id": "jonkoping",
+    "name": "Jönköping",
+    "chapter": "orter.md",
+    "view": "ort-jonkoping",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-jonkoping-hus-1",
+        "x": 132,
+        "y": 423
+      },
+      {
+        "id": "ort-jonkoping-hus-2",
+        "x": 135,
+        "y": 569
+      },
+      {
+        "id": "ort-jonkoping-hus-3",
+        "x": 213,
+        "y": 428
+      },
+      {
+        "id": "ort-jonkoping-hus-4",
+        "x": 313,
+        "y": 298
+      },
+      {
+        "id": "ort-jonkoping-hus-5",
+        "x": 515,
+        "y": 299
+      },
+      {
+        "id": "ort-jonkoping-hus-6",
+        "x": 598,
+        "y": 185
+      },
+      {
+        "id": "ort-jonkoping-hus-7",
+        "x": 613,
+        "y": 440
+      },
+      {
+        "id": "ort-jonkoping-hus-8",
+        "x": 699,
+        "y": 193
+      },
+      {
+        "id": "ort-jonkoping-hus-9",
+        "x": 699,
+        "y": 307
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Sjöläget",
+        "x": 540,
+        "y": 630,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bytesplatsen",
+        "x": 395,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkan",
+        "x": 395,
+        "y": 230,
+        "building": "jonkoping-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 350,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Fodergården",
+        "x": 590,
+        "y": 370,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhushållet",
+        "x": 225,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-jonkoping"
+  },
+  {
+    "id": "lodose",
+    "name": "Lödöse",
+    "chapter": "orter.md",
+    "view": "ort-lodose",
+    "image": "bilder/lodose-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-lodose-hus-1",
+        "x": 160,
+        "y": 280
+      },
+      {
+        "id": "ort-lodose-hus-2",
+        "x": 260,
+        "y": 300
+      },
+      {
+        "id": "ort-lodose-hus-3",
+        "x": 330,
+        "y": 250
+      },
+      {
+        "id": "ort-lodose-hus-5",
+        "x": 255,
+        "y": 435
+      },
+      {
+        "id": "ort-lodose-hus-7",
+        "x": 370,
+        "y": 560
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Älvbryggan",
+        "x": 580,
+        "y": 585,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Vågplatsen",
+        "x": 420,
+        "y": 500,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Sankt Olofs kyrka",
+        "x": 540,
+        "y": 225,
+        "building": "lodose-3"
+      },
+      {
+        "number": 4,
+        "name": "Skeppsbyggarens skjul",
+        "x": 190,
+        "y": 560,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Myntverkets gård",
+        "x": 210,
+        "y": 270,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Köpmanshärbärget",
+        "x": 315,
+        "y": 365,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-lodose"
+  },
+  {
+    "id": "vaxjo",
+    "name": "Växjö",
+    "chapter": "orter.md",
+    "view": "ort-vaxjo",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-vaxjo-hus-1",
+        "x": 124,
+        "y": 187
+      },
+      {
+        "id": "ort-vaxjo-hus-2",
+        "x": 112,
+        "y": 303
+      },
+      {
+        "id": "ort-vaxjo-hus-3",
+        "x": 139,
+        "y": 565
+      },
+      {
+        "id": "ort-vaxjo-hus-4",
+        "x": 138,
+        "y": 679
+      },
+      {
+        "id": "ort-vaxjo-hus-5",
+        "x": 218,
+        "y": 190
+      },
+      {
+        "id": "ort-vaxjo-hus-6",
+        "x": 232,
+        "y": 322
+      },
+      {
+        "id": "ort-vaxjo-hus-7",
+        "x": 309,
+        "y": 299
+      },
+      {
+        "id": "ort-vaxjo-hus-8",
+        "x": 306,
+        "y": 661
+      },
+      {
+        "id": "ort-vaxjo-hus-9",
+        "x": 500,
+        "y": 200
+      },
+      {
+        "id": "ort-vaxjo-hus-10",
+        "x": 522,
+        "y": 585
+      },
+      {
+        "id": "ort-vaxjo-hus-11",
+        "x": 509,
+        "y": 666
+      },
+      {
+        "id": "ort-vaxjo-hus-12",
+        "x": 598,
+        "y": 689
+      },
+      {
+        "id": "ort-vaxjo-hus-13",
+        "x": 699,
+        "y": 428
+      },
+      {
+        "id": "ort-vaxjo-hus-14",
+        "x": 709,
+        "y": 581
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Vägskälet",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bytesplatsen",
+        "x": 415,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkan",
+        "x": 390,
+        "y": 225,
+        "building": "vaxjo-3"
+      },
+      {
+        "number": 4,
+        "name": "Biskopens gård",
+        "x": 625,
+        "y": 285,
+        "building": "vaxjo-4"
+      },
+      {
+        "number": 5,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-vaxjo"
+  },
+  {
+    "id": "kopingsvik",
+    "name": "Köpingsvik",
+    "chapter": "orter.md",
+    "view": "ort-kopingsvik",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-kopingsvik-hus-1",
+        "x": 119,
+        "y": 178
+      },
+      {
+        "id": "ort-kopingsvik-hus-2",
+        "x": 224,
+        "y": 200
+      },
+      {
+        "id": "ort-kopingsvik-hus-3",
+        "x": 226,
+        "y": 417
+      },
+      {
+        "id": "ort-kopingsvik-hus-4",
+        "x": 295,
+        "y": 205
+      },
+      {
+        "id": "ort-kopingsvik-hus-5",
+        "x": 317,
+        "y": 296
+      },
+      {
+        "id": "ort-kopingsvik-hus-6",
+        "x": 315,
+        "y": 413
+      },
+      {
+        "id": "ort-kopingsvik-hus-7",
+        "x": 315,
+        "y": 565
+      },
+      {
+        "id": "ort-kopingsvik-hus-8",
+        "x": 503,
+        "y": 185
+      },
+      {
+        "id": "ort-kopingsvik-hus-9",
+        "x": 497,
+        "y": 415
+      },
+      {
+        "id": "ort-kopingsvik-hus-10",
+        "x": 611,
+        "y": 203
+      },
+      {
+        "id": "ort-kopingsvik-hus-11",
+        "x": 608,
+        "y": 303
+      },
+      {
+        "id": "ort-kopingsvik-hus-12",
+        "x": 717,
+        "y": 414
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Strandläget",
+        "x": 540,
+        "y": 630,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpängen",
+        "x": 395,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkan",
+        "x": 395,
+        "y": 230,
+        "building": "kopingsvik-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 350,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Fiskgården",
+        "x": 590,
+        "y": 370,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 225,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-kopingsvik"
+  },
+  {
+    "id": "helsingborg",
+    "name": "Helsingborg",
+    "chapter": "orter.md",
+    "view": "ort-helsingborg",
+    "image": "bilder/helsingborg-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-helsingborg-hus-1",
+        "x": 405,
+        "y": 650
+      },
+      {
+        "id": "ort-helsingborg-hus-2",
+        "x": 515,
+        "y": 655
+      },
+      {
+        "id": "ort-helsingborg-hus-3",
+        "x": 580,
+        "y": 500
+      },
+      {
+        "id": "ort-helsingborg-hus-4",
+        "x": 580,
+        "y": 420
+      },
+      {
+        "id": "ort-helsingborg-hus-5",
+        "x": 405,
+        "y": 385
+      },
+      {
+        "id": "ort-helsingborg-hus-6",
+        "x": 285,
+        "y": 570
+      },
+      {
+        "id": "ort-helsingborg-hus-7",
+        "x": 320,
+        "y": 620
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 170,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Strandgatan",
+        "x": 435,
+        "y": 520,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Strandkyrkan",
+        "x": 260,
+        "y": 425,
+        "building": "helsingborg-3"
+      },
+      {
+        "number": 4,
+        "name": "Borgen",
+        "x": 495,
+        "y": 215,
+        "building": "helsingborg-4"
+      },
+      {
+        "number": 5,
+        "name": "Båtlagarens gård",
+        "x": 220,
+        "y": 535,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 610,
+        "y": 585,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-helsingborg"
+  },
+  {
+    "id": "ahus",
+    "name": "Åhus",
+    "chapter": "orter.md",
+    "view": "ort-ahus",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-ahus-hus-1",
+        "x": 114,
+        "y": 562
+      },
+      {
+        "id": "ort-ahus-hus-2",
+        "x": 118,
+        "y": 683
+      },
+      {
+        "id": "ort-ahus-hus-3",
+        "x": 226,
+        "y": 420
+      },
+      {
+        "id": "ort-ahus-hus-4",
+        "x": 300,
+        "y": 299
+      },
+      {
+        "id": "ort-ahus-hus-5",
+        "x": 512,
+        "y": 182
+      },
+      {
+        "id": "ort-ahus-hus-6",
+        "x": 521,
+        "y": 585
+      },
+      {
+        "id": "ort-ahus-hus-7",
+        "x": 519,
+        "y": 687
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Åbryggan",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Sankta Maria kyrka",
+        "x": 360,
+        "y": 210,
+        "building": "ahus-3"
+      },
+      {
+        "number": 4,
+        "name": "Ärkebiskopens borg",
+        "x": 200,
+        "y": 310,
+        "building": "ahus-4"
+      },
+      {
+        "number": 5,
+        "name": "Repslagarens gård",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Köpmansgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-ahus"
+  },
+  {
+    "id": "laholm",
+    "name": "Laholm",
+    "chapter": "orter.md",
+    "view": "ort-laholm",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-laholm-hus-1",
+        "x": 125,
+        "y": 181
+      },
+      {
+        "id": "ort-laholm-hus-2",
+        "x": 113,
+        "y": 431
+      },
+      {
+        "id": "ort-laholm-hus-3",
+        "x": 111,
+        "y": 577
+      },
+      {
+        "id": "ort-laholm-hus-4",
+        "x": 228,
+        "y": 423
+      },
+      {
+        "id": "ort-laholm-hus-5",
+        "x": 314,
+        "y": 295
+      },
+      {
+        "id": "ort-laholm-hus-6",
+        "x": 317,
+        "y": 420
+      },
+      {
+        "id": "ort-laholm-hus-7",
+        "x": 507,
+        "y": 184
+      },
+      {
+        "id": "ort-laholm-hus-8",
+        "x": 501,
+        "y": 558
+      },
+      {
+        "id": "ort-laholm-hus-9",
+        "x": 512,
+        "y": 664
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Åläget",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bytesplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkan",
+        "x": 360,
+        "y": 210,
+        "building": "laholm-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 310,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Fiskgården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-laholm"
+  },
+  {
+    "id": "falsterbo",
+    "name": "Falsterbo",
+    "chapter": "orter.md",
+    "view": "ort-falsterbo",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-falsterbo-hus-1",
+        "x": 116,
+        "y": 320
+      },
+      {
+        "id": "ort-falsterbo-hus-2",
+        "x": 117,
+        "y": 564
+      },
+      {
+        "id": "ort-falsterbo-hus-3",
+        "x": 225,
+        "y": 184
+      },
+      {
+        "id": "ort-falsterbo-hus-4",
+        "x": 227,
+        "y": 298
+      },
+      {
+        "id": "ort-falsterbo-hus-5",
+        "x": 215,
+        "y": 567
+      },
+      {
+        "id": "ort-falsterbo-hus-6",
+        "x": 300,
+        "y": 317
+      },
+      {
+        "id": "ort-falsterbo-hus-7",
+        "x": 315,
+        "y": 421
+      },
+      {
+        "id": "ort-falsterbo-hus-8",
+        "x": 313,
+        "y": 564
+      },
+      {
+        "id": "ort-falsterbo-hus-9",
+        "x": 522,
+        "y": 188
+      },
+      {
+        "id": "ort-falsterbo-hus-10",
+        "x": 509,
+        "y": 299
+      },
+      {
+        "id": "ort-falsterbo-hus-11",
+        "x": 515,
+        "y": 439
+      },
+      {
+        "id": "ort-falsterbo-hus-12",
+        "x": 610,
+        "y": 199
+      },
+      {
+        "id": "ort-falsterbo-hus-13",
+        "x": 594,
+        "y": 423
+      },
+      {
+        "id": "ort-falsterbo-hus-14",
+        "x": 716,
+        "y": 204
+      },
+      {
+        "id": "ort-falsterbo-hus-15",
+        "x": 721,
+        "y": 318
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Båtstranden",
+        "x": 430,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Sillmarknaden",
+        "x": 430,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkplatsen",
+        "x": 340,
+        "y": 220,
+        "building": "falsterbo-3"
+      },
+      {
+        "number": 4,
+        "name": "Tunnbindarens gård",
+        "x": 620,
+        "y": 350,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Saltboden",
+        "x": 160,
+        "y": 460,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhushållet",
+        "x": 590,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-falsterbo"
+  },
+  {
+    "id": "ronneby",
+    "name": "Ronneby",
+    "chapter": "orter.md",
+    "view": "ort-ronneby",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-ronneby-hus-1",
+        "x": 133,
+        "y": 423
+      },
+      {
+        "id": "ort-ronneby-hus-2",
+        "x": 234,
+        "y": 418
+      },
+      {
+        "id": "ort-ronneby-hus-3",
+        "x": 312,
+        "y": 308
+      },
+      {
+        "id": "ort-ronneby-hus-4",
+        "x": 512,
+        "y": 688
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Ålandningen",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Bytesplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Heliga Kors kyrka",
+        "x": 360,
+        "y": 210,
+        "building": "ronneby-3"
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 310,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Trävarugården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-ronneby"
+  },
+  {
+    "id": "kungahalla",
+    "name": "Kungahälla",
+    "chapter": "orter.md",
+    "view": "ort-kungahalla",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-kungahalla-hus-1",
+        "x": 112,
+        "y": 180
+      },
+      {
+        "id": "ort-kungahalla-hus-2",
+        "x": 119,
+        "y": 440
+      },
+      {
+        "id": "ort-kungahalla-hus-3",
+        "x": 134,
+        "y": 569
+      },
+      {
+        "id": "ort-kungahalla-hus-4",
+        "x": 138,
+        "y": 672
+      },
+      {
+        "id": "ort-kungahalla-hus-5",
+        "x": 206,
+        "y": 181
+      },
+      {
+        "id": "ort-kungahalla-hus-6",
+        "x": 219,
+        "y": 413
+      },
+      {
+        "id": "ort-kungahalla-hus-7",
+        "x": 228,
+        "y": 685
+      },
+      {
+        "id": "ort-kungahalla-hus-8",
+        "x": 303,
+        "y": 410
+      },
+      {
+        "id": "ort-kungahalla-hus-9",
+        "x": 508,
+        "y": 192
+      },
+      {
+        "id": "ort-kungahalla-hus-10",
+        "x": 521,
+        "y": 424
+      },
+      {
+        "id": "ort-kungahalla-hus-11",
+        "x": 509,
+        "y": 580
+      },
+      {
+        "id": "ort-kungahalla-hus-12",
+        "x": 516,
+        "y": 675
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Älvlandningen",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kyrkan",
+        "x": 360,
+        "y": 210,
+        "building": "kungahalla-3"
+      },
+      {
+        "number": 4,
+        "name": "Repslagarens gård",
+        "x": 200,
+        "y": 310,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Förrådsgården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "norge-kungahalla"
+  },
+  {
+    "id": "uppsala",
+    "name": "Uppsala",
+    "chapter": "orter.md",
+    "view": "ort-uppsala",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-uppsala-hus-1",
+        "x": 139,
+        "y": 195
+      },
+      {
+        "id": "ort-uppsala-hus-2",
+        "x": 135,
+        "y": 418
+      },
+      {
+        "id": "ort-uppsala-hus-3",
+        "x": 224,
+        "y": 419
+      },
+      {
+        "id": "ort-uppsala-hus-4",
+        "x": 207,
+        "y": 669
+      },
+      {
+        "id": "ort-uppsala-hus-5",
+        "x": 293,
+        "y": 313
+      },
+      {
+        "id": "ort-uppsala-hus-6",
+        "x": 312,
+        "y": 434
+      },
+      {
+        "id": "ort-uppsala-hus-7",
+        "x": 520,
+        "y": 427
+      },
+      {
+        "id": "ort-uppsala-hus-8",
+        "x": 523,
+        "y": 560
+      },
+      {
+        "id": "ort-uppsala-hus-9",
+        "x": 502,
+        "y": 680
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Åbryggan",
+        "x": 615,
+        "y": 610,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 420,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkobygget och Eriks helgedom",
+        "x": 360,
+        "y": 210,
+        "building": "uppsala-3"
+      },
+      {
+        "number": 4,
+        "name": "Ärkebiskopens gård",
+        "x": 200,
+        "y": 310,
+        "building": "uppsala-4"
+      },
+      {
+        "number": 5,
+        "name": "Bygggården",
+        "x": 250,
+        "y": 555,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 530,
+        "y": 315,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-uppsala"
+  },
+  {
+    "id": "skara",
+    "name": "Skara",
+    "chapter": "orter.md",
+    "view": "ort-skara",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-skara-hus-1",
+        "x": 114,
+        "y": 183
+      },
+      {
+        "id": "ort-skara-hus-2",
+        "x": 131,
+        "y": 306
+      },
+      {
+        "id": "ort-skara-hus-3",
+        "x": 121,
+        "y": 687
+      },
+      {
+        "id": "ort-skara-hus-4",
+        "x": 230,
+        "y": 297
+      },
+      {
+        "id": "ort-skara-hus-5",
+        "x": 231,
+        "y": 673
+      },
+      {
+        "id": "ort-skara-hus-6",
+        "x": 295,
+        "y": 665
+      },
+      {
+        "id": "ort-skara-hus-7",
+        "x": 517,
+        "y": 190
+      },
+      {
+        "id": "ort-skara-hus-8",
+        "x": 501,
+        "y": 298
+      },
+      {
+        "id": "ort-skara-hus-9",
+        "x": 503,
+        "y": 411
+      },
+      {
+        "id": "ort-skara-hus-10",
+        "x": 515,
+        "y": 688
+      },
+      {
+        "id": "ort-skara-hus-11",
+        "x": 608,
+        "y": 175
+      },
+      {
+        "id": "ort-skara-hus-12",
+        "x": 599,
+        "y": 686
+      },
+      {
+        "id": "ort-skara-hus-13",
+        "x": 724,
+        "y": 557
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Infarten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 415,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkan",
+        "x": 390,
+        "y": 225,
+        "building": "skara-3"
+      },
+      {
+        "number": 4,
+        "name": "Biskopens gård",
+        "x": 625,
+        "y": 285,
+        "building": "skara-4"
+      },
+      {
+        "number": 5,
+        "name": "Skomakarens gård",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-skara"
+  },
+  {
+    "id": "skanninge",
+    "name": "Skänninge",
+    "chapter": "orter.md",
+    "view": "ort-skanninge",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-skanninge-hus-1",
+        "x": 117,
+        "y": 182
+      },
+      {
+        "id": "ort-skanninge-hus-2",
+        "x": 134,
+        "y": 303
+      },
+      {
+        "id": "ort-skanninge-hus-3",
+        "x": 230,
+        "y": 200
+      },
+      {
+        "id": "ort-skanninge-hus-4",
+        "x": 225,
+        "y": 677
+      },
+      {
+        "id": "ort-skanninge-hus-5",
+        "x": 316,
+        "y": 440
+      },
+      {
+        "id": "ort-skanninge-hus-6",
+        "x": 516,
+        "y": 194
+      },
+      {
+        "id": "ort-skanninge-hus-7",
+        "x": 502,
+        "y": 301
+      },
+      {
+        "id": "ort-skanninge-hus-8",
+        "x": 524,
+        "y": 423
+      },
+      {
+        "id": "ort-skanninge-hus-9",
+        "x": 513,
+        "y": 555
+      },
+      {
+        "id": "ort-skanninge-hus-10",
+        "x": 517,
+        "y": 670
+      },
+      {
+        "id": "ort-skanninge-hus-11",
+        "x": 596,
+        "y": 557
+      },
+      {
+        "id": "ort-skanninge-hus-12",
+        "x": 705,
+        "y": 203
+      },
+      {
+        "id": "ort-skanninge-hus-13",
+        "x": 722,
+        "y": 577
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Infartsgatan",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 415,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Allhelgonakyrkan",
+        "x": 390,
+        "y": 225,
+        "building": "skanninge-3"
+      },
+      {
+        "number": 4,
+        "name": "Predikarbrödernas hus",
+        "x": 625,
+        "y": 285,
+        "building": "skanninge-4"
+      },
+      {
+        "number": 5,
+        "name": "Vävargården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-skanninge"
+  },
+  {
+    "id": "kalmar",
+    "name": "Kalmar",
+    "chapter": "orter.md",
+    "view": "ort-kalmar",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-kalmar-hus-1",
+        "x": 123,
+        "y": 300
+      },
+      {
+        "id": "ort-kalmar-hus-2",
+        "x": 224,
+        "y": 564
+      },
+      {
+        "id": "ort-kalmar-hus-3",
+        "x": 317,
+        "y": 325
+      },
+      {
+        "id": "ort-kalmar-hus-4",
+        "x": 302,
+        "y": 582
+      },
+      {
+        "id": "ort-kalmar-hus-5",
+        "x": 497,
+        "y": 175
+      },
+      {
+        "id": "ort-kalmar-hus-6",
+        "x": 496,
+        "y": 296
+      },
+      {
+        "id": "ort-kalmar-hus-7",
+        "x": 718,
+        "y": 317
+      },
+      {
+        "id": "ort-kalmar-hus-8",
+        "x": 696,
+        "y": 418
+      },
+      {
+        "id": "ort-kalmar-hus-9",
+        "x": 718,
+        "y": 561
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Hamnbryggan",
+        "x": 430,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 430,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Stadskyrkan",
+        "x": 340,
+        "y": 220,
+        "building": "kalmar-3"
+      },
+      {
+        "number": 4,
+        "name": "Borgvägen",
+        "x": 620,
+        "y": 350,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Skeppsbyggargården",
+        "x": 160,
+        "y": 460,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Köpmanshärbärget",
+        "x": 590,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-kalmar"
+  },
+  {
+    "id": "varnhem",
+    "name": "Varnhem",
+    "chapter": "orter.md",
+    "view": "ort-varnhem",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-varnhem-hus-1",
+        "x": 116,
+        "y": 195
+      },
+      {
+        "id": "ort-varnhem-hus-2",
+        "x": 137,
+        "y": 302
+      },
+      {
+        "id": "ort-varnhem-hus-3",
+        "x": 224,
+        "y": 179
+      },
+      {
+        "id": "ort-varnhem-hus-4",
+        "x": 207,
+        "y": 309
+      },
+      {
+        "id": "ort-varnhem-hus-5",
+        "x": 217,
+        "y": 680
+      },
+      {
+        "id": "ort-varnhem-hus-6",
+        "x": 303,
+        "y": 305
+      },
+      {
+        "id": "ort-varnhem-hus-7",
+        "x": 310,
+        "y": 434
+      },
+      {
+        "id": "ort-varnhem-hus-8",
+        "x": 524,
+        "y": 195
+      },
+      {
+        "id": "ort-varnhem-hus-9",
+        "x": 523,
+        "y": 311
+      },
+      {
+        "id": "ort-varnhem-hus-10",
+        "x": 522,
+        "y": 417
+      },
+      {
+        "id": "ort-varnhem-hus-11",
+        "x": 497,
+        "y": 574
+      },
+      {
+        "id": "ort-varnhem-hus-12",
+        "x": 596,
+        "y": 417
+      },
+      {
+        "id": "ort-varnhem-hus-13",
+        "x": 602,
+        "y": 555
+      },
+      {
+        "id": "ort-varnhem-hus-14",
+        "x": 586,
+        "y": 688
+      },
+      {
+        "id": "ort-varnhem-hus-15",
+        "x": 715,
+        "y": 204
+      },
+      {
+        "id": "ort-varnhem-hus-16",
+        "x": 719,
+        "y": 306
+      },
+      {
+        "id": "ort-varnhem-hus-17",
+        "x": 718,
+        "y": 416
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Gästporten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Klosterkyrkan",
+        "x": 415,
+        "y": 465,
+        "building": "varnhem-2"
+      },
+      {
+        "number": 3,
+        "name": "Klausuren",
+        "x": 390,
+        "y": 225,
+        "building": "varnhem-3"
+      },
+      {
+        "number": 4,
+        "name": "Ekonomigården",
+        "x": 625,
+        "y": 285,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Smedjan",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhuset",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-varnhem"
+  },
+  {
+    "id": "visby",
+    "name": "Visby",
+    "chapter": "orter.md",
+    "view": "ort-visby",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-visby-hus-1",
+        "x": 116,
+        "y": 202
+      },
+      {
+        "id": "ort-visby-hus-2",
+        "x": 121,
+        "y": 315
+      },
+      {
+        "id": "ort-visby-hus-3",
+        "x": 124,
+        "y": 557
+      },
+      {
+        "id": "ort-visby-hus-4",
+        "x": 232,
+        "y": 322
+      },
+      {
+        "id": "ort-visby-hus-5",
+        "x": 214,
+        "y": 573
+      },
+      {
+        "id": "ort-visby-hus-6",
+        "x": 291,
+        "y": 306
+      },
+      {
+        "id": "ort-visby-hus-7",
+        "x": 295,
+        "y": 415
+      },
+      {
+        "id": "ort-visby-hus-8",
+        "x": 303,
+        "y": 574
+      },
+      {
+        "id": "ort-visby-hus-9",
+        "x": 498,
+        "y": 302
+      },
+      {
+        "id": "ort-visby-hus-10",
+        "x": 589,
+        "y": 424
+      },
+      {
+        "id": "ort-visby-hus-11",
+        "x": 721,
+        "y": 183
+      },
+      {
+        "id": "ort-visby-hus-12",
+        "x": 698,
+        "y": 560
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Hamnen",
+        "x": 430,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Handelsgatan",
+        "x": 430,
+        "y": 490,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Sankta Maria",
+        "x": 340,
+        "y": 220,
+        "building": "visby-3"
+      },
+      {
+        "number": 4,
+        "name": "Sankt Lars",
+        "x": 620,
+        "y": 350,
+        "building": "visby-4"
+      },
+      {
+        "number": 5,
+        "name": "Sankt Drotten",
+        "x": 160,
+        "y": 460,
+        "building": "visby-5"
+      },
+      {
+        "number": 6,
+        "name": "Köpmansgården och Knutsgillet",
+        "x": 590,
+        "y": 550,
+        "building": null
+      }
+    ],
+    "plats_id": "gotland-visby"
+  },
+  {
+    "id": "roma",
+    "name": "Roma",
+    "chapter": "orter.md",
+    "view": "ort-roma",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-roma-hus-1",
+        "x": 117,
+        "y": 312
+      },
+      {
+        "id": "ort-roma-hus-2",
+        "x": 114,
+        "y": 683
+      },
+      {
+        "id": "ort-roma-hus-3",
+        "x": 224,
+        "y": 311
+      },
+      {
+        "id": "ort-roma-hus-4",
+        "x": 299,
+        "y": 411
+      },
+      {
+        "id": "ort-roma-hus-5",
+        "x": 300,
+        "y": 679
+      },
+      {
+        "id": "ort-roma-hus-6",
+        "x": 500,
+        "y": 195
+      },
+      {
+        "id": "ort-roma-hus-7",
+        "x": 510,
+        "y": 323
+      },
+      {
+        "id": "ort-roma-hus-8",
+        "x": 510,
+        "y": 411
+      },
+      {
+        "id": "ort-roma-hus-9",
+        "x": 524,
+        "y": 690
+      },
+      {
+        "id": "ort-roma-hus-10",
+        "x": 590,
+        "y": 434
+      },
+      {
+        "id": "ort-roma-hus-11",
+        "x": 717,
+        "y": 205
+      },
+      {
+        "id": "ort-roma-hus-12",
+        "x": 723,
+        "y": 323
+      },
+      {
+        "id": "ort-roma-hus-13",
+        "x": 720,
+        "y": 419
+      },
+      {
+        "id": "ort-roma-hus-14",
+        "x": 707,
+        "y": 585
+      },
+      {
+        "id": "ort-roma-hus-15",
+        "x": 718,
+        "y": 668
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Mötesfältet",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Klosterkyrkan",
+        "x": 415,
+        "y": 465,
+        "building": "roma-2"
+      },
+      {
+        "number": 3,
+        "name": "Klausuren",
+        "x": 390,
+        "y": 225,
+        "building": "roma-3"
+      },
+      {
+        "number": 4,
+        "name": "Ekonomigården",
+        "x": 625,
+        "y": 285,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Smedgården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhuset",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "gotland-roma"
+  },
+  {
+    "id": "lund",
+    "name": "Lund",
+    "chapter": "orter.md",
+    "view": "ort-lund",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-lund-hus-1",
+        "x": 136,
+        "y": 661
+      },
+      {
+        "id": "ort-lund-hus-2",
+        "x": 217,
+        "y": 664
+      },
+      {
+        "id": "ort-lund-hus-3",
+        "x": 313,
+        "y": 314
+      },
+      {
+        "id": "ort-lund-hus-4",
+        "x": 293,
+        "y": 673
+      },
+      {
+        "id": "ort-lund-hus-5",
+        "x": 501,
+        "y": 193
+      },
+      {
+        "id": "ort-lund-hus-6",
+        "x": 516,
+        "y": 320
+      },
+      {
+        "id": "ort-lund-hus-7",
+        "x": 520,
+        "y": 574
+      },
+      {
+        "id": "ort-lund-hus-8",
+        "x": 496,
+        "y": 688
+      },
+      {
+        "id": "ort-lund-hus-9",
+        "x": 608,
+        "y": 190
+      },
+      {
+        "id": "ort-lund-hus-10",
+        "x": 604,
+        "y": 425
+      },
+      {
+        "id": "ort-lund-hus-11",
+        "x": 589,
+        "y": 689
+      },
+      {
+        "id": "ort-lund-hus-12",
+        "x": 698,
+        "y": 204
+      },
+      {
+        "id": "ort-lund-hus-13",
+        "x": 714,
+        "y": 310
+      },
+      {
+        "id": "ort-lund-hus-14",
+        "x": 700,
+        "y": 575
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Infarten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Köpplatsen",
+        "x": 415,
+        "y": 465,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Domkyrkan",
+        "x": 390,
+        "y": 225,
+        "building": "lund-3"
+      },
+      {
+        "number": 4,
+        "name": "Ärkebiskopens gård",
+        "x": 625,
+        "y": 285,
+        "building": "lund-4"
+      },
+      {
+        "number": 5,
+        "name": "Skrivargården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården och Knutsgillet",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "danmark-lund"
+  },
+  {
+    "id": "alsno",
+    "name": "Alsnö",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-alsno",
+    "image": "bilder/alsno-1280.webp",
+    "private_houses": [],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 650,
+        "y": 660,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Palatset",
+        "x": 480,
+        "y": 325,
+        "building": "alsno-2"
+      },
+      {
+        "number": 3,
+        "name": "Köket",
+        "x": 225,
+        "y": 505,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Stallet",
+        "x": 215,
+        "y": 255,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Förrådet",
+        "x": 560,
+        "y": 455,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Adelsö kyrka",
+        "x": 165,
+        "y": 600,
+        "building": "alsno-6"
+      }
+    ],
+    "plats_id": "sverige-alsno"
+  },
+  {
+    "id": "vreta",
+    "name": "Vreta",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-vreta",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-vreta-hus-1",
+        "x": 129,
+        "y": 191
+      },
+      {
+        "id": "ort-vreta-hus-2",
+        "x": 137,
+        "y": 308
+      },
+      {
+        "id": "ort-vreta-hus-3",
+        "x": 115,
+        "y": 434
+      },
+      {
+        "id": "ort-vreta-hus-4",
+        "x": 139,
+        "y": 556
+      },
+      {
+        "id": "ort-vreta-hus-5",
+        "x": 119,
+        "y": 677
+      },
+      {
+        "id": "ort-vreta-hus-6",
+        "x": 210,
+        "y": 199
+      },
+      {
+        "id": "ort-vreta-hus-7",
+        "x": 301,
+        "y": 187
+      },
+      {
+        "id": "ort-vreta-hus-8",
+        "x": 296,
+        "y": 322
+      },
+      {
+        "id": "ort-vreta-hus-9",
+        "x": 299,
+        "y": 420
+      },
+      {
+        "id": "ort-vreta-hus-10",
+        "x": 298,
+        "y": 670
+      },
+      {
+        "id": "ort-vreta-hus-11",
+        "x": 519,
+        "y": 186
+      },
+      {
+        "id": "ort-vreta-hus-12",
+        "x": 502,
+        "y": 313
+      },
+      {
+        "id": "ort-vreta-hus-13",
+        "x": 506,
+        "y": 571
+      },
+      {
+        "id": "ort-vreta-hus-14",
+        "x": 511,
+        "y": 670
+      },
+      {
+        "id": "ort-vreta-hus-15",
+        "x": 612,
+        "y": 193
+      },
+      {
+        "id": "ort-vreta-hus-16",
+        "x": 614,
+        "y": 411
+      },
+      {
+        "id": "ort-vreta-hus-17",
+        "x": 596,
+        "y": 667
+      },
+      {
+        "id": "ort-vreta-hus-18",
+        "x": 698,
+        "y": 190
+      },
+      {
+        "id": "ort-vreta-hus-19",
+        "x": 698,
+        "y": 440
+      },
+      {
+        "id": "ort-vreta-hus-20",
+        "x": 703,
+        "y": 677
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Gästporten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Klosterkyrkan",
+        "x": 415,
+        "y": 465,
+        "building": "vreta-2"
+      },
+      {
+        "number": 3,
+        "name": "Klausuren",
+        "x": 390,
+        "y": 225,
+        "building": "vreta-3"
+      },
+      {
+        "number": 4,
+        "name": "Ekonomigården",
+        "x": 625,
+        "y": 285,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Trädgården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhuset",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-vreta"
+  },
+  {
+    "id": "alvastra",
+    "name": "Alvastra",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-alvastra",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-alvastra-hus-1",
+        "x": 111,
+        "y": 204
+      },
+      {
+        "id": "ort-alvastra-hus-2",
+        "x": 117,
+        "y": 320
+      },
+      {
+        "id": "ort-alvastra-hus-3",
+        "x": 130,
+        "y": 584
+      },
+      {
+        "id": "ort-alvastra-hus-4",
+        "x": 123,
+        "y": 684
+      },
+      {
+        "id": "ort-alvastra-hus-5",
+        "x": 210,
+        "y": 192
+      },
+      {
+        "id": "ort-alvastra-hus-6",
+        "x": 304,
+        "y": 311
+      },
+      {
+        "id": "ort-alvastra-hus-7",
+        "x": 313,
+        "y": 685
+      },
+      {
+        "id": "ort-alvastra-hus-8",
+        "x": 507,
+        "y": 176
+      },
+      {
+        "id": "ort-alvastra-hus-9",
+        "x": 508,
+        "y": 307
+      },
+      {
+        "id": "ort-alvastra-hus-10",
+        "x": 515,
+        "y": 572
+      },
+      {
+        "id": "ort-alvastra-hus-11",
+        "x": 590,
+        "y": 180
+      },
+      {
+        "id": "ort-alvastra-hus-12",
+        "x": 598,
+        "y": 411
+      },
+      {
+        "id": "ort-alvastra-hus-13",
+        "x": 608,
+        "y": 560
+      },
+      {
+        "id": "ort-alvastra-hus-14",
+        "x": 597,
+        "y": 680
+      },
+      {
+        "id": "ort-alvastra-hus-15",
+        "x": 698,
+        "y": 574
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Gästporten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Klosterkyrkan",
+        "x": 415,
+        "y": 465,
+        "building": "alvastra-2"
+      },
+      {
+        "number": 3,
+        "name": "Klausuren",
+        "x": 390,
+        "y": 225,
+        "building": "alvastra-3"
+      },
+      {
+        "number": 4,
+        "name": "Ekonomigården",
+        "x": 625,
+        "y": 285,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Vattenrännan",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhuset",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-alvastra"
+  },
+  {
+    "id": "nydala",
+    "name": "Nydala",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-nydala",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-nydala-hus-1",
+        "x": 121,
+        "y": 205
+      },
+      {
+        "id": "ort-nydala-hus-2",
+        "x": 118,
+        "y": 313
+      },
+      {
+        "id": "ort-nydala-hus-3",
+        "x": 118,
+        "y": 567
+      },
+      {
+        "id": "ort-nydala-hus-4",
+        "x": 123,
+        "y": 676
+      },
+      {
+        "id": "ort-nydala-hus-5",
+        "x": 229,
+        "y": 309
+      },
+      {
+        "id": "ort-nydala-hus-6",
+        "x": 215,
+        "y": 665
+      },
+      {
+        "id": "ort-nydala-hus-7",
+        "x": 293,
+        "y": 411
+      },
+      {
+        "id": "ort-nydala-hus-8",
+        "x": 496,
+        "y": 298
+      },
+      {
+        "id": "ort-nydala-hus-9",
+        "x": 519,
+        "y": 433
+      },
+      {
+        "id": "ort-nydala-hus-10",
+        "x": 496,
+        "y": 685
+      },
+      {
+        "id": "ort-nydala-hus-11",
+        "x": 610,
+        "y": 181
+      },
+      {
+        "id": "ort-nydala-hus-12",
+        "x": 594,
+        "y": 436
+      },
+      {
+        "id": "ort-nydala-hus-13",
+        "x": 608,
+        "y": 667
+      },
+      {
+        "id": "ort-nydala-hus-14",
+        "x": 717,
+        "y": 190
+      },
+      {
+        "id": "ort-nydala-hus-15",
+        "x": 714,
+        "y": 299
+      },
+      {
+        "id": "ort-nydala-hus-16",
+        "x": 703,
+        "y": 426
+      },
+      {
+        "id": "ort-nydala-hus-17",
+        "x": 709,
+        "y": 570
+      },
+      {
+        "id": "ort-nydala-hus-18",
+        "x": 712,
+        "y": 676
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Gästporten",
+        "x": 400,
+        "y": 675,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Klosterkyrkan",
+        "x": 415,
+        "y": 465,
+        "building": "nydala-2"
+      },
+      {
+        "number": 3,
+        "name": "Klausuren",
+        "x": 390,
+        "y": 225,
+        "building": "nydala-3"
+      },
+      {
+        "number": 4,
+        "name": "Ekonomigården",
+        "x": 625,
+        "y": 285,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Vedgården",
+        "x": 200,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästhuset",
+        "x": 240,
+        "y": 575,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-nydala"
+  },
+  {
+    "id": "nas",
+    "name": "Näs",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-nas",
+    "image": "bilder/nas-1280.webp",
+    "private_houses": [],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 625,
+        "y": 630,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Borgporten",
+        "x": 310,
+        "y": 570,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Stenhuset och tornet",
+        "x": 420,
+        "y": 290,
+        "building": "nas-3"
+      },
+      {
+        "number": 4,
+        "name": "Köket",
+        "x": 300,
+        "y": 445,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Stallet",
+        "x": 200,
+        "y": 365,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Förrådet",
+        "x": 580,
+        "y": 420,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-nas"
+  },
+  {
+    "id": "kalmarborg",
+    "name": "Kalmar borg",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-kalmarborg",
+    "image": "bilder/kalmarborg-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-kalmarborg-hus-1",
+        "x": 155,
+        "y": 655
+      },
+      {
+        "id": "ort-kalmarborg-hus-2",
+        "x": 720,
+        "y": 555
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 655,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Porten",
+        "x": 285,
+        "y": 525,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Borghuset",
+        "x": 335,
+        "y": 270,
+        "building": "kalmarborg-3"
+      },
+      {
+        "number": 4,
+        "name": "Tornvakten",
+        "x": 450,
+        "y": 575,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Bygggården",
+        "x": 650,
+        "y": 480,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Köket",
+        "x": 445,
+        "y": 420,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-kalmarborg"
+  },
+  {
+    "id": "borgholm",
+    "name": "Borgholm",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-borgholm",
+    "image": "bilder/borgholm-1280.webp",
+    "private_houses": [
+      {
+        "id": "ort-borgholm-hus-1",
+        "x": 710,
+        "y": 620
+      },
+      {
+        "id": "ort-borgholm-hus-2",
+        "x": 715,
+        "y": 685
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Portstigen",
+        "x": 320,
+        "y": 660,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Borgporten",
+        "x": 270,
+        "y": 520,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Kastalen",
+        "x": 450,
+        "y": 320,
+        "building": "borgholm-3"
+      },
+      {
+        "number": 4,
+        "name": "Hallen",
+        "x": 245,
+        "y": 270,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Köksgården",
+        "x": 250,
+        "y": 410,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Stall och förråd",
+        "x": 595,
+        "y": 425,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-borgholm"
+  },
+  {
+    "id": "ragnhildsholmen",
+    "name": "Ragnhildsholmen",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-ragnhildsholmen",
+    "image": "bilder/ragnhildsholmen-1280-rattad.webp",
+    "private_houses": [],
+    "public": [
+      {
+        "number": 1,
+        "name": "Landningen",
+        "x": 570,
+        "y": 650,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Borgporten",
+        "x": 400,
+        "y": 535,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Hallen",
+        "x": 400,
+        "y": 275,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Fyrkantiga tornet",
+        "x": 605,
+        "y": 265,
+        "building": "ragnhildsholmen-4"
+      },
+      {
+        "number": 5,
+        "name": "Köket",
+        "x": 245,
+        "y": 390,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Förrådslängan",
+        "x": 550,
+        "y": 410,
+        "building": null
+      }
+    ],
+    "plats_id": "norge-ragnhildsholmen"
+  },
+  {
+    "id": "kopparberget",
+    "name": "Kopparberget",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-kopparberget",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-kopparberget-hus-1",
+        "x": 131,
+        "y": 196
+      },
+      {
+        "id": "ort-kopparberget-hus-2",
+        "x": 122,
+        "y": 312
+      },
+      {
+        "id": "ort-kopparberget-hus-3",
+        "x": 137,
+        "y": 419
+      },
+      {
+        "id": "ort-kopparberget-hus-4",
+        "x": 133,
+        "y": 678
+      },
+      {
+        "id": "ort-kopparberget-hus-5",
+        "x": 313,
+        "y": 325
+      },
+      {
+        "id": "ort-kopparberget-hus-6",
+        "x": 306,
+        "y": 584
+      },
+      {
+        "id": "ort-kopparberget-hus-7",
+        "x": 501,
+        "y": 295
+      },
+      {
+        "id": "ort-kopparberget-hus-8",
+        "x": 520,
+        "y": 417
+      },
+      {
+        "id": "ort-kopparberget-hus-9",
+        "x": 505,
+        "y": 558
+      },
+      {
+        "id": "ort-kopparberget-hus-10",
+        "x": 614,
+        "y": 434
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Tillfarten",
+        "x": 400,
+        "y": 670,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Brytningen",
+        "x": 350,
+        "y": 450,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Rostplatsen",
+        "x": 240,
+        "y": 230,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Hyttan",
+        "x": 590,
+        "y": 330,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Kolförrådet",
+        "x": 180,
+        "y": 560,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Matgården",
+        "x": 610,
+        "y": 555,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-kopparberget"
+  },
+  {
+    "id": "norberg",
+    "name": "Norberg",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-norberg",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-norberg-hus-1",
+        "x": 138,
+        "y": 318
+      },
+      {
+        "id": "ort-norberg-hus-2",
+        "x": 135,
+        "y": 427
+      },
+      {
+        "id": "ort-norberg-hus-3",
+        "x": 137,
+        "y": 663
+      },
+      {
+        "id": "ort-norberg-hus-4",
+        "x": 212,
+        "y": 304
+      },
+      {
+        "id": "ort-norberg-hus-5",
+        "x": 300,
+        "y": 302
+      },
+      {
+        "id": "ort-norberg-hus-6",
+        "x": 293,
+        "y": 582
+      },
+      {
+        "id": "ort-norberg-hus-7",
+        "x": 522,
+        "y": 567
+      },
+      {
+        "id": "ort-norberg-hus-8",
+        "x": 514,
+        "y": 680
+      },
+      {
+        "id": "ort-norberg-hus-9",
+        "x": 599,
+        "y": 180
+      },
+      {
+        "id": "ort-norberg-hus-10",
+        "x": 597,
+        "y": 417
+      },
+      {
+        "id": "ort-norberg-hus-11",
+        "x": 614,
+        "y": 687
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Vägskälet",
+        "x": 400,
+        "y": 670,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Malmupplaget",
+        "x": 350,
+        "y": 450,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Brytningsplatsen",
+        "x": 240,
+        "y": 230,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Smedgården",
+        "x": 590,
+        "y": 330,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Kolboden",
+        "x": 180,
+        "y": 560,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Gästgården",
+        "x": 610,
+        "y": 555,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-norberg"
+  },
+  {
+    "id": "lapphyttan",
+    "name": "Lapphyttan",
+    "chapter": "gardar-och-arbetsplatser.md",
+    "view": "ort-lapphyttan",
+    "image": null,
+    "private_houses": [
+      {
+        "id": "ort-lapphyttan-hus-1",
+        "x": 128,
+        "y": 195
+      },
+      {
+        "id": "ort-lapphyttan-hus-2",
+        "x": 114,
+        "y": 303
+      },
+      {
+        "id": "ort-lapphyttan-hus-3",
+        "x": 138,
+        "y": 669
+      },
+      {
+        "id": "ort-lapphyttan-hus-4",
+        "x": 219,
+        "y": 316
+      },
+      {
+        "id": "ort-lapphyttan-hus-5",
+        "x": 210,
+        "y": 670
+      },
+      {
+        "id": "ort-lapphyttan-hus-6",
+        "x": 316,
+        "y": 295
+      },
+      {
+        "id": "ort-lapphyttan-hus-7",
+        "x": 319,
+        "y": 567
+      },
+      {
+        "id": "ort-lapphyttan-hus-8",
+        "x": 292,
+        "y": 680
+      },
+      {
+        "id": "ort-lapphyttan-hus-9",
+        "x": 506,
+        "y": 177
+      },
+      {
+        "id": "ort-lapphyttan-hus-10",
+        "x": 498,
+        "y": 426
+      },
+      {
+        "id": "ort-lapphyttan-hus-11",
+        "x": 517,
+        "y": 683
+      },
+      {
+        "id": "ort-lapphyttan-hus-12",
+        "x": 602,
+        "y": 181
+      }
+    ],
+    "public": [
+      {
+        "number": 1,
+        "name": "Tillfarten",
+        "x": 400,
+        "y": 670,
+        "building": null
+      },
+      {
+        "number": 2,
+        "name": "Malmgården",
+        "x": 350,
+        "y": 450,
+        "building": null
+      },
+      {
+        "number": 3,
+        "name": "Hyttan",
+        "x": 240,
+        "y": 230,
+        "building": null
+      },
+      {
+        "number": 4,
+        "name": "Vattenrännan",
+        "x": 590,
+        "y": 330,
+        "building": null
+      },
+      {
+        "number": 5,
+        "name": "Kolhuset",
+        "x": 180,
+        "y": 560,
+        "building": null
+      },
+      {
+        "number": 6,
+        "name": "Arbetsstugan",
+        "x": 610,
+        "y": 555,
+        "building": null
+      }
+    ],
+    "plats_id": "sverige-lapphyttan"
+  }
+]
