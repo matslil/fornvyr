@@ -102,3 +102,7 @@ Användaren beställer en komplett kartläggning av Mundors religioner i en egen
 ## Spelbar religionsfördjupning efter PR #32
 
 Användaren beställer först grundbokens PR och därefter fördjupning av alla religioner så att en spelare kan återberätta skapelsen, följa levnadsregler och förpliktelser, utföra rätt riter vid rätt tillfällen och förstå ämbetskarriärer och lydnad. Rätt, överträdelser och påföljder skall ge spelledaren grund för konkreta följder. Efter användarens besked att PR #32 är mergad genomförs detta i en ny gren från den mergade basen. De 45 kapitlen fördjupas, lokala samlingskapitel får spelbara förbund och Index Verborum uppdateras samtidigt. [Fördjupningsunderlaget](religioner-spelbar-fordjupning.md) redovisar källstatus och kontroller. Merge av grundboken innebär inte ett påstående om mänsklig religionshistorisk expertgranskning eller provspelning.
+
+## Människokulturer 2026-12-03
+
+Användaren beställer separata beskrivningar av människokulturerna i Scientia Stirpium som varianter av människan, med egna bilder som visar olika utseenden och med kulturella särdrag. Agentens indelning i 78 porträtt utgår från de 36 etablerade hembygdskretsarna. Människan förblir ett gemensamt släkte med gemensamma regler. [Underlaget](manniskokulturer.md) redovisar avgränsning, täckning och granskning.

@@ -53,6 +53,9 @@ figure img { width: auto; height: auto; }
 .creature-gallery figure { width: 75mm; margin: 3mm 0; }
 .creature-gallery img { max-height: 100mm; max-width: 75mm; }
 .creature-portrait img { max-height: 120mm; }
+/* Keep the short human culture portraits together on an A4 page. */
+.chapter[id*="/manniskokulturer/"] .creature-gallery img { max-width: 50mm; max-height: 50mm; }
+.chapter[id*="/manniskokulturer/"] h3 { margin-top: 5mm; }
 figcaption { font-size: 9pt; font-style: italic; margin-top: 2mm; }
 .pdf-map { max-width: 100%; max-height: 220mm; width: 100%; height: auto; }
 .kartblad { break-before: page; break-after: page; }

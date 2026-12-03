@@ -76,3 +76,7 @@ Omslaget fyller nu A4: bildens generella maxhöjd upphävs för omslaget, och `o
 Religionsboken gav i det första fulla provet en PDF på 315 965 071 byte, eftersom den installerade WeasyPrint 70.0 omvandlar WebP till PNG. Detta verifierades i `weasyprint/images.py` (formatvalet i `RasterImage`) och med `pdfimages -list`. Make exporterar därför just denna boks bilder och omslag till härledda JPEG-filer med ImageMagick 7, kvalitet 88. Inga bildoriginal eller speluppgifter ändras av exporten. PDF-mallen väljer dessa filer och visar bara religionsbokens kapitel i innehållsförteckningen; underrubrikerna finns kvar som bokmärken. Inget nytt programverktyg införs.
 
 Bokbytets omslagslänk under `assets/_images` följer det nya originalet. Den första PDF-körningen hittade den saknade omslagsresursen och stoppade, varefter länken rättades. Slutlig filstorlek, sidantal och kontroller för den nya samordnade utgåvan redovisas i [religionsunderlaget](../../knowledge/religioner.md#granskning).
+
+## Människokulturer i Scientia Stirpium
+
+De nya korta kulturporträtten fick i ett layoutprov en andra sida med bara det avslutande regelhänvisningsstycket. PDF-stilen begränsar därför bilderna till 50 mm och minskar underrubrikernas övre marginal till 5 mm just i kapitel under `manniskokulturer/`. De fyra provporträtten gick från åtta till fyra sidor med båda bilderna och all text kvar. Webbens bildstorlek och övriga porträttklasser behålls. Slutlig kontroll av hela utgåvan redovisas i [kulturunderlaget](../../knowledge/manniskokulturer.md#granskning).

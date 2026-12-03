@@ -13,7 +13,7 @@ Fornvyrs böcker följer två spår. *Ars* samlar spelandet, berättandet och de
 | [Scientia Septentrionis](scientia-septentrionis/README.md) | Kunskapen om Norden | Regionens samhällen, jämförelser, historia och färder |
 | [Scientia Sueciae](scientia-sueciae/README.md) | Kunskapen om Sverige | Land, vardag, rätt, tro, platser och resor år 1280 |
 | [Scientia Gentium](scientia-gentium/README.md) | Kunskapen om folken | Kulturer, samhällen, språk och relationer |
-| [Scientia Stirpium](scientia-stirpium/README.md) | Kunskapen om släktena | Spelbara arter, människan och regionala hembygder |
+| [Scientia Stirpium](scientia-stirpium/README.md) | Kunskapen om släktena | Spelbara arter och 78 människokulturer med egna porträtt |
 | [Scientia Creaturarum](scientia-creaturarum/README.md) | Kunskapen om varelserna | Mundana varelser och djurliv |
 | [Index Verborum](index-verborum/README.md) | Ordregistret | Termer och beskrivna namn med länkar till sina definitioner |
 

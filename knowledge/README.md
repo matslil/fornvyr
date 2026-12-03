@@ -46,6 +46,7 @@ Här finns forskning, designval och granskningsresultat. Spelmaterialet finns i 
 Underlag länkar till berörd speltext och anger skillnaden mellan belägg och världsval. Följ [forskningsunderlag och speltext](../skills/referenser/forskning-och-speltext.md) när sådant innehåll ändras. WoW:s lokala anpassning och dess skäl finns i [skills/anpassning.md](../skills/anpassning.md).
 
 - [Scientia Stirpium](scientia-stirpium.md): spelbara släkten, artdelning, namn, kännetecken, könsbilder och människors hembygder.
+- [Människokulturer](manniskokulturer.md): 78 kulturvarianter, dräkter, illustrationer och täckning av de 36 hembygdskretsarna.
 
 - [Bokrevision och tryckutgåvor](bokrevision-och-tryckutgavor.md): bokplacering, Ars Magica, språkgranskning, kartskalor och sidreferenser.
 - [Tidigare landsboksplan](landsboksplan.md): bevarad planering bakom kulturkretsarna.

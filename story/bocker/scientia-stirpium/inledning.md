@@ -18,6 +18,8 @@ De följande grupperna hjälper läsaren att finna grannar. En färdande kan bo 
 
 ### Människorna
 
+Människosläktet beskrivs också i [78 kulturporträtt](manniskornas-hembygder.md#kulturvarianter-i-bokstavsordning). Varje porträtt visar gestalter, klädsel, språk och vardag i en särskild hembygd. De delar människans natur och regler; hembygdens seder lärs genom livet.
+
 | Släkte | Igenkänning |
 | --- | --- |
 | [Människor](manniskor.md) | Värme, puls, andedräkt och spegelbild; inga av de övriga släktenas beständiga kroppsmarkörer. |
