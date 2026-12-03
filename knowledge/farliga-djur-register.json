@@ -1,0 +1,422 @@
+[
+  {
+    "register": "namn",
+    "name": "Uroxe (djur)",
+    "operation": "ny",
+    "target": "uroxe.md#uroxe",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Bos primigenius (djur)",
+    "operation": "ny",
+    "target": "uroxe.md#uroxe",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Visent (djur)",
+    "operation": "ny",
+    "target": "visent.md#visent",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Bison bonasus (djur)",
+    "operation": "ny",
+    "target": "visent.md#visent",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Älg (djur)",
+    "operation": "fördjupad",
+    "target": "alg.md#älg",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Alces alces (djur)",
+    "operation": "ny",
+    "target": "alg.md#älg",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Isbjörn (djur)",
+    "operation": "fördjupad",
+    "target": "isbjorn.md#isbjörn",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Ursus maritimus (djur)",
+    "operation": "ny",
+    "target": "isbjorn.md#isbjörn",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Valross (djur)",
+    "operation": "fördjupad",
+    "target": "valross.md#valross",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Odobenus rosmarus (djur)",
+    "operation": "ny",
+    "target": "valross.md#valross",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Bison (djur)",
+    "operation": "ny",
+    "target": "bison.md#bison",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Bison bison (djur)",
+    "operation": "ny",
+    "target": "bison.md#bison",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Afrikansk buffel (djur)",
+    "operation": "ny",
+    "target": "afrikansk-buffel.md#afrikansk-buffel",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Syncerus caffer (djur)",
+    "operation": "ny",
+    "target": "afrikansk-buffel.md#afrikansk-buffel",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Savannelefant (djur)",
+    "operation": "ny",
+    "target": "savannelefant.md#savannelefant",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Loxodonta africana (djur)",
+    "operation": "ny",
+    "target": "savannelefant.md#savannelefant",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Asiatisk elefant (djur)",
+    "operation": "ny",
+    "target": "asiatisk-elefant.md#asiatisk-elefant",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Elephas maximus (djur)",
+    "operation": "ny",
+    "target": "asiatisk-elefant.md#asiatisk-elefant",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Spetsnoshörning (djur)",
+    "operation": "ny",
+    "target": "spetsnoshorning.md#spetsnoshörning",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Diceros bicornis (djur)",
+    "operation": "ny",
+    "target": "spetsnoshorning.md#spetsnoshörning",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Läppbjörn (djur)",
+    "operation": "ny",
+    "target": "lappbjorn.md#läppbjörn",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Melursus ursinus (djur)",
+    "operation": "ny",
+    "target": "lappbjorn.md#läppbjörn",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Puma (djur)",
+    "operation": "ny",
+    "target": "puma.md#puma",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Puma concolor (djur)",
+    "operation": "ny",
+    "target": "puma.md#puma",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Saltvattenskrokodil (djur)",
+    "operation": "ny",
+    "target": "saltvattenskrokodil.md#saltvattenskrokodil",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Crocodylus porosus (djur)",
+    "operation": "ny",
+    "target": "saltvattenskrokodil.md#saltvattenskrokodil",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Nätpyton (djur)",
+    "operation": "ny",
+    "target": "natpyton.md#nätpyton",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Malayopython reticulatus (djur)",
+    "operation": "ny",
+    "target": "natpyton.md#nätpyton",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Komodovaran (djur)",
+    "operation": "ny",
+    "target": "komodovaran.md#komodovaran",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Varanus komodoensis (djur)",
+    "operation": "ny",
+    "target": "komodovaran.md#komodovaran",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Svart mamba (djur)",
+    "operation": "ny",
+    "target": "svart-mamba.md#svart-mamba",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Dendroaspis polylepis (djur)",
+    "operation": "ny",
+    "target": "svart-mamba.md#svart-mamba",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Östlig diamantskallerorm (djur)",
+    "operation": "ny",
+    "target": "ostlig-diamantskallerorm.md#östlig-diamantskallerorm",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Crotalus adamanteus (djur)",
+    "operation": "ny",
+    "target": "ostlig-diamantskallerorm.md#östlig-diamantskallerorm",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Gul tjocksvansskorpion (djur)",
+    "operation": "ny",
+    "target": "tjocksvansskorpion.md#gul-tjocksvansskorpion",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Androctonus australis (djur)",
+    "operation": "ny",
+    "target": "tjocksvansskorpion.md#gul-tjocksvansskorpion",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Tjurhaj (djur)",
+    "operation": "ny",
+    "target": "tjurhaj.md#tjurhaj",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Carcharhinus leucas (djur)",
+    "operation": "ny",
+    "target": "tjurhaj.md#tjurhaj",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Hjälmkasuar (djur)",
+    "operation": "ny",
+    "target": "kasuar.md#hjälmkasuar",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Casuarius casuarius (djur)",
+    "operation": "ny",
+    "target": "kasuar.md#hjälmkasuar",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Struts (djur)",
+    "operation": "ny",
+    "target": "struts.md#struts",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Struthio camelus (djur)",
+    "operation": "ny",
+    "target": "struts.md#struts",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Hund (djur)",
+    "operation": "ny",
+    "target": "hund.md#hund",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Canis lupus familiaris (djur)",
+    "operation": "ny",
+    "target": "hund.md#hund",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Tamhäst (djur)",
+    "operation": "ny",
+    "target": "tamhast.md#tamhäst",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Equus caballus (djur)",
+    "operation": "ny",
+    "target": "tamhast.md#tamhäst",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Honungsbi (djur)",
+    "operation": "ny",
+    "target": "honungsbi.md#honungsbi",
+    "promise": "Art, hemvist, beteende och mötesregler"
+  },
+  {
+    "register": "namn",
+    "name": "Apis mellifera (djur)",
+    "operation": "ny",
+    "target": "honungsbi.md#honungsbi",
+    "promise": "Lärd benämning och artporträtt"
+  },
+  {
+    "register": "namn",
+    "name": "Häst (djur)",
+    "operation": "fördjupad",
+    "target": "tamhast.md#tamhäst",
+    "promise": "Tamhästens beteende, hantering och faror"
+  },
+  {
+    "register": "namn",
+    "name": "Komodo (plats)",
+    "operation": "ny",
+    "target": "komodovaran.md#komodovaran",
+    "promise": "Ö inom komodovaranens hemvist"
+  },
+  {
+    "register": "namn",
+    "name": "Rinca (plats)",
+    "operation": "ny",
+    "target": "komodovaran.md#komodovaran",
+    "promise": "Ö inom komodovaranens hemvist"
+  },
+  {
+    "register": "namn",
+    "name": "Flores (plats)",
+    "operation": "ny",
+    "target": "komodovaran.md#komodovaran",
+    "promise": "Ö inom komodovaranens hemvist"
+  },
+  {
+    "register": "namn",
+    "name": "Nya Guinea (plats)",
+    "operation": "ny",
+    "target": "kasuar.md#hjälmkasuar",
+    "promise": "Regnskog inom hjälmkasuarens hemvist"
+  },
+  {
+    "register": "termer",
+    "name": "Bortdriven från stigen",
+    "operation": "ny",
+    "target": "visent.md#kännetecken-och-lynne",
+    "promise": "Visentens övertag: motstånd och varaktighet"
+  },
+  {
+    "register": "termer",
+    "name": "Båten kränger",
+    "operation": "ny",
+    "target": "valross.md#kännetecken-och-lynne",
+    "promise": "Valrossens försök att rubba en liten båt"
+  },
+  {
+    "register": "termer",
+    "name": "Omslingrad",
+    "operation": "ny",
+    "target": "natpyton.md#kännetecken-och-lynne",
+    "promise": "Nätpytonens grepp, följande attack och möjlighet att bryta det"
+  },
+  {
+    "register": "termer",
+    "name": "Bisamhälle",
+    "operation": "ny",
+    "target": "honungsbi.md#kännetecken-och-lynne",
+    "promise": "Störda bin som miljöfara: område, attack och hur faran upphör"
+  },
+  {
+    "register": "termer",
+    "name": "Flyende hjord",
+    "operation": "ny",
+    "target": "bison.md#kännetecken-och-lynne",
+    "promise": "Bisonhjord som miljöfara, utan dubbla individattacker"
+  },
+  {
+    "register": "termer",
+    "name": "Miljöfara",
+    "operation": "fördjupad",
+    "target": "honungsbi.md#kännetecken-och-lynne",
+    "promise": "Tillämpning: angripande bisamhälle"
+  },
+  {
+    "register": "termer",
+    "name": "Miljöfara",
+    "operation": "fördjupad",
+    "target": "bison.md#kännetecken-och-lynne",
+    "promise": "Tillämpning: flyende bisonhjord"
+  }
+]

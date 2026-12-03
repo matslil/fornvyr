@@ -81,3 +81,7 @@ AI-agenten har skrivit de tre kompletterande kapitlen, uppdaterat ordregister oc
 ## Bokrevision och tryckutgåvor efter PR #30
 
 AI har på användarens beställning gått igenom bokplacering, sammanfört magiböckerna, flyttat spelledarråd och skilt bokplanering från kulturtext. AI har också skrivit språkgranskningssteget, anpassat navigering och PDF-mallar, lagt skalstockar i atlasoriginalet samt uppdaterat hänvisningar och underlag. Det nya Ars Magica-omslaget är en AI-redigering av det tidigare De Natura-omslaget: undertiteln har tagits bort. Båda tidigare omslagen finns bevarade under `knowledge/bokomslag/`. [Revisionsunderlaget](knowledge/bokrevision-och-tryckutgavor.md) anger faktisk kontroll och begränsningar; arbetet är ingen mänsklig expertgranskning eller provspelning.
+
+## Farliga mundana djur 2026-12-02
+
+AI har på användarens beställning skrivit 24 nya djurporträtt och en miljööversikt till Scientia Creaturarum, kompletterat mötesregler, samordnat ordregister och genererat 24 illustrationer med det inbyggda bildverktyget. [Underlaget](knowledge/farliga-djur-1280.md) skiljer zoologiska källor och historiska hållpunkter från extrapolering till 1280 och skapade spelvärden. [Promptmanifestet](knowledge/farliga-djur-prompter.json) dokumenterar bilderna. Käll-, språk-, bild-, regel- och byggkontrollerna är agentens egen granskning, inte mänsklig expertgranskning eller provspelning. Befintliga licens- och erkännandevillkor gäller.

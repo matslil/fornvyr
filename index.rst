@@ -255,18 +255,43 @@ Börja med :doc:`Att spela Fornvyr <story/bocker/ars-ludendi/borja-har>` eller
    :maxdepth: 1
 
    story/bocker/scientia-creaturarum/inledning
-   story/bocker/scientia-creaturarum/varg
+   story/bocker/scientia-creaturarum/djur-efter-miljo
+   story/bocker/scientia-creaturarum/afrikansk-buffel
+   story/bocker/scientia-creaturarum/asiatisk-elefant
+   story/bocker/scientia-creaturarum/bison
    story/bocker/scientia-creaturarum/brunbjorn
-   story/bocker/scientia-creaturarum/vildsvin
+   story/bocker/scientia-creaturarum/flodhast
+   story/bocker/scientia-creaturarum/flackig-hyena
+   story/bocker/scientia-creaturarum/tjocksvansskorpion
+   story/bocker/scientia-creaturarum/kasuar
+   story/bocker/scientia-creaturarum/honungsbi
    story/bocker/scientia-creaturarum/huggorm
+   story/bocker/scientia-creaturarum/hund
+   story/bocker/scientia-creaturarum/indisk-kobra
+   story/bocker/scientia-creaturarum/isbjorn
+   story/bocker/scientia-creaturarum/jaguar
+   story/bocker/scientia-creaturarum/komodovaran
    story/bocker/scientia-creaturarum/lejon
    story/bocker/scientia-creaturarum/leopard
-   story/bocker/scientia-creaturarum/tiger
-   story/bocker/scientia-creaturarum/jaguar
-   story/bocker/scientia-creaturarum/flackig-hyena
+   story/bocker/scientia-creaturarum/lappbjorn
    story/bocker/scientia-creaturarum/nilkrokodil
-   story/bocker/scientia-creaturarum/flodhast
-   story/bocker/scientia-creaturarum/indisk-kobra
+   story/bocker/scientia-creaturarum/natpyton
+   story/bocker/scientia-creaturarum/puma
+   story/bocker/scientia-creaturarum/saltvattenskrokodil
+   story/bocker/scientia-creaturarum/savannelefant
+   story/bocker/scientia-creaturarum/spetsnoshorning
+   story/bocker/scientia-creaturarum/struts
+   story/bocker/scientia-creaturarum/svart-mamba
+   story/bocker/scientia-creaturarum/tamhast
+   story/bocker/scientia-creaturarum/tiger
+   story/bocker/scientia-creaturarum/tjurhaj
+   story/bocker/scientia-creaturarum/uroxe
+   story/bocker/scientia-creaturarum/valross
+   story/bocker/scientia-creaturarum/varg
+   story/bocker/scientia-creaturarum/vildsvin
+   story/bocker/scientia-creaturarum/visent
+   story/bocker/scientia-creaturarum/alg
+   story/bocker/scientia-creaturarum/ostlig-diamantskallerorm
 
 .. toctree::
    :caption: Index Verborum
